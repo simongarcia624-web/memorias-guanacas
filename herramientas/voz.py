@@ -41,7 +41,7 @@ for sec in v["secciones"]:
         ruta = os.path.join(carpeta, f"{sec['id']}_t{k}.wav")
         if os.path.exists(ruta): continue
         for intento in range(3):
-            x = sintetizar(sec["texto"], cfg)
+            x = sintetizar(sec.get("texto_voz", sec["texto"]), cfg)
             if x is not None and not cortada(x): break
             log(vid, sec["id"], "toma descartada (falló o salió cortada)"); x = None
         if x is None: continue

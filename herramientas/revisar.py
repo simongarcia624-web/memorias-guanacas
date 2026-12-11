@@ -20,7 +20,7 @@ for f in sorted(glob.glob(os.path.join(carpeta, f"{sid}_t*.wav"))):
     n = os.path.basename(f)[:-4]
     w = wave.open(f); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
     x = np.interp(np.arange(0, len(x), sr / 16000), np.arange(len(x)), x).astype(np.float32)
-    a = norm(sec["texto"]); ops = [("pista", pasar(x, initial_prompt=sec["texto"][:800]))]
+    txt = sec.get("texto_voz", sec["texto"]); a = norm(txt); ops = [("pista", pasar(x, initial_prompt=txt[:800]))]
     if malas(difs(a, norm(" ".join(p["w"] for p in ops[0][1])))) > 0.1 * len(a):
         ops.append(("sin_pista", pasar(x, vad_filter=True, condition_on_previous_text=False)))
     met, pal = min(ops, key=lambda o: malas(difs(a, norm(" ".join(p["w"] for p in o[1])))))
