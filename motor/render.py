@@ -84,14 +84,15 @@ class Toma:
 
 class Clip:
     """Video en la línea de tiempo.
-    - Archivo real (tipo "A"): clip a velocidad normal dentro de un marco claro sobre fondo oscuro, con rótulo chico
-      ("San Salvador, 1987"); recorta solo las barras negras grabadas en el clip. marco=False lo muestra a pantalla completa.
+    - Archivo real (tipo "A"): clip a velocidad normal a PANTALLA COMPLETA, con rótulo chico abajo a la izquierda
+      ("Canal 6, 1973"); recorta las barras negras grabadas en el clip. `cy` elige la altura del encuadre (0 arriba,
+      1 abajo) y `recorte` [x0,y0,x1,y1] saca agregados. marco=True lo muestra dentro de un marco sobre fondo oscuro.
     - Toma animada con Veo (animada=True): a pantalla completa, con un acercamiento leve."""
     def __init__(self, d, ruta, L):
         self.d, self.L = d, L
         self.cap = cv2.VideoCapture(ruta); self.fps = self.cap.get(cv2.CAP_PROP_FPS) or 30
         self.ini = float(d.get("desde", 0.0)); self.n = -1; self.ult = None
-        self.epoca = d.get("tipo") in ("A", "E"); self.marco = d.get("marco", d.get("tipo") == "A")
+        self.epoca = d.get("tipo") in ("A", "E"); self.marco = d.get("marco", False)
         self.largo = self.cap.get(cv2.CAP_PROP_FRAME_COUNT) / self.fps - self.ini
         g = cv2.resize(np.random.default_rng(3).standard_normal((L.H // 4, L.W // 4)).astype(np.float32) * 0.012, (L.W, L.H))
         self.fondo = np.full((L.H, L.W, 3), [0.055, 0.062, 0.07], np.float32) + g[..., None]
@@ -129,8 +130,15 @@ class Clip:
         if not self.marco:
             z = lerp(1.0, 1.05, suave(t / dur)); esc = max(L.W / w, L.H / h) * z
             f = cv2.resize(f, (int(w * esc) + 2, int(h * esc) + 2), interpolation=cv2.INTER_CUBIC)
-            y0 = (f.shape[0] - L.H) // 2; x0 = (f.shape[1] - L.W) // 2
-            return f[y0:y0 + L.H, x0:x0 + L.W]
+            y0 = int((f.shape[0] - L.H) * float(self.d.get("cy", 0.5))); x0 = (f.shape[1] - L.W) // 2
+            f = f[y0:y0 + L.H, x0:x0 + L.W]
+            if self.rot is not None:
+                r = self.rot; ry = L.H - 96; rx = 56
+                a = r[:, :, 3:]; sombra = cv2.GaussianBlur(a, (0, 0), 6)[..., None] if a.ndim == 2 else cv2.GaussianBlur(a[..., 0], (0, 0), 6)[..., None]
+                reg = f[ry:ry + r.shape[0], rx:rx + r.shape[1]]
+                reg = reg * (1 - sombra * 0.55)
+                f[ry:ry + r.shape[0], rx:rx + r.shape[1]] = reg * (1 - a) + r[:, :, [2, 1, 0]] * a
+            return f
         out = self.fondo.copy(); z = lerp(1.0, 1.035, suave(t / dur))
         esc = min(L.H * 0.84 / h, L.W * 0.88 / w); fw, fh = int(w * esc), int(h * esc)
         cw, ch = int(w / z), int(h / z); cx, cy = (w - cw) // 2, (h - ch) // 2

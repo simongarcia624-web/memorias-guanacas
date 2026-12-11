@@ -11,6 +11,7 @@ PAUSA_MAX = 0.55  # pausas más largas que esto se acortan (Simon: ritmo ágil, 
 TEMPO = 1.06      # voz un 6 % más rápida, sin cambiar el tono
 TOMA_MAX = 10.5   # tomas más largas se parten con planos de detalle
 TOMA_MIN = 1.3    # tomas más cortas se unen a la anterior
+PAD_SON = 0.35    # silencio antes y después de un momento de sonido original
 
 
 def norm(s):
@@ -31,6 +32,25 @@ def anclar(palabras, frase, desde=0):
         if _igual(flat[k][0], q[0]) and sum(not _igual(flat[k + j][0], q[j]) for j in range(len(q))) <= len(q) // 3:
             return palabras[flat[k][1]]["a"], flat[k][1]
     raise ValueError(f"No encontré la frase de anclaje: «{frase}»")
+
+
+def fin_frase(palabras, frase, desde=0):
+    """Tiempo en que termina `frase` (última palabra) e índice de esa palabra."""
+    _, i = anclar(palabras, frase, desde); n = len(norm(frase)); k = i; c = 0
+    while k < len(palabras):
+        c += len(norm(palabras[k]["w"])) or 1
+        if c >= n: break
+        k += 1
+    k = min(k, len(palabras) - 1)
+    return palabras[k]["b"], k
+
+
+def audio_clip(ruta, desde, dur):
+    """Audio original de un clip (mono 48 kHz) con fundidos cortos."""
+    tmp = "/tmp/_sonido.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{desde:.3f}", "-t", f"{dur:.3f}", "-i", ruta, "-vn", "-ac", "1",
+                    "-ar", str(SR), "-af", "afade=t=in:d=0.12,areverse,afade=t=in:d=0.25,areverse", tmp], check=True)
+    return leer_wav(tmp)
 
 
 def leer_wav(ruta):
@@ -97,17 +117,39 @@ def armar(video, elegida, medios):
         voz, pal = voz_seccion(medios, sec, elegida[sec["id"]], tempo, pmax)
         hay_placa = sec.get("numero") is not None
         off = 0.3 if hay_placa else 0.0
+        # momentos [SUENA]: el narrador calla y suena el clip original
+        sonidos, j = [], 0
+        rms_voz = float(np.sqrt(np.mean(voz[np.abs(voz) > 0.02] ** 2))) if np.any(np.abs(voz) > 0.02) else 0.1
+        for so in sec.get("sonidos", []):
+            if not so.get("clip"): continue
+            fin, j = fin_frase(pal, so["despues"], j)
+            corte = min(fin + 0.12, len(voz) / SR); hueco = PAD_SON * 2 + so["dur"]
+            voz = np.concatenate([voz[:int(corte * SR)], np.zeros(int(hueco * SR), np.float32), voz[int(corte * SR):]])
+            pal = [dict(p, a=p["a"] + hueco, b=p["b"] + hueco) if p["a"] > fin else p for p in pal]
+            sonidos = [dict(s, c=s["c"] + hueco if s["c"] > corte else s["c"]) for s in sonidos]
+            sonidos.append(dict(so, c=corte, h=hueco)); j += 1
         total = off + len(voz) / SR + COLA
         pista = np.zeros(int(total * SR), np.float32); pista[int(off * SR):int(off * SR) + len(voz)] = voz
+        huecos = []
+        for so in sonidos:
+            a0 = t + off + so["c"]; t0 = a0 + 0.15; t1 = a0 + so["h"] - 0.1; fade = 0.3
+            ini = max(0.0, so["desde"] - (PAD_SON - 0.15 + fade))
+            x = audio_clip(os.path.join(medios, "archivo", so["clip"] + ".mp4"), so["desde"], so["dur"])
+            rms = float(np.sqrt(np.mean(x ** 2))) or 1.0
+            x = x * (rms_voz * 0.9 / rms) * 10 ** (so.get("ganancia_db", 0) / 20)
+            k = int((t0 - fade + (so["desde"] - ini) - t) * SR); pista[k:k + len(x)] += x[:len(pista) - k]
+            huecos.append((t0, t1, dict(clip=so["clip"], tipo="A", desde=ini, t0=t0, t1=t1, fade=fade, sonido=True,
+                                        **{q: so[q] for q in ("rotulo", "recorte", "cy", "marco") if q in so})))
         idx, tiempos = 0, []
         for tm in sec["tomas"]:
             if tm.get("frase"):
                 x, idx = anclar(pal, tm["frase"], idx); tiempos.append(t + off + max(0.0, x - 0.25))
             else: tiempos.append(t + off)
+        plan_sec = []
         if hay_placa:
             fin = tiempos[0] if tiempos and tiempos[0] > t + off + 1.0 else t + off + 2.7
             tiempos[0] = fin
-            plan.append(dict(img=sec.get("placa_img") or sec["tomas"][0].get("img"), tipo="C", t0=t, t1=fin, fade=0.0,
+            plan_sec.append(dict(img=sec.get("placa_img") or sec["tomas"][0].get("img"), tipo="C", t0=t, t1=fin, fade=0.0,
                              placa=[sec["numero"], sec["titulo"]], z=[1.05, 1.12]))
         for i, tm in enumerate(sec["tomas"]):
             d = dict(tm); d.pop("frase", None); d.pop("prompt", None); d.pop("prompt_animacion", None)
@@ -115,7 +157,19 @@ def armar(video, elegida, medios):
             d.setdefault("fade", 0.4 if tm["tipo"] == "A" else 0.5)
             if tm["tipo"] != "A": d.update(movimiento(tm))
             if tm.get("animar") and os.path.exists(os.path.join(medios, "animadas", tm["img"] + ".mp4")): d["animada"] = True
-            plan.append(d)
+            plan_sec.append(d)
+        for h0, h1, dd in huecos:
+            nuevo = []
+            for d in plan_sec:
+                if d["t1"] <= h0 or d["t0"] >= h1: nuevo.append(d)
+                elif d["t0"] < h0 and d["t1"] > h1:
+                    a = dict(d, t1=h0); b = dict(d, t0=h1, fade=0.3)
+                    if d.get("tipo") == "A": b["desde"] = d.get("desde", 0.0) + (h1 - d["t0"])
+                    nuevo += [a, b]
+                elif d["t0"] < h0: nuevo.append(dict(d, t1=h0))
+                elif d["t1"] > h1: nuevo.append(dict(d, t0=h1))
+            plan_sec = sorted(nuevo + [dd], key=lambda s: s["t0"])
+        plan += plan_sec
         palabras_abs[sec["id"]] = [(w, t + off + a, t + off + b) for w, a, b in alinear_texto(sec["texto"], pal)]
         audio.append(pista); t += total
     audio = np.concatenate(audio)
@@ -126,7 +180,7 @@ def armar(video, elegida, medios):
 def _ajustar_duraciones(plan):
     unidas = []
     for s in plan:
-        if "placa" not in s and s["t1"] - s["t0"] < TOMA_MIN and unidas and "placa" not in unidas[-1]:
+        if "placa" not in s and not s.get("sonido") and s["t1"] - s["t0"] < TOMA_MIN and unidas and "placa" not in unidas[-1] and not unidas[-1].get("sonido"):
             unidas[-1]["t1"] = s["t1"]; continue
         unidas.append(s)
     final = []
