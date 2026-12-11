@@ -1,4 +1,5 @@
-# Revisión de datos del guion v1, frase por frase
+# Revisión de datos del guion, frase por frase
+> v2: después de alargar el guion, 4 agentes independientes volvieron a revisarlo abriendo cada fuente original. Su detalle está en `investigacion/10_revision_*.md` y todas sus correcciones ya están aplicadas al guion. Ajustes respecto de esta tabla: Todo Queda en Familia sí era de Canal 12, con Chilango (Diario El Mundo + clip 31); Mundial 82 = "la única vez que un equipo le hizo diez goles a otro"; se sacaron las canciones navideñas, los circos y a Rogaciano Chilango en Fin de Semana (sin fuente).
 Fuentes completas, con enlaces, en `investigacion/08_verificacion_12-7.md` y `08_verificacion_6-1.md`.
 Confianza: A = dos fuentes · M = una fuente seria o un testimonio directo · C = lo muestra el propio clip de época · R = recuerdo general, dicho como tal.
 
