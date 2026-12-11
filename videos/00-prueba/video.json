@@ -1,0 +1,31 @@
+{
+ "id": "00-prueba",
+ "titulo": "Prueba del sistema",
+ "voz": {
+  "nombre": "Iapetus"
+ },
+ "secciones": [
+  {
+   "id": "01_prueba",
+   "numero": 1,
+   "titulo": "Metrocentro",
+   "texto": "Número uno: Metrocentro. En los ochenta, ir a Metrocentro un sábado era todo un paseo para la familia salvadoreña.",
+   "tomas": [
+    {
+     "frase": "en los ochenta",
+     "tipo": "A",
+     "clip": "metrocentro87",
+     "desde": 2,
+     "rotulo": "San Salvador, 1987"
+    },
+    {
+     "frase": "era todo un paseo",
+     "img": "p01",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Una familia salvadoreña de fines de los 80 caminando un sábado por la tarde frente a un centro comercial de San Salvador, con gente paseando."
+    }
+   ]
+  }
+ ]
+}
