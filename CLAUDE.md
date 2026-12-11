@@ -19,7 +19,7 @@ Más del 70 % del valor de un video depende de que lo que decimos sea exacto. El
 - Los comentarios de videos anteriores son una fuente de correcciones y de ideas: revisarlos antes de cada guion.
 
 ## 2. Reglas del canal (no se negocian)
-- Solo videos largos (la duración se decide en cada video). **No hacemos Shorts. No hacemos "parte 2".**
+- Solo videos largos, de **unos 20 minutos** por defecto (con contenido real, nunca relleno). **No hacemos Shorts. No hacemos "parte 2".**
 - No dependemos del competidor (El Salvador de Ayer): hay que ser mejores en precisión, narración e imagen.
 - El guion se aprueba antes de producir; después, una prueba de ~1 minuto; después, el resto.
 - Formato de lista numerada. Intro gancho de 25 a 30 s. Cada punto empieza con el anuncio hablado

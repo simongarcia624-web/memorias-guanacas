@@ -1,5 +1,5 @@
 # La TELEVISIÓN de El Salvador en los 70 y 80: 11 RECUERDOS que MARCARON una GENERACIÓN
-Guion v1 para aprobar · [SUENA] = el narrador calla y suena el clip original, 3–8 s; el tramo exacto se elige escuchándolo al armar · unas 2.100 palabras ≈ 15 min · cada dato con su fuente en `guion_datos.md`
+Guion v1 para aprobar · [SUENA] = el narrador calla y suena el clip original, 3–8 s; el tramo exacto se elige escuchándolo al armar · ≈ 20 min con los momentos de sonido · cada dato con su fuente en `guion_datos.md`
 
 ---
 
@@ -23,7 +23,11 @@ Una noche de septiembre de 1956 se encendió por primera vez la televisión en E
 
 Al principio eran apenas dos horas, de seis a ocho de la noche. Y había tan pocos televisores que, en muchas casas, quien tenía uno terminaba con la sala llena de vecinos.
 
+Empezó con muy poco: un transmisor usado, comprado en Estados Unidos, y una antena que regaló un empresario de la televisión cubana. Así, a pulso, arrancó la televisión salvadoreña.
+
 A fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació el Canal 2, que inauguró el propio presidente de la República.
+
+El Canal 2 también lo fundó Boris Eserski. Y al año siguiente, en 1966, don Boris pasó a manejar también el Canal 4. Así, poco a poco, los canales que más veíamos fueron quedando en las mismas manos.
 
 El primer Canal 6 se apagó a mediados de los sesenta. Pero el 6 de abril de 1973 volvió al aire, y esta vez con algo que nadie había visto en casa: fue el primer canal del país totalmente a colores.
 
@@ -47,6 +51,8 @@ Funcionaba así. En la pantalla aparecía el telemaestro y daba unos veinte minu
 
 Al año siguiente ya eran 219 aulas con televisor en todo el país. Las clases se transmitían por los canales 8 y 10, los canales de la Televisión Educativa.
 
+No era un experimento cualquiera. Se habló de él fuera del país, y la Televisión Educativa llegó a llevarse buena parte de lo que se gastaba en aquella reforma.
+
 Dicen que, para muchos alumnos, el telemaestro nunca se equivocaba. Lo que decía la pantalla era palabra santa.
 
 Con los años, y ya en tiempos de guerra, la teleclase se fue apagando. En muchas escuelas, el televisor terminó arruinado.
@@ -61,7 +67,9 @@ El 19 de julio de 1975, los ojos del mundo estuvieron puestos en nuestro país. 
 
 Fue la primera vez que el certamen se hacía en Centroamérica. Llegaron 71 candidatas de todo el mundo, y la gala se transmitió vía satélite a otros países.
 
-El escenario tenía forma de pirámide, y lo condujo el estadounidense Bob Barker.
+Para un país chiquito como el nuestro, era una vitrina enorme. Delegaciones, periodistas y equipos de televisión de otros países llegaron a San Salvador para ese momento.
+
+El escenario tenía forma de pirámide, y lo condujo el estadounidense Bob Barker. Lo acompañaba como comentarista la cantante Helen O'Connell.
 
 La salvadoreña Carmen Elena Figueroa llegó a semifinalista. Y la corona se la llevó Anne Marie Pohtamo, de Finlandia.
 
@@ -83,6 +91,10 @@ En 1984 salió al aire uno que muchos recuerdan casi de memoria. Mostraba el tra
 
 Lo que pocos sabían en ese entonces es que la música de ese jingle salió de una canción de una santaneca, Celina Batlle. Una canción que se llamaba "Patria".
 
+La historia es curiosa. La agencia de publicidad eligió su canción para el comercial, y el acuerdo lo hicieron su papá y su tío, sin consultarla a ella. Y el jingle se grabó en un estudio que tiene mucho que ver con este video: el de Willie Maldonado.
+
+Durante décadas, casi nadie supo quién estaba detrás de esa música. Recién en 2020 se hizo público que la canción era suya.
+
 Por eso, para tantos salvadoreños que se fueron del país, escuchar ese jingle no es escuchar un anuncio. Es escuchar un pedacito de su tierra.
 
 Y a mediados de los ochenta llegó otro comercial que también se volvió inolvidable: hasta Kiko, el del Chavo del Ocho, anunció la Kolashanpan de litro.
@@ -91,13 +103,15 @@ Y a mediados de los ochenta llegó otro comercial que también se volvió inolvi
 
 Hoy la Kolashanpan se sigue tomando. Pero los que crecieron con ella saben que el sabor también venía con esa canción.
 
+Y la canción tampoco se quedó quieta: años después, los Hermanos Flores grabaron una versión en cumbia.
+
 ## Número siete: los comerciales que sabíamos de memoria
 
 Número siete: los comerciales que sabíamos de memoria.
 
 Antes no había cómo adelantar los anuncios. Así que uno se los aprendía.
 
-Estaba Mike Mike, la de los cartapacios y las mochilas del colegio, una empresa salvadoreña que venía desde 1965.
+Estaba Mike Mike, la de los cartapacios y las mochilas del colegio, una empresa salvadoreña que venía desde 1965. La fundó en septiembre de ese año un matrimonio, Miguel Elías Miguel y Lilian Bahaia de Miguel, y con los años llegó a la espalda de miles de cipotes que iban a la escuela.
 
 Estaba St. Jack's, la ropa de niños, que existía desde los setenta.
 
@@ -129,6 +143,10 @@ Pero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo 
 
 Después perdimos uno a cero con Bélgica y dos a cero con la Argentina de Maradona, y quedamos fuera en la primera ronda.
 
+Contra Bélgica, cuatro días después, también en Elche, el equipo se paró mucho mejor y perdió apenas por un gol. Y en Alicante, contra la Argentina campeona del mundo, cayó dos a cero, con goles de Passarella, de penal, y de Bertoni.
+
+Para muchos, lo que importa de ese Mundial no es la tabla. Es haber visto a la Selecta en la pantalla, con su camiseta, en el torneo más grande del mundo. Los canales de don Boris traían los Mundiales desde 1970, pero esta vez el que jugaba era El Salvador.
+
 El resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.
 
 ## Número cinco: Teleprensa y las noticias en tiempos difíciles
@@ -138,6 +156,8 @@ Número cinco: Teleprensa y las noticias en tiempos difíciles.
 Teleprensa salió al aire en febrero de 1957, pocos meses después de que se encendiera la televisión en el país. Lo fundó Guillermo De León.
 
 Al principio daba más bodas y cumpleaños que noticias. Pero con los años se convirtió en el noticiero de Canal 2, y su cortina se volvió parte de la casa.
+
+Un investigador salvadoreño de la televisión lo resumió en una frase: con la violencia de fines de los setenta, fue ahí donde se vieron las primeras imágenes de la guerra.
 
 [SUENA: cortina de Teleprensa de 1989 · clip 07, 2:24–2:46]
 
@@ -159,9 +179,9 @@ A mediados de los ochenta apareció un canal nuevo, con un lema que todos recuer
 
 [SUENA: identificación de Canal 12 de 1989 · clip 04]
 
-En septiembre de 1985 nació su noticiero, "Al Día", que se ganó a la audiencia de la noche.
+En septiembre de 1985 nació su noticiero, "Al Día", que se ganó a la audiencia de la noche. Y a fines de los ochenta, una de sus caras era la de Diana Verónica Ramos.
 
-Pero el 12 no era solo noticias. En las mañanas estaba el Tío Memo. Lo hacía un actor chileno, Domingo Sandoval, que ya había sido el Tío Memo en su país y que a fines de los ochenta les cantaba a los cipotes salvadoreños.
+Pero el 12 no era solo noticias. En las mañanas estaba el Tío Memo. Lo hacía un actor chileno, Domingo Sandoval, que ya había sido el Tío Memo en su país y que a fines de los ochenta les cantaba a los cipotes salvadoreños. En ese programa debutó también la Tía Bubu, Regina Cañas, que después tendría su propio espacio.
 
 [SUENA: entrada del Show del Tío Memo · clip 04]
 
@@ -169,17 +189,19 @@ Y estaba la comedia. Aniceto Porsisoca, el personaje de Carlos Álvarez Pineda, 
 
 Era humor hecho aquí, con nuestra forma de hablar y nuestras costumbres. Y por eso la gente se veía en la pantalla.
 
+Carlos Álvarez Pineda murió en 1993. Pero Aniceto sigue apareciendo cada vez que alguien recuerda cómo nos reíamos en los ochenta.
+
 ## Número tres: las mañanas de los niños
 
 Número tres: las mañanas de los niños.
 
 Para los cipotes de los ochenta, la mañana del domingo tenía un nombre: Jardín Infantil, de Canal 2.
 
-Estaba el Tío Periquito, el cantautor Salvador Vega Hall. Estaba Chirajito, el payaso de Arístides Alfaro, con su "¡Guácata!" que todos repetían. Estaba Prontito. Y estaba Pizarrín, Carlos Sandoval, el único de aquel elenco que sigue con nosotros.
+Estaba el Tío Periquito, el cantautor Salvador Vega Hall. Estaba Chirajito, el payaso de Arístides Alfaro, con su "¡Guácata!" que todos repetían. Y con otras frases que se quedaron para siempre, como "¡Marachitos!" o "¿Ya se va, papito?". Estaba Prontito. Y estaba Pizarrín, Carlos Sandoval, el único de aquel elenco que sigue con nosotros.
 
 [SUENA: canción de Jardín Infantil · clips 26/27, o DwcD2xGKl2Q, falta bajarlo]
 
-Pizarrín recuerda que, en plena guerra, para muchos niños ese programa era la diversión del domingo.
+Pizarrín recuerda que, en plena guerra, para muchos niños ese programa era la diversión del domingo. Él estuvo en el programa desde 1984, y hoy es el que mantiene viva la memoria de aquel elenco.
 
 Y entre semana también había mañanas de cipotes. En diciembre de 1988, así arrancaba la programación infantil en los canales de la TCS: con la entrada de "Gente Chica".
 
@@ -191,11 +213,11 @@ Número dos: Domingo para Todos.
 
 El 3 de mayo de 1987 salió al aire, por Canal 2, el primer Domingo para Todos.
 
-Lo creó y lo condujo Daniel Rucks, un uruguayo que terminó haciéndose salvadoreño. Y a su lado estaba Mario Segura, el inolvidable Canuto.
+Lo creó y lo condujo Daniel Rucks, un uruguayo que terminó haciéndose salvadoreño. Para todos era "el Chele" Rucks. Y a su lado estaba Mario Segura, el inolvidable Canuto.
 
 [SUENA: tema de entrada de Domingo para Todos · clip 02]
 
-Había concursos, música, invitados y mucha risa. Hasta Édgar Vivar, el Señor Barriga del Chavo, pasó por el estudio.
+Había concursos, música, invitados y mucha risa. Hasta Édgar Vivar, el Señor Barriga del Chavo, pasó por el estudio. Llegaban circos de gira por el país, concursantes que hacían reír a todos y, cada mayo, el programa celebraba su aniversario con el público.
 
 Y cuando llegaba diciembre, el programa estrenaba sus propias canciones navideñas.
 
@@ -209,9 +231,11 @@ Número uno: Fin de Semana con Willie Maldonado.
 
 El sábado 5 de junio de 1976, Willie Maldonado estrenó en Canal 2 un programa que iba a marcar los sábados de varias generaciones: Fin de Semana.
 
+Willie Maldonado no era nuevo en la pantalla. A comienzos de los setenta ya animaba en Canal 2 "Juegue, ría y gane", todavía en blanco y negro.
+
 En 1978 se tomó una pausa. Y en marzo de 1987 volvió, ahora por Canal 4.
 
-Eran unas tres horas de concursos, música y comedia cada sábado. Pasaban cantantes salvadoreños y también artistas de otros países, como la mexicana Yuri. Y estaban los humoristas que hacían reír a la familia entera.
+Eran unas tres horas de concursos, música y comedia cada sábado. Pasaban cantantes salvadoreños y también artistas de otros países, como la mexicana Yuri. Y estaban los humoristas que hacían reír a la familia entera. Como Rogaciano Chilango, que en 1987 ya estaba en el escenario del programa.
 
 Muchos recuerdan los concursos, los premios, el público del estudio y la voz de Willie Maldonado presentando a cada artista.
 
