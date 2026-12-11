@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:02,468
+Número uno: Metrocentro.
+
+2
+00:00:02,545 --> 00:00:05,034
+En los ochenta, ir a Metrocentro un sábado
+
+3
+00:00:04,884 --> 00:00:07,657
+era todo un paseo para la familia salvadoreña.
