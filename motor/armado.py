@@ -149,7 +149,9 @@ def armar(video, elegida, medios):
         if hay_placa:
             fin = tiempos[0] if tiempos and tiempos[0] > t + off + 1.0 else t + off + 2.7
             tiempos[0] = fin
-            plan_sec.append(dict(img=sec.get("placa_img") or sec["tomas"][0].get("img"), tipo="C", t0=t, t1=fin, fade=0.0,
+            pimg = sec.get("placa_img") or sec["tomas"][0].get("img")
+            ptipo = "F" if os.path.exists(os.path.join(medios, "archivo", f"{pimg}.jpg")) else "C"
+            plan_sec.append(dict(img=pimg, tipo=ptipo, t0=t, t1=fin, fade=0.0,
                              placa=[sec["numero"], sec["titulo"]], z=[1.05, 1.12]))
         for i, tm in enumerate(sec["tomas"]):
             d = dict(tm); d.pop("frase", None); d.pop("prompt", None); d.pop("prompt_animacion", None)

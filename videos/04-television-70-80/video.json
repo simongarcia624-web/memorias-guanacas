@@ -15,7 +15,81 @@
      "que": "jingle de identificación de Canal 2, 1983–87 · clip 28"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "tcs_anim",
+     "frase": null
+    },
+    {
+     "tipo": "A",
+     "clip": "c2_familias1",
+     "rotulo": "Canal 2, años 80",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "frase": "televisión en El Salvador"
+    },
+    {
+     "tipo": "E",
+     "img": "g_sala56",
+     "prompt": "Sala de una casa salvadoreña de clase media en 1956, de noche: un televisor de mueble de madera encendido en blanco y negro sobre una mesita, y vecinos de todas las edades sentados en sillas de madera y otros de pie en la puerta, todos mirando la pantalla. Luz cálida de un foco.",
+     "frase": "la familia se juntaba"
+    },
+    {
+     "tipo": "F",
+     "img": "p11_aula_teleclase_usaid_m",
+     "frase": "vinieron las teleclases"
+    },
+    {
+     "tipo": "A",
+     "clip": "c6_1973",
+     "rotulo": "Canal 6, 1973",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.9
+     ],
+     "frase": "los colores"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_gol",
+     "frase": "la goleada que nadie"
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_ninos",
+     "frase": "los payasos de los"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_set",
+     "frase": "los sábados con"
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_presenta",
+     "rotulo": "Canal 12",
+     "frase": "vamos a recordar"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_estadio",
+     "rotulo": "Miss Universo, San Salvador, 1975",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": "con imágenes reales"
+    }
+   ]
   },
   {
    "id": "11_tele",
@@ -29,7 +103,153 @@
      "que": "identificación de Canal 6 de 1973, \"Con la magia del color\" · clip 33, entre 0:11 y 1:04"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_estudio56",
+     "prompt": "Estudio de televisión de los años cincuenta en San Salvador: una cámara de televisión antigua y grande sobre un pedestal con ruedas, cables en el piso de madera, un locutor de traje frente a un telón liso y focos de estudio encendidos.",
+     "frase": null
+    },
+    {
+     "tipo": "E",
+     "img": "g_tv_bn",
+     "prompt": "Un televisor en blanco y negro de los años setenta con perillas, sobre una mesa con un mantel tejido en la sala de una casa salvadoreña humilde pero ordenada; en la pantalla, una imagen con rayas de interferencia.",
+     "frase": "se encendió por primera"
+    },
+    {
+     "tipo": "E",
+     "img": "g_estudio56",
+     "prompt": "Estudio de televisión de los años cincuenta en San Salvador: una cámara de televisión antigua y grande sobre un pedestal con ruedas, cables en el piso de madera, un locutor de traje frente a un telón liso y focos de estudio encendidos.",
+     "mov": "izq",
+     "frase": "lo puso al aire"
+    },
+    {
+     "tipo": "E",
+     "img": "g_tv_bn",
+     "prompt": "Un televisor en blanco y negro de los años setenta con perillas, sobre una mesa con un mantel tejido en la sala de una casa salvadoreña humilde pero ordenada; en la pantalla, una imagen con rayas de interferencia.",
+     "mov": "push",
+     "frase": "eran apenas dos horas"
+    },
+    {
+     "tipo": "E",
+     "img": "g_sala56",
+     "prompt": "Sala de una casa salvadoreña de clase media en 1956, de noche: un televisor de mueble de madera encendido en blanco y negro sobre una mesita, y vecinos de todas las edades sentados en sillas de madera y otros de pie en la puerta, todos mirando la pantalla. Luz cálida de un foco.",
+     "frase": "tan pocos televisores"
+    },
+    {
+     "tipo": "E",
+     "img": "g_antena",
+     "prompt": "Techo de teja de barro de una casa salvadoreña en los años setenta con una antena de televisión de varillas de aluminio; un hombre de pie en el techo la gira con las manos mientras un niño le hace señas desde el patio. Luz de la tarde.",
+     "frase": "compraron un transmisor"
+    },
+    {
+     "tipo": "A",
+     "clip": "atelcap",
+     "frase": "a fines de los cincuenta"
+    },
+    {
+     "tipo": "A",
+     "clip": "c2_aro",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "frase": "nació el Canal 2"
+    },
+    {
+     "tipo": "A",
+     "clip": "c2_familias1",
+     "rotulo": "Canal 2, años 80",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "frase": "también lo fundó"
+    },
+    {
+     "tipo": "A",
+     "clip": "c2_familias2",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "frase": "al año siguiente"
+    },
+    {
+     "tipo": "E",
+     "img": "g_sala_vacia",
+     "prompt": "La sala de una casa salvadoreña de los años ochenta, vacía al atardecer, con el televisor de perillas apagado y una antena de conejo encima.",
+     "frase": "se apagó a mediados"
+    },
+    {
+     "tipo": "A",
+     "clip": "c6_1974a",
+     "rotulo": "Canal 6, 1974",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.9
+     ],
+     "frase": "volvió al aire"
+    },
+    {
+     "tipo": "E",
+     "img": "g_tv_color",
+     "prompt": "Una familia salvadoreña en 1973 frente a un televisor nuevo a colores en la sala: los niños de rodillas cerca de la pantalla, que muestra colores vivos, y los padres sonriendo detrás.",
+     "frase": "fue el primer canal"
+    },
+    {
+     "tipo": "A",
+     "clip": "c6_1974b",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.9
+     ],
+     "frase": "muchos todavía tienen"
+    },
+    {
+     "tipo": "E",
+     "img": "g_tv_bn",
+     "prompt": "Un televisor en blanco y negro de los años setenta con perillas, sobre una mesa con un mantel tejido en la sala de una casa salvadoreña humilde pero ordenada; en la pantalla, una imagen con rayas de interferencia.",
+     "mov": "izq",
+     "frase": "tardaron en llegar"
+    },
+    {
+     "tipo": "E",
+     "img": "g_antena",
+     "prompt": "Techo de teja de barro de una casa salvadoreña en los años setenta con una antena de televisión de varillas de aluminio; un hombre de pie en el techo la gira con las manos mientras un niño le hace señas desde el patio. Luz de la tarde.",
+     "mov": "sube",
+     "frase": "moviendo la antena"
+    },
+    {
+     "tipo": "A",
+     "clip": "c6_1986",
+     "rotulo": "Canal 6, 1986",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.9
+     ],
+     "frase": "con el tiempo los"
+    },
+    {
+     "tipo": "A",
+     "clip": "tcs_logo",
+     "rotulo": "TCS, 1988",
+     "frase": "se unieron oficialmente"
+    }
+   ],
+   "placa_img": "g_estudio56"
   },
   {
    "id": "10_teleclase",
@@ -37,7 +257,97 @@
    "titulo": "La teleclase",
    "texto": "Número diez: la teleclase.\n\nEn febrero de 1969, los alumnos de séptimo grado de unas pocas escuelas empezaron a recibir algo nuevo: clases por televisión.\n\nEra parte de la Reforma Educativa de 1968, impulsada por el ministro Walter Béneke, que había quedado impresionado con la televisión educativa de Japón.\n\nFuncionaba así. En la pantalla aparecía el telemaestro y daba unos veinte minutos de clase. En el aula estaba el maestro de siempre, que repasaba y respondía las dudas. Y cada alumno tenía su cuaderno de trabajo.\n\nAl año siguiente ya eran 219 aulas con televisor en todo el país. Primero las clases salieron por canales comerciales, y con los años pasaron a los canales propios de la Televisión Educativa: el 8 y el 10.\n\nNo era un experimento cualquiera: entre 1966 y 1970, la Televisión Educativa se llevó cerca de la mitad del presupuesto de aquella reforma.\n\nDicen que, para muchos alumnos, el telemaestro nunca se equivocaba. Lo que decía la pantalla era palabra santa.\n\nCon los años, y ya en tiempos de guerra, la teleclase se fue apagando. En muchas escuelas, el televisor terminó arruinado.\n\nPero si estudiaste en esos años, quizás todavía te acordás del silencio del aula cuando se encendía el aparato y empezaba la clase.",
    "sonidos": [],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "p11_aula_teleclase_usaid_m",
+     "frase": null
+    },
+    {
+     "tipo": "E",
+     "img": "g_aula69",
+     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
+     "frase": "de séptimo grado"
+    },
+    {
+     "tipo": "F",
+     "img": "p11_estudio_cintas_usaid",
+     "frase": "clases por televisión"
+    },
+    {
+     "tipo": "E",
+     "img": "g_telemaestro",
+     "prompt": "Estudio de la Televisión Educativa a fines de los años sesenta: un telemaestro de traje y corbata explica frente a una pizarra con un dibujo de ciencias, mientras una cámara de estudio grande lo enfoca.",
+     "frase": "era parte de la"
+    },
+    {
+     "tipo": "E",
+     "img": "g_aula69",
+     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
+     "mov": "der",
+     "frase": "funcionaba así"
+    },
+    {
+     "tipo": "E",
+     "img": "g_telemaestro",
+     "prompt": "Estudio de la Televisión Educativa a fines de los años sesenta: un telemaestro de traje y corbata explica frente a una pizarra con un dibujo de ciencias, mientras una cámara de estudio grande lo enfoca.",
+     "mov": "push",
+     "frase": "aparecía el telemaestro"
+    },
+    {
+     "tipo": "F",
+     "img": "p11_aula_teleclase_usaid_m",
+     "mov": "push",
+     "frase": "en el aula estaba"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cuaderno",
+     "prompt": "Las manos de un alumno de 1970 escribiendo con lápiz en un cuaderno de trabajo impreso, sobre un pupitre de madera gastado de una escuela salvadoreña. Plano cerrado, luz de ventana.",
+     "frase": "cada alumno tenía"
+    },
+    {
+     "tipo": "E",
+     "img": "g_aula69",
+     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
+     "mov": "izq",
+     "frase": "al año siguiente"
+    },
+    {
+     "tipo": "F",
+     "img": "p11_estudio_cintas_usaid",
+     "mov": "der",
+     "frase": "primero las clases"
+    },
+    {
+     "tipo": "E",
+     "img": "g_telemaestro",
+     "prompt": "Estudio de la Televisión Educativa a fines de los años sesenta: un telemaestro de traje y corbata explica frente a una pizarra con un dibujo de ciencias, mientras una cámara de estudio grande lo enfoca.",
+     "mov": "izq",
+     "frase": "no era un experimento"
+    },
+    {
+     "tipo": "E",
+     "img": "g_aula69",
+     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
+     "mov": "push",
+     "frase": "dicen que para"
+    },
+    {
+     "tipo": "E",
+     "img": "g_aula_vacia",
+     "prompt": "Un televisor viejo, apagado y con polvo, sobre una repisa en un aula vacía de una escuela salvadoreña a comienzos de los ochenta, con los pupitres de madera vacíos y luz de la tarde entrando por la ventana.",
+     "frase": "con los años y"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cuaderno",
+     "prompt": "Las manos de un alumno de 1970 escribiendo con lápiz en un cuaderno de trabajo impreso, sobre un pupitre de madera gastado de una escuela salvadoreña. Plano cerrado, luz de ventana.",
+     "mov": "pull",
+     "frase": "si estudiaste en"
+    }
+   ],
+   "placa_img": "p11_estudio_cintas_usaid"
   },
   {
    "id": "09_miss",
@@ -51,7 +361,140 @@
      "que": "Bob Barker anunciando a la ganadora · clip 10"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "mu_estadio",
+     "rotulo": "Miss Universo, San Salvador, 1975",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": null
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_piramide",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": "los ojos del mundo"
+    },
+    {
+     "tipo": "F",
+     "img": "p10_mu75_escenario_maya",
+     "frase": "esa noche en el"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_trajes",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": "fue la primera vez"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_bandas",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": "llegaron 71 candidatas"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_satelite",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": "vía satélite"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_publico",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": "para un país"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_plumas",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": "delegaciones y visitantes"
+    },
+    {
+     "tipo": "F",
+     "img": "p10_mu75_19julio",
+     "frase": "el escenario imitaba"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_presentador",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": "y lo condujo"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_titulo",
+     "recorte": [
+      0,
+      0.17,
+      1,
+      1
+     ],
+     "frase": "como comentarista"
+    },
+    {
+     "tipo": "F",
+     "img": "p10_mu75_finalistas_m",
+     "frase": "la salvadoreña Carmen"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_cor_finalistas",
+     "frase": "y la corona se"
+    },
+    {
+     "tipo": "E",
+     "img": "g_sala_mu75",
+     "prompt": "Una familia salvadoreña de noche en julio de 1975, reunida en la sala con vecinos frente a un televisor en blanco y negro que muestra un certamen de belleza en un gran escenario; la abuela sonríe orgullosa.",
+     "frase": "muchos lo vieron por"
+    },
+    {
+     "tipo": "A",
+     "clip": "mu_pasarela",
+     "frase": "medio siglo después"
+    }
+   ],
+   "placa_img": "p10_mu75_escenario_maya"
   },
   {
    "id": "08_kolashanpan",
@@ -69,7 +512,97 @@
      "que": "Kiko, \"un litro\" · clip 16, 3:36–4:07"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "amb_corte",
+     "marco": true,
+     "frase": null
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_buses",
+     "marco": true,
+     "frase": "pocos comerciales se"
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_bueyes",
+     "rotulo": "Comercial de Kolashanpan, 1984",
+     "marco": true,
+     "frase": "en 1984 salió"
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_mercado",
+     "marco": true,
+     "frase": "el mercado"
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_tortillas",
+     "marco": true,
+     "frase": "las tortillas"
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_cafe",
+     "marco": true,
+     "frase": "la gente de todos"
+    },
+    {
+     "tipo": "E",
+     "img": "g_estudio_grab",
+     "prompt": "Estudio de grabación de música de los años ochenta en San Salvador: una consola de mezcla grande con muchas perillas, una grabadora de cinta de carrete abierto y, detrás del vidrio, un micrófono en la sala de grabación.",
+     "frase": "lo que pocos sabían"
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_mercado",
+     "marco": true,
+     "desde": 1.5,
+     "frase": "la agencia de publicidad"
+    },
+    {
+     "tipo": "E",
+     "img": "g_estudio_grab",
+     "prompt": "Estudio de grabación de música de los años ochenta en San Salvador: una consola de mezcla grande con muchas perillas, una grabadora de cinta de carrete abierto y, detrás del vidrio, un micrófono en la sala de grabación.",
+     "mov": "izq",
+     "frase": "se grabó en un estudio"
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_corte",
+     "marco": true,
+     "desde": 1,
+     "frase": "durante décadas casi"
+    },
+    {
+     "tipo": "H",
+     "img": "g_h_senor",
+     "prompt": "Un señor salvadoreño de unos 70 años en la cocina de su casa en Estados Unidos, con una taza de café, mirando con nostalgia una foto vieja de su familia en El Salvador.",
+     "frase": "para tantos salvadoreños"
+    },
+    {
+     "tipo": "A",
+     "clip": "kola_kiko",
+     "marco": true,
+     "frase": "y a mediados de"
+    },
+    {
+     "tipo": "F",
+     "img": "p08_kolashanpan_kiko_1986",
+     "frase": "hoy la"
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_buses",
+     "marco": true,
+     "desde": 1,
+     "frase": "y la canción tampoco"
+    }
+   ],
+   "placa_img": "p08_kolashanpan_kiko_portada"
   },
   {
    "id": "07_comerciales",
@@ -83,7 +616,105 @@
      "que": "el jingle de uno de esos comerciales · clip 07"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "snowy",
+     "rotulo": "Tanda comercial, 1989",
+     "frase": null
+    },
+    {
+     "tipo": "A",
+     "clip": "chiclets",
+     "frase": "así que uno se"
+    },
+    {
+     "tipo": "A",
+     "clip": "tanda89",
+     "desde": 10,
+     "frase": "estaba Mike Mike"
+    },
+    {
+     "tipo": "A",
+     "clip": "tanda89",
+     "desde": 22,
+     "frase": "la fundó en septiembre"
+    },
+    {
+     "tipo": "A",
+     "clip": "stjacks",
+     "desde": 24,
+     "frase": "estaba St"
+    },
+    {
+     "tipo": "A",
+     "clip": "gillette",
+     "frase": "la de los zapatos"
+    },
+    {
+     "tipo": "A",
+     "clip": "chiclets",
+     "desde": 22,
+     "frase": "y estaban todos esos"
+    },
+    {
+     "tipo": "A",
+     "clip": "rayovac",
+     "desde": 12,
+     "frase": "las baterías"
+    },
+    {
+     "tipo": "A",
+     "clip": "bayer",
+     "frase": "las pastillas"
+    },
+    {
+     "tipo": "A",
+     "clip": "snowy",
+     "rotulo": "Tanda comercial, 1989",
+     "desde": 6,
+     "frase": "en 1989 en pleno"
+    },
+    {
+     "tipo": "A",
+     "clip": "mercantil",
+     "frase": "a un banco"
+    },
+    {
+     "tipo": "A",
+     "clip": "toki",
+     "frase": "eran anuncios hechos"
+    },
+    {
+     "tipo": "A",
+     "clip": "royal",
+     "desde": 4,
+     "frase": "muchos tenían una canción"
+    },
+    {
+     "tipo": "A",
+     "clip": "tiopollo",
+     "frase": "y aunque en ese"
+    },
+    {
+     "tipo": "A",
+     "clip": "roxy",
+     "frase": "porque en cada uno"
+    },
+    {
+     "tipo": "A",
+     "clip": "gallito",
+     "desde": 14,
+     "frase": "cómo hablábamos"
+    },
+    {
+     "tipo": "A",
+     "clip": "stjacks",
+     "desde": 8,
+     "frase": "cómo nos vestíamos"
+    }
+   ],
+   "placa_img": "p07_jams_80s"
   },
   {
    "id": "06_mundial",
@@ -97,7 +728,89 @@
      "que": "el gol de Zapata con la narración original · clip 22"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "m82_estadio",
+     "rotulo": "Mundial de España, 1982",
+     "frase": null
+    },
+    {
+     "tipo": "F",
+     "img": "p06_m82_plantel",
+     "frase": "llegó al Mundial"
+    },
+    {
+     "tipo": "E",
+     "img": "g_familia_mundial",
+     "prompt": "Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo sostiene un radio de transistores pegado a la oreja.",
+     "frase": "la familia se juntó"
+    },
+    {
+     "tipo": "E",
+     "img": "g_radio82",
+     "prompt": "La puerta de una tienda de barrio en San Salvador en 1982: un señor con sombrero escucha un partido en un radio de transistores y varios vecinos se acercan a escuchar.",
+     "frase": "o pegada al radio"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_equipo",
+     "frase": "el primer partido fue"
+    },
+    {
+     "tipo": "F",
+     "img": "p06_m82_primer_partido",
+     "frase": "nos ganó diez a"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_3a0",
+     "frase": "sigue siendo la única"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_gol",
+     "frase": "en medio de esa tarde"
+    },
+    {
+     "tipo": "F",
+     "img": "p06_m82_alineacion",
+     "frase": "cuatro días después"
+    },
+    {
+     "tipo": "F",
+     "img": "p06_m82_jugada",
+     "frase": "y en Alicante"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_final",
+     "frase": "así quedamos fuera"
+    },
+    {
+     "tipo": "E",
+     "img": "g_familia_mundial",
+     "prompt": "Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo sostiene un radio de transistores pegado a la oreja.",
+     "mov": "izq",
+     "frase": "para muchos lo que"
+    },
+    {
+     "tipo": "F",
+     "img": "p06_m82_portada_edh_m",
+     "frase": "los canales de don"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_abrazo",
+     "frase": "el resultado se recuerda"
+    },
+    {
+     "tipo": "F",
+     "img": "p06_m82_caricaturas_m",
+     "frase": "porque fue el gol"
+    }
+   ],
+   "placa_img": "p06_m82_alineacion"
   },
   {
    "id": "05_teleprensa",
@@ -111,7 +824,103 @@
      "que": "cortina de Teleprensa de 1989 · clip 07, 2:24–2:46"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "tp_rosa",
+     "frase": null
+    },
+    {
+     "tipo": "A",
+     "clip": "tp_violeta",
+     "frase": "salió al aire en"
+    },
+    {
+     "tipo": "A",
+     "clip": "tp_logo_azul",
+     "frase": "lo fundó Guillermo"
+    },
+    {
+     "tipo": "A",
+     "clip": "tp_cortina_azul",
+     "frase": "al principio daba"
+    },
+    {
+     "tipo": "A",
+     "clip": "tp_set",
+     "frase": "se convirtió en el noticiero"
+    },
+    {
+     "tipo": "A",
+     "clip": "tp_mapa",
+     "frase": "un investigador de"
+    },
+    {
+     "tipo": "E",
+     "img": "g_noticia",
+     "prompt": "Una familia salvadoreña de los años ochenta cenando en la mesa del comedor mientras el televisor de la sala transmite el noticiero; el papá mira la pantalla con atención.",
+     "frase": "en los ochenta el"
+    },
+    {
+     "tipo": "A",
+     "clip": "tp_reportero",
+     "frase": "radios y canales tenían"
+    },
+    {
+     "tipo": "A",
+     "clip": "t86_escombros",
+     "rotulo": "San Salvador, octubre de 1986",
+     "frase": "el viernes 10"
+    },
+    {
+     "tipo": "F",
+     "img": "p05_t86_ruben_dario",
+     "frase": "murieron más de"
+    },
+    {
+     "tipo": "A",
+     "clip": "t86_calle",
+     "frase": "las imágenes de esos"
+    },
+    {
+     "tipo": "E",
+     "img": "g_calle_noche",
+     "prompt": "Una calle de una colonia de San Salvador de noche en 1989, vacía y silenciosa, con faroles amarillos y las puertas de las casas cerradas.",
+     "frase": "y en noviembre de 1989"
+    },
+    {
+     "tipo": "E",
+     "img": "g_candela",
+     "prompt": "La sala de una casa salvadoreña en 1989 sin luz eléctrica: una familia sentada alrededor de una candela encendida sobre la mesa, y el televisor apagado al fondo.",
+     "frase": "ese mismo mes"
+    },
+    {
+     "tipo": "E",
+     "img": "g_candela",
+     "prompt": "La sala de una casa salvadoreña en 1989 sin luz eléctrica: una familia sentada alrededor de una candela encendida sobre la mesa, y el televisor apagado al fondo.",
+     "mov": "push",
+     "frase": "no había luz"
+    },
+    {
+     "tipo": "E",
+     "img": "g_noticia",
+     "prompt": "Una familia salvadoreña de los años ochenta cenando en la mesa del comedor mientras el televisor de la sala transmite el noticiero; el papá mira la pantalla con atención.",
+     "mov": "izq",
+     "frase": "por eso para muchos"
+    },
+    {
+     "tipo": "A",
+     "clip": "c2_familias3",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "frase": "de quedarse en casa"
+    }
+   ],
+   "placa_img": "g_noticia"
   },
   {
    "id": "04_canal12",
@@ -128,7 +937,88 @@
      "que": "entrada del Show del Tío Memo · clip 04"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "c12_logo",
+     "rotulo": "Canal 12, 1989",
+     "frase": null
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_promo",
+     "frase": "apareció un canal nuevo"
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_promo",
+     "desde": 8,
+     "frase": "en septiembre de 1985"
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_promo",
+     "desde": 16,
+     "frase": "una de sus caras"
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_placa",
+     "frase": "pero el 12 no"
+    },
+    {
+     "tipo": "F",
+     "img": "p04_tio_memo_show",
+     "frase": "lo hacía un actor"
+    },
+    {
+     "tipo": "A",
+     "clip": "tiomemo_ninos",
+     "frase": "acompañaba las mañanas"
+    },
+    {
+     "tipo": "F",
+     "img": "p04_tio_memo_bubu_chanchita",
+     "frase": "en ese programa debutó"
+    },
+    {
+     "tipo": "A",
+     "clip": "tqef_presenta",
+     "rotulo": "Todo Queda en Familia, Canal 12",
+     "frase": "y estaba la comedia"
+    },
+    {
+     "tipo": "A",
+     "clip": "tqef_elenco",
+     "frase": "se metía a las casas"
+    },
+    {
+     "tipo": "A",
+     "clip": "tqef_estacionamiento",
+     "frase": "junto a Chilango"
+    },
+    {
+     "tipo": "A",
+     "clip": "tqef_comedor",
+     "frase": "era humor hecho aquí"
+    },
+    {
+     "tipo": "A",
+     "clip": "tqef_risa",
+     "frase": "y por eso la gente"
+    },
+    {
+     "tipo": "F",
+     "img": "p04_aniceto_retrato",
+     "frase": "murió en 1993"
+    },
+    {
+     "tipo": "F",
+     "img": "p04_aniceto_oficina_para_todos",
+     "frase": "cómo nos reíamos"
+    }
+   ],
+   "placa_img": "p04_aniceto_retrato"
   },
   {
    "id": "03_ninos",
@@ -142,7 +1032,89 @@
      "que": "canción de Jardín Infantil · clips 26/27, o DwcD2xGKl2Q, falta bajarlo"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "ji_lago",
+     "rotulo": "Jardín Infantil",
+     "frase": null
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_ninos",
+     "frase": "tenía un nombre"
+    },
+    {
+     "tipo": "F",
+     "img": "p03_ji_chirajito_periquito_escenario",
+     "frase": "estaba el Tío Periquito"
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_volcan",
+     "frase": "estaba Chirajito"
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_mirador",
+     "frase": "con otras frases"
+    },
+    {
+     "tipo": "F",
+     "img": "p03_ji_elenco_edh",
+     "frase": "estaba Prontito"
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_iglesia",
+     "frase": "y estaba Pizarrín"
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_estudio",
+     "frase": "Pizarrín recuerda que"
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_muelle",
+     "frase": "él mismo cuenta"
+    },
+    {
+     "tipo": "E",
+     "img": "g_domingo_ninos",
+     "prompt": "Un domingo por la mañana en los años ochenta: niños salvadoreños en pijama sentados en el piso de la sala frente al televisor, riéndose.",
+     "frase": "y entre semana"
+    },
+    {
+     "tipo": "A",
+     "clip": "gc_entrada",
+     "rotulo": "TCS, diciembre de 1988",
+     "frase": "una grabación de diciembre"
+    },
+    {
+     "tipo": "A",
+     "clip": "gc_ninos",
+     "frase": "con la entrada de"
+    },
+    {
+     "tipo": "A",
+     "clip": "car_mazinger",
+     "frase": "muchos crecieron con"
+    },
+    {
+     "tipo": "A",
+     "clip": "car_candy",
+     "frase": "cada quien tenía"
+    },
+    {
+     "tipo": "E",
+     "img": "g_domingo_ninos",
+     "prompt": "Un domingo por la mañana en los años ochenta: niños salvadoreños en pijama sentados en el piso de la sala frente al televisor, riéndose.",
+     "mov": "izq",
+     "frase": "y bastaba escuchar"
+    }
+   ],
+   "placa_img": "p03_ji_elenco_edh"
   },
   {
    "id": "02_dpt",
@@ -156,7 +1128,72 @@
      "que": "tema de entrada de Domingo para Todos · clip 02"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "dpt_letrero",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "frase": null
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_3mayo",
+     "frase": "el 3 de mayo"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_rucks87",
+     "rotulo": "Domingo para Todos, 1987",
+     "frase": "lo creó y lo"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_conductor",
+     "frase": "para todos era"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_cobrador",
+     "frase": "y a su lado"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_puertas",
+     "frase": "había concursos"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_vivar",
+     "rotulo": "Domingo para Todos, 1988",
+     "frase": "hasta Édgar Vivar"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_publico",
+     "frase": "y en mayo de 1988"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_orquesta",
+     "frase": "duró hasta diciembre"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_tribuna",
+     "frase": "pero los que lo"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpt_set",
+     "frase": "era el programa que"
+    }
+   ],
+   "placa_img": "g_domingo_ninos"
   },
   {
    "id": "01_fds",
@@ -170,13 +1207,176 @@
      "que": "Willie Maldonado presentando, 1987 · clip 21"
     }
    ],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "p01_fin_de_semana_logo_crop",
+     "frase": null
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_set",
+     "frase": "estrenó en Canal 2"
+    },
+    {
+     "tipo": "F",
+     "img": "p01_willie_antes_crop",
+     "frase": "no era nuevo en"
+    },
+    {
+     "tipo": "F",
+     "img": "p01_willie_postal_1971_crop",
+     "frase": "ya animaba en Canal 2"
+    },
+    {
+     "tipo": "E",
+     "img": "g_sabado",
+     "prompt": "Un sábado por la tarde en una casa salvadoreña de los años ochenta: la familia acomoda las sillas del comedor frente al televisor y los niños se sientan en el piso.",
+     "frase": "se tomó una pausa"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_risa",
+     "rotulo": "Fin de Semana, Canal 4, 1987",
+     "frase": "y en marzo de 1987"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_risas",
+     "frase": "eran unas tres horas"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_general",
+     "frase": "pasaban cantantes salvadoreños"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_yuri",
+     "rotulo": "Fin de Semana, 1988",
+     "frase": "como la mexicana"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_comico",
+     "frase": "y estaban los humoristas"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_saludo",
+     "frase": "muchos recuerdan los"
+    },
+    {
+     "tipo": "E",
+     "img": "g_sabado",
+     "prompt": "Un sábado por la tarde en una casa salvadoreña de los años ochenta: la familia acomoda las sillas del comedor frente al televisor y los niños se sientan en el piso.",
+     "mov": "izq",
+     "frase": "el sábado tenía su"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_yuri2",
+     "frase": "con aquella pausa larga"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_juntos",
+     "frase": "pero para quienes"
+    }
+   ],
+   "placa_img": "p01_fin_de_semana_logo_crop"
   },
   {
    "id": "99_cierre",
    "texto": "Y así llegamos al final de este recorrido por la televisión salvadoreña de los setenta y los ochenta.\n\nEra una televisión con pocos canales, con antenas que había que mover y con programas que se veían en familia, porque muchas veces había un solo televisor en la casa.\n\nQuizás hoy vivís lejos de El Salvador. Pero basta una cortina de noticiero, un jingle o un \"¡Guácata!\" para volver por un momento a aquella sala.\n\nAhora queremos leerte: ¿qué programa veías vos? Sabemos que faltaron muchos: las telenovelas, el Chavo, Éxitos Musicales... ¿Cuál agregarías vos a la lista?\n\nContanos desde dónde nos estás viendo y qué era lo primero que buscabas cuando prendías la tele.",
    "sonidos": [],
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "c6_1989",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.9
+     ],
+     "frase": null
+    },
+    {
+     "tipo": "E",
+     "img": "g_sala_vacia",
+     "prompt": "La sala de una casa salvadoreña de los años ochenta, vacía al atardecer, con el televisor de perillas apagado y una antena de conejo encima.",
+     "frase": "era una televisión con"
+    },
+    {
+     "tipo": "E",
+     "img": "g_antena",
+     "prompt": "Techo de teja de barro de una casa salvadoreña en los años setenta con una antena de televisión de varillas de aluminio; un hombre de pie en el techo la gira con las manos mientras un niño le hace señas desde el patio. Luz de la tarde.",
+     "mov": "der",
+     "frase": "con antenas que"
+    },
+    {
+     "tipo": "A",
+     "clip": "c2_familias2",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "desde": 2,
+     "frase": "programas que se veían"
+    },
+    {
+     "tipo": "H",
+     "img": "g_h_pareja",
+     "prompt": "Una pareja salvadoreña de unos 65 años en la sala de su casa en Estados Unidos, sentados en el sillón mirando un televisor moderno, sonriendo con nostalgia.",
+     "frase": "quizás hoy vivís"
+    },
+    {
+     "tipo": "A",
+     "clip": "tp_violeta",
+     "desde": 1,
+     "frase": "pero basta una cortina"
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_cafe",
+     "marco": true,
+     "frase": "un jingle"
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_ninos",
+     "desde": 1,
+     "frase": "para volver por"
+    },
+    {
+     "tipo": "H",
+     "img": "g_h_senor",
+     "prompt": "Un señor salvadoreño de unos 70 años en la cocina de su casa en Estados Unidos, con una taza de café, mirando con nostalgia una foto vieja de su familia en El Salvador.",
+     "mov": "izq",
+     "frase": "ahora queremos leerte"
+    },
+    {
+     "tipo": "A",
+     "clip": "c2_cierre",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "frase": "sabemos que faltaron"
+    },
+    {
+     "tipo": "H",
+     "img": "g_h_pareja",
+     "prompt": "Una pareja salvadoreña de unos 65 años en la sala de su casa en Estados Unidos, sentados en el sillón mirando un televisor moderno, sonriendo con nostalgia.",
+     "mov": "push",
+     "frase": "contanos desde dónde"
+    }
+   ]
   }
  ]
 }
