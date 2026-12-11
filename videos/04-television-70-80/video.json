@@ -357,7 +357,7 @@
    "texto_voz": "Número nueve: Miss Universo en San Salvador.\n\nEl 19 de julio de 1975, los ojos del mundo estuvieron puestos en nuestro país. Esa noche, en el Gimnasio Nacional de San Salvador, se coronó a Miss Universo.\n\nFue la primera vez que el certamen se hacía en Centroamérica. Llegaron 71 candidatas de todo el mundo, y la gala se transmitió vía satélite a otros países.\n\nPara un país chiquito como el nuestro, era una vitrina enorme. Delegaciones y visitantes de muchos países llegaron a San Salvador para ese momento.\n\nEl escenario imitaba una ciudad maya, con una gran pirámide al fondo, y lo condujo el estadounidense Bob Bárker. Lo acompañaba como comentarista la cantante Jélen Oconel.\n\nLa salvadoreña Carmen Elena Figueroa llegó a semifinalista. Y la corona se la llevó An Marí Pójtamo, de Finlandia.\n\nMuchos lo vieron por televisión, en casa o en la de algún vecino, con la emoción de saber que ese día otros países estaban mirando a El Salvador.\n\nMedio siglo después, sigue siendo uno de esos recuerdos que muchos cuentan.",
    "sonidos": [
     {
-     "despues": "llevó Anne Marie Pohtamo, de Finlandia.",
+     "despues": "de Finlandia.",
      "que": "Bob Barker anunciando a la ganadora · clip 10"
     }
    ],
@@ -410,7 +410,7 @@
       1,
       1
      ],
-     "frase": "llegaron 71 candidatas"
+     "frase": "candidatas de todo"
     },
     {
      "tipo": "A",
@@ -504,11 +504,11 @@
    "texto_voz": "Número ocho: Kolashampán, el sabor de El Salvador.\n\nPocos comerciales se quedaron tanto en la memoria como los de la Kolashampán, la soda de La Cascada.\n\nEn 1984 salió al aire uno que muchos recuerdan casi de memoria. Mostraba el trabajo en el campo, el mercado, las tortillas, la gente de todos los días. Y cerraba con una frase: \"Kolashampán, el sabor de El Salvador\".\n\nLo que pocos sabían en ese entonces es que la música de ese jingle salió de una canción de una santaneca, Celina Batlle. Una canción que se llamaba \"Patria\".\n\nLa agencia de publicidad eligió su canción para el comercial, y el acuerdo lo hicieron su papá y su tío, sin consultarla a ella. Y el jingle se grabó en un estudio que tiene mucho que ver con este video: el de Güili Maldonado.\n\nDurante décadas, casi nadie supo quién estaba detrás de esa música. Fue hasta 2020 que se hizo público que la canción era suya.\n\nPor eso, para tantos salvadoreños que se fueron del país, escuchar ese jingle no es escuchar un anuncio. Es escuchar un pedacito de su tierra.\n\nY a mediados de los ochenta llegó otro comercial que también se volvió inolvidable: hasta Kiko, el del Chavo del Ocho, anunció la Kolashampán de litro.\n\nHoy la Kolashampán se sigue tomando. Pero los que crecieron con ella saben que el sabor también venía con esa canción.\n\nY la canción tampoco se quedó quieta: años después, los Hermanos Flores grabaron una versión en cumbia.",
    "sonidos": [
     {
-     "despues": "\"Kolashanpan, el sabor de El Salvador\".",
+     "despues": "con una frase Kolashanpan el sabor de El Salvador",
      "que": "final del comercial de 1984 · clip 5fBBywdHVG0, falta bajarlo"
     },
     {
-     "despues": "Ocho, anunció la Kolashanpan de litro.",
+     "despues": "anunció la Kolashanpan de litro.",
      "que": "Kiko, \"un litro\" · clip 16, 3:36–4:07"
     }
    ],
@@ -530,7 +530,7 @@
      "clip": "amb_bueyes",
      "rotulo": "Comercial de Kolashanpan, 1984",
      "marco": true,
-     "frase": "en 1984 salió"
+     "frase": "salió al aire uno"
     },
     {
      "tipo": "A",
@@ -632,7 +632,7 @@
      "tipo": "A",
      "clip": "tanda89",
      "desde": 10,
-     "frase": "estaba Mike Mike"
+     "frase": "la de las mochilas"
     },
     {
      "tipo": "A",
@@ -644,7 +644,7 @@
      "tipo": "A",
      "clip": "stjacks",
      "desde": 24,
-     "frase": "estaba St"
+     "frase": "la ropa de niños"
     },
     {
      "tipo": "A",
@@ -673,7 +673,7 @@
      "clip": "snowy",
      "rotulo": "Tanda comercial, 1989",
      "desde": 6,
-     "frase": "en 1989 en pleno"
+     "frase": "en pleno noticiero"
     },
     {
      "tipo": "A",
@@ -870,7 +870,7 @@
      "tipo": "A",
      "clip": "t86_escombros",
      "rotulo": "San Salvador, octubre de 1986",
-     "frase": "el viernes 10"
+     "frase": "un terremoto sacudió"
     },
     {
      "tipo": "F",
@@ -886,7 +886,7 @@
      "tipo": "E",
      "img": "g_calle_noche",
      "prompt": "Una calle de una colonia de San Salvador de noche en 1989, vacía y silenciosa, con faroles amarillos y las puertas de las casas cerradas.",
-     "frase": "y en noviembre de 1989"
+     "frase": "volvió el toque"
     },
     {
      "tipo": "E",
@@ -953,7 +953,7 @@
      "tipo": "A",
      "clip": "c12_promo",
      "desde": 8,
-     "frase": "en septiembre de 1985"
+     "frase": "nació su noticiero"
     },
     {
      "tipo": "A",
@@ -1010,7 +1010,7 @@
     {
      "tipo": "F",
      "img": "p04_aniceto_retrato",
-     "frase": "murió en 1993"
+     "frase": "Pineda murió"
     },
     {
      "tipo": "F",
@@ -1143,7 +1143,7 @@
     {
      "tipo": "A",
      "clip": "dpt_3mayo",
-     "frase": "el 3 de mayo"
+     "frase": "salió al aire por"
     },
     {
      "tipo": "A",
@@ -1175,7 +1175,7 @@
     {
      "tipo": "A",
      "clip": "dpt_publico",
-     "frase": "y en mayo de 1988"
+     "frase": "celebró su primer aniversario"
     },
     {
      "tipo": "A",
@@ -1203,7 +1203,7 @@
    "texto_voz": "Número uno: Fin de Semana con Güili Maldonado.\n\nEl sábado 5 de junio de 1976, Güili Maldonado estrenó en Canal 2 un programa que iba a marcar los sábados de varias generaciones: Fin de Semana.\n\nGüili Maldonado no era nuevo en la pantalla. A comienzos de los setenta ya animaba en Canal 2 \"Juegue, ría y gane\", todavía en blanco y negro.\n\nEn 1978 se tomó una pausa. Y en marzo de 1987 volvió, ahora por Canal 4.\n\nEran unas tres horas de concursos, música y comedia cada sábado. Pasaban cantantes salvadoreños y también artistas de otros países, como la mexicana Yuri. Y estaban los humoristas que hacían reír a la familia entera.\n\nMuchos recuerdan los concursos, los premios, el público del estudio y la voz de Güili Maldonado presentando a cada artista.\n\nEl sábado tenía su hora. Se terminaba de comer, se acomodaban las sillas y la casa entera se quedaba frente al televisor.\n\nCon aquella pausa larga de por medio, Fin de Semana siguió al aire hasta diciembre de 2009. Pero para quienes lo vivieron en los setenta y los ochenta, sigue siendo el programa de los sábados.",
    "sonidos": [
     {
-     "despues": "Willie Maldonado presentando a cada artista.",
+     "despues": "presentando a cada artista.",
      "que": "Willie Maldonado presentando, 1987 · clip 21"
     }
    ],
@@ -1238,7 +1238,7 @@
      "tipo": "A",
      "clip": "fds_risa",
      "rotulo": "Fin de Semana, Canal 4, 1987",
-     "frase": "y en marzo de 1987"
+     "frase": "volvió ahora por"
     },
     {
      "tipo": "A",
