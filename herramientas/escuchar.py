@@ -15,7 +15,7 @@ for c in p["clips"]:
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", ruta, "-vn", "-ac", "1", "-ar", "16000", wav], check=True)
     x = np.frombuffer(open(wav, "rb").read()[44:], np.int16).astype(np.float32) / 32768
     vol = [round(float(np.sqrt(np.mean(x[i:i + 8000] ** 2))), 4) for i in range(0, len(x), 8000)]
-    segs, _ = m.transcribe(wav, language="es", beam_size=5, word_timestamps=True)
+    segs, _ = m.transcribe(x, language="es", beam_size=5, word_timestamps=True)
     pal = [{"w": w.word.strip(), "a": round(w.start, 2), "b": round(w.end, 2)} for s in segs for w in s.words]
     json.dump({"palabras": pal, "volumen": vol}, open(os.path.join(carpeta, c + ".escucha.json"), "w", encoding="utf-8"), ensure_ascii=False)
     log(vid, "escuchado", c, " ".join(p["w"] for p in pal)[:300])
