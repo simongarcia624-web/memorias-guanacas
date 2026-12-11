@@ -1,3 +1,5 @@
 06:23:54 01_prueba toma 1: 8.1 s
 06:24:01 01_prueba toma 2: 8.1 s
 06:27:34 imagen p01 gemini-3.1-flash-image
+06:27:58 FALLO clip metrocentro87 from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
