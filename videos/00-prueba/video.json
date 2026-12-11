@@ -13,13 +13,6 @@
    "tomas": [
     {
      "frase": "en los ochenta",
-     "tipo": "A",
-     "clip": "metrocentro87",
-     "desde": 2,
-     "rotulo": "San Salvador, 1987"
-    },
-    {
-     "frase": "era todo un paseo",
      "img": "p01",
      "tipo": "E",
      "mov": "der",
