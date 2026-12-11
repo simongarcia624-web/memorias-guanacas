@@ -107,7 +107,7 @@
     {
      "tipo": "E",
      "img": "g_estudio56",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es el interior de un estudio de televisión de los años cincuenta en San Salvador. Una cámara de televisión antigua, grande y gris, montada sobre un pedestal con ruedas, con un camarógrafo detrás; cables gruesos en el piso; focos de estudio colgando del techo; al fondo, un locutor de traje y corbata sentado frente a un micrófono de mesa y un telón liso. Blanco y negro suave, como foto de archivo de la época.",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es el interior de un estudio de televisión de los años cincuenta en San Salvador. Una cámara de televisión antigua, grande y gris, montada sobre un pedestal con ruedas, con un camarógrafo detrás; cables gruesos en el piso; focos de estudio colgando del techo; al fondo, un locutor de traje y corbata sentado frente a un micrófono de mesa y un telón liso. Blanco y negro suave, como foto de archivo de la época. La cámara no tiene ninguna letra ni logo.",
      "frase": null
     },
     {
@@ -119,7 +119,7 @@
     {
      "tipo": "E",
      "img": "g_estudio56",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es el interior de un estudio de televisión de los años cincuenta en San Salvador. Una cámara de televisión antigua, grande y gris, montada sobre un pedestal con ruedas, con un camarógrafo detrás; cables gruesos en el piso; focos de estudio colgando del techo; al fondo, un locutor de traje y corbata sentado frente a un micrófono de mesa y un telón liso. Blanco y negro suave, como foto de archivo de la época.",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es el interior de un estudio de televisión de los años cincuenta en San Salvador. Una cámara de televisión antigua, grande y gris, montada sobre un pedestal con ruedas, con un camarógrafo detrás; cables gruesos en el piso; focos de estudio colgando del techo; al fondo, un locutor de traje y corbata sentado frente a un micrófono de mesa y un telón liso. Blanco y negro suave, como foto de archivo de la época. La cámara no tiene ninguna letra ni logo.",
      "mov": "izq",
      "frase": "lo puso al aire"
     },
@@ -277,7 +277,7 @@
     {
      "tipo": "E",
      "img": "g_telemaestro",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo.",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo. En la pizarra solo hay un dibujo simple de una planta con sus raíces, SIN NINGUNA PALABRA ni letra escrita.",
      "frase": "era parte de la"
     },
     {
@@ -290,7 +290,7 @@
     {
      "tipo": "E",
      "img": "g_telemaestro",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo.",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo. En la pizarra solo hay un dibujo simple de una planta con sus raíces, SIN NINGUNA PALABRA ni letra escrita.",
      "mov": "push",
      "frase": "aparecía el telemaestro"
     },
@@ -322,7 +322,7 @@
     {
      "tipo": "E",
      "img": "g_telemaestro",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo.",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo. En la pizarra solo hay un dibujo simple de una planta con sus raíces, SIN NINGUNA PALABRA ni letra escrita.",
      "mov": "izq",
      "frase": "no era un experimento"
     },
