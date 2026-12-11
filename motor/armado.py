@@ -6,9 +6,9 @@ import numpy as np
 from .estilo import movimiento
 
 SR = 48000
-PLACA = 3.0       # segundos de placa antes de la voz de cada comida
-COLA = 1.2        # silencio al final de cada sección
-PAUSA_MAX = 1.0   # pausas más largas que esto se acortan
+COLA = 0.9        # silencio al final de cada sección
+PAUSA_MAX = 0.55  # pausas más largas que esto se acortan (Simon: ritmo ágil, sin pausas largas)
+TEMPO = 1.06      # voz un 6 % más rápida, sin cambiar el tono
 TOMA_MAX = 10.5   # tomas más largas se parten con planos de detalle
 TOMA_MIN = 1.3    # tomas más cortas se unen a la anterior
 
@@ -41,8 +41,8 @@ def leer_wav(ruta):
     return np.interp(np.arange(0, len(x), sr / SR), np.arange(len(x)), x).astype(np.float32)
 
 
-def comprimir_pausas(x, pal):
-    cortes = [(a["b"] + PAUSA_MAX / 2, b["a"] - PAUSA_MAX / 2) for a, b in zip(pal[:-1], pal[1:]) if b["a"] - a["b"] > PAUSA_MAX]
+def comprimir_pausas(x, pal, pmax=PAUSA_MAX):
+    cortes = [(a["b"] + pmax / 2, b["a"] - pmax / 2) for a, b in zip(pal[:-1], pal[1:]) if b["a"] - a["b"] > pmax]
     trozos, pos = [], 0.0
     for c0, c1 in cortes: trozos.append(x[int(pos * SR):int(c0 * SR)]); pos = c1
     trozos.append(x[int(pos * SR):])
@@ -55,14 +55,19 @@ def comprimir_pausas(x, pal):
     return np.concatenate(trozos), [{"w": p["w"], "a": mapa(p["a"]), "b": mapa(p["b"])} for p in pal]
 
 
-def voz_seccion(medios, sec, eleccion):
-    """Audio de la voz de una sección (recortado y con pausas acortadas) y sus palabras con tiempos."""
+def voz_seccion(medios, sec, eleccion, tempo=TEMPO, pmax=PAUSA_MAX):
+    """Audio de la voz de una sección (acelerada, recortada y con pausas acortadas) y sus palabras con tiempos."""
     base = os.path.join(medios, "voz", f"{sec['id']}_t{eleccion['toma']}")
     pal = json.load(open(base + ".palabras.json", encoding="utf-8"))
-    x = leer_wav(base + ".wav")
+    ruta = base + ".wav"
+    if tempo != 1.0:
+        tmp = f"/tmp/_tempo_{sec['id']}.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", ruta, "-af", f"atempo={tempo}", "-ar", str(SR), "-ac", "1", tmp], check=True)
+        ruta = tmp; pal = [dict(p, a=p["a"] / tempo, b=p["b"] / tempo) for p in pal]
+    x = leer_wav(ruta)
     if eleccion.get("recorte"):
         _, i = anclar(pal, eleccion["recorte"]); pal = pal[i:]
-    x, pal = comprimir_pausas(x, pal)
+    x, pal = comprimir_pausas(x, pal, pmax)
     ini = max(0.0, pal[0]["a"] - 0.15)
     x = x[int(ini * SR):int((pal[-1]["b"] + 0.4) * SR)]
     return x, [{"w": p["w"], "a": p["a"] - ini, "b": p["b"] - ini} for p in pal]
@@ -83,27 +88,34 @@ def alinear_texto(texto, pal):
 
 
 def armar(video, elegida, medios):
-    """Devuelve (plan de tomas, audio mono 48 kHz, duración, palabras del guion con tiempo absoluto por sección)."""
+    """Devuelve (plan de tomas, audio mono 48 kHz, duración, palabras del guion con tiempo absoluto por sección).
+    En las secciones numeradas el texto empieza con el anuncio ("Número diez: los vientos de octubre.") y la placa
+    se ve mientras el narrador lo dice, hasta la primera toma anclada."""
+    cfg = video.get("voz", {}); tempo = cfg.get("tempo", TEMPO); pmax = cfg.get("pausa_max", PAUSA_MAX)
     plan, audio, palabras_abs, t = [], [], {}, 0.0
     for sec in video["secciones"]:
-        el = elegida[sec["id"]]
-        voz, pal = voz_seccion(medios, sec, el)
+        voz, pal = voz_seccion(medios, sec, elegida[sec["id"]], tempo, pmax)
         hay_placa = sec.get("numero") is not None
-        off = PLACA if hay_placa else 0.0
+        off = 0.3 if hay_placa else 0.0
         total = off + len(voz) / SR + COLA
         pista = np.zeros(int(total * SR), np.float32); pista[int(off * SR):int(off * SR) + len(voz)] = voz
-        if hay_placa:
-            plan.append(dict(img=sec.get("placa_img") or sec["tomas"][0]["img"], tipo="C", t0=t, t1=t + PLACA, fade=0.5,
-                             placa=[sec["numero"], sec["titulo"]], z=[1.05, 1.12]))
         idx, tiempos = 0, []
         for tm in sec["tomas"]:
             if tm.get("frase"):
                 x, idx = anclar(pal, tm["frase"], idx); tiempos.append(t + off + max(0.0, x - 0.25))
             else: tiempos.append(t + off)
+        if hay_placa:
+            fin = tiempos[0] if tiempos and tiempos[0] > t + off + 1.0 else t + off + 2.7
+            tiempos[0] = fin
+            plan.append(dict(img=sec.get("placa_img") or sec["tomas"][0].get("img"), tipo="C", t0=t, t1=fin, fade=0.0,
+                             placa=[sec["numero"], sec["titulo"]], z=[1.05, 1.12]))
         for i, tm in enumerate(sec["tomas"]):
-            d = dict(img=tm["img"], tipo=tm["tipo"], t0=tiempos[i], t1=tiempos[i + 1] if i + 1 < len(sec["tomas"]) else t + total,
-                     fade=0.5, detalle=tm.get("detalle"))
-            d.update(movimiento(tm)); plan.append(d)
+            d = dict(tm); d.pop("frase", None); d.pop("prompt", None); d.pop("prompt_animacion", None)
+            d.update(t0=tiempos[i], t1=tiempos[i + 1] if i + 1 < len(sec["tomas"]) else t + total)
+            d.setdefault("fade", 0.4 if tm["tipo"] == "A" else 0.5)
+            if tm["tipo"] != "A": d.update(movimiento(tm))
+            if tm.get("animar") and os.path.exists(os.path.join(medios, "animadas", tm["img"] + ".mp4")): d["animada"] = True
+            plan.append(d)
         palabras_abs[sec["id"]] = [(w, t + off + a, t + off + b) for w, a, b in alinear_texto(sec["texto"], pal)]
         audio.append(pista); t += total
     audio = np.concatenate(audio)
@@ -120,7 +132,7 @@ def _ajustar_duraciones(plan):
     final = []
     for s in unidas:
         d = s["t1"] - s["t0"]
-        if "placa" in s or d <= TOMA_MAX: final.append(s); continue
+        if "placa" in s or s["tipo"] == "A" or s.get("animada") or d <= TOMA_MAX: final.append(s); continue
         n = 2 if d <= 15 else 3; paso = d / n; cx, cy = s.get("detalle") or [0.5, 0.55]
         for i in range(n):
             q = dict(s); q["t0"] = s["t0"] + i * paso; q["t1"] = s["t0"] + (i + 1) * paso
@@ -128,21 +140,6 @@ def _ajustar_duraciones(plan):
                 q.update(z=[1.32, 1.4] if i == 1 else [1.28, 1.2], c0=[cx, cy], c1=[cx + (0.03 if i == 1 else -0.03), cy], rot=[0, 0], fade=0.35)
             final.append(q)
     return final
-
-
-def insertar_anuncios(audio, plan, medios, video):
-    """Mete 'Número doce: las riguas' sobre cada placa (si el anuncio es largo, arranca un poco antes)."""
-    placas = [s for s in plan if "placa" in s]; secs = [s for s in video["secciones"] if s.get("numero") is not None]
-    ref = np.sqrt(np.mean(audio[np.abs(audio) > 0.02] ** 2))
-    for pl, sec in zip(placas, secs):
-        ruta = os.path.join(medios, "voz", "anuncios", sec["id"] + ".wav")
-        if not os.path.exists(ruta): continue
-        c = leer_wav(ruta); act = c[np.abs(c) > np.abs(c).max() * 0.05]
-        c = c * ref / np.sqrt(np.mean(act ** 2)) * 0.92
-        L = len(c) / SR; st = pl["t0"] + 0.1 if L <= 2.8 else max(pl["t0"] - 0.9, pl["t0"] + 2.85 - L)
-        n = int(0.01 * SR); c[:n] *= np.linspace(0, 1, n); c[-n:] *= np.linspace(1, 0, n)
-        i0 = int(st * SR); audio[i0:i0 + len(c)] += c[:len(audio) - i0]
-    return audio
 
 
 def guardar_audio(audio, salida):

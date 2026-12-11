@@ -1354,5 +1354,11 @@
     }
    ]
   }
- ]
+ ],
+ "voz": {
+  "nombre": "Sadaltager",
+  "nota": "video viejo: se hizo con Sadaltager; los nuevos usan Iapetus",
+  "tempo": 1.0,
+  "pausa_max": 1.0
+ }
 }

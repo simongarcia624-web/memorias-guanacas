@@ -1,26 +1,60 @@
 # Memorias Guanacas: sistema de producción de videos
 
-Canal de YouTube de nostalgia de El Salvador (comidas, costumbres y lugares de la infancia de los 70 a los 90).
-Este repo tiene TODO lo necesario para producir los videos largos (16:9) y sus Shorts. No usa nada de otros canales.
+Canal de YouTube de nostalgia de El Salvador. Público real (datos de YouTube Studio): **más de 55 años en su mayoría,
+81 % mira en el televisor**, 48 % desde Estados Unidos y 40 % desde El Salvador, la mitad con subtítulos activados.
+Este repo tiene todo lo necesario para producir los videos. No usa nada de otros canales.
 
-Hablale siempre en español al usuario. Sé eficiente: cada ida y vuelta le gasta el uso. Nunca entregues nada con errores visuales.
+Hablale siempre en español al usuario (Simon o su socio). Sé eficiente: cada ida y vuelta le gasta el uso.
+Nunca entregues nada con errores visuales. Hablá antes de hacer algo grande; trabajá con calma, no apurado.
 
-## Reglas del canal (no se negocian)
-- El guion lo escribe o aprueba el usuario. No inventes ni cambies información gastronómica o cultural. Solo corregís errores evidentes de escritura y avisás.
-- Antes de producir: guion visual (escenas) para aprobar, después una prueba de ~1 minuto, después el resto.
-- Solo la voz: **sin música y sin efectos de sonido**.
-- Voz: Gemini TTS `gemini-2.5-pro-tts`, voz **Sadaltager**, es-US, estilo cálido y nostálgico (ver `motor/voz_estilo.txt`).
-- Cámara: solo movimientos rígidos (acercar, alejar, paneo, subir, bajar, girar). **Sin paralaje, sin desenfoque agregado, zoom máximo 1.4, sin temblor.** Ya está forzado en `motor/render.py`.
-- Imágenes: tres tipos con prefijos fijos en `motor/estilo.py`: C (comida actual, nítida y fiel a la versión salvadoreña), E (recreación documental de los 80 en casas humildes pero dignas: nada de chozas ni adobe sin pintar) y H (hoy, salvadoreños en el extranjero).
-- Intro gancho de 25 a 30 s. En listas numeradas, placa "#12 Las riguas" con el anuncio hablado "Número doce: las riguas".
+## 1. Precisión: lo más importante del canal
+Más del 70 % del valor de un video depende de que lo que decimos sea exacto. El público lo vivió y corrige todo
+(ejemplo real: un comentario corrigió dónde estaba Plaza Alegre).
+- Cada dato concreto (nombre, lugar, fecha, precio, marca, programa, canción, persona) tiene que estar respaldado por una
+  fuente que se pueda revisar. Se anota en `videos/<id>/investigacion.md`: dato → fuente (enlace) → nivel de confianza.
+- Lo que no se pueda verificar con al menos una fuente confiable **no va en el guion**, o va dicho como recuerdo general
+  ("en muchas casas…"), nunca como dato.
+- Fechas y lugares exactos: si las fuentes no coinciden, se usa la versión mejor respaldada o se evita el detalle.
+- Antes de pasar el guion a voz: una revisión de datos aparte, frase por frase, contra `investigacion.md`.
+- Los comentarios de videos anteriores son una fuente de correcciones y de ideas: revisarlos antes de cada guion.
+
+## 2. Reglas del canal (no se negocian)
+- Solo videos largos (la duración se decide en cada video). **No hacemos Shorts. No hacemos "parte 2".**
+- No dependemos del competidor (El Salvador de Ayer): hay que ser mejores en precisión, narración e imagen.
+- El guion se aprueba antes de producir; después, una prueba de ~1 minuto; después, el resto.
+- Formato de lista numerada. Intro gancho de 25 a 30 s. Cada punto empieza con el anuncio hablado
+  ("Número diez: los vientos de octubre.") mientras se ve la placa "#10".
+- La narración es lo principal (60 %); las imágenes acompañan (40 %). Un punto lleva al otro.
+- Solo la voz: sin música y sin efectos de sonido.
+- Voz: Gemini TTS `gemini-2.5-pro-tts`, voz **Iapetus**, acento salvadoreño muy marcado (`motor/voz_estilo.txt`),
+  6 % más rápida y pausas de hasta 0,55 s. Mismo narrador y tono en todo el video.
+- **Al menos 40 % de material real de archivo** (fotos y videos de la época). Se puede sacar de cualquier lado:
+  YouTube, Facebook, TikTok, Instagram, blogs; no importa la marca de agua. Se baja con `pedidos/archivo-*.json`.
+  Evitar música dentro de los clips (se bajan sin audio) y preferir material de usuarios a noticieros de TV completos.
+- Imágenes generadas (el resto): C comida actual, E recreación documental de los 80 (casas humildes pero dignas, nada de
+  chozas), H salvadoreños hoy en el extranjero. Prefijos fijos en `motor/estilo.py`. Animadas con Veo cuando suma.
+- Cámara: solo movimientos rígidos. Sin paralaje, sin desenfoque agregado, zoom máximo 1.4, sin temblor (forzado en el motor).
 - Costo: solo el crédito de prueba de Google Cloud. Nunca pidas claves en el chat.
 
-## Estructura
-- `motor/`: render (imagen), armado (línea de tiempo, voz, anuncios, audio), estilo (prompts y movimientos), fuentes.
-- `herramientas/`: scripts que corren los procesos de GitHub (en construcción).
-- `videos/<nn-nombre>/video.json`: guion visual de cada video (secciones, texto, tomas con frase de anclaje, imagen, tipo, movimiento y prompt).
-- `videos/<nn-nombre>/voz_elegida.json`: toma de voz elegida por sección (y `recorte` si la voz agregó palabras al principio).
-- Rama `medios`: voz, imágenes y trozos de render (nunca clonar entera).
-- El video final se publica como Release del repo.
+## 3. Cómo se produce (todo corre en GitHub, en paralelo)
+Cada paso es un archivo en `pedidos/` que se sube a `main`; el proceso corre solo y al terminar lo mueve a `pedidos/hechos/`.
+Los resultados quedan en la rama `medios`, carpeta `<id>/` (nunca clonar la rama entera: `git clone --depth 1
+--filter=blob:none --sparse --branch medios` + `git sparse-checkout set <id>/<carpeta>`).
 
-`videos/01-12-comidas/` es el primer video, hecho con el sistema anterior: sirve de referencia del formato y del nivel de calidad.
+1. `videos/<id>/video.json`: guion visual (ver `videos/01-12-comidas/` como ejemplo del formato).
+   Cada sección: `id`, `numero`, `titulo`, `texto` (lo que dice el narrador), `tomas`. Cada toma: `frase` (desde dónde
+   aparece), `tipo` (C/E/H generada, F foto de archivo, A clip de archivo), `img` o `clip`, `mov`, `prompt`,
+   y opcionales `animar`, `prompt_animacion`, `desde`, `rotulo` ("San Salvador, 1987"), `recorte`, `marco`.
+2. `pedidos/voz-<algo>.json` → `{"tipo":"voz","video":"<id>","tomas":3}` → `medios/<id>/voz/<sec>_t<k>.wav`
+3. `pedidos/revisar-<algo>.json` → Whisper por sección en paralelo → `.palabras.json` + `<sec>.informe.json`.
+   Elegir por sección la toma sin palabras salteadas ni agregadas → `videos/<id>/voz_elegida.json`.
+4. `pedidos/imagenes-<algo>.json` → imágenes de las tomas C/E/H (reintenta solo ante el límite por minuto de Google).
+5. `pedidos/archivo-<algo>.json` → clips y fotos reales desde enlaces (`clips`: nombre, url, desde, hasta; `fotos`: nombre, url).
+6. `pedidos/animar-<algo>.json` → tomas con `animar: true` animadas con Veo.
+7. Revisar todo con hojas de contacto antes de renderizar (platos correctos, casas correctas, sin texto raro, sin bordes).
+8. `pedidos/render-<algo>.json` → `{"tipo":"render","video":"<id>","partes":10}` → render en paralelo; deja
+   `medios/<id>/render/vista_previa.mp4` + `hoja_*.jpg` para revisar, y publica el video final y `subtitulos.srt` como
+   Release del repo (calidad completa, sin límite de tamaño).
+9. Título, descripción con capítulos, etiquetas y miniaturas.
+
+Carpeta en la PC de Simon: `C:\Users\NoxiePC\Descargas\Memorias Guanacas` (copia ordenada del sistema + videos terminados).

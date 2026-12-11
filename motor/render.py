@@ -52,11 +52,13 @@ class Polvo:
 class Toma:
     def __init__(self, d, carpeta_imagenes, L):
         self.d, self.L = d, L
-        img = cv2.imread(os.path.join(carpeta_imagenes, d["img"] + ".jpg"))
+        ruta = os.path.join(carpeta_imagenes, d["img"] + ".jpg")
+        if d.get("tipo") == "F": ruta = os.path.join(os.path.dirname(carpeta_imagenes), "archivo", d["img"] + ".jpg")
+        img = cv2.imread(ruta)
         if img is None: raise FileNotFoundError(d["img"])
         self.src = img.astype(np.float32) / 255.0
         self.sh, self.sw = img.shape[:2]
-        self.epoca = d.get("tipo") == "E"
+        self.epoca = d.get("tipo") in ("E", "F")
         self.polvo = Polvo(abs(hash(d["img"])) % 1000) if self.epoca else None
 
     def frame(self, t, dur):
@@ -78,6 +80,77 @@ class Toma:
         if self.polvo is not None:
             out = out + self.polvo.capa(L, t)[..., None] * np.array([0.75, 0.88, 1.0], np.float32) * 0.18
         return out
+
+
+class Clip:
+    """Video en la línea de tiempo.
+    - Archivo real (tipo "A"): clip a velocidad normal dentro de un marco claro sobre fondo oscuro, con rótulo chico
+      ("San Salvador, 1987"); recorta solo las barras negras grabadas en el clip. marco=False lo muestra a pantalla completa.
+    - Toma animada con Veo (animada=True): a pantalla completa, con un acercamiento leve."""
+    def __init__(self, d, ruta, L):
+        self.d, self.L = d, L
+        self.cap = cv2.VideoCapture(ruta); self.fps = self.cap.get(cv2.CAP_PROP_FPS) or 30
+        self.ini = float(d.get("desde", 0.0)); self.n = -1; self.ult = None
+        self.epoca = d.get("tipo") in ("A", "E"); self.marco = d.get("marco", d.get("tipo") == "A")
+        self.largo = self.cap.get(cv2.CAP_PROP_FRAME_COUNT) / self.fps - self.ini
+        g = cv2.resize(np.random.default_rng(3).standard_normal((L.H // 4, L.W // 4)).astype(np.float32) * 0.012, (L.W, L.H))
+        self.fondo = np.full((L.H, L.W, 3), [0.055, 0.062, 0.07], np.float32) + g[..., None]
+        gs = []
+        for k in range(4):
+            self.cap.set(cv2.CAP_PROP_POS_MSEC, (self.ini + k * 0.8) * 1000); ok, f = self.cap.read()
+            if ok: gs.append(cv2.cvtColor(f, cv2.COLOR_BGR2GRAY).astype(np.float32))
+        self.cap.set(cv2.CAP_PROP_POS_MSEC, self.ini * 1000)
+        if gs:
+            g = np.mean(gs, 0); cs = np.nonzero(g.mean(0) > 18)[0]; rs = np.nonzero(g.mean(1) > 18)[0]
+            self.bb = (cs[0], rs[0], cs[-1] + 1, rs[-1] + 1) if len(cs) and len(rs) else (0, 0, g.shape[1], g.shape[0])
+        else: self.bb = None
+        self.rot = None
+        if d.get("rotulo"):
+            im = Image.new("RGBA", (900, 80), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+            dr.text((4, 10), d["rotulo"], font=fuente("PlayfairDisplay-Italic[wght].ttf", 34, 400), fill=(235, 226, 210, 230))
+            self.rot = np.array(im, np.float32) / 255
+
+    def _leer(self, t, dur):
+        if dur > self.largo > 0: t = t * self.largo / dur      # si el clip es más corto que la toma, va más lento
+        k = int((self.ini + t) * self.fps)
+        while self.n < k:
+            ok, f = self.cap.read()
+            if not ok: break
+            self.ult = f; self.n = int(self.cap.get(cv2.CAP_PROP_POS_FRAMES)) - 1
+        return self.ult
+
+    def frame(self, t, dur):
+        L = self.L; f = self._leer(max(0.0, t), dur)
+        if f is None: return self.fondo.copy()
+        if self.bb: bx0, by0, bx1, by1 = self.bb; f = f[by0:by1, bx0:bx1]
+        if self.d.get("recorte"):
+            h, w = f.shape[:2]; x0, y0, x1, y1 = self.d["recorte"]; f = f[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)]
+        f = f.astype(np.float32) / 255.0; h, w = f.shape[:2]
+        if not self.marco:
+            z = lerp(1.0, 1.05, suave(t / dur)); esc = max(L.W / w, L.H / h) * z
+            f = cv2.resize(f, (int(w * esc) + 2, int(h * esc) + 2), interpolation=cv2.INTER_CUBIC)
+            y0 = (f.shape[0] - L.H) // 2; x0 = (f.shape[1] - L.W) // 2
+            return f[y0:y0 + L.H, x0:x0 + L.W]
+        out = self.fondo.copy(); z = lerp(1.0, 1.035, suave(t / dur))
+        esc = min(L.H * 0.84 / h, L.W * 0.88 / w); fw, fh = int(w * esc), int(h * esc)
+        cw, ch = int(w / z), int(h / z); cx, cy = (w - cw) // 2, (h - ch) // 2
+        f = cv2.resize(f[cy:cy + ch, cx:cx + cw], (fw, fh), interpolation=cv2.INTER_CUBIC)
+        x0 = (L.W - fw) // 2; y0 = (L.H - fh) // 2 - 8; b = 7
+        out[y0 + 10:y0 + fh + 2 * b + 10, x0 + 10:x0 + fw + 2 * b + 10] *= 0.45
+        out[y0:y0 + fh + 2 * b, x0:x0 + fw + 2 * b] = np.array([0.86, 0.92, 0.95], np.float32)
+        out[y0 + b:y0 + b + fh, x0 + b:x0 + b + fw] = f
+        if self.rot is not None:
+            ry = y0 + fh + 2 * b + 6; rx = x0 + 2; r = self.rot; hh = min(r.shape[0], L.H - ry)
+            if hh > 0:
+                a = r[:hh, :, 3:]; reg = out[ry:ry + hh, rx:rx + r.shape[1]]
+                out[ry:ry + hh, rx:rx + r.shape[1]] = reg * (1 - a) + r[:hh, :, [2, 1, 0]] * a
+        return out
+
+
+def crear_toma(d, medios, L):
+    if d.get("tipo") == "A": return Clip(d, os.path.join(medios, "archivo", d["clip"] + ".mp4"), L)
+    if d.get("animada"): return Clip(d, os.path.join(medios, "animadas", d["img"] + ".mp4"), L)
+    return Toma(d, os.path.join(medios, "imagenes"), L)
 
 
 def grado(L, img, epoca, fi):
@@ -115,9 +188,10 @@ def placa(L, numero, titulo, fondo, t, dur):
     return out * (1 - tx[..., 3:]) + tx[..., [2, 1, 0]] * tx[..., 3:]
 
 
-def render(plan, carpeta_imagenes, salida, total, desde=0.0, hasta=None, ancho=1920, alto=1080, extra=None,
+def render(plan, medios, salida, total, desde=0.0, hasta=None, ancho=1920, alto=1080, extra=None,
            crf=18, maxrate=None):
-    """plan: lista de tomas {img, tipo, t0, t1, fade, z, c0, c1, rot} y placas {placa:[num, titulo], img, ...}.
+    """plan: lista de tomas {img|clip, tipo, t0, t1, fade, z, c0, c1, rot} y placas {placa:[num, titulo], img, ...}.
+    medios: carpeta del video con imagenes/, archivo/ y animadas/.
     Renderiza [desde, hasta) a video sin audio. Fundido desde negro al inicio y a negro al final del video total."""
     L = Lienzo(ancho, alto)
     hasta = total if hasta is None else min(hasta, total)
@@ -133,7 +207,7 @@ def render(plan, carpeta_imagenes, salida, total, desde=0.0, hasta=None, ancho=1
         out = None
         for s in activos:
             k = id(s)
-            if k not in cache: cache[k] = Toma(s, carpeta_imagenes, L)
+            if k not in cache: cache[k] = crear_toma(s, medios, L)
             tm = cache[k]; fade = s.get("fade", 0.5)
             lt = t - (s["t0"] - fade); dur = s["t1"] - s["t0"] + fade
             f = tm.frame(lt, dur)

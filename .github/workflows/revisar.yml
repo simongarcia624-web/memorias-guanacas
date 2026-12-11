@@ -1,0 +1,57 @@
+name: Revisar voz
+on:
+  push:
+    branches: [main]
+    paths: ["pedidos/revisar-*.json"]
+  workflow_dispatch:
+concurrency:
+  group: revisar
+  cancel-in-progress: false
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      video: ${{ steps.p.outputs.video }}
+      secciones: ${{ steps.p.outputs.secciones }}
+      pedido: ${{ steps.p.outputs.pedido }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          P=$(ls pedidos/revisar-*.json | head -1)
+          python - "$P" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, sys
+          p = json.load(open(sys.argv[1])); v = json.load(open(f"videos/{p['video']}/video.json"))
+          s = p.get("secciones") or [x["id"] for x in v["secciones"]]
+          print("video=" + p["video"]); print("secciones=" + json.dumps(s)); print("pedido=" + sys.argv[1])
+          PY
+  seccion:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        seccion: ${{ fromJSON(needs.plan.outputs.secciones) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q faster-whisper numpy requests google-auth
+      - run: |
+          bash herramientas/ci/medios_bajar.sh "${{ needs.plan.outputs.video }}" voz
+          python herramientas/revisar.py "${{ needs.plan.outputs.video }}" "${{ matrix.seccion }}"
+          bash herramientas/ci/medios_subir.sh "${{ needs.plan.outputs.video }}" "Revisión de voz: ${{ matrix.seccion }}"
+  cerrar:
+    needs: [plan, seccion]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash herramientas/ci/pedido_hecho.sh "${{ needs.plan.outputs.pedido }}"

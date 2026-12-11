@@ -1,0 +1,29 @@
+# Arma la línea de tiempo del video y la guarda: medios/<id>/render/plan.json, audio.wav, palabras.json, subtitulos.srt
+# Uso: python armar_video.py <video> [partes]   -> imprime la lista de partes para el render en paralelo (JSON)
+import os, sys, json
+from comun import RAIZ, video, medios
+from motor.armado import armar, guardar_audio
+
+vid = sys.argv[1]; partes = int(sys.argv[2]) if len(sys.argv) > 2 else 10
+v = video(vid); elegida = json.load(open(os.path.join(RAIZ, "videos", vid, "voz_elegida.json"), encoding="utf-8"))
+m = medios(vid); out = medios(vid, "render")
+plan, audio, total, pal = armar(v, elegida, m)
+json.dump({"total": total, "plan": plan}, open(os.path.join(out, "plan.json"), "w"), ensure_ascii=False)
+json.dump(pal, open(os.path.join(out, "palabras.json"), "w", encoding="utf-8"), ensure_ascii=False)
+guardar_audio(audio, os.path.join(out, "audio.wav"))
+
+# subtítulos exactos del guion (frases de hasta ~42 caracteres)
+def hms(t): h = int(t // 3600); mi = int(t % 3600 // 60); s = t % 60; return f"{h:02d}:{mi:02d}:{int(s):02d},{int((s % 1) * 1000):03d}"
+lin, n = [], 1
+for sid, ws in pal.items():
+    cur = []
+    for w in ws:
+        cur.append(w)
+        if len(" ".join(x[0] for x in cur)) > 38 or w[0][-1] in ".?!…":
+            lin.append(f"{n}\n{hms(cur[0][1])} --> {hms(cur[-1][2] + 0.15)}\n{' '.join(x[0] for x in cur)}\n"); n += 1; cur = []
+    if cur: lin.append(f"{n}\n{hms(cur[0][1])} --> {hms(cur[-1][2] + 0.15)}\n{' '.join(x[0] for x in cur)}\n"); n += 1
+open(os.path.join(out, "subtitulos.srt"), "w", encoding="utf-8").write("\n".join(lin))
+
+# partes alineadas a cuadros (30 fps)
+paso = round(total / partes * 30) / 30
+print(json.dumps([{"i": i, "desde": round(i * paso, 4), "hasta": round(min(total, (i + 1) * paso), 4)} for i in range(partes)]))

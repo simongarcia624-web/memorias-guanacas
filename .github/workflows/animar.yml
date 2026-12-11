@@ -1,0 +1,39 @@
+name: Animar
+on:
+  push:
+    branches: [main]
+    paths: ["pedidos/animar-*.json"]
+  workflow_dispatch:
+concurrency:
+  group: animar
+  cancel-in-progress: false
+permissions:
+  contents: write
+  id-token: write
+env:
+  GH_TOKEN: ${{ github.token }}
+  GOOGLE_PROJECT: striped-antler-514119-v0
+jobs:
+  animar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/76297112979/locations/global/workloadIdentityPools/github/providers/memorias-guanacas
+          service_account: memorias-guanacas@striped-antler-514119-v0.iam.gserviceaccount.com
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests google-auth
+      - name: Procesar pedidos
+        run: |
+          for P in pedidos/animar-*.json; do
+            [ -f "$P" ] || continue
+            VIDEO=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['video'])" "$P")
+            rm -rf medios; bash herramientas/ci/medios_bajar.sh "$VIDEO" 
+            PEDIDO="$P" python herramientas/animar.py || echo "falló $P"
+            bash herramientas/ci/medios_subir.sh "$VIDEO" "Animar: $(basename $P)"
+            bash herramientas/ci/pedido_hecho.sh "$P"
+          done
