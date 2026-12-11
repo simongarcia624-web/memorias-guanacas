@@ -1,5 +1,5 @@
 # La TELEVISIÓN de El Salvador en los 70 y 80: 11 RECUERDOS que MARCARON una GENERACIÓN
-Guion v1 para aprobar · unas 2.100 palabras ≈ 15 min · cada dato con su fuente en `guion_datos.md`
+Guion v1 para aprobar · [SUENA] = el narrador calla y suena el clip original, 3–8 s; el tramo exacto se elige escuchándolo al armar · unas 2.100 palabras ≈ 15 min · cada dato con su fuente en `guion_datos.md`
 
 ---
 
@@ -10,6 +10,8 @@ Hubo un tiempo en que la televisión en El Salvador duraba dos horas por noche. 
 Después vinieron los colores, las teleclases, la goleada que nadie olvida, los payasos de los domingos y los sábados con Willie Maldonado.
 
 Hoy vamos a recordar once momentos de la televisión salvadoreña de los setenta y los ochenta. Con imágenes reales de aquellos años.
+
+[SUENA: jingle de identificación de Canal 2, 1983–87 · clip 28]
 
 ---
 
@@ -26,6 +28,8 @@ A fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació 
 El primer Canal 6 se apagó a mediados de los sesenta. Pero el 6 de abril de 1973 volvió al aire, y esta vez con algo que nadie había visto en casa: fue el primer canal del país totalmente a colores.
 
 Muchos todavía tienen en la cabeza aquel coro: "Con la magia del color, Canal 6 en El Salvador". Y al pintor Colorico, que iba llenando de colores la pantalla.
+
+[SUENA: identificación de Canal 6 de 1973, "Con la magia del color" · clip 33, entre 0:11 y 1:04]
 
 Claro que en la mayoría de las casas los colores tardaron en llegar. Por años seguimos viendo todo en blanco y negro, moviendo la antena hasta que la imagen dejaba de bailar.
 
@@ -61,6 +65,8 @@ El escenario tenía forma de pirámide, y lo condujo el estadounidense Bob Barke
 
 La salvadoreña Carmen Elena Figueroa llegó a semifinalista. Y la corona se la llevó Anne Marie Pohtamo, de Finlandia.
 
+[SUENA: Bob Barker anunciando a la ganadora · clip 10]
+
 Muchos lo vieron por televisión, en casa o en la de algún vecino, con la emoción de saber que ese día otros países estaban mirando a El Salvador.
 
 Medio siglo después, sigue siendo uno de esos recuerdos que se cuentan con orgullo.
@@ -73,11 +79,15 @@ Pocos comerciales se quedaron tanto en la memoria como los de la Kolashanpan, la
 
 En 1984 salió al aire uno que muchos recuerdan casi de memoria. Mostraba el trabajo en el campo, el mercado, las tortillas, la gente de todos los días. Y cerraba con una frase: "Kolashanpan, el sabor de El Salvador".
 
+[SUENA: final del comercial de 1984 · clip 5fBBywdHVG0, falta bajarlo]
+
 Lo que pocos sabían en ese entonces es que la música de ese jingle salió de una canción de una santaneca, Celina Batlle. Una canción que se llamaba "Patria".
 
 Por eso, para tantos salvadoreños que se fueron del país, escuchar ese jingle no es escuchar un anuncio. Es escuchar un pedacito de su tierra.
 
 Y a mediados de los ochenta llegó otro comercial que también se volvió inolvidable: hasta Kiko, el del Chavo del Ocho, anunció la Kolashanpan de litro.
+
+[SUENA: Kiko, "un litro" · clip 16, 3:36–4:07]
 
 Hoy la Kolashanpan se sigue tomando. Pero los que crecieron con ella saben que el sabor también venía con esa canción.
 
@@ -97,6 +107,8 @@ Y estaban todos esos anuncios cortitos que pasaban entre una cosa y otra: los ch
 
 En 1989, en pleno noticiero, una sola tanda de comerciales podía juntar en un par de minutos a un banco, a las lonas Marysa y a las mochilas Mike Mike.
 
+[SUENA: el jingle de uno de esos comerciales · clip 07]
+
 Eran anuncios hechos con lo que había. Muchos tenían una canción pegajosa que se quedaba todo el día dando vueltas en la cabeza.
 
 Y aunque en ese momento nos parecían una interrupción, hoy son de lo que más nos gusta volver a ver. Porque en cada uno aparece cómo éramos: lo que comprábamos, cómo hablábamos y cómo nos vestíamos.
@@ -113,6 +125,8 @@ Lo que pasó ese día ya es parte de la historia: Hungría nos ganó diez a uno.
 
 Pero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo tiempo, Luis Ramírez Zapata, el "Pelé" Zapata, hizo el gol de El Salvador. Y en muchas casas se gritó como si fuera un gol de victoria.
 
+[SUENA: el gol de Zapata con la narración original · clip 22]
+
 Después perdimos uno a cero con Bélgica y dos a cero con la Argentina de Maradona, y quedamos fuera en la primera ronda.
 
 El resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.
@@ -124,6 +138,8 @@ Número cinco: Teleprensa y las noticias en tiempos difíciles.
 Teleprensa salió al aire en febrero de 1957, pocos meses después de que se encendiera la televisión en el país. Lo fundó Guillermo De León.
 
 Al principio daba más bodas y cumpleaños que noticias. Pero con los años se convirtió en el noticiero de Canal 2, y su cortina se volvió parte de la casa.
+
+[SUENA: cortina de Teleprensa de 1989 · clip 07, 2:24–2:46]
 
 En los ochenta, las noticias dejaron de ser solo noticias. A comienzos de la década, radios y canales tenían que encadenarse para leer los comunicados del gobierno.
 
@@ -141,9 +157,13 @@ Número cuatro: Canal 12 se atreve.
 
 A mediados de los ochenta apareció un canal nuevo, con un lema que todos recuerdan: "Canal 12 se atreve".
 
+[SUENA: identificación de Canal 12 de 1989 · clip 04]
+
 En septiembre de 1985 nació su noticiero, "Al Día", que se ganó a la audiencia de la noche.
 
 Pero el 12 no era solo noticias. En las mañanas estaba el Tío Memo. Lo hacía un actor chileno, Domingo Sandoval, que ya había sido el Tío Memo en su país y que a fines de los ochenta les cantaba a los cipotes salvadoreños.
+
+[SUENA: entrada del Show del Tío Memo · clip 04]
 
 Y estaba la comedia. Aniceto Porsisoca, el personaje de Carlos Álvarez Pineda, un santaneco, se metía a las casas con "Todo Queda en Familia", junto a Chilango y todo un elenco de la farándula salvadoreña.
 
@@ -156,6 +176,8 @@ Número tres: las mañanas de los niños.
 Para los cipotes de los ochenta, la mañana del domingo tenía un nombre: Jardín Infantil, de Canal 2.
 
 Estaba el Tío Periquito, el cantautor Salvador Vega Hall. Estaba Chirajito, el payaso de Arístides Alfaro, con su "¡Guácata!" que todos repetían. Estaba Prontito. Y estaba Pizarrín, Carlos Sandoval, el único de aquel elenco que sigue con nosotros.
+
+[SUENA: canción de Jardín Infantil · clips 26/27, o DwcD2xGKl2Q, falta bajarlo]
 
 Pizarrín recuerda que, en plena guerra, para muchos niños ese programa era la diversión del domingo.
 
@@ -170,6 +192,8 @@ Número dos: Domingo para Todos.
 El 3 de mayo de 1987 salió al aire, por Canal 2, el primer Domingo para Todos.
 
 Lo creó y lo condujo Daniel Rucks, un uruguayo que terminó haciéndose salvadoreño. Y a su lado estaba Mario Segura, el inolvidable Canuto.
+
+[SUENA: tema de entrada de Domingo para Todos · clip 02]
 
 Había concursos, música, invitados y mucha risa. Hasta Édgar Vivar, el Señor Barriga del Chavo, pasó por el estudio.
 
@@ -190,6 +214,8 @@ En 1978 se tomó una pausa. Y en marzo de 1987 volvió, ahora por Canal 4.
 Eran unas tres horas de concursos, música y comedia cada sábado. Pasaban cantantes salvadoreños y también artistas de otros países, como la mexicana Yuri. Y estaban los humoristas que hacían reír a la familia entera.
 
 Muchos recuerdan los concursos, los premios, el público del estudio y la voz de Willie Maldonado presentando a cada artista.
+
+[SUENA: Willie Maldonado presentando, 1987 · clip 21]
 
 El sábado tenía su hora. Se terminaba de comer, se acomodaban las sillas y la casa entera se quedaba frente al televisor.
 

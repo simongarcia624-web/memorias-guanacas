@@ -25,12 +25,15 @@ Más del 70 % del valor de un video depende de que lo que decimos sea exacto. El
 - Formato de lista numerada. Intro gancho de 25 a 30 s. Cada punto empieza con el anuncio hablado
   ("Número diez: los vientos de octubre.") mientras se ve la placa "#10".
 - La narración es lo principal (60 %); las imágenes acompañan (40 %). Un punto lleva al otro.
-- Solo la voz: sin música y sin efectos de sonido.
+- Sin música de fondo ni efectos de sonido agregados. Excepción buscada: **momentos de sonido original** de los clips
+  (un jingle, la voz de un presentador, una cortina, un gol): el narrador calla y suena el clip, 3–8 s. Usarlos sin
+  escatimar cuando el recuerdo también es sonoro (1 o 2 por punto), marcados en el guion con [SUENA: …].
 - Voz: Gemini TTS `gemini-2.5-pro-tts`, voz **Iapetus**, acento salvadoreño muy marcado (`motor/voz_estilo.txt`),
   6 % más rápida y pausas de hasta 0,55 s. Mismo narrador y tono en todo el video.
 - **Al menos 40 % de material real de archivo** (fotos y videos de la época). Se puede sacar de cualquier lado:
   YouTube, Facebook, TikTok, Instagram, blogs; no importa la marca de agua. Se baja con `pedidos/archivo-*.json`.
-  Evitar música dentro de los clips (se bajan sin audio) y preferir material de usuarios a noticieros de TV completos.
+  Los clips se muestran **a pantalla completa** siempre que se pueda (marco solo si la imagen es muy chica o tiene
+  agregados que no se pueden recortar). Fuera de los momentos [SUENA], los clips van sin su audio.
 - Imágenes generadas (el resto): C comida actual, E recreación documental de los 80 (casas humildes pero dignas, nada de
   chozas), H salvadoreños hoy en el extranjero. Prefijos fijos en `motor/estilo.py`. Animadas con Veo cuando suma.
 - Cámara: solo movimientos rígidos. Sin paralaje, sin desenfoque agregado, zoom máximo 1.4, sin temblor (forzado en el motor).
