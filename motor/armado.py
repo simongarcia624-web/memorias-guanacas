@@ -1,0 +1,157 @@
+# Arma la línea de tiempo de un video: voz elegida de cada sección + tomas ancladas a frases + placas + anuncios.
+# Entrada: videos/<id>/video.json (guion visual aprobado) y videos/<id>/voz_elegida.json (toma de voz por sección).
+# Medios: carpeta con voz/<seccion>_t<k>.wav, voz/<seccion>_t<k>.palabras.json, voz/anuncios/<seccion>.wav, imagenes/<img>.jpg
+import json, os, re, wave, difflib, unicodedata, subprocess
+import numpy as np
+from .estilo import movimiento
+
+SR = 48000
+PLACA = 3.0       # segundos de placa antes de la voz de cada comida
+COLA = 1.2        # silencio al final de cada sección
+PAUSA_MAX = 1.0   # pausas más largas que esto se acortan
+TOMA_MAX = 10.5   # tomas más largas se parten con planos de detalle
+TOMA_MIN = 1.3    # tomas más cortas se unen a la anterior
+
+
+def norm(s):
+    s = "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-zñ ]", " ", s).split()
+
+
+def _igual(a, b):
+    return a == b or (len(b) > 3 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.8) or (len(a) > len(b) + 3 and a.endswith(b))
+
+
+def anclar(palabras, frase, desde=0):
+    """Índice y tiempo de la primera aparición de `frase` (tolera acentos y una palabra distinta cada tres)."""
+    flat = [(x, i) for i, p in enumerate(palabras) for x in norm(p["w"])]
+    q = norm(frase)
+    for k in range(len(flat) - len(q) + 1):
+        if flat[k][1] < desde: continue
+        if _igual(flat[k][0], q[0]) and sum(not _igual(flat[k + j][0], q[j]) for j in range(len(q))) <= len(q) // 3:
+            return palabras[flat[k][1]]["a"], flat[k][1]
+    raise ValueError(f"No encontré la frase de anclaje: «{frase}»")
+
+
+def leer_wav(ruta):
+    with wave.open(ruta) as w:
+        sr, n, ch = w.getframerate(), w.getnframes(), w.getnchannels()
+        x = np.frombuffer(w.readframes(n), np.int16).astype(np.float32) / 32768
+    if ch == 2: x = x.reshape(-1, 2).mean(1)
+    return np.interp(np.arange(0, len(x), sr / SR), np.arange(len(x)), x).astype(np.float32)
+
+
+def comprimir_pausas(x, pal):
+    cortes = [(a["b"] + PAUSA_MAX / 2, b["a"] - PAUSA_MAX / 2) for a, b in zip(pal[:-1], pal[1:]) if b["a"] - a["b"] > PAUSA_MAX]
+    trozos, pos = [], 0.0
+    for c0, c1 in cortes: trozos.append(x[int(pos * SR):int(c0 * SR)]); pos = c1
+    trozos.append(x[int(pos * SR):])
+    def mapa(t):
+        q = 0.0
+        for c0, c1 in cortes:
+            if t >= c1: q += c1 - c0
+            elif t > c0: return c0 - q
+        return t - q
+    return np.concatenate(trozos), [{"w": p["w"], "a": mapa(p["a"]), "b": mapa(p["b"])} for p in pal]
+
+
+def voz_seccion(medios, sec, eleccion):
+    """Audio de la voz de una sección (recortado y con pausas acortadas) y sus palabras con tiempos."""
+    base = os.path.join(medios, "voz", f"{sec['id']}_t{eleccion['toma']}")
+    pal = json.load(open(base + ".palabras.json", encoding="utf-8"))
+    x = leer_wav(base + ".wav")
+    if eleccion.get("recorte"):
+        _, i = anclar(pal, eleccion["recorte"]); pal = pal[i:]
+    x, pal = comprimir_pausas(x, pal)
+    ini = max(0.0, pal[0]["a"] - 0.15)
+    x = x[int(ini * SR):int((pal[-1]["b"] + 0.4) * SR)]
+    return x, [{"w": p["w"], "a": p["a"] - ini, "b": p["b"] - ini} for p in pal]
+
+
+def alinear_texto(texto, pal):
+    """Palabras del GUION (bien escritas) con los tiempos de la transcripción."""
+    tok = texto.split(); a = [" ".join(norm(p["w"])) for p in pal]; b = [" ".join(norm(w)) for w in tok]
+    res = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op == "equal" or (op == "replace" and i2 - i1 == j2 - j1):
+            res += [(tok[j], pal[i]["a"], pal[i]["b"]) for i, j in zip(range(i1, i2), range(j1, j2))]
+        elif op in ("replace", "insert"):
+            ta = pal[i1 - 1]["b"] if i1 > 0 else pal[0]["a"]; tb = pal[i2]["a"] if i2 < len(pal) else pal[-1]["b"]
+            n = j2 - j1
+            res += [(tok[j], ta + (tb - ta) * q / n, ta + (tb - ta) * (q + 1) / n) for q, j in enumerate(range(j1, j2))]
+    return res
+
+
+def armar(video, elegida, medios):
+    """Devuelve (plan de tomas, audio mono 48 kHz, duración, palabras del guion con tiempo absoluto por sección)."""
+    plan, audio, palabras_abs, t = [], [], {}, 0.0
+    for sec in video["secciones"]:
+        el = elegida[sec["id"]]
+        voz, pal = voz_seccion(medios, sec, el)
+        hay_placa = sec.get("numero") is not None
+        off = PLACA if hay_placa else 0.0
+        total = off + len(voz) / SR + COLA
+        pista = np.zeros(int(total * SR), np.float32); pista[int(off * SR):int(off * SR) + len(voz)] = voz
+        if hay_placa:
+            plan.append(dict(img=sec.get("placa_img") or sec["tomas"][0]["img"], tipo="C", t0=t, t1=t + PLACA, fade=0.5,
+                             placa=[sec["numero"], sec["titulo"]], z=[1.05, 1.12]))
+        idx, tiempos = 0, []
+        for tm in sec["tomas"]:
+            if tm.get("frase"):
+                x, idx = anclar(pal, tm["frase"], idx); tiempos.append(t + off + max(0.0, x - 0.25))
+            else: tiempos.append(t + off)
+        for i, tm in enumerate(sec["tomas"]):
+            d = dict(img=tm["img"], tipo=tm["tipo"], t0=tiempos[i], t1=tiempos[i + 1] if i + 1 < len(sec["tomas"]) else t + total,
+                     fade=0.5, detalle=tm.get("detalle"))
+            d.update(movimiento(tm)); plan.append(d)
+        palabras_abs[sec["id"]] = [(w, t + off + a, t + off + b) for w, a, b in alinear_texto(sec["texto"], pal)]
+        audio.append(pista); t += total
+    audio = np.concatenate(audio)
+    plan = _ajustar_duraciones(plan)
+    return plan, audio, t, palabras_abs
+
+
+def _ajustar_duraciones(plan):
+    unidas = []
+    for s in plan:
+        if "placa" not in s and s["t1"] - s["t0"] < TOMA_MIN and unidas and "placa" not in unidas[-1]:
+            unidas[-1]["t1"] = s["t1"]; continue
+        unidas.append(s)
+    final = []
+    for s in unidas:
+        d = s["t1"] - s["t0"]
+        if "placa" in s or d <= TOMA_MAX: final.append(s); continue
+        n = 2 if d <= 15 else 3; paso = d / n; cx, cy = s.get("detalle") or [0.5, 0.55]
+        for i in range(n):
+            q = dict(s); q["t0"] = s["t0"] + i * paso; q["t1"] = s["t0"] + (i + 1) * paso
+            if i > 0:  # plano de detalle de la misma foto (corte a un acercamiento, nunca más de 1.4)
+                q.update(z=[1.32, 1.4] if i == 1 else [1.28, 1.2], c0=[cx, cy], c1=[cx + (0.03 if i == 1 else -0.03), cy], rot=[0, 0], fade=0.35)
+            final.append(q)
+    return final
+
+
+def insertar_anuncios(audio, plan, medios, video):
+    """Mete 'Número doce: las riguas' sobre cada placa (si el anuncio es largo, arranca un poco antes)."""
+    placas = [s for s in plan if "placa" in s]; secs = [s for s in video["secciones"] if s.get("numero") is not None]
+    ref = np.sqrt(np.mean(audio[np.abs(audio) > 0.02] ** 2))
+    for pl, sec in zip(placas, secs):
+        ruta = os.path.join(medios, "voz", "anuncios", sec["id"] + ".wav")
+        if not os.path.exists(ruta): continue
+        c = leer_wav(ruta); act = c[np.abs(c) > np.abs(c).max() * 0.05]
+        c = c * ref / np.sqrt(np.mean(act ** 2)) * 0.92
+        L = len(c) / SR; st = pl["t0"] + 0.1 if L <= 2.8 else max(pl["t0"] - 0.9, pl["t0"] + 2.85 - L)
+        n = int(0.01 * SR); c[:n] *= np.linspace(0, 1, n); c[-n:] *= np.linspace(1, 0, n)
+        i0 = int(st * SR); audio[i0:i0 + len(c)] += c[:len(audio) - i0]
+    return audio
+
+
+def guardar_audio(audio, salida):
+    """WAV estéreo normalizado a −14 LUFS con ganancia fija (sin compresión dinámica) y limitador."""
+    tmp = salida + ".tmp.wav"
+    x = np.stack([audio] * 2, 1)
+    with wave.open(tmp, "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", tmp, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    g = -14.0 - float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-af", f"volume={g:.2f}dB,alimiter=limit=0.84:level=false", salida], check=True)
+    os.remove(tmp)

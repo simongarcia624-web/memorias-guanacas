@@ -1,0 +1,1358 @@
+{
+ "id": "01-12-comidas",
+ "titulo": "12 COMIDAS de la INFANCIA SALVADOREÑA que NUNCA vamos a OLVIDAR",
+ "estado": "publicado (referencia, hecho con el sistema anterior)",
+ "secciones": [
+  {
+   "id": "00_intro",
+   "texto": "Si creciste en El Salvador, hay sabores que nunca se te van a olvidar.\n\nLas riguas recién salidas del comal. El elote loco en la feria del pueblo. Los nuégados bañados en miel con su huacal de chilate.\n\nHoy vamos a recordar 12 comidas de la infancia salvadoreña. Y el número uno… no lo vas a encontrar en ningún puesto ni en ningún restaurante.\n\nQuedate hasta el final, porque puede que alguna te haga extrañar muchísimo tu casa.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "i01",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "Interior de la cocina de una casa salvadoreña sencilla al amanecer, sin personas: un comal de barro humeando sobre la plancha de leña de ladrillo repellado, el humo atravesado por un rayo de luz que entra por la ventana. Penumbra cálida."
+    },
+    {
+     "frase": "las riguas",
+     "img": "r05",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Riguas salvadoreñas cocinándose sobre un comal de barro en cocina de leña: tortitas planas y ovaladas de elote tierno molido, de textura granulosa, con manchas doradas y tostadas, apoyadas sobre hojas de tusa de elote que se chamuscan en los bordes. Vista lateral a la altura del comal, mucho vapor subiendo, fuego de leña debajo.",
+     "z": [
+      1.08,
+      1.2
+     ],
+     "c0": [
+      0.36,
+      0.6
+     ],
+     "c1": [
+      0.34,
+      0.62
+     ]
+    },
+    {
+     "frase": "el elote loco",
+     "img": "l05",
+     "tipo": "C",
+     "mov": "der",
+     "prompt": "Un elote loco salvadoreño en su palito: cubierto con mayonesa, mostaza y salsa de tomate en líneas, queso duro rallado y salsa negra, sobre una servilleta, luces de feria desenfocadas detrás."
+    },
+    {
+     "frase": "los nuégados",
+     "img": "n07",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Nuégados recién servidos con miel de panela cayendo lentamente por encima y un huacal de chilate caliente al lado, a contraluz cálido."
+    },
+    {
+     "frase": "hoy vamos",
+     "img": "i12",
+     "tipo": "C",
+     "mov": "gira",
+     "prompt": "Vista cenital de una mesa de madera con varias comidas típicas salvadoreñas en platos de barro: pupusas con curtido, riguas, pastelitos, empanadas de plátano, tamalitos de elote, nuégados en miel, semita y una taza de café."
+    },
+    {
+     "frase": "y el número",
+     "img": "u01",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Cocina de una casa salvadoreña sencilla de los 80 un domingo a la tarde: comal de barro sobre la plancha de leña, mesa con masa e ingredientes, luz cálida."
+    },
+    {
+     "frase": "quedate hasta",
+     "img": "i02",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Un niño salvadoreño de unos 8 años, de pie en la puerta abierta de su casa de pueblo de paredes pintadas, a contraluz de la tarde, mirando hacia la calle empedrada."
+    },
+    {
+     "frase": "extrañar muchísimo",
+     "img": "i10",
+     "tipo": "H",
+     "mov": "push",
+     "prompt": "Ventana de un apartamento en una ciudad de Estados Unidos de noche, con nieve afuera; en el alféizar, una taza humeante y una foto vieja de una familia. Interior cálido y tenue."
+    }
+   ]
+  },
+  {
+   "id": "12_riguas",
+   "numero": 12,
+   "titulo": "Las riguas",
+   "anuncio": "Número doce: las riguas.",
+   "placa_img": "r05",
+   "texto": "Empezamos con una de esas comidas cuyo aroma puede llenar toda una cocina: las riguas.\n\nSe preparan con maíz tierno molido, que se cocina sobre una superficie caliente y, tradicionalmente, se envuelve en hojas de huerta o de elote, dependiendo de la preparación.\n\nEl resultado es una especie de tortita suave y húmeda, con los bordes ligeramente dorados y ese dulzor natural que tiene el maíz cuando todavía está tierno.\n\nPero lo especial de una buena rigüa no está solamente en sus ingredientes. Está en comerla recién hecha, cuando todavía está calientita y desprende ese olor tan particular.\n\nHay quienes la prefieren solita, para disfrutar el sabor del maíz, y quienes no pueden imaginarla sin un poco de crema o queso fresco.\n\nQuizás la comprabas en algún mercado, en un puesto de comida o la preparaban en tu propia casa. Y si alguna vez te tocó esperar junto al comal mientras salían las primeras, sabés que era difícil resistirse a probar una antes de que estuvieran todas listas.\n\nA veces, una comida tan sencilla podía convertirse en uno de los mejores momentos del día.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "r01",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Interior de la cocina de una casa salvadoreña sencilla, sin personas: sobre la plancha de leña de ladrillo repellado hay un comal de barro con varias riguas cocinándose sobre hojas; el humo de la leña cruza un rayo de luz de la mañana que entra por una ventanita de madera. Plano general amplio, atmósfera densa y cálida.",
+     "z": [
+      1.0,
+      1.14
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.38,
+      0.58
+     ]
+    },
+    {
+     "frase": "se preparan con",
+     "img": "r02",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Primer plano de manos de una mujer mayor desgranando elotes tiernos (maíz blanco amarillento, granos jugosos) con un cuchillo sobre un huacal de barro; varios elotes con tusa verde sobre la mesa de madera. Luz lateral de ventana.",
+     "z": [
+      1.1,
+      1.1
+     ],
+     "c0": [
+      0.44,
+      0.5
+     ],
+     "c1": [
+      0.56,
+      0.5
+     ]
+    },
+    {
+     "frase": "molido que se",
+     "img": "r03",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Una piedra de moler tradicional salvadoreña de piedra volcánica gris con su mano de piedra, y sobre ella maíz tierno recién molido: una masa amarilla clara, húmeda y granulosa. A un costado, granos de elote tierno en un guacal. Plano cenital ligeramente inclinado.",
+     "z": [
+      1.18,
+      1.04
+     ],
+     "c0": [
+      0.48,
+      0.55
+     ],
+     "rot": [
+      -2.5,
+      0.5
+     ]
+    },
+    {
+     "frase": "y tradicionalmente",
+     "img": "r04",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Manos colocando una porción de masa de elote tierno molido sobre una hoja de tusa de elote verde abierta, aplanándola con los dedos en forma ovalada. Al fondo desenfocado, un comal de barro humeante sobre cocina de leña.",
+     "z": [
+      1.0,
+      1.16
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.62,
+      0.62
+     ]
+    },
+    {
+     "frase": "el resultado",
+     "img": "r05",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Riguas salvadoreñas cocinándose sobre un comal de barro en cocina de leña: tortitas planas y ovaladas de elote tierno molido, de textura granulosa, con manchas doradas y tostadas, apoyadas sobre hojas de tusa de elote que se chamuscan en los bordes. Vista lateral a la altura del comal, mucho vapor subiendo, fuego de leña debajo.",
+     "z": [
+      1.14,
+      1.04
+     ],
+     "c0": [
+      0.48,
+      0.4
+     ],
+     "c1": [
+      0.48,
+      0.55
+     ]
+    },
+    {
+     "frase": "con los bordes",
+     "img": "r06",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Macro extremo del borde de una rigua salvadoreña recién hecha: el borde tostado y crujiente de la tortita de elote molido, granos de maíz visibles, brillo de humedad, la hoja de tusa chamuscada debajo. Profundidad de campo muy corta.",
+     "z": [
+      1.15,
+      1.15
+     ],
+     "c0": [
+      0.42,
+      0.55
+     ],
+     "c1": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "frase": "y ese dulzor",
+     "img": "r07",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Una rigua salvadoreña partida a la mitad con las manos, sobre su hoja de tusa: el interior amarillo, suave, húmedo y algo denso como un pan de elote, con hilos de vapor saliendo del corte. Fondo de cocina rústica desenfocado.",
+     "z": [
+      1.02,
+      1.16
+     ],
+     "c0": [
+      0.5,
+      0.55
+     ],
+     "c1": [
+      0.6,
+      0.6
+     ]
+    },
+    {
+     "frase": "pero lo especial",
+     "img": "r08",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Una sola rigua salvadoreña recién salida del comal sobre su hoja de tusa, en un plato de barro sobre mesa de madera, a contraluz de una ventana: el vapor se ilumina con la luz cálida. Composición limpia, mucho espacio negativo oscuro.",
+     "z": [
+      1.25,
+      1.06
+     ],
+     "c0": [
+      0.3,
+      0.62
+     ],
+     "c1": [
+      0.42,
+      0.55
+     ]
+    },
+    {
+     "frase": "está en comerla",
+     "img": "r05",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Riguas salvadoreñas cocinándose sobre un comal de barro en cocina de leña: tortitas planas y ovaladas de elote tierno molido, de textura granulosa, con manchas doradas y tostadas, apoyadas sobre hojas de tusa de elote que se chamuscan en los bordes. Vista lateral a la altura del comal, mucho vapor subiendo, fuego de leña debajo.",
+     "z": [
+      1.4,
+      1.4
+     ],
+     "c0": [
+      0.42,
+      0.68
+     ],
+     "c1": [
+      0.36,
+      0.64
+     ]
+    },
+    {
+     "frase": "hay quienes",
+     "img": "r09",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Una rigua salvadoreña sola, sin acompañamientos, sobre su hoja de tusa en un plato de barro sencillo. Vista cenital, mesa de madera gastada, luz suave.",
+     "z": [
+      1.12,
+      1.12
+     ],
+     "c0": [
+      0.47,
+      0.5
+     ],
+     "rot": [
+      0,
+      5
+     ]
+    },
+    {
+     "frase": "y quienes no",
+     "img": "r10",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Una rigua salvadoreña en un plato de barro acompañada de una cucharada de crema salvadoreña espesa y un trozo de queso fresco blanco salvadoreño; una cuchara de metal. Plano de tres cuartos, luz cálida de tarde.",
+     "z": [
+      1.05,
+      1.14
+     ],
+     "c0": [
+      0.5,
+      0.55
+     ],
+     "c1": [
+      0.45,
+      0.6
+     ]
+    },
+    {
+     "frase": "quizás la comprabas",
+     "img": "r11",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Un mercado municipal de un pueblo de El Salvador a fines de los 80: una señora vendedora con delantal sentada detrás de una mesa con un comal donde vende riguas envueltas en hojas, clientes comprando, techos de lámina, canastos, luz de mañana. Plano medio general.",
+     "z": [
+      1.08,
+      1.08
+     ],
+     "c0": [
+      0.58,
+      0.5
+     ],
+     "c1": [
+      0.42,
+      0.5
+     ]
+    },
+    {
+     "frase": "y si alguna",
+     "img": "r12",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "En la cocina de una casa salvadoreña sencilla: un niño salvadoreño de unos 8 años, con camiseta y short de diario, de pie junto a la plancha de leña mirando con ansias el comal donde su abuela cocina riguas sobre hojas; humo y rayos de luz de la tarde entran por la puerta.",
+     "z": [
+      1.0,
+      1.14
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.4,
+      0.55
+     ]
+    },
+    {
+     "frase": "que era difícil",
+     "img": "r13",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Primer plano de la mano de un niño estirándose con cuidado hacia una rigua recién hecha sobre el comal de barro humeante, mientras al fondo desenfocado se ve el delantal de la abuela. Luz cálida de tarde.",
+     "z": [
+      1.04,
+      1.18
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.62,
+      0.64
+     ]
+    },
+    {
+     "frase": "a veces una",
+     "img": "r14",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Un niño salvadoreño sentado en el corredor de una casa de pueblo de paredes pintadas y piso de ladrillo de cemento, al atardecer, comiendo feliz una rigua envuelta en su hoja, con una hamaca y macetas de fondo; luz dorada baja. Plano medio, sin mirar a cámara.",
+     "z": [
+      1.18,
+      1.04
+     ],
+     "c0": [
+      0.32,
+      0.55
+     ],
+     "c1": [
+      0.42,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11_pastelitos",
+   "numero": 11,
+   "titulo": "Los pastelitos",
+   "anuncio": "Número once: los pastelitos.",
+   "placa_img": "p04",
+   "texto": "Hay antojitos que uno reconoce incluso antes de verlos. Basta con imaginar el sonido de algo friéndose en aceite y ese olor que sale de una cocina para que aparezcan los pastelitos.\n\nSe preparan con masa de maíz, generalmente teñida con achiote, y se rellenan con una mezcla que puede llevar carne picada y verduras. Después se cierran y se fríen hasta conseguir esa cubierta dorada y crujiente.\n\nPero lo mejor viene cuando llegan al plato: el curtido de repollo y la salsa de tomate, que le dan ese contraste de sabores y texturas que los hace tan especiales.\n\nEran de esos antojitos que podían disfrutarse a media tarde, en un puesto de comida o cuando alguien llegaba a casa con una buena cantidad recién preparados.\n\nY hay un pequeño detalle que seguramente muchos conocen: intentar comerlos demasiado rápido y descubrir que el relleno todavía está hirviendo.\n\nPorque uno podía esperar a que se enfriaran un poquito… pero no siempre tenía tanta paciencia.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "p01",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Aceite hirviendo en un perol de metal sobre la plancha, con burbujas doradas, en la penumbra de una cocina; luz cálida desde un costado. Macro."
+    },
+    {
+     "frase": "basta con imaginar",
+     "img": "p02",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Cocina de una casa salvadoreña sencilla a media tarde: una señora fríe pastelitos en un perol y el olor parece llenar la cocina; vapor y humo, luz por la ventana."
+    },
+    {
+     "frase": "se preparan con masa",
+     "img": "p03",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Masa de maíz teñida de anaranjado con achiote sobre una mesa de madera, junto a un tazón con achiote; manos extendiendo una tortilla delgada de esa masa."
+    },
+    {
+     "frase": "y se rellenan",
+     "img": "p04",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Relleno de pastelito salvadoreño: carne picada guisada con papa y zanahoria en cuadritos y ejotes, en un tazón; al lado, tortillitas de masa anaranjada listas para rellenar."
+    },
+    {
+     "frase": "después se cierran",
+     "img": "p05",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Manos cerrando un pastelito salvadoreño en forma de media luna con masa anaranjada de achiote, presionando el borde con los dedos."
+    },
+    {
+     "frase": "y se fríen",
+     "img": "p06",
+     "tipo": "C",
+     "mov": "izq",
+     "prompt": "Varios pastelitos salvadoreños en forma de media luna, anaranjados, friéndose en aceite hirviendo hasta quedar dorados y crujientes."
+    },
+    {
+     "frase": "pero lo mejor viene",
+     "img": "p07",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Un plato con pastelitos salvadoreños anaranjados y crujientes en media luna, cubiertos con curtido de repollo y zanahoria y bañados con salsa de tomate rala salvadoreña."
+    },
+    {
+     "frase": "eran de esos",
+     "img": "p08",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Un puesto de comida en una acera de un pueblo salvadoreño a media tarde, fines de los 80: una vendedora con delantal junto a un perol friendo pastelitos, frasco de curtido, clientes esperando."
+    },
+    {
+     "frase": "o cuando alguien",
+     "img": "p09",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "Un señor salvadoreño entrando a su casa con una bolsa de papel con pastelitos; dos niños corren a recibirlo en la sala de piso de ladrillo de cemento."
+    },
+    {
+     "frase": "y hay un pequeño",
+     "img": "p10",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Un pastelito salvadoreño partido a la mitad mostrando el relleno de carne y verduras muy caliente, con mucho vapor saliendo del corte."
+    },
+    {
+     "frase": "porque uno podía",
+     "img": "p11",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Un niño salvadoreño soplando un pastelito recién frito que sostiene con una servilleta de papel, sentado a la mesa de la cocina."
+    }
+   ]
+  },
+  {
+   "id": "10_empanadas",
+   "numero": 10,
+   "titulo": "Las empanadas de plátano",
+   "anuncio": "Número diez: las empanadas de plátano.",
+   "placa_img": "e07",
+   "texto": "Si hay una comida que puede llevarte directamente a una tarde de infancia, son las empanadas de plátano.\n\nA diferencia de las empanadas saladas que se preparan con otros tipos de masa, estas tienen como base el plátano maduro, que se cocina y se convierte en una masa suave. Luego se rellenan, se cierran y se fríen hasta quedar doraditas.\n\nEntre los rellenos más tradicionales están los frijoles molidos y la poleada de leche. Después se les agrega azúcar por encima, creando una combinación entre lo dulce del plátano y el sabor cremoso o ligeramente salado del relleno.\n\nImaginá una empanada recién hecha, todavía tibia, con ese exterior suave y un relleno que aparece en el primer mordisco. Es el tipo de antojito que acompaña perfectamente una taza de café por la tarde.\n\nQuizás las preparaban en tu casa, o tal vez las encontrabas en alguna venta de comida cuando salías a comprar algo.\n\nY aunque hoy podés probar muchas cosas diferentes, hay sabores sencillos que siguen teniendo algo especial. No necesitan ingredientes caros ni preparaciones complicadas: solamente estar bien hechos.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "e01",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "El patio de una casa salvadoreña de pueblo a la tarde: luz dorada, un árbol de mango, ropa tendida, una mesa con mantel plástico en el corredor."
+    },
+    {
+     "frase": "a diferencia de",
+     "img": "e02",
+     "tipo": "C",
+     "mov": "izq",
+     "prompt": "Plátanos maduros, con la cáscara casi negra, sobre una mesa de madera en una cocina salvadoreña sencilla."
+    },
+    {
+     "frase": "que se cocina",
+     "img": "e03",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Plátano maduro cocido y machacado convertido en una masa suave y amarillenta en un tazón de peltre, con un tenedor."
+    },
+    {
+     "frase": "luego se rellenan",
+     "img": "e04",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Manos rellenando una tortita de masa de plátano maduro con frijoles molidos y cerrándola en forma ovalada de empanada."
+    },
+    {
+     "frase": "entre los rellenos",
+     "img": "e05",
+     "tipo": "C",
+     "mov": "der",
+     "prompt": "Dos tazones sobre la mesa: uno con frijoles negros molidos y otro con poleada de leche salvadoreña, una crema espesa amarilla clara."
+    },
+    {
+     "frase": "después se les agrega",
+     "img": "e06",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Azúcar cayendo sobre empanadas de plátano salvadoreñas recién fritas, ovaladas y doradas, en un plato."
+    },
+    {
+     "frase": "imaginá una empanada",
+     "img": "e07",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Una empanada de plátano salvadoreña partida mostrando su relleno cremoso de poleada, espolvoreada con azúcar, sobre un plato; vapor suave."
+    },
+    {
+     "frase": "es el tipo de antojito",
+     "img": "e08",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Una taza de café humeante y un plato con empanadas de plátano espolvoreadas con azúcar, sobre la mesa junto a una ventana con luz de tarde, en una casa salvadoreña de los 80."
+    },
+    {
+     "frase": "quizás las preparaban",
+     "img": "e09",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Una venta de comida en la puerta de una casa de pueblo salvadoreño: una mesa con una palangana de empanadas de plátano tapada con un mantel, una señora atendiendo a una niña."
+    },
+    {
+     "frase": "y aunque hoy",
+     "img": "e10",
+     "tipo": "C",
+     "mov": "gira",
+     "prompt": "Bodegón sencillo sobre mesa de madera: un plátano maduro, un tazón de frijoles, azúcar en un frasco y una empanada de plátano dorada."
+    }
+   ]
+  },
+  {
+   "id": "09_tamalitos_elote",
+   "numero": 9,
+   "titulo": "Los tamalitos de elote",
+   "anuncio": "Número nueve: los tamalitos de elote.",
+   "placa_img": "t04",
+   "texto": "Hay comidas que anuncian que algo especial se está preparando en casa. Y los tamalitos de elote son una de ellas.\n\nSe elaboran con maíz tierno molido y se envuelven en las mismas hojas del elote antes de cocinarlos. A diferencia de otros tamales, tienen un sabor naturalmente dulce y una textura suave, húmeda y delicada.\n\nCuando se abren las hojas y aparece el tamalito todavía soltando vapor, cuesta no querer probarlo inmediatamente.\n\nAlgunos los disfrutan solos, pero para muchos la combinación perfecta es acompañarlos con crema y queso fresco. Ese contraste entre el dulzor del maíz y lo salado de los acompañamientos hace que cada bocado tenga algo especial.\n\nY quizás lo que más se recuerda no es solamente su sabor, sino el momento en que aparecían en la mesa. Los desayunos tranquilos, las visitas familiares o esos fines de semana en los que alguien llegaba con una buena cantidad recién preparados.\n\nPorque hay comidas que no necesitan una ocasión especial para disfrutarse. A veces, el simple hecho de compartirlas con la familia era suficiente.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "t01",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "Una olla grande de aluminio tapada humeando sobre la plancha de leña en la cocina de una casa salvadoreña sencilla de los 80, temprano en la mañana."
+    },
+    {
+     "frase": "se elaboran con",
+     "img": "t02",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Maíz tierno recién molido, una masa amarilla clara y granulosa, en un huacal, junto a elotes tiernos con tusa verde."
+    },
+    {
+     "frase": "y se envuelven",
+     "img": "t03",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Manos envolviendo masa de elote tierno en hojas verdes frescas de elote para hacer tamalitos de elote salvadoreños."
+    },
+    {
+     "frase": "cuando se abren",
+     "img": "t04",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Un tamalito de elote salvadoreño recién abierto en su hoja verde de elote: masa amarilla suave y húmeda, con mucho vapor a contraluz."
+    },
+    {
+     "frase": "algunos los disfrutan",
+     "img": "t05",
+     "tipo": "C",
+     "mov": "izq",
+     "prompt": "Tamalitos de elote salvadoreños en un plato con crema salvadoreña espesa y queso fresco blanco desmoronado."
+    },
+    {
+     "frase": "y quizás lo que más",
+     "img": "t06",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Desayuno tranquilo en una casa salvadoreña sencilla de los 80: una familia en la mesa con tamalitos de elote, café y crema, luz de mañana."
+    },
+    {
+     "frase": "las visitas familiares",
+     "img": "t07",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Una tía salvadoreña llega de visita a una casa de pueblo con una bolsa llena de tamalitos de elote; la familia la recibe en la puerta."
+    },
+    {
+     "frase": "porque hay comidas",
+     "img": "t08",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Manos de una abuela pasándole un tamalito de elote a las manos de un niño sobre la mesa de la cocina."
+    }
+   ]
+  },
+  {
+   "id": "08_elote_loco",
+   "numero": 8,
+   "titulo": "El elote loco",
+   "anuncio": "Número ocho: el elote loco.",
+   "placa_img": "l05",
+   "texto": "Si alguna vez fuiste a una feria salvadoreña, seguramente sabés que había algo que no podía faltar: el elote loco.\n\nEntre la música, las luces, los juegos y el movimiento de la gente, siempre aparecía ese puesto donde preparaban las mazorcas de maíz cubiertas de salsas y otros ingredientes.\n\nEl elote se cocina y después se cubre con una mezcla que puede incluir mayonesa, mostaza, salsa de tomate, queso rallado y salsa negra. Cada vendedor puede tener su propia manera de prepararlo, pero el resultado es ese antojito lleno de sabor que difícilmente pasa desapercibido.\n\nY comerlo tenía su propia dificultad. Había que encontrar la manera de darle una mordida sin terminar con las manos completamente embarradas.\n\nPero, sinceramente, ¿a quién le importaba?\n\nPorque el elote loco no era solamente una comida. Era parte de toda una experiencia: caminar por la feria, escuchar la música a lo lejos, mirar los juegos y disfrutar de algo mientras seguías recorriendo los puestos.\n\nQuizás hace años que no vas a una de esas ferias, pero es posible que todavía recordés perfectamente el sabor de aquel primer mordisco.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "l01",
+     "tipo": "E",
+     "mov": "sube",
+     "prompt": "Feria patronal de un pueblo salvadoreño de noche, fines de los 80: rueda de Chicago y carrusel iluminados, foquitos de colores, mucha gente."
+    },
+    {
+     "frase": "entre la música",
+     "img": "l02",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Pasillo de una feria patronal salvadoreña de noche: puestos con focos, juegos mecánicos, familias caminando, luces de colores."
+    },
+    {
+     "frase": "siempre aparecía",
+     "img": "l03",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "Un puesto de elotes locos en una feria salvadoreña de noche: un vendedor con delantal junto a una olla humeante de elotes, frascos de salsas y mayonesa."
+    },
+    {
+     "frase": "el elote se cocina",
+     "img": "l04",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Elotes cocidos ensartados en palitos de madera, saliendo humeantes de una olla."
+    },
+    {
+     "frase": "y después se cubre",
+     "img": "l05",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Un elote loco salvadoreño en su palito: cubierto con mayonesa, mostaza y salsa de tomate en líneas, queso duro rallado y salsa negra, sobre una servilleta, luces de feria desenfocadas detrás."
+    },
+    {
+     "frase": "cada vendedor",
+     "img": "l06",
+     "tipo": "E",
+     "mov": "izq",
+     "prompt": "Las manos del vendedor de una feria salvadoreña de noche poniéndole mayonesa y salsas a un elote en su palito."
+    },
+    {
+     "frase": "y comerlo tenía",
+     "img": "l07",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "La mano de un niño salvadoreño embarrada de salsa y mayonesa sosteniendo un elote loco mordido, en una feria de noche."
+    },
+    {
+     "frase": "pero sinceramente",
+     "img": "l08",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Un niño salvadoreño riéndose con un elote loco en la mano y la cara un poco embarrada, junto a su papá, en una feria de noche."
+    },
+    {
+     "frase": "porque el elote loco",
+     "img": "l09",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Una familia salvadoreña caminando por una feria de noche entre juegos mecánicos iluminados, el niño con su elote loco."
+    },
+    {
+     "frase": "quizás hace años",
+     "img": "l10",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Primer plano de un elote loco salvadoreño recién mordido, con las luces de colores de una feria desenfocadas detrás."
+    }
+   ]
+  },
+  {
+   "id": "07_pisques",
+   "numero": 7,
+   "titulo": "Los tamalitos pisques",
+   "anuncio": "Número siete: los tamalitos pisques.",
+   "placa_img": "q06",
+   "texto": "No todos los tamales salvadoreños llevan carne. Y los tamalitos pisques son una buena prueba de ello.\n\nSe preparan con masa de maíz y llevan frijoles como relleno. Después se envuelven en hojas de huerta y se cocinan hasta quedar suaves y bien cocidos.\n\nSon una preparación sencilla, pero tienen una combinación de sabores muy característica: el maíz, los frijoles y el aroma que aportan las hojas durante la cocción.\n\nEn algunos hogares se preparan para compartir en familia, y también forman parte de las tradiciones gastronómicas de distintas comunidades del país.\n\nImaginá abrir uno de esos tamalitos todavía caliente, retirar con cuidado la hoja y encontrar ese relleno de frijoles en el centro. No hacía falta una gran cantidad de ingredientes para tener algo que llenara y que supiera tan bien.\n\nY quizás esa sea una de las cosas más bonitas de muchas comidas tradicionales salvadoreñas: nacieron de ingredientes cotidianos, de lo que había disponible y de la creatividad de quienes cocinaban para sus familias.\n\nAcompañados con salsa de tomate o disfrutados por sí solos, los pisques son otro de esos sabores que merecen seguir pasando de generación en generación.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "q01",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Sobre una mesa: tamales salvadoreños de gallina en hoja de huerta abiertos con su carne, y en primer plano tamalitos pisques: masa de maíz con frijoles en el centro, envueltos en hoja de huerta (hoja de plátano)."
+    },
+    {
+     "frase": "se preparan con",
+     "img": "q02",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Masa de maíz blanca y frijoles rojos molidos en dos tazones, con hojas de huerta (hojas de plátano) cortadas en rectángulos."
+    },
+    {
+     "frase": "después se envuelven",
+     "img": "q03",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Manos envolviendo tamalitos pisques salvadoreños: masa de maíz con frijoles en hoja de huerta (hoja de plátano), en rectángulos amarrados."
+    },
+    {
+     "frase": "son una preparación",
+     "img": "q04",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Una olla de aluminio con tamalitos pisques envueltos en hoja de huerta cocinándose al vapor; mucho vapor."
+    },
+    {
+     "frase": "en algunos hogares",
+     "img": "q05",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Una familia salvadoreña de pueblo en los 80 comiendo tamalitos pisques con café en la mesa de la cocina, a la noche, con un foco encendido."
+    },
+    {
+     "frase": "imaginá abrir",
+     "img": "q06",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Un tamalito pisque salvadoreño abierto en su hoja de huerta: masa de maíz suave con el relleno de frijoles en el centro, vapor saliendo."
+    },
+    {
+     "frase": "y quizás esa sea",
+     "img": "q07",
+     "tipo": "E",
+     "mov": "izq",
+     "prompt": "Cocina de una casa salvadoreña sencilla con canastos de maíz y de frijoles, un huacal y ollas de aluminio, luz de ventana."
+    },
+    {
+     "frase": "y de la creatividad",
+     "img": "q08",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Una cocinera salvadoreña de los 80 trabajando concentrada en la cocina, amasando masa de maíz en la mesa."
+    },
+    {
+     "frase": "acompañados con salsa",
+     "img": "q09",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Dos tamalitos pisques abiertos en un plato con salsa de tomate salvadoreña por encima."
+    },
+    {
+     "frase": "de generación en generación",
+     "img": "q10",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "Una abuela salvadoreña enseñándole a su nieta a envolver un tamalito en hoja de huerta, en la mesa de la cocina."
+    }
+   ]
+  },
+  {
+   "id": "06_yuca",
+   "numero": 6,
+   "titulo": "La yuca con pepescas",
+   "anuncio": "Número seis: la yuca con pepescas.",
+   "placa_img": "y01",
+   "texto": "Hay combinaciones que parecen hechas para disfrutarse sin apuro, y la yuca con pepescas es una de ellas.\n\nLa yuca puede servirse frita o sancochada y suele acompañarse con curtido, salsa de tomate y pepescas, esos pequeños pescados que se fríen hasta quedar crujientes. En algunas preparaciones también puede acompañarse con chicharrones o fritada.\n\nLo interesante está en cómo se complementan todos los ingredientes: la yuca suave y sustanciosa, el sabor intenso de las pepescas, el toque ácido del curtido y la salsa que termina de unirlo todo.\n\nEs una comida muy ligada a los mercados, los puestos tradicionales y las ventas de antojitos.\n\nY quizás recordás alguna ocasión en la que te sentaste frente a un plato de yuca recién preparada, con todo servido encima, sin preocuparte demasiado por los modales ni por ensuciarte un poquito las manos.\n\nPorque hay comidas que se disfrutan mejor así: con tiempo, con hambre y sin demasiadas vueltas.\n\nSi alguna vez la probaste en un mercado o en un puesto de comida de tu tierra, seguramente entendés por qué sigue siendo una de esas preparaciones tan queridas.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "y01",
+     "tipo": "C",
+     "mov": "gira",
+     "prompt": "Vista cenital de un plato salvadoreño de yuca frita con pepescas: trozos de yuca frita dorada, curtido de repollo, salsa de tomate y un montón de pepescas (pescaditos enteros fritos y crujientes)."
+    },
+    {
+     "frase": "la yuca puede",
+     "img": "y02",
+     "tipo": "C",
+     "mov": "der",
+     "prompt": "Dos platos lado a lado: yuca frita dorada y yuca sancochada blanca y suave."
+    },
+    {
+     "frase": "y suele acompañarse",
+     "img": "y03",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Curtido de repollo y zanahoria cayendo sobre yuca frita, con salsa de tomate rala salvadoreña."
+    },
+    {
+     "frase": "y pepescas",
+     "img": "y04",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Macro de pepescas: pescaditos enteros fritos, crujientes y dorados, sobre un trozo de yuca."
+    },
+    {
+     "frase": "en algunas preparaciones",
+     "img": "y05",
+     "tipo": "C",
+     "mov": "izq",
+     "prompt": "Yuca frita salvadoreña con chicharrones dorados al lado, en un plato con curtido."
+    },
+    {
+     "frase": "lo interesante",
+     "img": "y06",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Un tenedor de metal tomando en un solo bocado yuca, curtido, salsa y una pepesca."
+    },
+    {
+     "frase": "es una comida",
+     "img": "y07",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Un puesto de antojitos en un mercado salvadoreño de fines de los 80: una vendedora sirve yuca frita con pepescas en platos de plástico."
+    },
+    {
+     "frase": "y quizás recordás",
+     "img": "y08",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Un señor y su hijo comiendo yuca con pepescas con las manos, sentados en un banco de un puesto de mercado salvadoreño de los 80."
+    },
+    {
+     "frase": "porque hay comidas",
+     "img": "y09",
+     "tipo": "C",
+     "mov": "pull",
+     "prompt": "Un plato de yuca con pepescas casi terminado sobre una mesa con mantel plástico, servilletas de papel arrugadas, luz de tarde."
+    },
+    {
+     "frase": "si alguna vez",
+     "img": "y10",
+     "tipo": "E",
+     "mov": "sube",
+     "prompt": "Un comedor sencillo de mercado en El Salvador a fines de los 80, con mesas, bancas y gente comiendo, luz de mediodía."
+    }
+   ]
+  },
+  {
+   "id": "05_nueguados",
+   "numero": 5,
+   "titulo": "Los nuégados con chilate",
+   "anuncio": "Número cinco: los nuégados con chilate.",
+   "placa_img": "n07",
+   "texto": "Púchica, esta combinación merece un lugar especial en cualquier recorrido por los sabores tradicionales de El Salvador.\n\nLos nuégados son pequeños bocados fritos que pueden prepararse con diferentes ingredientes, como yuca, masa de maíz o huevo, dependiendo de la variedad. Una vez doraditos, se sirven bañados con miel de panela, que les aporta ese dulzor tan característico.\n\nPero hay algo que los vuelve todavía más especiales: acompañarlos con chilate.\n\nEl chilate es una bebida tradicional preparada a base de maíz y especias. A diferencia de otros atoles, no se caracteriza por ser dulce, sino por tener un sabor más suave y particular, que combina muy bien con la miel de los nuégados.\n\nImaginá ese plato con los nuégados recién servidos, la miel cayendo lentamente por encima y una taza de chilate caliente al lado.\n\nEs una combinación que no necesita demasiadas explicaciones para quienes crecieron disfrutándola.\n\nEn muchas familias, estos sabores están relacionados con las tardes de antojitos, las reuniones y las tradiciones que todavía se conservan en distintas partes del país.\n\nY aunque cada quien tenga su variedad favorita, hay algo en esa mezcla de dulce, maíz y especias que resulta difícil de olvidar.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "n01",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Nuégados salvadoreños en un plato hondo de barro: bolitas fritas doradas bañadas en miel de panela oscura y brillante."
+    },
+    {
+     "frase": "los nuégados son",
+     "img": "n02",
+     "tipo": "C",
+     "mov": "der",
+     "prompt": "Tres variedades de nuégados salvadoreños en platitos: de yuca, de masa de maíz y de huevo, fritos y dorados."
+    },
+    {
+     "frase": "una vez doraditos",
+     "img": "n03",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Miel de panela oscura cayendo en hilo sobre nuégados fritos dorados."
+    },
+    {
+     "frase": "pero hay algo",
+     "img": "n04",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Un huacal de morro con chilate salvadoreño caliente: una bebida de maíz de color crema claro, humeante, junto a un plato de nuégados en miel."
+    },
+    {
+     "frase": "el chilate es",
+     "img": "n05",
+     "tipo": "C",
+     "mov": "gira",
+     "prompt": "Bodegón: granos de maíz, un trozo de jengibre, pimienta gorda y canela sobre una mesa de madera, junto a un huacal de chilate."
+    },
+    {
+     "frase": "a diferencia de otros",
+     "img": "n06",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Primer plano de un huacal de chilate salvadoreño humeante, sencillo, de color crema, sin espuma."
+    },
+    {
+     "frase": "imaginá ese plato",
+     "img": "n07",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Nuégados recién servidos con miel de panela cayendo lentamente por encima y un huacal de chilate caliente al lado, a contraluz cálido."
+    },
+    {
+     "frase": "es una combinación",
+     "img": "n08",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Una reunión familiar salvadoreña de tarde en el corredor de una casa de pueblo de los 80, con nuégados y chilate sobre la mesa."
+    },
+    {
+     "frase": "en muchas familias",
+     "img": "n09",
+     "tipo": "E",
+     "mov": "izq",
+     "prompt": "Una venta de dulces típicos salvadoreños en la plaza de un pueblo durante una tarde de los 80: nuégados, dulces de colación y chilate."
+    },
+    {
+     "frase": "y aunque cada quien",
+     "img": "n10",
+     "tipo": "C",
+     "mov": "pull",
+     "prompt": "Un plato de nuégados en miel y un huacal de chilate a contraluz sobre una mesa de madera, vapor."
+    }
+   ]
+  },
+  {
+   "id": "04_revueltas",
+   "numero": 4,
+   "titulo": "Las pupusas revueltas",
+   "anuncio": "Número cuatro: las pupusas revueltas.",
+   "placa_img": "v05",
+   "texto": "A ver, ¿cómo íbamos a hacer una lista de comidas salvadoreñas sin mencionar las pupusas?\n\nY si hablamos de sabores que despiertan recuerdos, las revueltas tienen que estar entre los primeros lugares.\n\nLa combinación de queso, frijoles y chicharrón dentro de una tortilla de masa de maíz es una de esas cosas que parecen sencillas, pero que necesitan el equilibrio justo para quedar perfectas.\n\nSe cocinan sobre el comal hasta que la masa queda bien hecha y el relleno se calienta en su interior. Después llegan al plato acompañadas de curtido y salsa de tomate.\n\nY es que una pupusa sin esos acompañamientos no se siente igual.\n\nQuizás recordás las salidas de fin de semana para comprar pupusas, el olor que salía de las pupuserías o la espera mientras preparaban el pedido. A veces había que tener paciencia, especialmente cuando había mucha gente, pero todo cambiaba cuando finalmente llegaban a la mesa.\n\nLo mejor era comerlas todavía calientes, abrirlas un poquito y dejar que el queso y el relleno mostraran todo su sabor.\n\nPara muchos salvadoreños, las pupusas no eran solamente una comida. Eran parte de las cenas familiares, de las salidas con amigos y de esos momentos sencillos que terminaban convirtiéndose en recuerdos.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "v01",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "Una pupusería de barrio en El Salvador de noche a fines de los 80, vista desde la calle: la plancha humeante en la entrada, un rótulo pintado a mano, foco encendido, gente esperando."
+    },
+    {
+     "frase": "y si hablamos",
+     "img": "v02",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Ingredientes para pupusas revueltas en tazones: queso quesillo, frijoles molidos y chicharrón molido, junto a masa de maíz."
+    },
+    {
+     "frase": "la combinación",
+     "img": "v03",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Manos de pupusera rellenando una bola de masa de maíz con revuelto de queso, frijol y chicharrón."
+    },
+    {
+     "frase": "se cocinan sobre",
+     "img": "v04",
+     "tipo": "C",
+     "mov": "der",
+     "prompt": "Varias pupusas salvadoreñas redondas y gruesas cocinándose sobre una plancha de metal negra, con manchas doradas y vapor."
+    },
+    {
+     "frase": "después llegan",
+     "img": "v05",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Un plato con tres pupusas revueltas salvadoreñas, un frasco de vidrio con curtido de repollo y salsa de tomate rala salvadoreña."
+    },
+    {
+     "frase": "y es que una pupusa",
+     "img": "v06",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Una pupusa sola y seca en primer plano y, detrás, otra pupusa bien servida con curtido y salsa de tomate."
+    },
+    {
+     "frase": "quizás recordás",
+     "img": "v07",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Una familia salvadoreña de los 80 llegando a pie a una pupusería de barrio un sábado por la noche."
+    },
+    {
+     "frase": "a veces había",
+     "img": "v08",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Una pupusería salvadoreña llena de gente un sábado de los 80: mesas de metal, gente esperando, la pupusera trabajando rápido en la plancha."
+    },
+    {
+     "frase": "pero todo cambiaba",
+     "img": "v09",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "La mesera de una pupusería salvadoreña de los 80 dejando en la mesa de una familia un plato lleno de pupusas humeantes."
+    },
+    {
+     "frase": "lo mejor era",
+     "img": "v10",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Una pupusa revuelta abierta con las manos: el queso derretido se estira entre las dos mitades, vapor."
+    },
+    {
+     "frase": "para muchos salvadoreños",
+     "img": "v11",
+     "tipo": "E",
+     "mov": "pull",
+     "prompt": "Una cena familiar con amigos en una pupusería salvadoreña de los 80, todos riendo alrededor de la mesa con platos de pupusas."
+    }
+   ]
+  },
+  {
+   "id": "03_atol_shuco",
+   "numero": 3,
+   "titulo": "El atol shuco",
+   "anuncio": "Número tres: el atol shuco.",
+   "placa_img": "a01",
+   "texto": "No todos los sabores de la infancia tienen que ser dulces. Y el atol shuco es probablemente uno de los mejores ejemplos.\n\nEsta bebida tradicional se prepara a base de maíz fermentado, un proceso que le da su característico sabor ácido y ligeramente intenso.\n\nSe sirve caliente y suele acompañarse con frijoles, alguashte y chile. La combinación puede sorprender a quien la prueba por primera vez, especialmente si está acostumbrado a los atoles dulces.\n\nSu preparación y presentación también pueden variar dependiendo de la región y de las costumbres locales.\n\nQuizás lo recordás servido en un recipiente sencillo, todavía caliente, con los acompañamientos mezclándose poco a poco con el atol. Es uno de esos sabores muy particulares que no necesariamente le gustan a todo el mundo, pero que para quienes crecieron tomándolo tienen un significado especial.\n\nY eso es lo curioso de la comida tradicional: no siempre se trata de encontrar algo que le guste a todo el mundo. A veces se trata de conservar sabores que forman parte de la historia de una familia, de una comunidad o de un lugar.\n\nPorque hay comidas que uno puede pasar años sin probar, pero que apenas vuelve a encontrarlas reconoce inmediatamente.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "a01",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Un huacal de morro con atol shuco salvadoreño caliente: atol espeso de color morado oscuro grisáceo, con frijoles negros enteros, alguashte (polvo verde grisáceo de semilla de ayote) y chile por encima; vapor."
+    },
+    {
+     "frase": "esta bebida",
+     "img": "a02",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Una olla de barro con maíz negro remojándose para fermentar, junto a mazorcas de maíz negro."
+    },
+    {
+     "frase": "se sirve caliente",
+     "img": "a03",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Atol shuco morado oscuro siendo servido con un cucharón desde una olla de barro a un huacal, humeante."
+    },
+    {
+     "frase": "y suele acompañarse",
+     "img": "a04",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Tres platitos con frijoles negros cocidos, alguashte y chile picado junto a un huacal de atol shuco."
+    },
+    {
+     "frase": "la combinación",
+     "img": "a05",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Un joven salvadoreño de los 80 probando por primera vez un huacal de atol shuco, con cara de sorpresa, mientras la vendedora sonríe."
+    },
+    {
+     "frase": "su preparación",
+     "img": "a06",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Una vendedora de atol shuco en la calle de un pueblo salvadoreño al amanecer, con su olla tapada y huacales, a fines de los 80."
+    },
+    {
+     "frase": "quizás lo recordás",
+     "img": "a07",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Primer plano de un huacal de atol shuco: los frijoles y el alguashte mezclándose poco a poco con el atol morado oscuro."
+    },
+    {
+     "frase": "es uno de esos",
+     "img": "a08",
+     "tipo": "E",
+     "mov": "izq",
+     "prompt": "Gente del pueblo tomando atol shuco de pie junto a la olla de una vendedora en una esquina salvadoreña de madrugada, años 80."
+    },
+    {
+     "frase": "y eso es lo curioso",
+     "img": "a09",
+     "tipo": "E",
+     "mov": "pull",
+     "prompt": "Tres generaciones de una familia salvadoreña sentadas a la mesa de la cocina tomando atol en huacales, luz de mañana."
+    },
+    {
+     "frase": "porque hay comidas",
+     "img": "a10",
+     "tipo": "H",
+     "mov": "push",
+     "prompt": "Un hombre salvadoreño adulto de hoy, en una cocina moderna en el extranjero, prueba un sorbo de atol de un huacal y cierra los ojos, emocionado."
+    }
+   ]
+  },
+  {
+   "id": "02_semita",
+   "numero": 2,
+   "titulo": "La semita con café",
+   "anuncio": "Número dos: la semita con café.",
+   "placa_img": "s03",
+   "texto": "Hay algo profundamente familiar en sentarse por la tarde con un pedazo de pan dulce y una taza caliente.\n\nY entre los panes tradicionales de El Salvador, la semita tiene un lugar muy especial.\n\nExisten distintas variedades, como la semita alta y la pacha, con preparaciones y texturas diferentes. Algunas tienen una cubierta de masa, mientras que otras se caracterizan por sus capas y su relleno dulce. También están las semitas de piña, que combinan la masa con un relleno de fruta.\n\nPero más allá de las diferencias, hay una imagen que seguramente muchos reconocen: una semita sobre la mesa, un café recién servido y alguien de la familia cortando un pedazo para compartir.\n\nQuizás era parte de la merienda después de la escuela, de una visita a casa de algún familiar o de esas tardes tranquilas en las que no había mucho más que hacer que sentarse a conversar.\n\nY si la acompañabas con chocolate caliente, todavía mejor.\n\nLo curioso es que uno puede encontrar pan dulce en muchísimos lugares del mundo, pero no siempre consigue ese sabor que le recuerda a casa.\n\nPorque a veces no extrañamos solamente la comida. Extrañamos el momento en el que la comíamos, las personas que estaban alrededor y esa sensación de que no había ningún apuro.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "s01",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "Una taza de café humeante y una porción de semita salvadoreña sobre la mesa de una casa salvadoreña de los 80, junto a la ventana, luz de tarde."
+    },
+    {
+     "frase": "y entre los panes",
+     "img": "s02",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Vitrina de una panadería salvadoreña de pueblo de los 80 con panes dulces: semitas, quesadillas, salpores y peperechas en bandejas."
+    },
+    {
+     "frase": "existen distintas",
+     "img": "s03",
+     "tipo": "C",
+     "mov": "izq",
+     "prompt": "Semita alta salvadoreña cortada en porciones rectangulares: dos capas de pan con relleno de jalea oscura de piña y panela en medio, costra dorada encima."
+    },
+    {
+     "frase": "algunas tienen",
+     "img": "s04",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Corte transversal de una semita salvadoreña mostrando la cubierta de masa y el relleno dulce entre las capas."
+    },
+    {
+     "frase": "también están",
+     "img": "s05",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Semita de piña salvadoreña cortada mostrando el relleno de jalea de piña dorada."
+    },
+    {
+     "frase": "pero más allá",
+     "img": "s06",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Manos de una señora cortando una semita sobre la mesa con mantel plástico, junto a un pichel de café, en una casa salvadoreña de los 80."
+    },
+    {
+     "frase": "quizás era parte",
+     "img": "s07",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Un niño salvadoreño con uniforme escolar de los 80 merendando semita con café en la mesa de la cocina al volver de la escuela."
+    },
+    {
+     "frase": "de una visita",
+     "img": "s08",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Visita familiar en la sala de una casa salvadoreña de los 80: tazas de café y semita sobre la mesita, señoras conversando."
+    },
+    {
+     "frase": "y si la acompañabas",
+     "img": "s09",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Una taza de chocolate caliente espumoso junto a un trozo de semita salvadoreña."
+    },
+    {
+     "frase": "lo curioso es",
+     "img": "s10",
+     "tipo": "H",
+     "mov": "izq",
+     "prompt": "Una panadería moderna en una ciudad de Estados Unidos con estantes de pan dulce; un hombre latino mira la vitrina pensativo."
+    },
+    {
+     "frase": "porque a veces",
+     "img": "s11",
+     "tipo": "E",
+     "mov": "pull",
+     "prompt": "Una mesa de cocina salvadoreña de los 80 a la tarde con tazas de café a medio tomar y migas de semita, sillas vacías, luz dorada por la ventana."
+    }
+   ]
+  },
+  {
+   "id": "01_pupusas_casa",
+   "numero": 1,
+   "titulo": "Las pupusas hechas en casa",
+   "anuncio": "Y número uno: las pupusas hechas en casa.",
+   "placa_img": "u12",
+   "texto": "Y llegamos al primer lugar.\n\nPorque aunque las pupusas se pueden encontrar en muchísimos puestos y restaurantes, hay algo que las hace diferentes cuando se preparan en casa.\n\nQuizás recordás la masa sobre la mesa, los ingredientes listos en distintos recipientes y el comal calentándose mientras alguien de la familia empezaba a darles forma.\n\nEn algunas casas todos participaban. Una persona preparaba la masa, otra se encargaba de los rellenos y alguien más iba cocinando las pupusas. En otras, había una sola persona que se ocupaba de casi todo mientras los demás esperaban alrededor.\n\nLas había de queso, frijol, revueltas, chicharrón y también de ingredientes como loroco o ayote.\n\nY siempre existía ese momento en el que salía la primera pupusa del comal. A veces alguien la probaba antes de que estuviera lista toda la tanda, mientras los demás seguían esperando.\n\nPero lo que hacía especial esa comida no era solamente el sabor. Era todo lo que pasaba alrededor.\n\nLas conversaciones en la cocina, el olor de la masa cocinándose, el curtido preparado para acompañarlas y esa costumbre de comer todos juntos.\n\nQuizás hoy vivís lejos de El Salvador y hace mucho que no compartís una tarde así. Pero si alguna vez participaste en una de esas preparaciones familiares, seguramente sabés que hay recuerdos que no se pueden reemplazar.\n\nPorque las pupusas son mucho más que uno de los platos más representativos del país. También pueden ser una forma de recordar a las personas, los lugares y los momentos que nos hicieron sentir en casa.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "u01",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "Cocina de una casa salvadoreña sencilla de los 80 un domingo a la tarde: comal de barro sobre la plancha de leña, mesa con masa e ingredientes, luz cálida."
+    },
+    {
+     "frase": "porque aunque",
+     "img": "u02",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Calle de un pueblo salvadoreño de los 80 al anochecer con varias pupuserías iluminadas una al lado de la otra."
+    },
+    {
+     "frase": "quizás recordás",
+     "img": "u03",
+     "tipo": "C",
+     "mov": "baja",
+     "prompt": "Mesa de cocina salvadoreña con una palangana de masa de maíz y tazones con queso, frijoles, chicharrón y loroco, listos para hacer pupusas."
+    },
+    {
+     "frase": "y el comal",
+     "img": "u01",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Cocina de una casa salvadoreña sencilla de los 80 un domingo a la tarde: comal de barro sobre la plancha de leña, mesa con masa e ingredientes, luz cálida.",
+     "z": [
+      1.32,
+      1.4
+     ],
+     "c0": [
+      0.72,
+      0.62
+     ],
+     "c1": [
+      0.68,
+      0.6
+     ]
+    },
+    {
+     "frase": "en algunas casas",
+     "img": "u05",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Una familia salvadoreña de los 80 haciendo pupusas juntos en la cocina: una mujer echa tortillas, otra rellena, un muchacho pone las pupusas en el comal."
+    },
+    {
+     "frase": "en otras",
+     "img": "u06",
+     "tipo": "E",
+     "mov": "izq",
+     "prompt": "Una abuela salvadoreña haciendo pupusas sola frente al comal mientras sus nietos y su hijo esperan sentados alrededor de la mesa de la cocina."
+    },
+    {
+     "frase": "las había de",
+     "img": "u07",
+     "tipo": "C",
+     "mov": "gira",
+     "prompt": "Vista cenital de pupusas salvadoreñas abiertas mostrando distintos rellenos: queso, frijol, revueltas, chicharrón, loroco y ayote."
+    },
+    {
+     "frase": "y siempre existía",
+     "img": "u08",
+     "tipo": "E",
+     "mov": "push",
+     "prompt": "La primera pupusa de la tanda saliendo del comal; un niño salvadoreño la prueba a escondidas mientras la mamá sigue cocinando."
+    },
+    {
+     "frase": "pero lo que hacía",
+     "img": "u09",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Dos hermanas salvadoreñas conversando y riendo en la cocina mientras hacen pupusas, años 80."
+    },
+    {
+     "frase": "el curtido preparado",
+     "img": "u10",
+     "tipo": "C",
+     "mov": "lento",
+     "prompt": "Un frasco grande de vidrio con curtido de repollo, zanahoria y orégano y un pichel de salsa de tomate sobre la mesa."
+    },
+    {
+     "frase": "y esa costumbre",
+     "img": "u11",
+     "tipo": "E",
+     "mov": "pull",
+     "prompt": "Toda una familia salvadoreña de los 80 comiendo pupusas juntos alrededor de la mesa de la cocina por la noche."
+    },
+    {
+     "frase": "quizás hoy vivís",
+     "img": "u12",
+     "tipo": "H",
+     "mov": "push",
+     "prompt": "Una cocina moderna en Estados Unidos: un plato de pupusas con curtido sobre la mesa, la ventana muestra la ciudad de noche."
+    },
+    {
+     "frase": "porque las pupusas",
+     "img": "u13",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Retrato de una familia salvadoreña de los 80 en el corredor de su casa de pueblo, abuelos, padres y niños, al atardecer."
+    }
+   ]
+  },
+  {
+   "id": "13_cierre",
+   "texto": "Y así llegamos al final de este recorrido por algunos de los sabores que marcaron la infancia de tantos salvadoreños.\n\nTal vez hoy vivís lejos de El Salvador. Quizás hace años que no probás unas buenas riguas, unos nuégados con chilate o esas pupusas que preparaban en tu casa.\n\nPero lo curioso de la comida es que puede conservar recuerdos que creíamos olvidados. A veces basta con sentir un olor o probar un solo bocado para volver, por un instante, a una cocina, a una tarde de feria o a la mesa donde crecimos.\n\nY aunque los años pasen y muchas cosas cambien, esos sabores siguen formando parte de nosotros.\n\nAhora queremos leerte: ¿cuál de estas comidas te hizo recordar tu infancia? ¿Hay algún antojito salvadoreño que no mencionamos y que para vos debería estar en esta lista?\n\nContanos desde qué lugar nos estás viendo y qué comida de tu tierra extrañás más.\n\nPorque no importa cuántos kilómetros haya de por medio: hay sabores que siempre nos hacen volver a casa.",
+   "tomas": [
+    {
+     "frase": null,
+     "img": "c01",
+     "tipo": "C",
+     "mov": "gira",
+     "prompt": "Vista cenital de una mesa con muchos antojitos salvadoreños en platos de barro: riguas, pastelitos con curtido, empanadas de plátano con azúcar, tamalitos de elote, elote loco, yuca con pepescas, nuégados en miel, atol shuco en huacal, semita y pupusas."
+    },
+    {
+     "frase": "quizás hace años",
+     "img": "c02",
+     "tipo": "C",
+     "mov": "push",
+     "prompt": "Riguas, nuégados con chilate y un plato de pupusas sobre una mesa de madera junto a una ventana con luz cálida."
+    },
+    {
+     "frase": "pero lo curioso",
+     "img": "c03",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Vapor saliendo de un comal en la cocina de una casa salvadoreña de los 80, iluminado por la luz de la tarde."
+    },
+    {
+     "frase": "a una cocina",
+     "img": "c04",
+     "tipo": "E",
+     "mov": "der",
+     "prompt": "Feria patronal salvadoreña de los 80 a la tarde, con la rueda de Chicago al fondo y familias paseando."
+    },
+    {
+     "frase": "y aunque los años",
+     "img": "c05",
+     "tipo": "H",
+     "mov": "push",
+     "prompt": "Un hombre salvadoreño adulto en su apartamento en el extranjero, sosteniendo una taza de café junto a la ventana, mirando una foto vieja de su familia."
+    },
+    {
+     "frase": "ahora queremos",
+     "img": "c06",
+     "tipo": "E",
+     "mov": "lento",
+     "prompt": "Una mesa familiar salvadoreña de los 80 vista desde arriba con platos de comida típica, tazas de café y manos de varias personas."
+    },
+    {
+     "frase": "contanos desde",
+     "img": "c07",
+     "tipo": "H",
+     "mov": "pull",
+     "prompt": "Un mapa de papel viejo de las Américas sobre una mesa de madera, con una taza de café y una foto de El Salvador."
+    },
+    {
+     "frase": "porque no importa",
+     "img": "c08",
+     "tipo": "E",
+     "mov": "pull",
+     "prompt": "Una familia salvadoreña de los 80 sentada a la mesa en el corredor de su casa al atardecer, luz dorada, cálida y nostálgica."
+    }
+   ]
+  }
+ ]
+}

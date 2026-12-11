@@ -1,0 +1,47 @@
+{
+ "00_intro": {
+  "toma": 1,
+  "nota": "intro nueva (pedido guanacas_intro2b toma 1)"
+ },
+ "12_riguas": {
+  "toma": 3
+ },
+ "11_pastelitos": {
+  "toma": 3
+ },
+ "10_empanadas": {
+  "toma": 1,
+  "recorte": "si hay una"
+ },
+ "09_tamalitos_elote": {
+  "toma": 1
+ },
+ "08_elote_loco": {
+  "toma": 3
+ },
+ "07_pisques": {
+  "toma": 2
+ },
+ "06_yuca": {
+  "toma": 2
+ },
+ "05_nueguados": {
+  "toma": 3
+ },
+ "04_revueltas": {
+  "toma": 1
+ },
+ "03_atol_shuco": {
+  "toma": 1,
+  "recorte": "no todos"
+ },
+ "02_semita": {
+  "toma": 1
+ },
+ "01_pupusas_casa": {
+  "toma": 1
+ },
+ "13_cierre": {
+  "toma": 2
+ }
+}
