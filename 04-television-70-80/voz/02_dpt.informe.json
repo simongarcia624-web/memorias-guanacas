@@ -1,0 +1,117 @@
+{
+ "02_dpt_t1": {
+  "segundos": 52.2,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "ruks",
+    "rux"
+   ],
+   [
+    "replace",
+    "ruks",
+    "rux"
+   ],
+   [
+    "replace",
+    "édgar",
+    "edgar"
+   ],
+   [
+    "replace",
+    "todos",
+    "todo"
+   ],
+   [
+    "delete",
+    "treinta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "gracias por ver el vídeo"
+   ]
+  ]
+ },
+ "02_dpt_t2": {
+  "segundos": 53.7,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "ruks",
+    "rux"
+   ],
+   [
+    "replace",
+    "ruks",
+    "rux"
+   ],
+   [
+    "replace",
+    "édgar",
+    "edgar"
+   ],
+   [
+    "delete",
+    "treinta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ },
+ "02_dpt_t3": {
+  "segundos": 57.6,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "ruks",
+    "rux"
+   ],
+   [
+    "replace",
+    "ruks",
+    "rux"
+   ],
+   [
+    "replace",
+    "édgar vivar",
+    "edgar mibar"
+   ],
+   [
+    "delete",
+    "treinta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ }
+}
