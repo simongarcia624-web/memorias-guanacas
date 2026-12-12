@@ -1,0 +1,202 @@
+{
+ "08_kolashanpan_t1": {
+  "segundos": 92.3,
+  "diferencias": [
+   [
+    "replace",
+    "ocho kolashampán",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "con la champagne"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "celina",
+    "selena"
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "kiko",
+    "quico"
+   ],
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champagne"
+   ],
+   [
+    "delete",
+    "con",
+    ""
+   ],
+   [
+    "replace",
+    "años",
+    "año"
+   ]
+  ]
+ },
+ "08_kolashanpan_t2": {
+  "segundos": 90.7,
+  "diferencias": [
+   [
+    "replace",
+    "ocho kolashampán",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "celina batlle",
+    "selena batley"
+   ],
+   [
+    "replace",
+    "el",
+    "al"
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champán"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champán"
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "replace",
+    "años",
+    "año"
+   ]
+  ]
+ },
+ "08_kolashanpan_t3": {
+  "segundos": 98.1,
+  "diferencias": [
+   [
+    "replace",
+    "ocho kolashampán",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "celina",
+    "selena"
+   ],
+   [
+    "delete",
+    "este",
+    ""
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champán"
+   ],
+   [
+    "replace",
+    "kolashampán",
+    "cola champán"
+   ]
+  ]
+ }
+}
