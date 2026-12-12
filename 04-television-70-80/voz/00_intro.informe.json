@@ -1,0 +1,62 @@
+{
+ "00_intro_t1": {
+  "segundos": 27.5,
+  "diferencias": [
+   [
+    "replace",
+    "güili",
+    "willy"
+   ],
+   [
+    "replace",
+    "setenta",
+    "s"
+   ],
+   [
+    "replace",
+    "ochenta",
+    "s"
+   ]
+  ]
+ },
+ "00_intro_t2": {
+  "segundos": 28.7,
+  "diferencias": [
+   [
+    "replace",
+    "güili",
+    "willy"
+   ],
+   [
+    "replace",
+    "setenta",
+    "s"
+   ],
+   [
+    "replace",
+    "los ochenta",
+    "s"
+   ]
+  ]
+ },
+ "00_intro_t3": {
+  "segundos": 27.6,
+  "diferencias": [
+   [
+    "replace",
+    "güili",
+    "willy"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "los ochenta",
+    ""
+   ]
+  ]
+ }
+}
