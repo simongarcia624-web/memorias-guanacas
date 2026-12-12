@@ -31,8 +31,9 @@ for sid, ws in pal.items():
 lin = []
 for n, b in enumerate(bloques):
     fin = b[-1][2] + 0.4
+    fin = max(fin, b[0][1] + 0.5)
     if n + 1 < len(bloques): fin = min(fin, bloques[n + 1][0][1] - 0.05)
-    lin.append(f"{n + 1}\n{hms(b[0][1])} --> {hms(max(fin, b[0][1] + 0.5))}\n{' '.join(x[0] for x in b)}\n")
+    lin.append(f"{n + 1}\n{hms(b[0][1])} --> {hms(fin)}\n{' '.join(x[0] for x in b)}\n")
 open(os.path.join(out, "subtitulos.srt"), "w", encoding="utf-8").write("\n".join(lin))
 
 # partes alineadas a cuadros (30 fps)
