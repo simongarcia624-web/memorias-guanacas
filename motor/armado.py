@@ -138,7 +138,8 @@ def armar(video, elegida, medios):
             rms = float(np.sqrt(np.mean(x ** 2))) or 1.0
             x = x * (rms_voz * 0.9 / rms) * 10 ** (so.get("ganancia_db", 0) / 20)
             k = int((t0 - fade + (so["desde"] - ini) - t) * SR); pista[k:k + len(x)] += x[:len(pista) - k]
-            huecos.append((t0, t1, dict(clip=so["clip"], tipo="A", desde=ini, t0=t0, t1=t1, fade=fade, sonido=True,
+            vclip = so.get("video", so["clip"]); vini = so.get("video_desde", ini if vclip == so["clip"] else 0.0)
+            huecos.append((t0, t1, dict(clip=vclip, tipo="A", desde=vini, t0=t0, t1=t1, fade=fade, sonido=True,
                                         **{q: so[q] for q in ("rotulo", "recorte", "cy", "marco") if q in so})))
         idx, tiempos = 0, []
         for tm in sec["tomas"]:

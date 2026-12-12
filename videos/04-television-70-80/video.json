@@ -12,7 +12,17 @@
    "sonidos": [
     {
      "despues": "Con imágenes reales de aquellos años.",
-     "que": "jingle de identificación de Canal 2, 1983–87 · clip 28"
+     "que": "jingle de identificación de Canal 2, 1983–87 · clip 28",
+     "clip": "c2_jingle",
+     "desde": 22.3,
+     "dur": 6.0,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "rotulo": "Canal 2, años 80"
     }
    ],
    "tomas": [
@@ -97,12 +107,7 @@
    "titulo": "Cuando llegó la tele",
    "texto": "Número once: cuando llegó la tele.\n\nUna noche de septiembre de 1956 se encendió por primera vez la televisión en El Salvador. Era el Canal 6, el primer canal del país, y lo puso al aire un grupo encabezado por Boris Eserski, a quien con los años se le llamaría el padre de la televisión salvadoreña.\n\nAl principio eran apenas dos horas, de seis a ocho de la noche. Y había tan pocos televisores que, en muchas casas, quien tenía uno terminaba con la sala llena de vecinos.\n\nPara arrancar compraron un transmisor usado en Estados Unidos, y la antena la regaló un empresario de la televisión cubana. Así arrancó la televisión salvadoreña.\n\nA fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació el Canal 2, que inauguró el propio presidente de la República.\n\nEl Canal 2 también lo fundó Boris Eserski. Y al año siguiente, en 1966, don Boris pasó a manejar también el Canal 4.\n\nEl primer Canal 6 se apagó a mediados de los sesenta. Pero el 6 de abril de 1973 volvió al aire, y esta vez con una novedad: fue el primer canal del país totalmente a colores.\n\nMuchos todavía tienen en la cabeza aquel coro: \"Con la magia del color, Canal 6 en El Salvador\". Y al pintor Colorico, que iba llenando de colores la pantalla.\n\nClaro que en muchas casas los colores tardaron en llegar. Por años seguimos viendo todo en blanco y negro, moviendo la antena hasta que la imagen dejaba de bailar.\n\nCon el tiempo, los canales 2, 4 y 6 terminaron juntos. En 1986 se unieron oficialmente como Telecorporación Salvadoreña: la TCS que todos conocemos.",
    "texto_voz": "Número once: cuando llegó la tele.\n\nUna noche de septiembre de 1956 se encendió por primera vez la televisión en El Salvador. Era el Canal 6, el primer canal del país, y lo puso al aire un grupo encabezado por Boris Esérski, a quien con los años se le llamaría el padre de la televisión salvadoreña.\n\nAl principio eran apenas dos horas, de seis a ocho de la noche. Y había tan pocos televisores que, en muchas casas, quien tenía uno terminaba con la sala llena de vecinos.\n\nPara arrancar compraron un transmisor usado en Estados Unidos, y la antena la regaló un empresario de la televisión cubana. Así arrancó la televisión salvadoreña.\n\nA fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació el Canal 2, que inauguró el propio presidente de la República.\n\nEl Canal 2 también lo fundó Boris Esérski. Y al año siguiente, en 1966, don Boris pasó a manejar también el Canal 4.\n\nEl primer Canal 6 se apagó a mediados de los sesenta. Pero el 6 de abril de 1973 volvió al aire, y esta vez con una novedad: fue el primer canal del país totalmente a colores.\n\nMuchos todavía tienen en la cabeza aquel coro: \"Con la magia del color, Canal 6 en El Salvador\". Y al pintor Colorico, que iba llenando de colores la pantalla.\n\nClaro que en muchas casas los colores tardaron en llegar. Por años seguimos viendo todo en blanco y negro, moviendo la antena hasta que la imagen dejaba de bailar.\n\nCon el tiempo, los canales 2, 4 y 6 terminaron juntos. En 1986 se unieron oficialmente como Telecorporación Salvadoreña: la Te Ce Ese que todos conocemos.",
-   "sonidos": [
-    {
-     "despues": "iba llenando de colores la pantalla.",
-     "que": "identificación de Canal 6 de 1973, \"Con la magia del color\" · clip 33, entre 0:11 y 1:04"
-    }
-   ],
+   "sonidos": [],
    "tomas": [
     {
      "tipo": "E",
@@ -358,7 +363,11 @@
    "sonidos": [
     {
      "despues": "de Finlandia.",
-     "que": "Bob Barker anunciando a la ganadora · clip 10"
+     "que": "Bob Barker anunciando a la ganadora · clip 10",
+     "clip": "mu_coronacion",
+     "desde": 0.0,
+     "dur": 4.2,
+     "rotulo": "Miss Universo, San Salvador, 1975"
     }
    ],
    "tomas": [
@@ -505,11 +514,20 @@
    "sonidos": [
     {
      "despues": "con una frase Kolashanpan el sabor de El Salvador",
-     "que": "final del comercial de 1984 · clip 5fBBywdHVG0, falta bajarlo"
+     "que": "final del comercial de 1984 · clip 5fBBywdHVG0, falta bajarlo",
+     "clip": "kola84",
+     "desde": 50.4,
+     "dur": 9.4,
+     "marco": true,
+     "rotulo": "Comercial de Kolashanpan, 1984"
     },
     {
      "despues": "anunció la Kolashanpan de litro.",
-     "que": "Kiko, \"un litro\" · clip 16, 3:36–4:07"
+     "que": "Kiko, \"un litro\" · clip 16, 3:36–4:07",
+     "clip": "kola_kiko",
+     "desde": 7.3,
+     "dur": 5.3,
+     "marco": true
     }
    ],
    "tomas": [
@@ -612,8 +630,11 @@
    "texto_voz": "Número siete: los comerciales que sabíamos de memoria.\n\nAntes no había cómo adelantar los anuncios. Así que uno se los aprendía.\n\nEstaba Maik Maik, la de las mochilas para la escuela, una empresa salvadoreña que venía desde 1965. La fundó en septiembre de ese año un matrimonio, Miguel Elías Miguel y Lilian Bajáia de Miguel.\n\nEstaba Sein Yaks, la ropa de niños, que existía desde los setenta.\n\nEstaba Adóc, la de los zapatos, una marca que venía desde los años cincuenta.\n\nY estaban todos esos anuncios cortitos que pasaban entre una cosa y otra: los chicles, las baterías, las pastillas para el dolor de cabeza.\n\nEn 1989, en pleno noticiero, una sola tanda de comerciales podía juntar en un par de minutos a un banco, unas loncheras para la escuela y varias marcas más.\n\nEran anuncios hechos con lo que había. Muchos tenían una canción pegajosa que se quedaba todo el día dando vueltas en la cabeza.\n\nY aunque en ese momento nos parecían una interrupción, hoy son de lo que más nos gusta volver a ver. Porque en cada uno aparece cómo éramos: lo que comprábamos, cómo hablábamos y cómo nos vestíamos.",
    "sonidos": [
     {
-     "despues": "la escuela y varias marcas más.",
-     "que": "el jingle de uno de esos comerciales · clip 07"
+     "despues": "vueltas en la cabeza.",
+     "que": "el jingle de uno de esos comerciales · clip 07",
+     "clip": "gallito",
+     "desde": 2.2,
+     "dur": 7.2
     }
    ],
    "tomas": [
@@ -722,12 +743,7 @@
    "titulo": "El 15 de junio de 1982",
    "texto": "Número seis: el 15 de junio de 1982.\n\nEn 1982, El Salvador llegó al Mundial de España. Y en muchas casas la familia se juntó frente al televisor, o pegada al radio.\n\nEl primer partido fue un martes por la tarde, en Elche, contra Hungría.\n\nHungría nos ganó diez a uno. Sigue siendo la única vez en la historia de los Mundiales que un equipo le hizo diez goles a otro.\n\nPero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo tiempo, Luis Ramírez Zapata, el \"Pelé\" Zapata, hizo el gol de El Salvador. Y en muchas casas se gritó como si fuera un gol de victoria.\n\nCuatro días después, también en Elche, contra Bélgica, perdimos apenas por un gol. Y en Alicante, contra la Argentina de Maradona, que llegaba como campeona del mundo, caímos dos a cero, con goles de Passarella, de penal, y de Bertoni. Así quedamos fuera en la primera ronda.\n\nPara muchos, lo que importa de ese Mundial no es la tabla. Es haber visto a la Selecta en la pantalla, con su camiseta, en el torneo más grande del mundo. Los canales de don Boris traían los Mundiales desde 1970, pero esta vez el que jugaba era El Salvador.\n\nEl resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.",
    "texto_voz": "Número seis: el 15 de junio de 1982.\n\nEn 1982, El Salvador llegó al Mundial de España. Y en muchas casas la familia se juntó frente al televisor, o pegada al radio.\n\nEl primer partido fue un martes por la tarde, en Elche, contra Hungría.\n\nHungría nos ganó diez a uno. Sigue siendo la única vez en la historia de los Mundiales que un equipo le hizo diez goles a otro.\n\nPero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo tiempo, Luis Ramírez Zapata, el \"Pelé\" Zapata, hizo el gol de El Salvador. Y en muchas casas se gritó como si fuera un gol de victoria.\n\nCuatro días después, también en Elche, contra Bélgica, perdimos apenas por un gol. Y en Alicante, contra la Argentina de Maradona, que llegaba como campeona del mundo, caímos dos a cero, con goles de Pasarela, de penal, y de Bertoni. Así quedamos fuera en la primera ronda.\n\nPara muchos, lo que importa de ese Mundial no es la tabla. Es haber visto a la Selecta en la pantalla, con su camiseta, en el torneo más grande del mundo. Los canales de don Boris traían los Mundiales desde 1970, pero esta vez el que jugaba era El Salvador.\n\nEl resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.",
-   "sonidos": [
-    {
-     "despues": "si fuera un gol de victoria.",
-     "que": "el gol de Zapata con la narración original · clip 22"
-    }
-   ],
+   "sonidos": [],
    "tomas": [
     {
      "tipo": "A",
@@ -818,12 +834,7 @@
    "titulo": "Teleprensa y las noticias en tiempos difíciles",
    "texto": "Número cinco: Teleprensa y las noticias en tiempos difíciles.\n\nTeleprensa salió al aire en febrero de 1957, pocos meses después de que se encendiera la televisión en el país. Lo fundó Guillermo De León.\n\nAl principio daba más bodas y cumpleaños que noticias. Pero con los años se convirtió en el noticiero de Canal 2, y su cortina se volvió parte de la casa.\n\nUn investigador de la Universidad Tecnológica lo resumió en una frase: en los años antes de la guerra, fue ahí donde se vieron las primeras imágenes de la violencia.\n\nEn los ochenta, el noticiero también traía lo que disponía el gobierno. A comienzos de la década, radios y canales tenían que encadenarse para leer los comunicados del gobierno.\n\nEl viernes 10 de octubre de 1986, casi a mediodía, un terremoto sacudió San Salvador. Murieron más de mil quinientas personas y hubo más de diez mil heridos. Las imágenes de esos días quedaron grabadas en la memoria de todo el país.\n\nY en noviembre de 1989, en medio de la ofensiva, volvió el toque de queda.\n\nEse mismo mes, Gerardo Parker cantó por El Salvador en el festival OTI, en Miami. Él mismo contó años después que se transmitió en vivo... pero que, en sus palabras, \"nadie lo vio\": no había luz y había toque de queda.\n\nPor eso, para muchos, la tele de esos años no fue solo entretenimiento. Fue también la forma de enterarse de lo que pasaba, de quedarse en casa y de esperar juntos a que pasara.",
    "texto_voz": "Número cinco: Teleprensa y las noticias en tiempos difíciles.\n\nTeleprensa salió al aire en febrero de 1957, pocos meses después de que se encendiera la televisión en el país. Lo fundó Guillermo De León.\n\nAl principio daba más bodas y cumpleaños que noticias. Pero con los años se convirtió en el noticiero de Canal 2, y su cortina se volvió parte de la casa.\n\nUn investigador de la Universidad Tecnológica lo resumió en una frase: en los años antes de la guerra, fue ahí donde se vieron las primeras imágenes de la violencia.\n\nEn los ochenta, el noticiero también traía lo que disponía el gobierno. A comienzos de la década, radios y canales tenían que encadenarse para leer los comunicados del gobierno.\n\nEl viernes 10 de octubre de 1986, casi a mediodía, un terremoto sacudió San Salvador. Murieron más de mil quinientas personas y hubo más de diez mil heridos. Las imágenes de esos días quedaron grabadas en la memoria de todo el país.\n\nY en noviembre de 1989, en medio de la ofensiva, volvió el toque de queda.\n\nEse mismo mes, Gerardo Parker cantó por El Salvador en el festival Óti, en Mayami. Él mismo contó años después que se transmitió en vivo... pero que, en sus palabras, \"nadie lo vio\": no había luz y había toque de queda.\n\nPor eso, para muchos, la tele de esos años no fue solo entretenimiento. Fue también la forma de enterarse de lo que pasaba, de quedarse en casa y de esperar juntos a que pasara.",
-   "sonidos": [
-    {
-     "despues": "su cortina se volvió parte de la casa.",
-     "que": "cortina de Teleprensa de 1989 · clip 07, 2:24–2:46"
-    }
-   ],
+   "sonidos": [],
    "tomas": [
     {
      "tipo": "A",
@@ -930,11 +941,18 @@
    "sonidos": [
     {
      "despues": "todos recuerdan: \"Canal 12 se atreve\".",
-     "que": "identificación de Canal 12 de 1989 · clip 04"
+     "que": "identificación de Canal 12 de 1989 · clip 04",
+     "clip": "c12_logo",
+     "desde": 2.4,
+     "dur": 3.8,
+     "rotulo": "Canal 12, 1989"
     },
     {
-     "despues": "que después tendría su propio espacio.",
-     "que": "entrada del Show del Tío Memo · clip 04"
+     "despues": "de los cipotes salvadoreños.",
+     "que": "entrada del Show del Tío Memo · clip 04",
+     "clip": "tiomemo_intro",
+     "desde": 0.0,
+     "dur": 7.0
     }
    ],
    "tomas": [
@@ -1029,7 +1047,13 @@
    "sonidos": [
     {
      "despues": "esos cuatro que sigue con nosotros.",
-     "que": "canción de Jardín Infantil · clips 26/27, o DwcD2xGKl2Q, falta bajarlo"
+     "que": "canción de Jardín Infantil · clips 26/27, o DwcD2xGKl2Q, falta bajarlo",
+     "clip": "ji_cancion",
+     "desde": 15.9,
+     "dur": 6.2,
+     "video": "ji_ninos",
+     "video_desde": 0.0,
+     "rotulo": "Jardín Infantil, Canal 2"
     }
    ],
    "tomas": [
@@ -1124,8 +1148,18 @@
    "texto_voz": "Número dos: Domingo para Todos.\n\nEl 3 de mayo de 1987 salió al aire, por Canal 2, el primer Domingo para Todos.\n\nLo creó y lo condujo Daniel Ruks, un uruguayo que terminó haciéndose salvadoreño. Para todos era \"el Chele\" Ruks. Y a su lado, en esos primeros años, estaba Mario Segura, Canuto.\n\nHabía concursos, música, invitados y mucha risa. Hasta Édgar Vivar, el Señor Barriga del Chavo, pasó por el estudio. Y en mayo de 1988 celebró su primer aniversario con el público en el estudio.\n\nDomingo para Todos duró hasta diciembre de 2021: casi treinta y cinco años. Pero los que lo vieron nacer, a fines de los ochenta, se acuerdan de aquellos primeros domingos.\n\nEra el programa que veía toda la familia junta, antes de que se acabara el fin de semana.",
    "sonidos": [
     {
-     "despues": "primeros años, estaba Mario Segura, Canuto.",
-     "que": "tema de entrada de Domingo para Todos · clip 02"
+     "despues": "el primer Domingo para Todos.",
+     "que": "tema de entrada de Domingo para Todos · clip 02",
+     "clip": "c2_jingle",
+     "desde": 7.3,
+     "dur": 7.0,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "rotulo": "Promoción de Canal 2"
     }
    ],
    "tomas": [
@@ -1201,12 +1235,7 @@
    "titulo": "Fin de Semana con Willie Maldonado",
    "texto": "Número uno: Fin de Semana con Willie Maldonado.\n\nEl sábado 5 de junio de 1976, Willie Maldonado estrenó en Canal 2 un programa que iba a marcar los sábados de varias generaciones: Fin de Semana.\n\nWillie Maldonado no era nuevo en la pantalla. A comienzos de los setenta ya animaba en Canal 2 \"Juegue, ría y gane\", todavía en blanco y negro.\n\nEn 1978 se tomó una pausa. Y en marzo de 1987 volvió, ahora por Canal 4.\n\nEran unas tres horas de concursos, música y comedia cada sábado. Pasaban cantantes salvadoreños y también artistas de otros países, como la mexicana Yuri. Y estaban los humoristas que hacían reír a la familia entera.\n\nMuchos recuerdan los concursos, los premios, el público del estudio y la voz de Willie Maldonado presentando a cada artista.\n\nEl sábado tenía su hora. Se terminaba de comer, se acomodaban las sillas y la casa entera se quedaba frente al televisor.\n\nCon aquella pausa larga de por medio, Fin de Semana siguió al aire hasta diciembre de 2009. Pero para quienes lo vivieron en los setenta y los ochenta, sigue siendo el programa de los sábados.",
    "texto_voz": "Número uno: Fin de Semana con Güili Maldonado.\n\nEl sábado 5 de junio de 1976, Güili Maldonado estrenó en Canal 2 un programa que iba a marcar los sábados de varias generaciones: Fin de Semana.\n\nGüili Maldonado no era nuevo en la pantalla. A comienzos de los setenta ya animaba en Canal 2 \"Juegue, ría y gane\", todavía en blanco y negro.\n\nEn 1978 se tomó una pausa. Y en marzo de 1987 volvió, ahora por Canal 4.\n\nEran unas tres horas de concursos, música y comedia cada sábado. Pasaban cantantes salvadoreños y también artistas de otros países, como la mexicana Yuri. Y estaban los humoristas que hacían reír a la familia entera.\n\nMuchos recuerdan los concursos, los premios, el público del estudio y la voz de Güili Maldonado presentando a cada artista.\n\nEl sábado tenía su hora. Se terminaba de comer, se acomodaban las sillas y la casa entera se quedaba frente al televisor.\n\nCon aquella pausa larga de por medio, Fin de Semana siguió al aire hasta diciembre de 2009. Pero para quienes lo vivieron en los setenta y los ochenta, sigue siendo el programa de los sábados.",
-   "sonidos": [
-    {
-     "despues": "presentando a cada artista.",
-     "que": "Willie Maldonado presentando, 1987 · clip 21"
-    }
-   ],
+   "sonidos": [],
    "tomas": [
     {
      "tipo": "F",
