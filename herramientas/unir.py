@@ -7,7 +7,7 @@ vid, dirp = sys.argv[1], sys.argv[2]; r = medios(vid, "render")
 partes = sorted(glob.glob(os.path.join(dirp, "**", "parte_*.mp4"), recursive=True), key=lambda f: os.path.basename(f))
 open("lista.txt", "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in partes))
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", "lista.txt", "-i", os.path.join(r, "audio.flac"),
-                "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", "final.mp4"], check=True)
+                "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "alimiter=limit=0.84:level=false", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", "final.mp4"], check=True)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "final.mp4", "-vf", "scale=854:480", "-c:v", "libx264", "-crf", "30",
                 "-preset", "veryfast", "-c:a", "aac", "-b:a", "64k", os.path.join(r, "vista_previa.mp4")], check=True)
 os.makedirs("cuadros", exist_ok=True)

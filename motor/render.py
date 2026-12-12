@@ -110,8 +110,9 @@ class Clip:
             self.bb = (int(x0 * W0), int(y0 * H0), int(x1 * W0), int(y1 * H0))
         self.rot = None
         if d.get("rotulo"):
-            im = Image.new("RGBA", (900, 80), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
-            dr.text((4, 10), d["rotulo"], font=fuente("PlayfairDisplay-Italic[wght].ttf", 34, 400), fill=(235, 226, 210, 230))
+            im = Image.new("RGBA", (1400, 110), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+            dr.text((6, 12), d["rotulo"], font=fuente("PlayfairDisplay-Italic[wght].ttf", 52, 500), fill=(245, 238, 224, 245),
+                    stroke_width=3, stroke_fill=(10, 10, 10, 200))
             self.rot = np.array(im, np.float32) / 255
 
     def _leer(self, t, dur):
@@ -136,7 +137,7 @@ class Clip:
             y0 = int((f.shape[0] - L.H) * float(self.d.get("cy", 0.5))); x0 = (f.shape[1] - L.W) // 2
             f = f[y0:y0 + L.H, x0:x0 + L.W]
             if self.rot is not None:
-                r = self.rot[:, :max(1, L.W - 56)]; ry = L.H - 96; rx = 56
+                r = self.rot[:, :max(1, L.W - 56)]; ry = L.H - 130; rx = 56
                 a = r[:, :, 3:]; sombra = cv2.GaussianBlur(a, (0, 0), 6)[..., None] if a.ndim == 2 else cv2.GaussianBlur(a[..., 0], (0, 0), 6)[..., None]
                 reg = f[ry:ry + r.shape[0], rx:rx + r.shape[1]]
                 reg = reg * (1 - sombra * 0.55)

@@ -18,14 +18,21 @@ os.remove(os.path.join(out, "audio.wav"))
 
 # subtítulos exactos del guion (frases de hasta ~42 caracteres)
 def hms(t): h = int(t // 3600); mi = int(t % 3600 // 60); s = t % 60; return f"{h:02d}:{mi:02d}:{int(s):02d},{int((s % 1) * 1000):03d}"
-lin, n = [], 1
+bloques = []
 for sid, ws in pal.items():
     cur = []
-    for w in ws:
+    for i, w in enumerate(ws):
+        if cur and w[1] - cur[-1][2] > 1.0:          # pausa larga (p. ej. un momento de sonido): cerrar el bloque
+            bloques.append(cur); cur = []
         cur.append(w)
         if len(" ".join(x[0] for x in cur)) > 38 or w[0][-1] in ".?!…":
-            lin.append(f"{n}\n{hms(cur[0][1])} --> {hms(cur[-1][2] + 0.15)}\n{' '.join(x[0] for x in cur)}\n"); n += 1; cur = []
-    if cur: lin.append(f"{n}\n{hms(cur[0][1])} --> {hms(cur[-1][2] + 0.15)}\n{' '.join(x[0] for x in cur)}\n"); n += 1
+            bloques.append(cur); cur = []
+    if cur: bloques.append(cur)
+lin = []
+for n, b in enumerate(bloques):
+    fin = b[-1][2] + 0.4
+    if n + 1 < len(bloques): fin = min(fin, bloques[n + 1][0][1] - 0.05)
+    lin.append(f"{n + 1}\n{hms(b[0][1])} --> {hms(max(fin, b[0][1] + 0.5))}\n{' '.join(x[0] for x in b)}\n")
 open(os.path.join(out, "subtitulos.srt"), "w", encoding="utf-8").write("\n".join(lin))
 
 # partes alineadas a cuadros (30 fps)

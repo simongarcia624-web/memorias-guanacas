@@ -124,9 +124,11 @@ def armar(video, elegida, medios):
         rms_voz = float(np.sqrt(np.mean(voz[np.abs(voz) > 0.02] ** 2))) if np.any(np.abs(voz) > 0.02) else 0.1
         for so in sec.get("sonidos", []):
             if not so.get("clip"): continue
-            if so.get("tras"): _, j = anclar(pal, so["tras"], j)
-            fin, j = fin_frase(pal, so["despues"], j)
-            corte = min(fin + 0.12, len(voz) / SR); hueco = PAD_SON * 2 + so["dur"]
+            if so.get("al_inicio"): fin = -0.12
+            else:
+                if so.get("tras"): _, j = anclar(pal, so["tras"], j)
+                fin, j = fin_frase(pal, so["despues"], j)
+            corte = max(0.0, min(fin + 0.12, len(voz) / SR)); hueco = PAD_SON * 2 + so["dur"]
             voz = np.concatenate([voz[:int(corte * SR)], np.zeros(int(hueco * SR), np.float32), voz[int(corte * SR):]])
             pal = [dict(p, a=p["a"] + hueco, b=p["b"] + hueco) if p["a"] > fin else p for p in pal]
             sonidos = [dict(s, c=s["c"] + hueco if s["c"] > corte else s["c"]) for s in sonidos]
@@ -152,6 +154,9 @@ def armar(video, elegida, medios):
         plan_sec = []
         if hay_placa:
             fin = tiempos[0] if tiempos and tiempos[0] > t + off + 1.0 else t + off + 2.7
+            for p_ in pal[:14]:                      # la placa queda hasta que termina el título hablado
+                if re.search(r'[.!?:]$', p_["w"]) and p_ is not pal[0] and p_ is not pal[1]:
+                    fin = max(fin, t + off + p_["b"] + 0.8); break
             tiempos[0] = fin
             pimg = sec.get("placa_img") or sec["tomas"][0].get("img")
             ptipo = "F" if os.path.exists(os.path.join(medios, "archivo", f"{pimg}.jpg")) else "C"
@@ -175,6 +180,15 @@ def armar(video, elegida, medios):
                 elif d["t0"] < h0: nuevo.append(dict(d, t1=h0))
                 elif d["t1"] > h1: nuevo.append(dict(d, t0=h1))
             plan_sec = sorted(nuevo + [dd], key=lambda s: s["t0"])
+        # restos de menos de 1 s que deja un sonido: se sacan y la toma anterior se estira
+        limpio = []
+        for d in plan_sec:
+            if d["t1"] - d["t0"] < 1.0 and "placa" not in d and not d.get("sonido") and limpio:
+                limpio[-1]["t1"] = max(limpio[-1]["t1"], d["t1"]); continue
+            limpio.append(d)
+        for a_, b_ in zip(limpio, limpio[1:]):
+            if b_["t0"] > a_["t1"]: a_["t1"] = b_["t0"]
+        plan_sec = limpio
         plan += plan_sec
         palabras_abs[sec["id"]] = [(w, t + off + a, t + off + b) for w, a, b in alinear_texto(sec["texto"], pal)]
         audio.append(pista); t += total
