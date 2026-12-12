@@ -105,6 +105,9 @@ class Clip:
             g = np.mean(gs, 0); cs = np.nonzero(g.mean(0) > 18)[0]; rs = np.nonzero(g.mean(1) > 18)[0]
             self.bb = (cs[0], rs[0], cs[-1] + 1, rs[-1] + 1) if len(cs) and len(rs) else (0, 0, g.shape[1], g.shape[0])
         else: self.bb = None
+        if d.get("caja") and self.bb is not None:   # recuadro fijo de la imagen (cuando hay textos agregados en las bandas)
+            W0 = int(self.cap.get(cv2.CAP_PROP_FRAME_WIDTH)); H0 = int(self.cap.get(cv2.CAP_PROP_FRAME_HEIGHT)); x0, y0, x1, y1 = d["caja"]
+            self.bb = (int(x0 * W0), int(y0 * H0), int(x1 * W0), int(y1 * H0))
         self.rot = None
         if d.get("rotulo"):
             im = Image.new("RGBA", (900, 80), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
@@ -133,7 +136,7 @@ class Clip:
             y0 = int((f.shape[0] - L.H) * float(self.d.get("cy", 0.5))); x0 = (f.shape[1] - L.W) // 2
             f = f[y0:y0 + L.H, x0:x0 + L.W]
             if self.rot is not None:
-                r = self.rot; ry = L.H - 96; rx = 56
+                r = self.rot[:, :max(1, L.W - 56)]; ry = L.H - 96; rx = 56
                 a = r[:, :, 3:]; sombra = cv2.GaussianBlur(a, (0, 0), 6)[..., None] if a.ndim == 2 else cv2.GaussianBlur(a[..., 0], (0, 0), 6)[..., None]
                 reg = f[ry:ry + r.shape[0], rx:rx + r.shape[1]]
                 reg = reg * (1 - sombra * 0.55)

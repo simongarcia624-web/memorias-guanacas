@@ -143,7 +143,7 @@ def armar(video, elegida, medios):
             k = int((t0 - fade + (so["desde"] - ini) - t) * SR); pista[k:k + len(x)] += x[:len(pista) - k]
             vclip = so.get("video", so["clip"]); vini = so.get("video_desde", ini if vclip == so["clip"] else 0.0)
             huecos.append((t0, t1, dict(clip=vclip, tipo="A", desde=vini, t0=t0, t1=t1, fade=fade, sonido=True,
-                                        **{q: so[q] for q in ("rotulo", "recorte", "cy", "marco") if q in so})))
+                                        **{q: so[q] for q in ("rotulo", "recorte", "cy", "marco", "caja") if q in so})))
         idx, tiempos = 0, []
         for tm in sec["tomas"]:
             if tm.get("frase"):

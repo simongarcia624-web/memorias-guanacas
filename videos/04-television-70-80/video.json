@@ -30,12 +30,6 @@
     {
      "tipo": "A",
      "clip": "tcs_anim",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": null
     },
     {
@@ -176,6 +170,7 @@
       0.79
      ],
      "cy": 0.3,
+     "desde": 1.5,
      "frase": "nació el Canal 2"
     },
     {
@@ -274,12 +269,7 @@
      "tipo": "A",
      "clip": "tcs_logo",
      "rotulo": "TCS, 1988",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
+     "desde": 1.0,
      "frase": "se unieron oficialmente"
     }
    ],
@@ -410,6 +400,7 @@
       0.85,
       1
      ],
+     "desde": 1.5,
      "frase": null
     },
     {
@@ -497,6 +488,7 @@
       0.85,
       1
      ],
+     "desde": 1.0,
      "frase": "y lo condujo"
     },
     {
@@ -673,12 +665,6 @@
      "tipo": "A",
      "clip": "snowy",
      "rotulo": "Tanda comercial, 1989",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": null
     },
     {
@@ -689,24 +675,12 @@
     {
      "tipo": "A",
      "clip": "tanda89",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "desde": 10,
      "frase": "la de las mochilas"
     },
     {
      "tipo": "A",
      "clip": "tanda89",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "desde": 22,
      "frase": "la fundó en septiembre"
     },
@@ -742,35 +716,17 @@
      "tipo": "A",
      "clip": "snowy",
      "rotulo": "Tanda comercial, 1989",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "desde": 6,
      "frase": "en pleno noticiero"
     },
     {
      "tipo": "A",
      "clip": "mercantil",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "a un banco"
     },
     {
      "tipo": "A",
      "clip": "toki",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "eran anuncios hechos"
     },
     {
@@ -782,23 +738,11 @@
     {
      "tipo": "A",
      "clip": "tiopollo",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "y aunque en ese"
     },
     {
      "tipo": "A",
      "clip": "roxy",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "porque en cada uno"
     },
     {
@@ -953,7 +897,7 @@
     },
     {
      "tipo": "A",
-     "clip": "tp_reportero",
+     "clip": "tp_mapa",
      "frase": "radios y canales tenían"
     },
     {
@@ -1025,7 +969,9 @@
      "clip": "c12_logo",
      "desde": 2.4,
      "dur": 3.8,
-     "rotulo": "Canal 12, 1989"
+     "rotulo": "Canal 12, 1989",
+     "video": "c12_logo",
+     "video_desde": 5.0
     },
     {
      "despues": "de los cipotes salvadoreños.",
@@ -1040,58 +986,29 @@
      "tipo": "A",
      "clip": "c12_logo",
      "rotulo": "Canal 12, 1989",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
+     "desde": 5.0,
      "frase": null
     },
     {
      "tipo": "A",
      "clip": "c12_promo",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "apareció un canal nuevo"
     },
     {
      "tipo": "A",
      "clip": "c12_promo",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "desde": 8,
      "frase": "nació su noticiero"
     },
     {
      "tipo": "A",
      "clip": "c12_promo",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "desde": 16,
      "frase": "una de sus caras"
     },
     {
      "tipo": "A",
      "clip": "c12_placa",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "pero el 12 no"
     },
     {
@@ -1102,12 +1019,6 @@
     {
      "tipo": "A",
      "clip": "tiomemo_ninos",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "acompañaba las mañanas"
     },
     {
@@ -1229,23 +1140,11 @@
      "tipo": "A",
      "clip": "gc_entrada",
      "rotulo": "TCS, diciembre de 1988",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "una grabación de diciembre"
     },
     {
      "tipo": "A",
      "clip": "gc_ninos",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "con la entrada de"
     },
     {
@@ -1307,113 +1206,53 @@
     {
      "tipo": "A",
      "clip": "dpt_3mayo",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "salió al aire por"
     },
     {
      "tipo": "A",
      "clip": "dpt_rucks87",
      "rotulo": "Domingo para Todos, 1987",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "lo creó y lo"
     },
     {
      "tipo": "A",
      "clip": "dpt_conductor",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "para todos era"
     },
     {
      "tipo": "A",
      "clip": "dpt_cobrador",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "y a su lado"
     },
     {
      "tipo": "A",
      "clip": "dpt_puertas",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "había concursos"
     },
     {
      "tipo": "A",
      "clip": "dpt_vivar",
      "rotulo": "Domingo para Todos, 1988",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "hasta Édgar Vivar"
     },
     {
      "tipo": "A",
      "clip": "dpt_publico",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "celebró su primer aniversario"
     },
     {
      "tipo": "A",
      "clip": "dpt_orquesta",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "duró hasta diciembre"
     },
     {
      "tipo": "A",
      "clip": "dpt_tribuna",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "pero los que lo"
     },
     {
      "tipo": "A",
      "clip": "dpt_set",
-     "recorte": [
-      0.05,
-      0.1,
-      0.95,
-      0.9
-     ],
      "frase": "era el programa que"
     }
    ],
