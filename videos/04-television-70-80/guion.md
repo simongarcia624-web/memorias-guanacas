@@ -1,21 +1,19 @@
-# La TELEVISIÓN de El Salvador en los 70 y 80: 11 RECUERDOS que MARCARON una GENERACIÓN
-Guion v2 para aprobar · [SUENA] = el narrador calla y suena el clip original, 3–8 s; el tramo exacto se elige escuchándolo al armar · ≈ 20 min con los momentos de sonido · cada dato con su fuente en `guion_datos.md`
+# Así era la TELEVISIÓN en El Salvador en los años 70 y 80
+Guion v3 (versión publicada) · [SUENA] = suena el audio original del clip
 
 ---
 
 ## Intro
 
-Hubo un tiempo en que la televisión en El Salvador duraba apenas dos horas por noche. Y la familia se juntaba frente a un solo aparato para no perderse nada.
+[SUENA: c2_jingle, desde 22.3 s, 6.0 s]
 
-Después vinieron las teleclases, los colores, la goleada que nadie olvida, los payasos de los domingos y los sábados con Willie Maldonado.
+Así sonaba la televisión salvadoreña en los ochenta.
 
-Hoy vamos a recordar once momentos de la televisión salvadoreña de los setenta y los ochenta. Con imágenes reales de aquellos años.
+En muchas casas había un solo televisor, una antena que había que mover y toda la familia frente a la pantalla.
 
-[SUENA: jingle de identificación de Canal 2, 1983–87 · clip 28]
+Hoy vamos a recordar once momentos de la televisión de los setenta y los ochenta: la goleada del ochenta y dos, Miss Universo en San Salvador, el jingle de la Kolashanpan, los payasos del domingo y los sábados con Willie Maldonado. Con imágenes reales de aquellos años.
 
----
-
-## Número once: cuando llegó la tele
+## Número 11: Cuando llegó la tele
 
 Número once: cuando llegó la tele.
 
@@ -23,25 +21,103 @@ Una noche de septiembre de 1956 se encendió por primera vez la televisión en E
 
 Al principio eran apenas dos horas, de seis a ocho de la noche. Y había tan pocos televisores que, en muchas casas, quien tenía uno terminaba con la sala llena de vecinos.
 
-Para arrancar compraron un transmisor usado en Estados Unidos, y la antena la regaló un empresario de la televisión cubana. Así arrancó la televisión salvadoreña.
+A fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació el Canal 2.
 
-A fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació el Canal 2, que inauguró el propio presidente de la República.
-
-El Canal 2 también lo fundó Boris Eserski. Y al año siguiente, en 1966, don Boris pasó a manejar también el Canal 4.
-
-El primer Canal 6 se apagó a mediados de los sesenta. Pero el 6 de abril de 1973 volvió al aire, y esta vez con una novedad: fue el primer canal del país totalmente a colores.
-
-Muchos todavía tienen en la cabeza aquel coro: "Con la magia del color, Canal 6 en El Salvador". Y al pintor Colorico, que iba llenando de colores la pantalla.
-
-[SUENA: identificación de Canal 6 de 1973, "Con la magia del color" · clip 33, entre 0:11 y 1:04]
+El 6 de abril de 1973, el Canal 6 volvió al aire con una novedad: fue el primer canal del país totalmente a colores. Muchos todavía tienen en la cabeza aquel coro: "Con la magia del color, Canal 6 en El Salvador". Y al pintor Colorico, que iba llenando de colores la pantalla.
 
 Claro que en muchas casas los colores tardaron en llegar. Por años seguimos viendo todo en blanco y negro, moviendo la antena hasta que la imagen dejaba de bailar.
 
 Con el tiempo, los canales 2, 4 y 6 terminaron juntos. En 1986 se unieron oficialmente como Telecorporación Salvadoreña: la TCS que todos conocemos.
 
-## Número diez: la teleclase
+## Número 10: El 15 de junio de 1982
 
-Número diez: la teleclase.
+Número diez: el 15 de junio de 1982.
+
+En 1982, El Salvador llegó al Mundial de España. Y en muchas casas la familia se juntó frente al televisor, o pegada al radio.
+
+El primer partido fue un martes por la tarde, en Elche, contra Hungría.
+
+Hungría nos ganó diez a uno. Sigue siendo la única vez en la historia de los Mundiales que un equipo le hizo diez goles a otro.
+
+Pero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo tiempo, Luis Ramírez Zapata, el "Pelé" Zapata, hizo el gol de El Salvador. Y en muchas casas se gritó como si fuera un gol de victoria.
+
+Cuatro días después, también en Elche, contra Bélgica, perdimos apenas por un gol. Y en Alicante, contra la Argentina de Maradona, que llegaba como campeona del mundo, caímos dos a cero, con goles de Passarella, de penal, y de Bertoni. Así quedamos fuera en la primera ronda.
+
+Para muchos, lo que importa de ese Mundial no es la tabla. Es haber visto a la Selecta en la pantalla, con su camiseta, en el torneo más grande del mundo. Los canales de don Boris traían los Mundiales desde 1970, pero esta vez el que jugaba era El Salvador.
+
+El resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.
+
+## Número 9: Miss Universo en San Salvador
+
+Número nueve: Miss Universo en San Salvador.
+
+El 19 de julio de 1975, los ojos del mundo estuvieron puestos en nuestro país. Esa noche, en el Gimnasio Nacional de San Salvador, se coronó a Miss Universo.
+
+Fue la primera vez que el certamen se hacía en Centroamérica. Llegaron 71 candidatas de todo el mundo, y la gala se transmitió vía satélite a otros países.
+
+Para un país chiquito como el nuestro, era una vitrina enorme. Delegaciones y visitantes de muchos países llegaron a San Salvador para ese momento.
+
+El escenario imitaba una ciudad maya, con una gran pirámide al fondo, y lo condujo el estadounidense Bob Barker. Lo acompañaba como comentarista la cantante Helen O'Connell.
+
+La salvadoreña Carmen Elena Figueroa llegó a semifinalista. Y la corona se la llevó Anne Marie Pohtamo, de Finlandia.
+
+[SUENA: mu_coronacion, desde 0.0 s, 4.2 s]
+
+Muchos lo vieron por televisión, en casa o en la de algún vecino, con la emoción de saber que ese día otros países estaban mirando a El Salvador.
+
+Medio siglo después, sigue siendo uno de esos recuerdos que muchos cuentan.
+
+## Número 8: Kolashanpan, el sabor de El Salvador
+
+Número ocho: Kolashanpan, el sabor de El Salvador.
+
+Pocos comerciales se quedaron tanto en la memoria como los de la Kolashanpan, la soda de La Cascada.
+
+En 1984 salió al aire uno que muchos recuerdan casi de memoria. Mostraba el trabajo en el campo, el mercado, las tortillas, la gente de todos los días. Y cerraba con una frase: "Kolashanpan, el sabor de El Salvador".
+
+Lo que pocos sabían en ese entonces es que la música de ese jingle salió de una canción de una santaneca, Celina Batlle. Una canción que se llamaba "Patria".
+
+La agencia de publicidad eligió su canción para el comercial, y el acuerdo lo hicieron su papá y su tío, sin consultarla a ella. Y el jingle se grabó en un estudio que tiene mucho que ver con este video: el de Willie Maldonado.
+
+Durante décadas, casi nadie supo quién estaba detrás de esa música. Fue hasta 2020 que se hizo público que la canción era suya.
+
+Por eso, para tantos salvadoreños que se fueron del país, escuchar ese jingle no es escuchar un anuncio. Es escuchar un pedacito de su tierra.
+
+Y a mediados de los ochenta llegó otro comercial que también se volvió inolvidable: hasta Kiko, el del Chavo del Ocho, anunció la Kolashanpan de litro.
+
+[SUENA: kola_kiko, desde 3.3 s, 5.3 s]
+
+Hoy la Kolashanpan se sigue tomando. Pero los que crecieron con ella saben que el sabor también venía con esa canción.
+
+Y la canción tampoco se quedó quieta: años después, los Hermanos Flores grabaron una versión en cumbia.
+
+## Número 7: Los comerciales que sabíamos de memoria
+
+Número siete: los comerciales que sabíamos de memoria.
+
+Antes no había cómo adelantar los anuncios. Así que uno se los aprendía.
+
+Estaba Mike Mike, la de las mochilas para la escuela, una empresa salvadoreña que venía desde 1965. La fundó en septiembre de ese año un matrimonio, Miguel Elías Miguel y Lilian Bahaia de Miguel.
+
+Estaba St. Jack's, la ropa de niños, que existía desde los setenta.
+
+Estaba ADOC, la de los zapatos, una marca que venía desde los años cincuenta.
+
+Y estaban todos esos anuncios cortitos que pasaban entre una cosa y otra: los chicles, las baterías, las pastillas para el dolor de cabeza.
+
+[SUENA: gallito, desde 2.2 s, 7.2 s]
+
+En 1989, en pleno noticiero, una sola tanda de comerciales podía juntar en un par de minutos a un banco, unas loncheras para la escuela y varias marcas más.
+
+Eran anuncios hechos con lo que había. Muchos tenían una canción pegajosa que se quedaba todo el día dando vueltas en la cabeza.
+
+[SUENA: gallito, desde 2.2 s, 7.2 s]
+
+Y aunque en ese momento nos parecían una interrupción, hoy son de lo que más nos gusta volver a ver. Porque en cada uno aparece cómo éramos: lo que comprábamos, cómo hablábamos y cómo nos vestíamos.
+
+## Número 6: La teleclase
+
+Número seis: la teleclase.
 
 En febrero de 1969, los alumnos de séptimo grado de unas pocas escuelas empezaron a recibir algo nuevo: clases por televisión.
 
@@ -59,95 +135,7 @@ Con los años, y ya en tiempos de guerra, la teleclase se fue apagando. En mucha
 
 Pero si estudiaste en esos años, quizás todavía te acordás del silencio del aula cuando se encendía el aparato y empezaba la clase.
 
-## Número nueve: Miss Universo en San Salvador
-
-Número nueve: Miss Universo en San Salvador.
-
-El 19 de julio de 1975, los ojos del mundo estuvieron puestos en nuestro país. Esa noche, en el Gimnasio Nacional de San Salvador, se coronó a Miss Universo.
-
-Fue la primera vez que el certamen se hacía en Centroamérica. Llegaron 71 candidatas de todo el mundo, y la gala se transmitió vía satélite a otros países.
-
-Para un país chiquito como el nuestro, era una vitrina enorme. Delegaciones y visitantes de muchos países llegaron a San Salvador para ese momento.
-
-El escenario imitaba una ciudad maya, con una gran pirámide al fondo, y lo condujo el estadounidense Bob Barker. Lo acompañaba como comentarista la cantante Helen O'Connell.
-
-La salvadoreña Carmen Elena Figueroa llegó a semifinalista. Y la corona se la llevó Anne Marie Pohtamo, de Finlandia.
-
-[SUENA: Bob Barker anunciando a la ganadora · clip 10]
-
-Muchos lo vieron por televisión, en casa o en la de algún vecino, con la emoción de saber que ese día otros países estaban mirando a El Salvador.
-
-Medio siglo después, sigue siendo uno de esos recuerdos que muchos cuentan.
-
-## Número ocho: Kolashanpan, el sabor de El Salvador
-
-Número ocho: Kolashanpan, el sabor de El Salvador.
-
-Pocos comerciales se quedaron tanto en la memoria como los de la Kolashanpan, la soda de La Cascada.
-
-En 1984 salió al aire uno que muchos recuerdan casi de memoria. Mostraba el trabajo en el campo, el mercado, las tortillas, la gente de todos los días. Y cerraba con una frase: "Kolashanpan, el sabor de El Salvador".
-
-[SUENA: final del comercial de 1984 · clip 5fBBywdHVG0, falta bajarlo]
-
-Lo que pocos sabían en ese entonces es que la música de ese jingle salió de una canción de una santaneca, Celina Batlle. Una canción que se llamaba "Patria".
-
-La agencia de publicidad eligió su canción para el comercial, y el acuerdo lo hicieron su papá y su tío, sin consultarla a ella. Y el jingle se grabó en un estudio que tiene mucho que ver con este video: el de Willie Maldonado.
-
-Durante décadas, casi nadie supo quién estaba detrás de esa música. Fue hasta 2020 que se hizo público que la canción era suya.
-
-Por eso, para tantos salvadoreños que se fueron del país, escuchar ese jingle no es escuchar un anuncio. Es escuchar un pedacito de su tierra.
-
-Y a mediados de los ochenta llegó otro comercial que también se volvió inolvidable: hasta Kiko, el del Chavo del Ocho, anunció la Kolashanpan de litro.
-
-[SUENA: Kiko, "un litro" · clip 16, 3:36–4:07]
-
-Hoy la Kolashanpan se sigue tomando. Pero los que crecieron con ella saben que el sabor también venía con esa canción.
-
-Y la canción tampoco se quedó quieta: años después, los Hermanos Flores grabaron una versión en cumbia.
-
-## Número siete: los comerciales que sabíamos de memoria
-
-Número siete: los comerciales que sabíamos de memoria.
-
-Antes no había cómo adelantar los anuncios. Así que uno se los aprendía.
-
-Estaba Mike Mike, la de las mochilas para la escuela, una empresa salvadoreña que venía desde 1965. La fundó en septiembre de ese año un matrimonio, Miguel Elías Miguel y Lilian Bahaia de Miguel.
-
-Estaba St. Jack's, la ropa de niños, que existía desde los setenta.
-
-Estaba ADOC, la de los zapatos, una marca que venía desde los años cincuenta.
-
-Y estaban todos esos anuncios cortitos que pasaban entre una cosa y otra: los chicles, las baterías, las pastillas para el dolor de cabeza.
-
-En 1989, en pleno noticiero, una sola tanda de comerciales podía juntar en un par de minutos a un banco, unas loncheras para la escuela y varias marcas más.
-
-[SUENA: el jingle de uno de esos comerciales · clip 07]
-
-Eran anuncios hechos con lo que había. Muchos tenían una canción pegajosa que se quedaba todo el día dando vueltas en la cabeza.
-
-Y aunque en ese momento nos parecían una interrupción, hoy son de lo que más nos gusta volver a ver. Porque en cada uno aparece cómo éramos: lo que comprábamos, cómo hablábamos y cómo nos vestíamos.
-
-## Número seis: el 15 de junio de 1982
-
-Número seis: el 15 de junio de 1982.
-
-En 1982, El Salvador llegó al Mundial de España. Y en muchas casas la familia se juntó frente al televisor, o pegada al radio.
-
-El primer partido fue un martes por la tarde, en Elche, contra Hungría.
-
-Hungría nos ganó diez a uno. Sigue siendo la única vez en la historia de los Mundiales que un equipo le hizo diez goles a otro.
-
-Pero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo tiempo, Luis Ramírez Zapata, el "Pelé" Zapata, hizo el gol de El Salvador. Y en muchas casas se gritó como si fuera un gol de victoria.
-
-[SUENA: el gol de Zapata con la narración original · clip 22]
-
-Cuatro días después, también en Elche, contra Bélgica, perdimos apenas por un gol. Y en Alicante, contra la Argentina de Maradona, que llegaba como campeona del mundo, caímos dos a cero, con goles de Passarella, de penal, y de Bertoni. Así quedamos fuera en la primera ronda.
-
-Para muchos, lo que importa de ese Mundial no es la tabla. Es haber visto a la Selecta en la pantalla, con su camiseta, en el torneo más grande del mundo. Los canales de don Boris traían los Mundiales desde 1970, pero esta vez el que jugaba era El Salvador.
-
-El resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.
-
-## Número cinco: Teleprensa y las noticias en tiempos difíciles
+## Número 5: Teleprensa y las noticias en tiempos difíciles
 
 Número cinco: Teleprensa y las noticias en tiempos difíciles.
 
@@ -156,8 +144,6 @@ Teleprensa salió al aire en febrero de 1957, pocos meses después de que se enc
 Al principio daba más bodas y cumpleaños que noticias. Pero con los años se convirtió en el noticiero de Canal 2, y su cortina se volvió parte de la casa.
 
 Un investigador de la Universidad Tecnológica lo resumió en una frase: en los años antes de la guerra, fue ahí donde se vieron las primeras imágenes de la violencia.
-
-[SUENA: cortina de Teleprensa de 1989 · clip 07, 2:24–2:46]
 
 En los ochenta, el noticiero también traía lo que disponía el gobierno. A comienzos de la década, radios y canales tenían que encadenarse para leer los comunicados del gobierno.
 
@@ -169,19 +155,15 @@ Ese mismo mes, Gerardo Parker cantó por El Salvador en el festival OTI, en Miam
 
 Por eso, para muchos, la tele de esos años no fue solo entretenimiento. Fue también la forma de enterarse de lo que pasaba, de quedarse en casa y de esperar juntos a que pasara.
 
-## Número cuatro: Canal 12 se atreve
+## Número 4: Canal 12 se atreve
 
 Número cuatro: Canal 12 se atreve.
 
 A mediados de los ochenta apareció un canal nuevo, con un lema que todos recuerdan: "Canal 12 se atreve".
 
-[SUENA: identificación de Canal 12 de 1989 · clip 04]
-
 En septiembre de 1985 nació su noticiero, "Al Día", que se ganó a la audiencia de la noche. Y a fines de los ochenta, una de sus caras era la de Diana Verónica Ramos.
 
 Pero el 12 no era solo noticias. En las mañanas estaba el Tío Memo. Lo hacía un actor chileno, Domingo Sandoval, que ya había sido el Tío Memo en su país y que a fines de los ochenta acompañaba las mañanas de los cipotes salvadoreños. En ese programa debutó también la Tía Bubu, Regina Cañas, que después tendría su propio espacio.
-
-[SUENA: entrada del Show del Tío Memo · clip 04]
 
 Y estaba la comedia. Aniceto Porsisoca, el personaje de Carlos Álvarez Pineda, un santaneco, se metía a las casas con "Todo Queda en Familia", junto a Chilango y todo un elenco de la farándula salvadoreña.
 
@@ -189,7 +171,7 @@ Era humor hecho aquí, con nuestra forma de hablar y nuestras costumbres. Y por 
 
 Carlos Álvarez Pineda murió en 1993. Pero Aniceto sigue apareciendo cada vez que alguien recuerda cómo nos reíamos en aquellos años.
 
-## Número tres: las mañanas de los niños
+## Número 3: Las mañanas de los niños
 
 Número tres: las mañanas de los niños.
 
@@ -197,7 +179,7 @@ Para los cipotes de los ochenta, la mañana del domingo tenía un nombre: Jardí
 
 Estaba el Tío Periquito, el cantautor Salvador Vega Hall. Estaba Chirajito, el payaso de Arístides Alfaro, con su "¡Guácata!" que todos repetían. Y con otras frases que se quedaron para siempre, como "¡Marachitos!" o "¿Ya se va, papito?". Estaba Prontito. Y estaba Pizarrín, Carlos Sandoval, el único de esos cuatro que sigue con nosotros.
 
-[SUENA: canción de Jardín Infantil · clips 26/27, o DwcD2xGKl2Q, falta bajarlo]
+[SUENA: ji_cancion, desde 15.9 s, 6.2 s]
 
 Pizarrín recuerda que, en plena guerra, muchos cipotes casi no tenían otra diversión que Jardín Infantil. Él mismo cuenta que estuvo en el programa desde 1984, y todavía hoy sigue saliendo como Pizarrín a alegrar a los cipotes.
 
@@ -205,15 +187,17 @@ Y entre semana también había mañanas de cipotes. Una grabación de diciembre 
 
 Muchos crecieron con las caricaturas japonesas que llegaban dobladas al español. Cada quien tenía la suya. Y bastaba escuchar la canción de entrada para dejar lo que uno estuviera haciendo y correr a sentarse frente al televisor.
 
-## Número dos: Domingo para Todos
+## Número 2: Domingo para Todos
 
 Número dos: Domingo para Todos.
 
+[SUENA: c2_jingle, desde 7.3 s, 7.0 s]
+
 El 3 de mayo de 1987 salió al aire, por Canal 2, el primer Domingo para Todos.
 
-Lo creó y lo condujo Daniel Rucks, un uruguayo que terminó haciéndose salvadoreño. Para todos era "el Chele" Rucks. Y a su lado, en esos primeros años, estaba Mario Segura, Canuto.
+[SUENA: c2_jingle, desde 7.3 s, 7.0 s]
 
-[SUENA: tema de entrada de Domingo para Todos · clip 02]
+Lo creó y lo condujo Daniel Rucks, un uruguayo que terminó haciéndose salvadoreño. Para todos era "el Chele" Rucks. Y a su lado, en esos primeros años, estaba Mario Segura, Canuto.
 
 Había concursos, música, invitados y mucha risa. Hasta Édgar Vivar, el Señor Barriga del Chavo, pasó por el estudio. Y en mayo de 1988 celebró su primer aniversario con el público en el estudio.
 
@@ -221,7 +205,7 @@ Domingo para Todos duró hasta diciembre de 2021: casi treinta y cinco años. Pe
 
 Era el programa que veía toda la familia junta, antes de que se acabara el fin de semana.
 
-## Número uno: Fin de Semana con Willie Maldonado
+## Número 1: Fin de Semana con Willie Maldonado
 
 Número uno: Fin de Semana con Willie Maldonado.
 
@@ -234,8 +218,6 @@ En 1978 se tomó una pausa. Y en marzo de 1987 volvió, ahora por Canal 4.
 Eran unas tres horas de concursos, música y comedia cada sábado. Pasaban cantantes salvadoreños y también artistas de otros países, como la mexicana Yuri. Y estaban los humoristas que hacían reír a la familia entera.
 
 Muchos recuerdan los concursos, los premios, el público del estudio y la voz de Willie Maldonado presentando a cada artista.
-
-[SUENA: Willie Maldonado presentando, 1987 · clip 21]
 
 El sábado tenía su hora. Se terminaba de comer, se acomodaban las sillas y la casa entera se quedaba frente al televisor.
 
