@@ -1,0 +1,82 @@
+{
+ "09_miss_t1": {
+  "segundos": 69.2,
+  "diferencias": [
+   [
+    "replace",
+    "fue",
+    "foi"
+   ],
+   [
+    "replace",
+    "an marí pójtamo",
+    "anne marie pógtamo"
+   ],
+   [
+    "replace",
+    "muchos",
+    "mucho"
+   ],
+   [
+    "replace",
+    "a el",
+    "al"
+   ]
+  ]
+ },
+ "09_miss_t2": {
+  "segundos": 73.9,
+  "diferencias": [
+   [
+    "replace",
+    "a el",
+    "al"
+   ]
+  ]
+ },
+ "09_miss_t3": {
+  "segundos": 74.9,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "iénos"
+   ],
+   [
+    "insert",
+    "",
+    "stational de san salvador"
+   ],
+   [
+    "delete",
+    "un",
+    ""
+   ],
+   [
+    "replace",
+    "bárker",
+    "barker"
+   ],
+   [
+    "replace",
+    "jélen oconel",
+    "hale noconel"
+   ],
+   [
+    "replace",
+    "an marí pójtamo",
+    "anne marie pógtamo"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ }
+}
