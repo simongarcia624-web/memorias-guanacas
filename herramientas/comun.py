@@ -28,7 +28,7 @@ def cabeceras():
 def log(vid, *a):
     linea = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
     print(linea, flush=True)
-    open(os.path.join(medios(vid), "registro.log"), "a", encoding="utf-8").write(linea + "\n")
+    open(os.path.join(medios(vid), "registro_" + os.environ.get("GITHUB_WORKFLOW", "local").replace(" ", "_") + ".log"), "a", encoding="utf-8").write(linea + "\n")
 
 
 def pedido():
