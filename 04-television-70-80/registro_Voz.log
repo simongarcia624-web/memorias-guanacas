@@ -1,0 +1,52 @@
+00:14:59 00_intro toma 1: 27.5 s
+00:15:16 00_intro toma descartada (falló o salió cortada)
+00:15:37 00_intro toma 2: 28.7 s
+00:15:54 00_intro toma 3: 27.6 s
+00:16:54 11_tele toma 1: 101.2 s
+00:17:59 11_tele toma 2: 108.5 s
+00:19:05 11_tele toma 3: 117.1 s
+00:20:08 10_teleclase toma 1: 89.5 s
+00:21:02 10_teleclase toma 2: 88.3 s
+00:21:53 10_teleclase toma 3: 91.3 s
+00:22:36 09_miss toma 1: 69.2 s
+00:23:17 09_miss toma descartada (falló o salió cortada)
+00:24:04 09_miss toma 2: 73.9 s
+00:25:02 09_miss toma descartada (falló o salió cortada)
+00:25:47 09_miss toma 3: 74.9 s
+00:26:47 08_kolashanpan toma descartada (falló o salió cortada)
+00:27:43 08_kolashanpan toma 1: 92.3 s
+00:28:39 08_kolashanpan toma descartada (falló o salió cortada)
+00:29:33 08_kolashanpan toma 2: 90.7 s
+00:30:31 08_kolashanpan toma 3: 98.1 s
+00:31:23 07_comerciales toma 1: 75.9 s
+00:32:05 07_comerciales toma 2: 69.1 s
+00:32:54 07_comerciales toma 3: 74.4 s
+00:33:42 06_mundial toma 1: 78.7 s
+00:34:39 06_mundial toma 2: 90.4 s
+00:35:43 06_mundial toma 3: 101.6 s
+00:36:37 05_teleprensa toma 1: 90.4 s
+00:37:41 05_teleprensa toma 2: 100.5 s
+00:38:47 05_teleprensa toma 3: 94.6 s
+00:39:35 04_canal12 toma 1: 77.6 s
+00:40:23 04_canal12 toma 2: 74.3 s
+00:41:10 04_canal12 toma 3: 77.0 s
+00:41:55 03_ninos toma descartada (falló o salió cortada)
+00:42:37 03_ninos toma descartada (falló o salió cortada)
+00:43:22 03_ninos toma 1: 75.2 s
+00:44:08 03_ninos toma 2: 79.8 s
+00:44:53 03_ninos toma descartada (falló o salió cortada)
+00:45:47 03_ninos toma 3: 86.3 s
+00:46:20 02_dpt toma 1: 52.2 s
+00:46:52 02_dpt toma descartada (falló o salió cortada)
+00:47:22 02_dpt toma 2: 53.7 s
+00:47:57 02_dpt toma descartada (falló o salió cortada)
+00:48:32 02_dpt toma 3: 57.6 s
+00:49:19 01_fds toma descartada (falló o salió cortada)
+00:50:12 01_fds toma descartada (falló o salió cortada)
+00:50:58 01_fds toma 1: 78.0 s
+00:51:40 01_fds toma 2: 70.1 s
+00:52:21 01_fds toma 3: 69.0 s
+00:52:49 99_cierre toma descartada (falló o salió cortada)
+00:53:16 99_cierre toma 1: 41.9 s
+00:53:45 99_cierre toma 2: 46.7 s
+00:54:10 99_cierre toma 3: 41.0 s
