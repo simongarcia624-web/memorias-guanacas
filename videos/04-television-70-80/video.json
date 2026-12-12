@@ -123,7 +123,7 @@
     {
      "tipo": "E",
      "img": "g_vitrina56",
-     "prompt": "La vitrina de un almacén del centro de San Salvador en 1956, de noche: dos televisores nuevos encendidos detrás del vidrio y un grupo de personas en la acera mirándolos con curiosidad; señores con sombrero, niños asomándose.",
+     "prompt": "La vitrina de un almacén del centro de San Salvador en 1956, de noche: dos televisores nuevos encendidos detrás del vidrio y un grupo de personas en la acera mirándolos con curiosidad; señores con sombrero, niños asomándose. La vitrina NO tiene ningún letrero, nombre ni texto: vidrio limpio y fachada lisa.",
      "frase": "se encendió por primera"
     },
     {
@@ -155,7 +155,7 @@
     {
      "tipo": "E",
      "img": "g_vitrina56",
-     "prompt": "La vitrina de un almacén del centro de San Salvador en 1956, de noche: dos televisores nuevos encendidos detrás del vidrio y un grupo de personas en la acera mirándolos con curiosidad; señores con sombrero, niños asomándose.",
+     "prompt": "La vitrina de un almacén del centro de San Salvador en 1956, de noche: dos televisores nuevos encendidos detrás del vidrio y un grupo de personas en la acera mirándolos con curiosidad; señores con sombrero, niños asomándose. La vitrina NO tiene ningún letrero, nombre ni texto: vidrio limpio y fachada lisa.",
      "mov": "der",
      "frase": "la antena la regaló"
     },
