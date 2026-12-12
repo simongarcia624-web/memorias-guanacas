@@ -1,0 +1,117 @@
+{
+ "01_fds_t1": {
+  "segundos": 78.0,
+  "diferencias": [
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ },
+ "01_fds_t2": {
+  "segundos": 70.1,
+  "diferencias": [
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "güili",
+    "willy"
+   ],
+   [
+    "delete",
+    "entera",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ },
+ "01_fds_t3": {
+  "segundos": 69.0,
+  "diferencias": [
+   [
+    "delete",
+    "número uno",
+    ""
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "eran",
+    "era"
+   ],
+   [
+    "replace",
+    "humoristas",
+    "humanistas"
+   ],
+   [
+    "replace",
+    "güili",
+    "willy"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ }
+}
