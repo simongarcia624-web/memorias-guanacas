@@ -1,29 +1,28 @@
 {
  "id": "04-television-70-80",
- "titulo": "La TELEVISIÓN de El Salvador en los 70 y 80: 11 RECUERDOS que MARCARON una GENERACIÓN",
+ "titulo": "Así era la TELEVISIÓN en El Salvador en los años 70 y 80",
  "voz": {
   "nombre": "Iapetus"
  },
  "secciones": [
   {
-   "id": "00_intro",
-   "texto": "Hubo un tiempo en que la televisión en El Salvador duraba apenas dos horas por noche. Y la familia se juntaba frente a un solo aparato para no perderse nada.\n\nDespués vinieron las teleclases, los colores, la goleada que nadie olvida, los payasos de los domingos y los sábados con Willie Maldonado.\n\nHoy vamos a recordar once momentos de la televisión salvadoreña de los setenta y los ochenta. Con imágenes reales de aquellos años.",
-   "texto_voz": "Hubo un tiempo en que la televisión en El Salvador duraba apenas dos horas por noche. Y la familia se juntaba frente a un solo aparato para no perderse nada.\n\nDespués vinieron las teleclases, los colores, la goleada que nadie olvida, los payasos de los domingos y los sábados con Güili Maldonado.\n\nHoy vamos a recordar once momentos de la televisión salvadoreña de los setenta y los ochenta. Con imágenes reales de aquellos años.",
+   "id": "00_intro_b",
+   "texto": "Así sonaba la televisión salvadoreña en los ochenta.\n\nEn muchas casas había un solo televisor, una antena que había que mover y toda la familia frente a la pantalla.\n\nHoy vamos a recordar once momentos de la televisión de los setenta y los ochenta: la goleada del ochenta y dos, Miss Universo en San Salvador, el jingle de la Kolashanpan, los payasos del domingo y los sábados con Willie Maldonado. Con imágenes reales de aquellos años.",
+   "texto_voz": "Así sonaba la televisión salvadoreña en los ochenta.\n\nEn muchas casas había un solo televisor, una antena que había que mover y toda la familia frente a la pantalla.\n\nHoy vamos a recordar once momentos de la televisión de los setenta y los ochenta: la goleada del ochenta y dos, Miss Universo en San Salvador, el jingle de la Kolashampán, los payasos del domingo y los sábados con Güili Maldonado. Con imágenes reales de aquellos años.",
    "sonidos": [
     {
-     "despues": "Con imágenes reales de aquellos años.",
-     "que": "jingle de identificación de Canal 2, 1983–87 · clip 28",
+     "al_inicio": true,
      "clip": "c2_jingle",
      "desde": 22.3,
      "dur": 6.0,
      "recorte": [
       0.145,
       0,
-      0.845,
+      0.855,
       0.79
      ],
-     "rotulo": "Canal 2, años 80",
-     "cy": 0.3
+     "cy": 0.3,
+     "rotulo": "Canal 2, años 80"
     }
    ],
    "tomas": [
@@ -103,11 +102,11 @@
    ]
   },
   {
-   "id": "11_tele",
+   "id": "11_tele_b",
    "numero": 11,
    "titulo": "Cuando llegó la tele",
-   "texto": "Número once: cuando llegó la tele.\n\nUna noche de septiembre de 1956 se encendió por primera vez la televisión en El Salvador. Era el Canal 6, el primer canal del país, y lo puso al aire un grupo encabezado por Boris Eserski, a quien con los años se le llamaría el padre de la televisión salvadoreña.\n\nAl principio eran apenas dos horas, de seis a ocho de la noche. Y había tan pocos televisores que, en muchas casas, quien tenía uno terminaba con la sala llena de vecinos.\n\nPara arrancar compraron un transmisor usado en Estados Unidos, y la antena la regaló un empresario de la televisión cubana. Así arrancó la televisión salvadoreña.\n\nA fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació el Canal 2, que inauguró el propio presidente de la República.\n\nEl Canal 2 también lo fundó Boris Eserski. Y al año siguiente, en 1966, don Boris pasó a manejar también el Canal 4.\n\nEl primer Canal 6 se apagó a mediados de los sesenta. Pero el 6 de abril de 1973 volvió al aire, y esta vez con una novedad: fue el primer canal del país totalmente a colores.\n\nMuchos todavía tienen en la cabeza aquel coro: \"Con la magia del color, Canal 6 en El Salvador\". Y al pintor Colorico, que iba llenando de colores la pantalla.\n\nClaro que en muchas casas los colores tardaron en llegar. Por años seguimos viendo todo en blanco y negro, moviendo la antena hasta que la imagen dejaba de bailar.\n\nCon el tiempo, los canales 2, 4 y 6 terminaron juntos. En 1986 se unieron oficialmente como Telecorporación Salvadoreña: la TCS que todos conocemos.",
-   "texto_voz": "Número once: cuando llegó la tele.\n\nUna noche de septiembre de 1956 se encendió por primera vez la televisión en El Salvador. Era el Canal 6, el primer canal del país, y lo puso al aire un grupo encabezado por Boris Esérski, a quien con los años se le llamaría el padre de la televisión salvadoreña.\n\nAl principio eran apenas dos horas, de seis a ocho de la noche. Y había tan pocos televisores que, en muchas casas, quien tenía uno terminaba con la sala llena de vecinos.\n\nPara arrancar compraron un transmisor usado en Estados Unidos, y la antena la regaló un empresario de la televisión cubana. Así arrancó la televisión salvadoreña.\n\nA fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació el Canal 2, que inauguró el propio presidente de la República.\n\nEl Canal 2 también lo fundó Boris Esérski. Y al año siguiente, en 1966, don Boris pasó a manejar también el Canal 4.\n\nEl primer Canal 6 se apagó a mediados de los sesenta. Pero el 6 de abril de 1973 volvió al aire, y esta vez con una novedad: fue el primer canal del país totalmente a colores.\n\nMuchos todavía tienen en la cabeza aquel coro: \"Con la magia del color, Canal 6 en El Salvador\". Y al pintor Colorico, que iba llenando de colores la pantalla.\n\nClaro que en muchas casas los colores tardaron en llegar. Por años seguimos viendo todo en blanco y negro, moviendo la antena hasta que la imagen dejaba de bailar.\n\nCon el tiempo, los canales 2, 4 y 6 terminaron juntos. En 1986 se unieron oficialmente como Telecorporación Salvadoreña: la Te Ce Ese que todos conocemos.",
+   "texto": "Número once: cuando llegó la tele.\n\nUna noche de septiembre de 1956 se encendió por primera vez la televisión en El Salvador. Era el Canal 6, el primer canal del país, y lo puso al aire un grupo encabezado por Boris Eserski, a quien con los años se le llamaría el padre de la televisión salvadoreña.\n\nAl principio eran apenas dos horas, de seis a ocho de la noche. Y había tan pocos televisores que, en muchas casas, quien tenía uno terminaba con la sala llena de vecinos.\n\nA fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació el Canal 2.\n\nEl 6 de abril de 1973, el Canal 6 volvió al aire con una novedad: fue el primer canal del país totalmente a colores. Muchos todavía tienen en la cabeza aquel coro: \"Con la magia del color, Canal 6 en El Salvador\". Y al pintor Colorico, que iba llenando de colores la pantalla.\n\nClaro que en muchas casas los colores tardaron en llegar. Por años seguimos viendo todo en blanco y negro, moviendo la antena hasta que la imagen dejaba de bailar.\n\nCon el tiempo, los canales 2, 4 y 6 terminaron juntos. En 1986 se unieron oficialmente como Telecorporación Salvadoreña: la TCS que todos conocemos.",
+   "texto_voz": "Número once: cuando llegó la tele.\n\nUna noche de septiembre de 1956 se encendió por primera vez la televisión en El Salvador. Era el Canal 6, el primer canal del país, y lo puso al aire un grupo encabezado por Boris Esérski, a quien con los años se le llamaría el padre de la televisión salvadoreña.\n\nAl principio eran apenas dos horas, de seis a ocho de la noche. Y había tan pocos televisores que, en muchas casas, quien tenía uno terminaba con la sala llena de vecinos.\n\nA fines de los cincuenta llegó el Canal 4. Y el 30 de noviembre de 1965 nació el Canal 2.\n\nEl 6 de abril de 1973, el Canal 6 volvió al aire con una novedad: fue el primer canal del país totalmente a colores. Muchos todavía tienen en la cabeza aquel coro: \"Con la magia del color, Canal 6 en El Salvador\". Y al pintor Colorico, que iba llenando de colores la pantalla.\n\nClaro que en muchas casas los colores tardaron en llegar. Por años seguimos viendo todo en blanco y negro, moviendo la antena hasta que la imagen dejaba de bailar.\n\nCon el tiempo, los canales 2, 4 y 6 terminaron juntos. En 1986 se unieron oficialmente como Telecorporación Salvadoreña: la Te Ce Ese que todos conocemos.",
    "sonidos": [],
    "tomas": [
     {
@@ -276,102 +275,95 @@
    "placa_img": "g_estudio56"
   },
   {
-   "id": "10_teleclase",
+   "id": "10_mundial",
    "numero": 10,
-   "titulo": "La teleclase",
-   "texto": "Número diez: la teleclase.\n\nEn febrero de 1969, los alumnos de séptimo grado de unas pocas escuelas empezaron a recibir algo nuevo: clases por televisión.\n\nEra parte de la Reforma Educativa de 1968, impulsada por el ministro Walter Béneke, que había quedado impresionado con la televisión educativa de Japón.\n\nFuncionaba así. En la pantalla aparecía el telemaestro y daba unos veinte minutos de clase. En el aula estaba el maestro de siempre, que repasaba y respondía las dudas. Y cada alumno tenía su cuaderno de trabajo.\n\nAl año siguiente ya eran 219 aulas con televisor en todo el país. Primero las clases salieron por canales comerciales, y con los años pasaron a los canales propios de la Televisión Educativa: el 8 y el 10.\n\nNo era un experimento cualquiera: entre 1966 y 1970, la Televisión Educativa se llevó cerca de la mitad del presupuesto de aquella reforma.\n\nDicen que, para muchos alumnos, el telemaestro nunca se equivocaba. Lo que decía la pantalla era palabra santa.\n\nCon los años, y ya en tiempos de guerra, la teleclase se fue apagando. En muchas escuelas, el televisor terminó arruinado.\n\nPero si estudiaste en esos años, quizás todavía te acordás del silencio del aula cuando se encendía el aparato y empezaba la clase.",
+   "titulo": "El 15 de junio de 1982",
+   "texto": "Número diez: el 15 de junio de 1982.\n\nEn 1982, El Salvador llegó al Mundial de España. Y en muchas casas la familia se juntó frente al televisor, o pegada al radio.\n\nEl primer partido fue un martes por la tarde, en Elche, contra Hungría.\n\nHungría nos ganó diez a uno. Sigue siendo la única vez en la historia de los Mundiales que un equipo le hizo diez goles a otro.\n\nPero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo tiempo, Luis Ramírez Zapata, el \"Pelé\" Zapata, hizo el gol de El Salvador. Y en muchas casas se gritó como si fuera un gol de victoria.\n\nCuatro días después, también en Elche, contra Bélgica, perdimos apenas por un gol. Y en Alicante, contra la Argentina de Maradona, que llegaba como campeona del mundo, caímos dos a cero, con goles de Passarella, de penal, y de Bertoni. Así quedamos fuera en la primera ronda.\n\nPara muchos, lo que importa de ese Mundial no es la tabla. Es haber visto a la Selecta en la pantalla, con su camiseta, en el torneo más grande del mundo. Los canales de don Boris traían los Mundiales desde 1970, pero esta vez el que jugaba era El Salvador.\n\nEl resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.",
+   "texto_voz": "Número diez: el 15 de junio de 1982.\n\nEn 1982, El Salvador llegó al Mundial de España. Y en muchas casas la familia se juntó frente al televisor, o pegada al radio.\n\nEl primer partido fue un martes por la tarde, en Elche, contra Hungría.\n\nHungría nos ganó diez a uno. Sigue siendo la única vez en la historia de los Mundiales que un equipo le hizo diez goles a otro.\n\nPero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo tiempo, Luis Ramírez Zapata, el \"Pelé\" Zapata, hizo el gol de El Salvador. Y en muchas casas se gritó como si fuera un gol de victoria.\n\nCuatro días después, también en Elche, contra Bélgica, perdimos apenas por un gol. Y en Alicante, contra la Argentina de Maradona, que llegaba como campeona del mundo, caímos dos a cero, con goles de Pasarela, de penal, y de Bertoni. Así quedamos fuera en la primera ronda.\n\nPara muchos, lo que importa de ese Mundial no es la tabla. Es haber visto a la Selecta en la pantalla, con su camiseta, en el torneo más grande del mundo. Los canales de don Boris traían los Mundiales desde 1970, pero esta vez el que jugaba era El Salvador.\n\nEl resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.",
    "sonidos": [],
    "tomas": [
     {
-     "tipo": "F",
-     "img": "p11_aula_teleclase_usaid_m",
+     "tipo": "A",
+     "clip": "m82_estadio",
+     "rotulo": "Mundial de España, 1982",
      "frase": null
     },
     {
+     "tipo": "F",
+     "img": "p06_m82_plantel",
+     "frase": "llegó al Mundial"
+    },
+    {
      "tipo": "E",
-     "img": "g_aula69",
-     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
-     "frase": "de séptimo grado"
+     "img": "g_familia_mundial",
+     "prompt": "Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo sostiene un radio de transistores pegado a la oreja.",
+     "frase": "la familia se juntó"
+    },
+    {
+     "tipo": "E",
+     "img": "g_radio82",
+     "prompt": "La puerta de una tienda de barrio en San Salvador en 1982: un señor con sombrero escucha un partido en un radio de transistores y varios vecinos se acercan a escuchar.",
+     "frase": "o pegada al radio"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_equipo",
+     "frase": "el primer partido fue"
     },
     {
      "tipo": "F",
-     "img": "p11_estudio_cintas_usaid",
-     "frase": "clases por televisión"
+     "img": "p06_m82_primer_partido",
+     "frase": "Hungría nos ganó"
     },
     {
-     "tipo": "E",
-     "img": "g_telemaestro",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo. En la pizarra solo hay un dibujo simple de una planta con sus raíces, SIN NINGUNA PALABRA ni letra escrita.",
-     "frase": "era parte de la"
+     "tipo": "A",
+     "clip": "m82_3a0",
+     "frase": "sigue siendo la única"
     },
     {
-     "tipo": "E",
-     "img": "g_aula69",
-     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
-     "mov": "der",
-     "frase": "funcionaba así"
-    },
-    {
-     "tipo": "E",
-     "img": "g_telemaestro",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo. En la pizarra solo hay un dibujo simple de una planta con sus raíces, SIN NINGUNA PALABRA ni letra escrita.",
-     "mov": "push",
-     "frase": "aparecía el telemaestro"
+     "tipo": "A",
+     "clip": "m82_gol",
+     "frase": "en medio de esa tarde"
     },
     {
      "tipo": "F",
-     "img": "p11_aula_teleclase_usaid_m",
-     "mov": "push",
-     "frase": "en el aula estaba"
+     "img": "p06_m82_alineacion",
+     "frase": "cuatro días después"
+    },
+    {
+     "tipo": "F",
+     "img": "p06_m82_jugada",
+     "frase": "y en Alicante"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_final",
+     "frase": "así quedamos fuera"
     },
     {
      "tipo": "E",
-     "img": "g_cuaderno",
-     "prompt": "Las manos de un alumno de 1970 escribiendo con lápiz en un cuaderno de trabajo impreso, sobre un pupitre de madera gastado de una escuela salvadoreña. Plano cerrado, luz de ventana.",
-     "frase": "cada alumno tenía"
-    },
-    {
-     "tipo": "E",
-     "img": "g_aula69",
-     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
+     "img": "g_familia_mundial",
+     "prompt": "Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo sostiene un radio de transistores pegado a la oreja.",
      "mov": "izq",
-     "frase": "al año siguiente"
+     "frase": "para muchos lo que"
     },
     {
      "tipo": "F",
-     "img": "p11_estudio_cintas_usaid",
-     "mov": "der",
-     "frase": "primero las clases"
+     "img": "p06_m82_portada_edh_m",
+     "frase": "los canales de don"
     },
     {
-     "tipo": "E",
-     "img": "g_telemaestro",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo. En la pizarra solo hay un dibujo simple de una planta con sus raíces, SIN NINGUNA PALABRA ni letra escrita.",
-     "mov": "izq",
-     "frase": "no era un experimento"
+     "tipo": "A",
+     "clip": "m82_abrazo",
+     "frase": "el resultado se recuerda"
     },
     {
-     "tipo": "E",
-     "img": "g_aula69",
-     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
-     "mov": "push",
-     "frase": "dicen que para"
-    },
-    {
-     "tipo": "E",
-     "img": "g_aula_vacia",
-     "prompt": "Un televisor viejo, apagado y con polvo, sobre una repisa en un aula vacía de una escuela salvadoreña a comienzos de los ochenta, con los pupitres de madera vacíos y luz de la tarde entrando por la ventana.",
-     "frase": "con los años y"
-    },
-    {
-     "tipo": "E",
-     "img": "g_cuaderno",
-     "prompt": "Las manos de un alumno de 1970 escribiendo con lápiz en un cuaderno de trabajo impreso, sobre un pupitre de madera gastado de una escuela salvadoreña. Plano cerrado, luz de ventana.",
-     "mov": "pull",
-     "frase": "si estudiaste en"
+     "tipo": "F",
+     "img": "p06_m82_caricaturas_m",
+     "frase": "porque fue el gol"
     }
    ],
-   "placa_img": "p11_estudio_cintas_usaid"
+   "placa_img": "p06_m82_alineacion"
   },
   {
    "id": "09_miss",
@@ -761,95 +753,102 @@
    "placa_img": "p07_jams_80s"
   },
   {
-   "id": "06_mundial",
+   "id": "06_teleclase",
    "numero": 6,
-   "titulo": "El 15 de junio de 1982",
-   "texto": "Número seis: el 15 de junio de 1982.\n\nEn 1982, El Salvador llegó al Mundial de España. Y en muchas casas la familia se juntó frente al televisor, o pegada al radio.\n\nEl primer partido fue un martes por la tarde, en Elche, contra Hungría.\n\nHungría nos ganó diez a uno. Sigue siendo la única vez en la historia de los Mundiales que un equipo le hizo diez goles a otro.\n\nPero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo tiempo, Luis Ramírez Zapata, el \"Pelé\" Zapata, hizo el gol de El Salvador. Y en muchas casas se gritó como si fuera un gol de victoria.\n\nCuatro días después, también en Elche, contra Bélgica, perdimos apenas por un gol. Y en Alicante, contra la Argentina de Maradona, que llegaba como campeona del mundo, caímos dos a cero, con goles de Passarella, de penal, y de Bertoni. Así quedamos fuera en la primera ronda.\n\nPara muchos, lo que importa de ese Mundial no es la tabla. Es haber visto a la Selecta en la pantalla, con su camiseta, en el torneo más grande del mundo. Los canales de don Boris traían los Mundiales desde 1970, pero esta vez el que jugaba era El Salvador.\n\nEl resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.",
-   "texto_voz": "Número seis: el 15 de junio de 1982.\n\nEn 1982, El Salvador llegó al Mundial de España. Y en muchas casas la familia se juntó frente al televisor, o pegada al radio.\n\nEl primer partido fue un martes por la tarde, en Elche, contra Hungría.\n\nHungría nos ganó diez a uno. Sigue siendo la única vez en la historia de los Mundiales que un equipo le hizo diez goles a otro.\n\nPero en medio de esa tarde dura hubo un momento que nadie olvida. En el segundo tiempo, Luis Ramírez Zapata, el \"Pelé\" Zapata, hizo el gol de El Salvador. Y en muchas casas se gritó como si fuera un gol de victoria.\n\nCuatro días después, también en Elche, contra Bélgica, perdimos apenas por un gol. Y en Alicante, contra la Argentina de Maradona, que llegaba como campeona del mundo, caímos dos a cero, con goles de Pasarela, de penal, y de Bertoni. Así quedamos fuera en la primera ronda.\n\nPara muchos, lo que importa de ese Mundial no es la tabla. Es haber visto a la Selecta en la pantalla, con su camiseta, en el torneo más grande del mundo. Los canales de don Boris traían los Mundiales desde 1970, pero esta vez el que jugaba era El Salvador.\n\nEl resultado se recuerda. Pero el gol de Zapata se recuerda más. Porque fue el gol de un país que, en medio de tiempos tan difíciles, se juntó a ver a su selección en un Mundial.",
+   "titulo": "La teleclase",
+   "texto": "Número seis: la teleclase.\n\nEn febrero de 1969, los alumnos de séptimo grado de unas pocas escuelas empezaron a recibir algo nuevo: clases por televisión.\n\nEra parte de la Reforma Educativa de 1968, impulsada por el ministro Walter Béneke, que había quedado impresionado con la televisión educativa de Japón.\n\nFuncionaba así. En la pantalla aparecía el telemaestro y daba unos veinte minutos de clase. En el aula estaba el maestro de siempre, que repasaba y respondía las dudas. Y cada alumno tenía su cuaderno de trabajo.\n\nAl año siguiente ya eran 219 aulas con televisor en todo el país. Primero las clases salieron por canales comerciales, y con los años pasaron a los canales propios de la Televisión Educativa: el 8 y el 10.\n\nNo era un experimento cualquiera: entre 1966 y 1970, la Televisión Educativa se llevó cerca de la mitad del presupuesto de aquella reforma.\n\nDicen que, para muchos alumnos, el telemaestro nunca se equivocaba. Lo que decía la pantalla era palabra santa.\n\nCon los años, y ya en tiempos de guerra, la teleclase se fue apagando. En muchas escuelas, el televisor terminó arruinado.\n\nPero si estudiaste en esos años, quizás todavía te acordás del silencio del aula cuando se encendía el aparato y empezaba la clase.",
    "sonidos": [],
    "tomas": [
     {
-     "tipo": "A",
-     "clip": "m82_estadio",
-     "rotulo": "Mundial de España, 1982",
+     "tipo": "F",
+     "img": "p11_aula_teleclase_usaid_m",
      "frase": null
     },
     {
+     "tipo": "E",
+     "img": "g_aula69",
+     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
+     "frase": "de séptimo grado"
+    },
+    {
      "tipo": "F",
-     "img": "p06_m82_plantel",
-     "frase": "llegó al Mundial"
+     "img": "p11_estudio_cintas_usaid",
+     "frase": "clases por televisión"
     },
     {
      "tipo": "E",
-     "img": "g_familia_mundial",
-     "prompt": "Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo sostiene un radio de transistores pegado a la oreja.",
-     "frase": "la familia se juntó"
+     "img": "g_telemaestro",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo. En la pizarra solo hay un dibujo simple de una planta con sus raíces, SIN NINGUNA PALABRA ni letra escrita.",
+     "frase": "era parte de la"
     },
     {
      "tipo": "E",
-     "img": "g_radio82",
-     "prompt": "La puerta de una tienda de barrio en San Salvador en 1982: un señor con sombrero escucha un partido en un radio de transistores y varios vecinos se acercan a escuchar.",
-     "frase": "o pegada al radio"
-    },
-    {
-     "tipo": "A",
-     "clip": "m82_equipo",
-     "frase": "el primer partido fue"
-    },
-    {
-     "tipo": "F",
-     "img": "p06_m82_primer_partido",
-     "frase": "Hungría nos ganó"
-    },
-    {
-     "tipo": "A",
-     "clip": "m82_3a0",
-     "frase": "sigue siendo la única"
-    },
-    {
-     "tipo": "A",
-     "clip": "m82_gol",
-     "frase": "en medio de esa tarde"
-    },
-    {
-     "tipo": "F",
-     "img": "p06_m82_alineacion",
-     "frase": "cuatro días después"
-    },
-    {
-     "tipo": "F",
-     "img": "p06_m82_jugada",
-     "frase": "y en Alicante"
-    },
-    {
-     "tipo": "A",
-     "clip": "m82_final",
-     "frase": "así quedamos fuera"
+     "img": "g_aula69",
+     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
+     "mov": "der",
+     "frase": "funcionaba así"
     },
     {
      "tipo": "E",
-     "img": "g_familia_mundial",
-     "prompt": "Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo sostiene un radio de transistores pegado a la oreja.",
+     "img": "g_telemaestro",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo. En la pizarra solo hay un dibujo simple de una planta con sus raíces, SIN NINGUNA PALABRA ni letra escrita.",
+     "mov": "push",
+     "frase": "aparecía el telemaestro"
+    },
+    {
+     "tipo": "F",
+     "img": "p11_aula_teleclase_usaid_m",
+     "mov": "push",
+     "frase": "en el aula estaba"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cuaderno",
+     "prompt": "Las manos de un alumno de 1970 escribiendo con lápiz en un cuaderno de trabajo impreso, sobre un pupitre de madera gastado de una escuela salvadoreña. Plano cerrado, luz de ventana.",
+     "frase": "cada alumno tenía"
+    },
+    {
+     "tipo": "E",
+     "img": "g_aula69",
+     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
      "mov": "izq",
-     "frase": "para muchos lo que"
+     "frase": "al año siguiente"
     },
     {
      "tipo": "F",
-     "img": "p06_m82_portada_edh_m",
-     "frase": "los canales de don"
+     "img": "p11_estudio_cintas_usaid",
+     "mov": "der",
+     "frase": "primero las clases"
     },
     {
-     "tipo": "A",
-     "clip": "m82_abrazo",
-     "frase": "el resultado se recuerda"
+     "tipo": "E",
+     "img": "g_telemaestro",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es un estudio de la Televisión Educativa de El Salvador a fines de los años sesenta. Un telemaestro de traje y corbata, de pie, explica frente a una pizarra con un dibujo de ciencias; delante de él, una cámara de estudio grande sobre pedestal con un camarógrafo, y focos de estudio arriba. Blanco y negro suave, como foto de archivo. En la pizarra solo hay un dibujo simple de una planta con sus raíces, SIN NINGUNA PALABRA ni letra escrita.",
+     "mov": "izq",
+     "frase": "no era un experimento"
     },
     {
-     "tipo": "F",
-     "img": "p06_m82_caricaturas_m",
-     "frase": "porque fue el gol"
+     "tipo": "E",
+     "img": "g_aula69",
+     "prompt": "Aula de una escuela pública salvadoreña en 1969: alumnos de séptimo grado con camisa blanca sentados en pupitres de madera mirando un televisor colocado en alto sobre una repisa de madera; el maestro de pie a un costado.",
+     "mov": "push",
+     "frase": "dicen que para"
+    },
+    {
+     "tipo": "E",
+     "img": "g_aula_vacia",
+     "prompt": "Un televisor viejo, apagado y con polvo, sobre una repisa en un aula vacía de una escuela salvadoreña a comienzos de los ochenta, con los pupitres de madera vacíos y luz de la tarde entrando por la ventana.",
+     "frase": "con los años y"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cuaderno",
+     "prompt": "Las manos de un alumno de 1970 escribiendo con lápiz en un cuaderno de trabajo impreso, sobre un pupitre de madera gastado de una escuela salvadoreña. Plano cerrado, luz de ventana.",
+     "mov": "pull",
+     "frase": "si estudiaste en"
     }
    ],
-   "placa_img": "p06_m82_alineacion"
+   "placa_img": "p11_estudio_cintas_usaid"
   },
   {
    "id": "05_teleprensa",
@@ -963,16 +962,6 @@
    "titulo": "Canal 12 se atreve",
    "texto": "Número cuatro: Canal 12 se atreve.\n\nA mediados de los ochenta apareció un canal nuevo, con un lema que todos recuerdan: \"Canal 12 se atreve\".\n\nEn septiembre de 1985 nació su noticiero, \"Al Día\", que se ganó a la audiencia de la noche. Y a fines de los ochenta, una de sus caras era la de Diana Verónica Ramos.\n\nPero el 12 no era solo noticias. En las mañanas estaba el Tío Memo. Lo hacía un actor chileno, Domingo Sandoval, que ya había sido el Tío Memo en su país y que a fines de los ochenta acompañaba las mañanas de los cipotes salvadoreños. En ese programa debutó también la Tía Bubu, Regina Cañas, que después tendría su propio espacio.\n\nY estaba la comedia. Aniceto Porsisoca, el personaje de Carlos Álvarez Pineda, un santaneco, se metía a las casas con \"Todo Queda en Familia\", junto a Chilango y todo un elenco de la farándula salvadoreña.\n\nEra humor hecho aquí, con nuestra forma de hablar y nuestras costumbres. Y por eso la gente se veía en la pantalla.\n\nCarlos Álvarez Pineda murió en 1993. Pero Aniceto sigue apareciendo cada vez que alguien recuerda cómo nos reíamos en aquellos años.",
    "sonidos": [
-    {
-     "despues": "todos recuerdan: \"Canal 12 se atreve\".",
-     "que": "identificación de Canal 12 de 1989 · clip 04",
-     "clip": "c12_logo",
-     "desde": 2.4,
-     "dur": 3.8,
-     "rotulo": "Canal 12, 1989",
-     "video": "c12_logo",
-     "video_desde": 5.0
-    },
     {
      "despues": "de los cipotes salvadoreños.",
      "que": "entrada del Show del Tío Memo · clip 04",
