@@ -1,7 +1,4 @@
 {
- "00_intro": {
-  "toma": 1
- },
  "01_fds": {
   "toma": 1
  },
@@ -17,9 +14,6 @@
  "05_teleprensa": {
   "toma": 2
  },
- "06_mundial": {
-  "toma": 2
- },
  "07_comerciales": {
   "toma": 1
  },
@@ -29,13 +23,19 @@
  "09_miss": {
   "toma": 2
  },
- "10_teleclase": {
-  "toma": 2
- },
- "11_tele": {
+ "99_cierre": {
   "toma": 3
  },
- "99_cierre": {
+ "00_intro_b": {
+  "toma": 2
+ },
+ "11_tele_b": {
+  "toma": 3
+ },
+ "10_mundial": {
+  "toma": 1
+ },
+ "06_teleclase": {
   "toma": 3
  }
 }

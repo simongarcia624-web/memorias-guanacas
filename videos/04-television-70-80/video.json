@@ -71,7 +71,7 @@
      "recorte": [
       0,
       0,
-      1,
+      0.96,
       0.9
      ],
      "frase": "vamos a recordar"
@@ -175,7 +175,7 @@
      "recorte": [
       0,
       0,
-      1,
+      0.96,
       0.9
      ],
      "frase": "volvió al aire con"
@@ -193,7 +193,7 @@
      "recorte": [
       0,
       0,
-      1,
+      0.96,
       0.9
      ],
      "frase": "muchos todavía tienen"
@@ -226,7 +226,7 @@
      "recorte": [
       0,
       0,
-      1,
+      0.96,
       0.9
      ],
      "frase": "con el tiempo los"
@@ -759,7 +759,7 @@
      "img": "g_tv_aula",
      "prompt": "Primer plano de un televisor de 1970 en blanco y negro sobre una repisa alta de madera en un aula escolar salvadoreña; en la pantalla se ve a un maestro de corbata junto a una pizarra con un dibujo simple, sin letras.",
      "mov": "push",
-     "frase": "aparecía el telemaestro"
+     "frase": "en la pantalla aparecía"
     },
     {
      "tipo": "E",
@@ -1333,7 +1333,7 @@
      "recorte": [
       0,
       0,
-      1,
+      0.96,
       0.9
      ],
      "frase": null
