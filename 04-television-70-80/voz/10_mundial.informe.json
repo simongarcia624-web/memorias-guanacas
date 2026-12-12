@@ -1,0 +1,117 @@
+{
+ "10_mundial_t1": {
+  "segundos": 87.0,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "diez a uno",
+    "a"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "dos a cero",
+    "a"
+   ],
+   [
+    "delete",
+    "pasarela",
+    ""
+   ],
+   [
+    "replace",
+    "don",
+    "dom"
+   ]
+  ]
+ },
+ "10_mundial_t2": {
+  "segundos": 92.3,
+  "diferencias": [
+   [
+    "replace",
+    "número diez",
+    "migratenumero"
+   ],
+   [
+    "delete",
+    "diez a uno",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "gol y en alicante",
+    ""
+   ],
+   [
+    "delete",
+    "dos a cero",
+    ""
+   ],
+   [
+    "replace",
+    "pasarela",
+    "passarella"
+   ]
+  ]
+ },
+ "10_mundial_t3": {
+  "segundos": 97.2,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "delete",
+    "diez a uno",
+    ""
+   ],
+   [
+    "delete",
+    "diez goles",
+    ""
+   ],
+   [
+    "replace",
+    "dos a cero",
+    "a"
+   ],
+   [
+    "replace",
+    "pasarela",
+    "passarella"
+   ],
+   [
+    "replace",
+    "don",
+    "dom"
+   ]
+  ]
+ }
+}
