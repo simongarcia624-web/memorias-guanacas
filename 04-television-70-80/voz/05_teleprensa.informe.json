@@ -1,0 +1,87 @@
+{
+ "05_teleprensa_t1": {
+  "segundos": 90.4,
+  "diferencias": [
+   [
+    "replace",
+    "número cinco",
+    "los"
+   ],
+   [
+    "delete",
+    "mil quinientas",
+    ""
+   ],
+   [
+    "delete",
+    "diez mil",
+    ""
+   ],
+   [
+    "replace",
+    "óti en mayami",
+    "oti con acento agudo oti en miami"
+   ]
+  ]
+ },
+ "05_teleprensa_t2": {
+  "segundos": 100.5,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ],
+   [
+    "delete",
+    "mil quinientas",
+    ""
+   ],
+   [
+    "delete",
+    "diez mil",
+    ""
+   ],
+   [
+    "replace",
+    "óti en mayami",
+    "oti en miami"
+   ]
+  ]
+ },
+ "05_teleprensa_t3": {
+  "segundos": 94.6,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "mil quinientas",
+    ""
+   ],
+   [
+    "delete",
+    "diez mil",
+    ""
+   ],
+   [
+    "replace",
+    "óti en mayami",
+    "oti en miami"
+   ]
+  ]
+ }
+}
