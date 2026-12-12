@@ -1,0 +1,92 @@
+{
+ "10_teleclase_t1": {
+  "segundos": 89.5,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "replace",
+    "teleclase",
+    "teleglase"
+   ],
+   [
+    "replace",
+    "béneke",
+    "beneck"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ]
+  ]
+ },
+ "10_teleclase_t2": {
+  "segundos": 88.3,
+  "diferencias": [
+   [
+    "replace",
+    "número diez",
+    "los nombres meats"
+   ],
+   [
+    "insert",
+    "",
+    "la"
+   ],
+   [
+    "replace",
+    "funcionaba",
+    "fusionaba"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "quizás",
+    "quizá"
+   ]
+  ]
+ },
+ "10_teleclase_t3": {
+  "segundos": 91.3,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "replace",
+    "béneke",
+    "beneke"
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "delete",
+    "apagando",
+    ""
+   ]
+  ]
+ }
+}
