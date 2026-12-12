@@ -30,7 +30,7 @@ jobs:
           P=$(ls pedidos/render-*.json | head -1)
           VIDEO=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['video'])" "$P")
           N=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('partes',10))" "$P")
-          bash herramientas/ci/medios_bajar.sh "$VIDEO" voz
+          bash herramientas/ci/medios_bajar.sh "$VIDEO"
           PARTES=$(python herramientas/armar_video.py "$VIDEO" "$N" | tail -1)
           bash herramientas/ci/medios_subir.sh "$VIDEO" "Render: línea de tiempo"
           echo "video=$VIDEO" >> "$GITHUB_OUTPUT"; echo "partes=$PARTES" >> "$GITHUB_OUTPUT"; echo "pedido=$P" >> "$GITHUB_OUTPUT"
