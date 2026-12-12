@@ -263,7 +263,7 @@
     {
      "tipo": "E",
      "img": "g_familia_mundial",
-     "prompt": "SIN teléfonos celulares, SIN controles remotos, SIN objetos modernos. Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo sostiene un radio de transistores pegado a la oreja.",
+     "prompt": "SIN teléfonos celulares, SIN controles remotos, SIN objetos modernos. Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo tiene sobre las piernas un radio de transistores grande y viejo, de cuero café, que se ve claramente; nadie sostiene nada junto a la cara.",
      "frase": "la familia se juntó"
     },
     {
@@ -310,7 +310,7 @@
     {
      "tipo": "E",
      "img": "g_familia_mundial",
-     "prompt": "SIN teléfonos celulares, SIN controles remotos, SIN objetos modernos. Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo sostiene un radio de transistores pegado a la oreja.",
+     "prompt": "SIN teléfonos celulares, SIN controles remotos, SIN objetos modernos. Sala de una casa salvadoreña en junio de 1982, de tarde: una familia apretada en el sillón y en sillas de comedor frente a un televisor que transmite un partido de fútbol; el abuelo tiene sobre las piernas un radio de transistores grande y viejo, de cuero café, que se ve claramente; nadie sostiene nada junto a la cara.",
      "mov": "izq",
      "frase": "para muchos lo que"
     },
@@ -777,7 +777,7 @@
     {
      "tipo": "E",
      "img": "g_pizarra",
-     "prompt": "Aula de una escuela salvadoreña en 1970: alumnos con camisa blanca copian en sus cuadernos mientras miran el televisor colocado en alto, donde un maestro explica. Sin letras legibles.",
+     "prompt": "Aula de una escuela salvadoreña en 1970: alumnos con camisa blanca copian en sus cuadernos mientras miran el televisor EN BLANCO Y NEGRO, de mueble de madera, colocado en alto sobre una repisa, donde un maestro de corbata explica frente a una pizarra. Sin letras legibles.",
      "frase": "al año siguiente"
     },
     {
@@ -796,7 +796,7 @@
     {
      "tipo": "E",
      "img": "g_pizarra",
-     "prompt": "Aula de una escuela salvadoreña en 1970: alumnos con camisa blanca copian en sus cuadernos mientras miran el televisor colocado en alto, donde un maestro explica. Sin letras legibles.",
+     "prompt": "Aula de una escuela salvadoreña en 1970: alumnos con camisa blanca copian en sus cuadernos mientras miran el televisor EN BLANCO Y NEGRO, de mueble de madera, colocado en alto sobre una repisa, donde un maestro de corbata explica frente a una pizarra. Sin letras legibles.",
      "mov": "izq",
      "frase": "dicen que para"
     },
