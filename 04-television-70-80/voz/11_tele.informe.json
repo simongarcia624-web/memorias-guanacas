@@ -1,0 +1,142 @@
+{
+ "11_tele_t1": {
+  "segundos": 101.2,
+  "diferencias": [
+   [
+    "replace",
+    "once cuando",
+    "cuándo"
+   ],
+   [
+    "replace",
+    "esérski",
+    "szerski"
+   ],
+   [
+    "replace",
+    "quien",
+    "que en"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "esérski",
+    "zezerski"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "al",
+    "el"
+   ],
+   [
+    "replace",
+    "bailar",
+    "vallar"
+   ],
+   [
+    "replace",
+    "salvadoreña la te ce ese",
+    "salvador eña la tcs"
+   ]
+  ]
+ },
+ "11_tele_t2": {
+  "segundos": 108.5,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "replace",
+    "esérski",
+    "eserski"
+   ],
+   [
+    "replace",
+    "había",
+    "habían"
+   ],
+   [
+    "replace",
+    "fines de los cincuenta",
+    "fin del"
+   ],
+   [
+    "replace",
+    "esérski",
+    "szerski"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "con",
+    "como"
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "replace",
+    "salvadoreña la te ce ese",
+    "salvador eña la tcs"
+   ]
+  ]
+ },
+ "11_tele_t3": {
+  "segundos": 117.1,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "ndeo"
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "replace",
+    "encabezado",
+    "incabezado"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "esérski",
+    "zesersky"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "te ce ese",
+    "tcs"
+   ]
+  ]
+ }
+}
