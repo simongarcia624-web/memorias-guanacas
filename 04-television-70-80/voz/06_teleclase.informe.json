@@ -1,0 +1,97 @@
+{
+ "06_teleclase_t1": {
+  "segundos": 81.7,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "béneke",
+    "beneke"
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "televisor",
+    "revisor"
+   ],
+   [
+    "replace",
+    "quizás",
+    "quizá"
+   ]
+  ]
+ },
+ "06_teleclase_t2": {
+  "segundos": 84.6,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "séptimo",
+    ""
+   ],
+   [
+    "replace",
+    "béneke",
+    "beneke"
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ]
+  ]
+ },
+ "06_teleclase_t3": {
+  "segundos": 82.0,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "béneke",
+    "beneke"
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "en",
+    ""
+   ]
+  ]
+ }
+}
