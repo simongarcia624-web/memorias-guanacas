@@ -29,6 +29,12 @@
     {
      "tipo": "A",
      "clip": "tcs_anim",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": null
     },
     {
@@ -36,9 +42,9 @@
      "clip": "c2_familias1",
      "rotulo": "Canal 2, años 80",
      "recorte": [
-      0,
-      0,
-      1,
+      0.04,
+      0.12,
+      0.96,
       0.8
      ],
      "frase": "televisión en El Salvador"
@@ -89,8 +95,7 @@
     },
     {
      "tipo": "A",
-     "clip": "mu_estadio",
-     "rotulo": "Miss Universo, San Salvador, 1975",
+     "clip": "mu_piramide",
      "recorte": [
       0,
       0.17,
@@ -117,8 +122,8 @@
     },
     {
      "tipo": "E",
-     "img": "g_tv_bn",
-     "prompt": "Un televisor en blanco y negro de los años setenta con perillas, sobre una mesa con un mantel tejido en la sala de una casa salvadoreña humilde pero ordenada; en la pantalla, una imagen con rayas de interferencia.",
+     "img": "g_vitrina56",
+     "prompt": "La vitrina de un almacén del centro de San Salvador en 1956, de noche: dos televisores nuevos encendidos detrás del vidrio y un grupo de personas en la acera mirándolos con curiosidad; señores con sombrero, niños asomándose.",
      "frase": "se encendió por primera"
     },
     {
@@ -143,9 +148,16 @@
     },
     {
      "tipo": "E",
-     "img": "g_antena",
-     "prompt": "Techo de teja de barro de una casa salvadoreña en los años setenta con una antena de televisión de varillas de aluminio; un hombre de pie en el techo la gira con las manos mientras un niño le hace señas desde el patio. Luz de la tarde.",
+     "img": "g_torre",
+     "prompt": "Una antena de transmisión de televisión de los años cincuenta, una torre metálica alta en lo alto de un edificio del centro de San Salvador, contra el cielo de la tarde; abajo se ven techos y calles.",
      "frase": "compraron un transmisor"
+    },
+    {
+     "tipo": "E",
+     "img": "g_vitrina56",
+     "prompt": "La vitrina de un almacén del centro de San Salvador en 1956, de noche: dos televisores nuevos encendidos detrás del vidrio y un grupo de personas en la acera mirándolos con curiosidad; señores con sombrero, niños asomándose.",
+     "mov": "der",
+     "frase": "la antena la regaló"
     },
     {
      "tipo": "A",
@@ -156,9 +168,9 @@
      "tipo": "A",
      "clip": "c2_aro",
      "recorte": [
-      0,
-      0,
-      1,
+      0.04,
+      0.12,
+      0.96,
       0.8
      ],
      "frase": "nació el Canal 2"
@@ -168,9 +180,9 @@
      "clip": "c2_familias1",
      "rotulo": "Canal 2, años 80",
      "recorte": [
-      0,
-      0,
-      1,
+      0.04,
+      0.12,
+      0.96,
       0.8
      ],
      "frase": "también lo fundó"
@@ -179,9 +191,9 @@
      "tipo": "A",
      "clip": "c2_familias2",
      "recorte": [
-      0,
-      0,
-      1,
+      0.04,
+      0.12,
+      0.96,
       0.8
      ],
      "frase": "al año siguiente"
@@ -230,10 +242,16 @@
     },
     {
      "tipo": "E",
+     "img": "g_conejo",
+     "prompt": "Una señora salvadoreña de los años setenta ajusta la antena de conejo encima del televisor en blanco y negro de su sala, mientras su esposo, sentado en el sillón, le indica con la mano.",
+     "frase": "moviendo la antena"
+    },
+    {
+     "tipo": "E",
      "img": "g_antena",
      "prompt": "Techo de teja de barro de una casa salvadoreña en los años setenta con una antena de televisión de varillas de aluminio; un hombre de pie en el techo la gira con las manos mientras un niño le hace señas desde el patio. Luz de la tarde.",
      "mov": "sube",
-     "frase": "moviendo la antena"
+     "frase": "hasta que la imagen"
     },
     {
      "tipo": "A",
@@ -251,6 +269,12 @@
      "tipo": "A",
      "clip": "tcs_logo",
      "rotulo": "TCS, 1988",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "se unieron oficialmente"
     }
    ],
@@ -513,21 +537,23 @@
    "texto_voz": "Número ocho: Kolashampán, el sabor de El Salvador.\n\nPocos comerciales se quedaron tanto en la memoria como los de la Kolashampán, la soda de La Cascada.\n\nEn 1984 salió al aire uno que muchos recuerdan casi de memoria. Mostraba el trabajo en el campo, el mercado, las tortillas, la gente de todos los días. Y cerraba con una frase: \"Kolashampán, el sabor de El Salvador\".\n\nLo que pocos sabían en ese entonces es que la música de ese jingle salió de una canción de una santaneca, Celina Batlle. Una canción que se llamaba \"Patria\".\n\nLa agencia de publicidad eligió su canción para el comercial, y el acuerdo lo hicieron su papá y su tío, sin consultarla a ella. Y el jingle se grabó en un estudio que tiene mucho que ver con este video: el de Güili Maldonado.\n\nDurante décadas, casi nadie supo quién estaba detrás de esa música. Fue hasta 2020 que se hizo público que la canción era suya.\n\nPor eso, para tantos salvadoreños que se fueron del país, escuchar ese jingle no es escuchar un anuncio. Es escuchar un pedacito de su tierra.\n\nY a mediados de los ochenta llegó otro comercial que también se volvió inolvidable: hasta Kiko, el del Chavo del Ocho, anunció la Kolashampán de litro.\n\nHoy la Kolashampán se sigue tomando. Pero los que crecieron con ella saben que el sabor también venía con esa canción.\n\nY la canción tampoco se quedó quieta: años después, los Hermanos Flores grabaron una versión en cumbia.",
    "sonidos": [
     {
-     "despues": "con una frase Kolashanpan el sabor de El Salvador",
+     "despues": "el sabor",
      "que": "final del comercial de 1984 · clip 5fBBywdHVG0, falta bajarlo",
      "clip": "kola84",
      "desde": 50.4,
      "dur": 9.4,
      "marco": true,
-     "rotulo": "Comercial de Kolashanpan, 1984"
+     "rotulo": "Comercial de Kolashanpan, 1984",
+     "tras": "y cerraba con una frase"
     },
     {
-     "despues": "anunció la Kolashanpan de litro.",
+     "despues": "de litro",
      "que": "Kiko, \"un litro\" · clip 16, 3:36–4:07",
      "clip": "kola_kiko",
      "desde": 7.3,
      "dur": 5.3,
-     "marco": true
+     "marco": true,
+     "tras": "hasta Kiko el del"
     }
    ],
    "tomas": [
@@ -642,6 +668,12 @@
      "tipo": "A",
      "clip": "snowy",
      "rotulo": "Tanda comercial, 1989",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": null
     },
     {
@@ -652,12 +684,24 @@
     {
      "tipo": "A",
      "clip": "tanda89",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "desde": 10,
      "frase": "la de las mochilas"
     },
     {
      "tipo": "A",
      "clip": "tanda89",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "desde": 22,
      "frase": "la fundó en septiembre"
     },
@@ -693,17 +737,35 @@
      "tipo": "A",
      "clip": "snowy",
      "rotulo": "Tanda comercial, 1989",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "desde": 6,
      "frase": "en pleno noticiero"
     },
     {
      "tipo": "A",
      "clip": "mercantil",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "a un banco"
     },
     {
      "tipo": "A",
      "clip": "toki",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "eran anuncios hechos"
     },
     {
@@ -715,11 +777,23 @@
     {
      "tipo": "A",
      "clip": "tiopollo",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "y aunque en ese"
     },
     {
      "tipo": "A",
      "clip": "roxy",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "porque en cada uno"
     },
     {
@@ -776,7 +850,7 @@
     {
      "tipo": "F",
      "img": "p06_m82_primer_partido",
-     "frase": "nos ganó diez a"
+     "frase": "Hungría nos ganó"
     },
     {
      "tipo": "A",
@@ -923,9 +997,9 @@
      "tipo": "A",
      "clip": "c2_familias3",
      "recorte": [
-      0,
-      0,
-      1,
+      0.04,
+      0.12,
+      0.96,
       0.8
      ],
      "frase": "de quedarse en casa"
@@ -960,28 +1034,58 @@
      "tipo": "A",
      "clip": "c12_logo",
      "rotulo": "Canal 12, 1989",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": null
     },
     {
      "tipo": "A",
      "clip": "c12_promo",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "apareció un canal nuevo"
     },
     {
      "tipo": "A",
      "clip": "c12_promo",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "desde": 8,
      "frase": "nació su noticiero"
     },
     {
      "tipo": "A",
      "clip": "c12_promo",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "desde": 16,
      "frase": "una de sus caras"
     },
     {
      "tipo": "A",
      "clip": "c12_placa",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "pero el 12 no"
     },
     {
@@ -992,6 +1096,12 @@
     {
      "tipo": "A",
      "clip": "tiomemo_ninos",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "acompañaba las mañanas"
     },
     {
@@ -1113,11 +1223,23 @@
      "tipo": "A",
      "clip": "gc_entrada",
      "rotulo": "TCS, diciembre de 1988",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "una grabación de diciembre"
     },
     {
      "tipo": "A",
      "clip": "gc_ninos",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "con la entrada de"
     },
     {
@@ -1167,9 +1289,9 @@
      "tipo": "A",
      "clip": "dpt_letrero",
      "recorte": [
-      0,
-      0,
-      1,
+      0.04,
+      0.12,
+      0.96,
       0.8
      ],
      "frase": null
@@ -1177,53 +1299,113 @@
     {
      "tipo": "A",
      "clip": "dpt_3mayo",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "salió al aire por"
     },
     {
      "tipo": "A",
      "clip": "dpt_rucks87",
      "rotulo": "Domingo para Todos, 1987",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "lo creó y lo"
     },
     {
      "tipo": "A",
      "clip": "dpt_conductor",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "para todos era"
     },
     {
      "tipo": "A",
      "clip": "dpt_cobrador",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "y a su lado"
     },
     {
      "tipo": "A",
      "clip": "dpt_puertas",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "había concursos"
     },
     {
      "tipo": "A",
      "clip": "dpt_vivar",
      "rotulo": "Domingo para Todos, 1988",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "hasta Édgar Vivar"
     },
     {
      "tipo": "A",
      "clip": "dpt_publico",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "celebró su primer aniversario"
     },
     {
      "tipo": "A",
      "clip": "dpt_orquesta",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "duró hasta diciembre"
     },
     {
      "tipo": "A",
      "clip": "dpt_tribuna",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "pero los que lo"
     },
     {
      "tipo": "A",
      "clip": "dpt_set",
+     "recorte": [
+      0.05,
+      0.1,
+      0.95,
+      0.9
+     ],
      "frase": "era el programa que"
     }
    ],
@@ -1348,9 +1530,9 @@
      "tipo": "A",
      "clip": "c2_familias2",
      "recorte": [
-      0,
-      0,
-      1,
+      0.04,
+      0.12,
+      0.96,
       0.8
      ],
      "desde": 2,
@@ -1391,9 +1573,9 @@
      "tipo": "A",
      "clip": "c2_cierre",
      "recorte": [
-      0,
-      0,
-      1,
+      0.04,
+      0.12,
+      0.96,
       0.8
      ],
      "frase": "sabemos que faltaron"

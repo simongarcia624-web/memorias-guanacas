@@ -42,6 +42,8 @@ def fin_frase(palabras, frase, desde=0):
         if c >= n: break
         k += 1
     k = min(k, len(palabras) - 1)
+    for e in range(k, min(k + 6, len(palabras))):   # llegar al final de la oración
+        if re.search(r'[.!?"”»]$', palabras[e]["w"]): k = e; break
     return palabras[k]["b"], k
 
 
@@ -122,6 +124,7 @@ def armar(video, elegida, medios):
         rms_voz = float(np.sqrt(np.mean(voz[np.abs(voz) > 0.02] ** 2))) if np.any(np.abs(voz) > 0.02) else 0.1
         for so in sec.get("sonidos", []):
             if not so.get("clip"): continue
+            if so.get("tras"): _, j = anclar(pal, so["tras"], j)
             fin, j = fin_frase(pal, so["despues"], j)
             corte = min(fin + 0.12, len(voz) / SR); hueco = PAD_SON * 2 + so["dur"]
             voz = np.concatenate([voz[:int(corte * SR)], np.zeros(int(hueco * SR), np.float32), voz[int(corte * SR):]])
@@ -167,7 +170,7 @@ def armar(video, elegida, medios):
                 if d["t1"] <= h0 or d["t0"] >= h1: nuevo.append(d)
                 elif d["t0"] < h0 and d["t1"] > h1:
                     a = dict(d, t1=h0); b = dict(d, t0=h1, fade=0.3)
-                    if d.get("tipo") == "A": b["desde"] = d.get("desde", 0.0) + (h1 - d["t0"])
+                    if d.get("tipo") == "A": b["desde"] = d.get("desde", 0.0)   # el clip vuelve a empezar (puede ser más corto que la toma)
                     nuevo += [a, b]
                 elif d["t0"] < h0: nuevo.append(dict(d, t1=h0))
                 elif d["t1"] > h1: nuevo.append(dict(d, t0=h1))
