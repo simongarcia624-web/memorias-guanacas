@@ -1,0 +1,20 @@
+{
+ "00_intro_b_t1": {
+  "segundos": 31.0,
+  "diferencias": []
+ },
+ "00_intro_b_t2": {
+  "segundos": 28.4,
+  "diferencias": [
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ]
+  ]
+ },
+ "00_intro_b_t3": {
+  "segundos": 30.0,
+  "diferencias": []
+ }
+}
