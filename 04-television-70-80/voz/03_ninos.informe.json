@@ -1,0 +1,132 @@
+{
+ "03_ninos_t1": {
+  "segundos": 75.2,
+  "diferencias": [
+   [
+    "replace",
+    "número tres",
+    "n"
+   ],
+   [
+    "replace",
+    "te ce ese",
+    "tcs"
+   ]
+  ]
+ },
+ "03_ninos_t2": {
+  "segundos": 79.8,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "arístides alfaro",
+    "arista y de jalfaro"
+   ],
+   [
+    "replace",
+    "guácata",
+    "guacata"
+   ],
+   [
+    "delete",
+    "quedaron",
+    ""
+   ],
+   [
+    "replace",
+    "marachitos",
+    "marachiletos"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "delete",
+    "cipotes",
+    ""
+   ],
+   [
+    "replace",
+    "mañanas",
+    "mañana"
+   ],
+   [
+    "replace",
+    "te ce ese",
+    "t c s"
+   ]
+  ]
+ },
+ "03_ninos_t3": {
+  "segundos": 86.3,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "warts"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "estaba",
+    "estába"
+   ],
+   [
+    "replace",
+    "guácata",
+    "guacatá"
+   ],
+   [
+    "replace",
+    "recuerda",
+    "recuerde"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "te ce ese",
+    "tcs"
+   ]
+  ]
+ }
+}
