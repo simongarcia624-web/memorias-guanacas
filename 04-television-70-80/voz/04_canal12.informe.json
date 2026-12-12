@@ -1,0 +1,142 @@
+{
+ "04_canal12_t1": {
+  "segundos": 77.6,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipote"
+   ],
+   [
+    "replace",
+    "bubu",
+    "bubú"
+   ],
+   [
+    "replace",
+    "porsisoca",
+    "porcisoca"
+   ],
+   [
+    "replace",
+    "santaneco",
+    "santaneko"
+   ],
+   [
+    "replace",
+    "queda",
+    "que de"
+   ]
+  ]
+ },
+ "04_canal12_t2": {
+  "segundos": 74.3,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "doce"
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "porsisoca",
+    "por sizoca"
+   ],
+   [
+    "replace",
+    "santaneco",
+    "santaneko"
+   ],
+   [
+    "delete",
+    "todo",
+    ""
+   ],
+   [
+    "replace",
+    "humor hecho",
+    "un morecho"
+   ]
+  ]
+ },
+ "04_canal12_t3": {
+  "segundos": 77.0,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "solo",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "porsisoca",
+    "por sísoca"
+   ],
+   [
+    "replace",
+    "santaneco",
+    "santaneko"
+   ],
+   [
+    "replace",
+    "queda en",
+    "que de"
+   ]
+  ]
+ }
+}
