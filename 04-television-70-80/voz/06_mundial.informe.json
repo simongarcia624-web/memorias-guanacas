@@ -1,0 +1,117 @@
+{
+ "06_mundial_t1": {
+  "segundos": 78.7,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "diez a uno",
+    "a"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "tarde dura",
+    "tardedura"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "dos a cero",
+    ""
+   ],
+   [
+    "replace",
+    "pasarela",
+    "passarella"
+   ],
+   [
+    "delete",
+    "selecta",
+    ""
+   ],
+   [
+    "replace",
+    "don boris",
+    "domboris"
+   ]
+  ]
+ },
+ "06_mundial_t2": {
+  "segundos": 90.4,
+  "diferencias": [
+   [
+    "replace",
+    "número seis",
+    "y el"
+   ],
+   [
+    "replace",
+    "diez a uno",
+    "a"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "dos a cero",
+    "a"
+   ]
+  ]
+ },
+ "06_mundial_t3": {
+  "segundos": 101.6,
+  "diferencias": [
+   [
+    "replace",
+    "número seis",
+    "y de jalisco y de soares disturbios y lucha que se reanudaban numbero"
+   ],
+   [
+    "replace",
+    "diez a uno",
+    "a"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "dos a cero",
+    "a"
+   ],
+   [
+    "replace",
+    "pasarela",
+    "passarella"
+   ]
+  ]
+ }
+}
