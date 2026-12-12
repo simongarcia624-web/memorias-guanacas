@@ -1,0 +1,142 @@
+{
+ "07_comerciales_t1": {
+  "segundos": 75.9,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "maik maik",
+    "mike mike"
+   ],
+   [
+    "replace",
+    "bajáia",
+    "bahaya"
+   ],
+   [
+    "replace",
+    "estaba sein",
+    "estabas en"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "adóc",
+    "a doc"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ },
+ "07_comerciales_t2": {
+  "segundos": 69.1,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ],
+   [
+    "replace",
+    "maik maik",
+    "mike mike"
+   ],
+   [
+    "replace",
+    "elías",
+    "elias"
+   ],
+   [
+    "replace",
+    "bajáia",
+    "bahaya"
+   ],
+   [
+    "replace",
+    "sein yaks",
+    "saint jacks"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "adóc",
+    "a doc"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "tenían una canción pegajosa que se quedaba todo el día",
+    ""
+   ]
+  ]
+ },
+ "07_comerciales_t3": {
+  "segundos": 74.4,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "maik maik",
+    "mike mike"
+   ],
+   [
+    "replace",
+    "bajáia",
+    "bahaya"
+   ],
+   [
+    "replace",
+    "sein yaks",
+    "saint jack s"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "adóc",
+    "adoc"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ]
+  ]
+ }
+}
