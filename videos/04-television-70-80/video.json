@@ -1238,11 +1238,23 @@
     {
      "tipo": "A",
      "clip": "dpt_publico",
+     "recorte": [
+      0.03,
+      0.1,
+      0.97,
+      0.82
+     ],
      "frase": "celebró su primer aniversario"
     },
     {
      "tipo": "A",
      "clip": "dpt_orquesta",
+     "recorte": [
+      0.03,
+      0.1,
+      0.97,
+      0.82
+     ],
      "frase": "duró hasta diciembre"
     },
     {
