@@ -11,6 +11,10 @@ plan, audio, total, pal = armar(v, elegida, m)
 json.dump({"total": total, "plan": plan}, open(os.path.join(out, "plan.json"), "w"), ensure_ascii=False)
 json.dump(pal, open(os.path.join(out, "palabras.json"), "w", encoding="utf-8"), ensure_ascii=False)
 guardar_audio(audio, os.path.join(out, "audio.wav"))
+# en la rama medios solo entra un archivo de menos de 100 MB: se guarda en FLAC (sin pérdida) y se borra el WAV
+import subprocess
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(out, "audio.wav"), "-c:a", "flac", os.path.join(out, "audio.flac")], check=True)
+os.remove(os.path.join(out, "audio.wav"))
 
 # subtítulos exactos del guion (frases de hasta ~42 caracteres)
 def hms(t): h = int(t // 3600); mi = int(t % 3600 // 60); s = t % 60; return f"{h:02d}:{mi:02d}:{int(s):02d},{int((s % 1) * 1000):03d}"
