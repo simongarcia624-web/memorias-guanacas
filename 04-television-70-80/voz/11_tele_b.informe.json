@@ -1,0 +1,97 @@
+{
+ "11_tele_b_t2": {
+  "segundos": 78.3,
+  "diferencias": [
+   [
+    "delete",
+    "número once",
+    ""
+   ],
+   [
+    "replace",
+    "esérski",
+    "esersky"
+   ],
+   [
+    "delete",
+    "casas quien tenía uno terminaba con la sala llena de",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "colores",
+    "color en"
+   ],
+   [
+    "delete",
+    "muchas casas los colores",
+    ""
+   ],
+   [
+    "replace",
+    "bailar",
+    "vaidar"
+   ],
+   [
+    "replace",
+    "unieron",
+    "hundieron"
+   ],
+   [
+    "replace",
+    "salvadoreña",
+    "salvadoréña"
+   ],
+   [
+    "replace",
+    "te ce ese",
+    "tcs"
+   ]
+  ]
+ },
+ "11_tele_b_t3": {
+  "segundos": 83.6,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "replace",
+    "esérski",
+    "zezersky"
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "salvadoreña",
+    "salvadorena"
+   ],
+   [
+    "replace",
+    "te ce ese",
+    "tss"
+   ]
+  ]
+ }
+}
