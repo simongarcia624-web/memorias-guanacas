@@ -17,12 +17,13 @@
      "desde": 22.3,
      "dur": 6.0,
      "recorte": [
+      0.145,
       0,
-      0,
-      1,
-      0.8
+      0.845,
+      0.79
      ],
-     "rotulo": "Canal 2, años 80"
+     "rotulo": "Canal 2, años 80",
+     "cy": 0.3
     }
    ],
    "tomas": [
@@ -42,11 +43,12 @@
      "clip": "c2_familias1",
      "rotulo": "Canal 2, años 80",
      "recorte": [
-      0.04,
-      0.12,
-      0.96,
-      0.8
+      0.145,
+      0,
+      0.845,
+      0.79
      ],
+     "cy": 0.3,
      "frase": "televisión en El Salvador"
     },
     {
@@ -79,7 +81,7 @@
     },
     {
      "tipo": "A",
-     "clip": "ji_ninos",
+     "clip": "ji_estudio",
      "frase": "los payasos de los"
     },
     {
@@ -98,8 +100,8 @@
      "clip": "mu_piramide",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": "con imágenes reales"
@@ -122,8 +124,8 @@
     },
     {
      "tipo": "E",
-     "img": "g_vitrina56",
-     "prompt": "La vitrina de un almacén del centro de San Salvador en 1956, de noche: dos televisores nuevos encendidos detrás del vidrio y un grupo de personas en la acera mirándolos con curiosidad; señores con sombrero, niños asomándose. La vitrina NO tiene ningún letrero, nombre ni texto: vidrio limpio y fachada lisa.",
+     "img": "g_tv_bn",
+     "prompt": "Un televisor en blanco y negro de los años setenta con perillas, sobre una mesa con un mantel tejido en la sala de una casa salvadoreña humilde pero ordenada; en la pantalla, una imagen con rayas de interferencia.",
      "frase": "se encendió por primera"
     },
     {
@@ -135,8 +137,8 @@
     },
     {
      "tipo": "E",
-     "img": "g_tv_bn",
-     "prompt": "Un televisor en blanco y negro de los años setenta con perillas, sobre una mesa con un mantel tejido en la sala de una casa salvadoreña humilde pero ordenada; en la pantalla, una imagen con rayas de interferencia.",
+     "img": "g_sala_vacia",
+     "prompt": "La sala de una casa salvadoreña de los años ochenta, vacía al atardecer, con el televisor de perillas apagado y una antena de conejo encima.",
      "mov": "push",
      "frase": "eran apenas dos horas"
     },
@@ -154,8 +156,8 @@
     },
     {
      "tipo": "E",
-     "img": "g_vitrina56",
-     "prompt": "La vitrina de un almacén del centro de San Salvador en 1956, de noche: dos televisores nuevos encendidos detrás del vidrio y un grupo de personas en la acera mirándolos con curiosidad; señores con sombrero, niños asomándose. La vitrina NO tiene ningún letrero, nombre ni texto: vidrio limpio y fachada lisa.",
+     "img": "g_torre",
+     "prompt": "Una antena de transmisión de televisión de los años cincuenta, una torre metálica alta en lo alto de un edificio del centro de San Salvador, contra el cielo de la tarde; abajo se ven techos y calles.",
      "mov": "der",
      "frase": "la antena la regaló"
     },
@@ -168,11 +170,12 @@
      "tipo": "A",
      "clip": "c2_aro",
      "recorte": [
-      0.04,
-      0.12,
-      0.96,
-      0.8
+      0.145,
+      0,
+      0.845,
+      0.79
      ],
+     "cy": 0.3,
      "frase": "nació el Canal 2"
     },
     {
@@ -180,22 +183,24 @@
      "clip": "c2_familias1",
      "rotulo": "Canal 2, años 80",
      "recorte": [
-      0.04,
-      0.12,
-      0.96,
-      0.8
+      0.145,
+      0,
+      0.845,
+      0.79
      ],
+     "cy": 0.3,
      "frase": "también lo fundó"
     },
     {
      "tipo": "A",
      "clip": "c2_familias2",
      "recorte": [
-      0.04,
-      0.12,
-      0.96,
-      0.8
+      0.145,
+      0,
+      0.845,
+      0.79
      ],
+     "cy": 0.3,
      "frase": "al año siguiente"
     },
     {
@@ -401,8 +406,8 @@
      "rotulo": "Miss Universo, San Salvador, 1975",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": null
@@ -412,8 +417,8 @@
      "clip": "mu_piramide",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": "los ojos del mundo"
@@ -428,8 +433,8 @@
      "clip": "mu_trajes",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": "fue la primera vez"
@@ -439,8 +444,8 @@
      "clip": "mu_bandas",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": "candidatas de todo"
@@ -450,8 +455,8 @@
      "clip": "mu_satelite",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": "vía satélite"
@@ -461,8 +466,8 @@
      "clip": "mu_publico",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": "para un país"
@@ -472,8 +477,8 @@
      "clip": "mu_plumas",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": "delegaciones y visitantes"
@@ -488,8 +493,8 @@
      "clip": "mu_presentador",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": "y lo condujo"
@@ -499,8 +504,8 @@
      "clip": "mu_titulo",
      "recorte": [
       0,
-      0.17,
-      1,
+      0.2,
+      0.85,
       1
      ],
      "frase": "como comentarista"
@@ -997,11 +1002,12 @@
      "tipo": "A",
      "clip": "c2_familias3",
      "recorte": [
-      0.04,
-      0.12,
-      0.96,
-      0.8
+      0.145,
+      0,
+      0.845,
+      0.79
      ],
+     "cy": 0.3,
      "frase": "de quedarse en casa"
     }
    ],
@@ -1276,12 +1282,13 @@
      "desde": 7.3,
      "dur": 7.0,
      "recorte": [
+      0.145,
       0,
-      0,
-      1,
-      0.8
+      0.845,
+      0.79
      ],
-     "rotulo": "Promoción de Canal 2"
+     "rotulo": "Promoción de Canal 2",
+     "cy": 0.3
     }
    ],
    "tomas": [
@@ -1289,11 +1296,12 @@
      "tipo": "A",
      "clip": "dpt_letrero",
      "recorte": [
-      0.04,
-      0.12,
-      0.96,
-      0.8
+      0.145,
+      0,
+      0.845,
+      0.79
      ],
+     "cy": 0.3,
      "frase": null
     },
     {
@@ -1530,11 +1538,12 @@
      "tipo": "A",
      "clip": "c2_familias2",
      "recorte": [
-      0.04,
-      0.12,
-      0.96,
-      0.8
+      0.145,
+      0,
+      0.845,
+      0.79
      ],
+     "cy": 0.3,
      "desde": 2,
      "frase": "programas que se veían"
     },
@@ -1573,11 +1582,12 @@
      "tipo": "A",
      "clip": "c2_cierre",
      "recorte": [
-      0.04,
-      0.12,
-      0.96,
-      0.8
+      0.145,
+      0,
+      0.845,
+      0.79
      ],
+     "cy": 0.3,
      "frase": "sabemos que faltaron"
     },
     {
