@@ -1,0 +1,77 @@
+{
+ "99_cierre_t1": {
+  "segundos": 41.9,
+  "diferencias": [
+   [
+    "replace",
+    "quizás",
+    "quizá"
+   ],
+   [
+    "replace",
+    "ahora",
+    "ahorá"
+   ]
+  ]
+ },
+ "99_cierre_t2": {
+  "segundos": 46.7,
+  "diferencias": [
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "guácata",
+    "guacata"
+   ],
+   [
+    "replace",
+    "veías",
+    "veía"
+   ],
+   [
+    "replace",
+    "telenovelas",
+    "telenoelas"
+   ],
+   [
+    "replace",
+    "agregarías",
+    "agregaría"
+   ],
+   [
+    "replace",
+    "contanos",
+    "contando"
+   ]
+  ]
+ },
+ "99_cierre_t3": {
+  "segundos": 41.0,
+  "diferencias": [
+   [
+    "replace",
+    "setenta",
+    "setentas"
+   ],
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ]
+  ]
+ }
+}
