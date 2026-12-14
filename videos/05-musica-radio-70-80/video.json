@@ -919,14 +919,7 @@
      "desde": 18,
      "dur": 11,
      "despues": "en una entrevista",
-     "video": "m28_fidelina",
-     "video_desde": 5,
-     "recorte": [
-      0.15,
-      0.1,
-      0.85,
-      0.9
-     ],
+     "video": "v_fidelina",
      "rotulo": "Doña María Fidelina"
     },
     {
