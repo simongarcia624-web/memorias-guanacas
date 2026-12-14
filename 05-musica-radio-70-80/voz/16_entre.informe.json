@@ -1,0 +1,132 @@
+{
+ "16_entre_t1": {
+  "segundos": 54.6,
+  "diferencias": [
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "rayovác",
+    "rayo vac"
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "replace",
+    "al corre patín",
+    "correpatín"
+   ],
+   [
+    "replace",
+    "breik dans",
+    "break dance"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "hogar",
+    "lugar"
+   ]
+  ]
+ },
+ "16_entre_t2": {
+  "segundos": 51.3,
+  "diferencias": [
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "replace",
+    "rayovác",
+    "rayobac"
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "replace",
+    "breik dans",
+    "breakdance"
+   ],
+   [
+    "replace",
+    "para",
+    "a"
+   ]
+  ]
+ },
+ "16_entre_t3": {
+  "segundos": 43.3,
+  "diferencias": [
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "replace",
+    "rayovác",
+    "rayovac"
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "replace",
+    "corre patín",
+    "correpatín"
+   ],
+   [
+    "replace",
+    "breik dans",
+    "breakdance"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "para",
+    "a"
+   ],
+   [
+    "replace",
+    "hogar",
+    "lugar"
+   ],
+   [
+    "replace",
+    "cerca",
+    "ser que"
+   ]
+  ]
+ }
+}
