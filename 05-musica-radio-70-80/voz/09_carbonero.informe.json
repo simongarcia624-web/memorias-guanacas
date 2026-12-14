@@ -1,0 +1,92 @@
+{
+ "09_carbonero_t1": {
+  "segundos": 41.1,
+  "diferencias": [
+   [
+    "replace",
+    "número nueve",
+    "n"
+   ],
+   [
+    "insert",
+    "",
+    "n"
+   ],
+   [
+    "replace",
+    "trescientas",
+    "trecientas"
+   ]
+  ]
+ },
+ "09_carbonero_t2": {
+  "segundos": 44.7,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "replace",
+    "santaneco",
+    "santaneko"
+   ],
+   [
+    "delete",
+    "trescientas",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "estados unidos",
+    "eeuu"
+   ]
+  ]
+ },
+ "09_carbonero_t3": {
+  "segundos": 40.1,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "replace",
+    "compuso",
+    "composo"
+   ],
+   [
+    "replace",
+    "santaneco",
+    "santaneko"
+   ],
+   [
+    "delete",
+    "trescientas",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ }
+}
