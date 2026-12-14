@@ -1,0 +1,77 @@
+{
+ "01_la_bala_t1": {
+  "segundos": 86.1,
+  "diferencias": [
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "dicesa",
+    "di cesa"
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "ligia de flores viuda de tito flores lo resumió así la cumbia es el ritmo que sigue reinando en todas las celebraciones de los salvadoreños",
+    ""
+   ]
+  ]
+ },
+ "01_la_bala_t2": {
+  "segundos": 65.9,
+  "diferencias": [
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "arreglo",
+    "arrengo"
+   ],
+   [
+    "replace",
+    "dicesa",
+    "di cesa"
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ]
+  ]
+ },
+ "01_la_bala_t3": {
+  "segundos": 72.7,
+  "diferencias": [
+   [
+    "delete",
+    "número uno",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "afuera",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ]
+  ]
+ }
+}
