@@ -1,0 +1,5 @@
+# Lista de clips para BAJAR_CLIPS.bat (la escribe Claude para cada video)
+# Primera linea: la carpeta donde se guardan. Despues: nombre | enlace | desde | hasta
+# (desde y hasta en minutos:segundos; si se dejan vacios, baja el video entero)
+carpeta=C:\Users\NoxiePC\Descargas\Memorias Guanacas\Archivo\prueba
+prueba_canal2 | https://www.youtube.com/watch?v=FnzGhXF9QIc | 0:10 | 0:20

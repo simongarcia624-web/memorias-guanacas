@@ -32,7 +32,10 @@ Más del 70 % del valor de un video depende de que lo que decimos sea exacto. El
 - Voz: Gemini TTS `gemini-2.5-pro-tts`, voz **Iapetus**, acento salvadoreño muy marcado (`motor/voz_estilo.txt`),
   6 % más rápida y pausas de hasta 0,55 s. Mismo narrador y tono en todo el video.
 - **Al menos 40 % de material real de archivo** (fotos y videos de la época). Se puede sacar de cualquier lado:
-  YouTube, Facebook, TikTok, Instagram, blogs; no importa la marca de agua. Se baja con `pedidos/archivo-*.json`.
+  YouTube, Facebook, TikTok, Instagram, blogs; no importa la marca de agua. Los clips de video se bajan en la PC de Simon
+  (la nube está bloqueada por YouTube): Claude escribe `Sistema\descargas\lista.txt` (carpeta= + `nombre | enlace | desde | hasta`)
+  y Simon hace doble clic en `BAJAR_CLIPS.bat` (yt-dlp + ffmpeg oficiales; guarda mp4 con audio en `Archivo\<tema>`).
+  Fotos sueltas: `pedidos/archivo-*.json`.
   Los clips se muestran **a pantalla completa** siempre que se pueda (marco solo si la imagen es muy chica o tiene
   agregados que no se pueden recortar). Fuera de los momentos [SUENA], los clips van sin su audio.
 - Imágenes generadas (el resto): C comida actual, E recreación documental de los 80 (casas humildes pero dignas, nada de
