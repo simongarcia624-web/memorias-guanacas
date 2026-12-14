@@ -1,0 +1,127 @@
+{
+ "08_oriente_t1": {
+  "segundos": 69.3,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y seis",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "locutor",
+    "ocutor"
+   ],
+   [
+    "delete",
+    "neto",
+    ""
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ]
+  ]
+ },
+ "08_oriente_t2": {
+  "segundos": 77.9,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y seis",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "locutor",
+    ""
+   ],
+   [
+    "replace",
+    "chaparrastique",
+    "chaparrastí que"
+   ],
+   [
+    "delete",
+    "neto",
+    ""
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ]
+  ]
+ },
+ "08_oriente_t3": {
+  "segundos": 73.2,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y seis",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "locutor",
+    "ocutor"
+   ],
+   [
+    "insert",
+    "",
+    "el"
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ]
+  ]
+ }
+}
