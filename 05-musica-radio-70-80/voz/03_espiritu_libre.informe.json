@@ -1,0 +1,52 @@
+{
+ "03_espiritu_libre_t1": {
+  "segundos": 50.9,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ },
+ "03_espiritu_libre_t2": {
+  "segundos": 43.1,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ },
+ "03_espiritu_libre_t3": {
+  "segundos": 46.1,
+  "diferencias": [
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ }
+}
