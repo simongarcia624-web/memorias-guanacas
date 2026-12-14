@@ -1,0 +1,62 @@
+{
+ "10_pais_t1": {
+  "segundos": 50.7,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "inumero"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "playas",
+    "playa"
+   ]
+  ]
+ },
+ "10_pais_t2": {
+  "segundos": 47.1,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "inumero"
+   ],
+   [
+    "replace",
+    "setenta",
+    "setentas"
+   ],
+   [
+    "replace",
+    "playas",
+    "playa"
+   ]
+  ]
+ },
+ "10_pais_t3": {
+  "segundos": 47.2,
+  "diferencias": [
+   [
+    "replace",
+    "número diez",
+    "ii"
+   ],
+   [
+    "replace",
+    "de la polío",
+    "del apolyo"
+   ],
+   [
+    "replace",
+    "playas",
+    "playa"
+   ]
+  ]
+ }
+}
