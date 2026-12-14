@@ -67,3 +67,39 @@ def sombra_lateral(im, lado, ancho=0.55, fuerza=170):
     a = np.clip((xs - (1 - ancho)) / ancho, 0, 1) if lado == 'der' else np.clip((ancho - xs) / ancho, 0, 1)
     g[:] = a ** 1.3 * fuerza
     capa = Image.new('RGBA', im.size, (0, 0, 0, 0)); capa.putalpha(Image.fromarray(g.astype(np.uint8))); im.alpha_composite(capa)
+
+
+# ---- Versión final del canal (video 04): tele espejada a la derecha, texto a la izquierda, bandera arriba a la derecha ----
+BANDERA = 'herramientas/bandera_sv.png'
+
+
+def preparar_derecha(img_base='mini_tele_sola', quad=((935, 495), (1765, 515), (1775, 1190), (938, 1188)), crop_x=640, crop_y=300, ancho=2000):
+    """Espeja la imagen base (tele centrada-izquierda) para que la tele quede a la derecha. quad = esquinas de la pantalla
+    medidas a mano sobre la base original (TL, TR, BR, BL) con una grilla dibujada encima."""
+    src = cv2.imread(B + img_base + '.jpg'); W = src.shape[1]
+    cv2.imwrite(B + img_base + '_der.jpg', cv2.flip(src, 1))
+    q = quad
+    BASES['der'] = dict(img=img_base + '_der', quad=[(W-1-q[1][0], q[1][1]), (W-1-q[0][0], q[0][1]), (W-1-q[3][0], q[3][1]), (W-1-q[2][0], q[2][1])],
+                        rad=60, crop=(W - crop_x - ancho, crop_y, ancho))
+
+
+def bandera(im, D=150, margen=34):
+    x, y = im.size[0] - margen - D, 30
+    fl = Image.open(BANDERA).convert('RGBA').resize((D, D), Image.LANCZOS)
+    m = Image.new('L', (D, D), 0); ImageDraw.Draw(m).ellipse((0, 0, D-1, D-1), fill=255)
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((x+5, y+7, x+D+11, y+D+13), fill=(0, 0, 0, 160))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
+    ImageDraw.Draw(im).ellipse((x-6, y-6, x+D+5, y+D+5), fill='white'); im.paste(fl, (x, y), m)
+
+
+def miniatura(salida, clip, t, rec=None, arriba=('LA TELE', 'DE LOS'), grande='70 Y 80', etiqueta_txt='¿TE ACORDÁS?'):
+    """Ej.: preparar_derecha(); miniatura('mini_A.jpg', 'fds_set', 1.2). clip = archivo real en A, t = segundo del cuadro."""
+    im = pantalla('der', cuadro(clip, t, rec)).convert('RGBA')
+    sombra_lateral(im, 'izq', 0.5, 150)
+    d = ImageDraw.Draw(im); X = 40; y = 34
+    for l in arriba:
+        y = texto(d, (X, y), l, 104, 'white')[3] + 2
+    b = texto(d, (X, y - 8), grande, 182, (255, 214, 0), borde=12)
+    etiqueta(im, (X, b[3] + 14), etiqueta_txt, 56)
+    bandera(im)
+    im.convert('RGB').save(salida, quality=94)
