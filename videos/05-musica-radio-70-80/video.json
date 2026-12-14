@@ -172,7 +172,7 @@
     },
     {
      "tipo": "F",
-     "img": "f43",
+     "img": "f43c",
      "frase": "Música y novelas",
      "mov": "baja",
      "rotulo": "Elenco de radionovelas de YSEB, 1960"
@@ -227,7 +227,7 @@
      "tipo": "A",
      "clip": "h01_todo_queda",
      "frase": "Los dos salieron",
-     "desde": 12,
+     "desde": 90,
      "recorte": [
       0.1333,
       0.1389,
@@ -237,7 +237,7 @@
     },
     {
      "tipo": "F",
-     "img": "f43",
+     "img": "f43c",
      "frase": "Aniceto Porsisoca también",
      "mov": "baja",
      "rotulo": "YSEB, 1960: Pánfilo y Doña Terésfora, de pie y sentada"
@@ -246,7 +246,7 @@
      "tipo": "A",
      "clip": "h01_todo_queda",
      "frase": "Con los años",
-     "desde": 2,
+     "desde": 42,
      "recorte": [
       0.1333,
       0.1389,
@@ -306,7 +306,7 @@
      "tipo": "E",
      "img": "g_tienda_discos",
      "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: es el interior de una tienda de discos en San Salvador a fines de los 70: estantes de madera llenos de discos LP, un mostrador de vidrio, un tocadiscos y unos audífonos grandes sobre el mostrador; un joven revisa discos. SIN letras, SIN logos, SIN números, SIN carteles.",
-     "frase": "llegó a tener",
+     "frase": "un bar musical",
      "mov": "lento"
     },
     {
@@ -574,7 +574,7 @@
      "clip": "m24_chanchonas",
      "desde": 0,
      "dur": 6,
-     "despues": "compitieron treinta y seis grupos",
+     "despues": "solo para ellas",
      "rotulo": "Así suena una chanchona (grabación actual)"
     },
     {

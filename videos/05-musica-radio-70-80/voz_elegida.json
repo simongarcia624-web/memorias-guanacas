@@ -1,0 +1,56 @@
+{
+ "00_intro": {
+  "toma": 1
+ },
+ "01_la_bala": {
+  "toma": 2
+ },
+ "02_gol_kl": {
+  "toma": 2
+ },
+ "03_espiritu_libre": {
+  "toma": 1
+ },
+ "04_buenas_epocas": {
+  "toma": 1
+ },
+ "05_casete": {
+  "toma": 1
+ },
+ "06_femenina": {
+  "toma": 3
+ },
+ "07_escenarios": {
+  "toma": 1
+ },
+ "08_oriente": {
+  "toma": 3
+ },
+ "09_carbonero": {
+  "toma": 3
+ },
+ "10_pais": {
+  "toma": 1
+ },
+ "11_orquestas": {
+  "toma": 2
+ },
+ "12_afuera": {
+  "toma": 1
+ },
+ "13_tiendas": {
+  "toma": 2
+ },
+ "14_humor": {
+  "toma": 1
+ },
+ "15_radio_casa": {
+  "toma": 1
+ },
+ "16_entre": {
+  "toma": 1
+ },
+ "99_cierre": {
+  "toma": 3
+ }
+}
