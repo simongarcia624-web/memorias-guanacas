@@ -1,0 +1,57 @@
+{
+ "04_buenas_epocas_t1": {
+  "segundos": 49.0,
+  "diferencias": [
+   [
+    "replace",
+    "líverpul",
+    "liverpul"
+   ],
+   [
+    "replace",
+    "los",
+    "las"
+   ]
+  ]
+ },
+ "04_buenas_epocas_t2": {
+  "segundos": 48.4,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "bits",
+    "beats"
+   ],
+   [
+    "replace",
+    "líverpul",
+    "liverpool"
+   ]
+  ]
+ },
+ "04_buenas_epocas_t3": {
+  "segundos": 50.1,
+  "diferencias": [
+   [
+    "replace",
+    "líverpul",
+    "liverpool"
+   ]
+  ]
+ }
+}
