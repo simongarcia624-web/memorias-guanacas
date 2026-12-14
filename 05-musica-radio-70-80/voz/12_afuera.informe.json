@@ -1,0 +1,91 @@
+{
+ "12_afuera_t1": {
+  "segundos": 38.3,
+  "diferencias": []
+ },
+ "12_afuera_t2": {
+  "segundos": 32.3,
+  "diferencias": [
+   [
+    "delete",
+    "número doce",
+    ""
+   ],
+   [
+    "replace",
+    "ka ele",
+    "kl"
+   ],
+   [
+    "replace",
+    "mocedades",
+    "mossedades"
+   ],
+   [
+    "replace",
+    "cuín",
+    "queen"
+   ],
+   [
+    "replace",
+    "locutor",
+    "ocultor"
+   ],
+   [
+    "replace",
+    "estivi uónder",
+    "stevie wonder"
+   ],
+   [
+    "replace",
+    "já",
+    "ha"
+   ],
+   [
+    "delete",
+    "grabara",
+    ""
+   ]
+  ]
+ },
+ "12_afuera_t3": {
+  "segundos": 42.2,
+  "diferencias": [
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "ka ele",
+    "kl"
+   ],
+   [
+    "replace",
+    "mocedades",
+    "mossedades"
+   ],
+   [
+    "replace",
+    "cuín",
+    "queen"
+   ],
+   [
+    "replace",
+    "estivi uónder",
+    "stevie wonder"
+   ],
+   [
+    "replace",
+    "a já",
+    "yaja"
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ]
+  ]
+ }
+}
