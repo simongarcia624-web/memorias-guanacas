@@ -1,0 +1,217 @@
+{
+ "05_casete_t1": {
+  "segundos": 55.9,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "replace",
+    "locutor",
+    "ocultor"
+   ],
+   [
+    "replace",
+    "casetes",
+    "cassettes"
+   ],
+   [
+    "replace",
+    "bran",
+    "brandt"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y nueve",
+    ""
+   ],
+   [
+    "replace",
+    "soyapango",
+    "soya pango"
+   ],
+   [
+    "replace",
+    "martín",
+    "martin"
+   ],
+   [
+    "replace",
+    "bran",
+    "brand"
+   ],
+   [
+    "replace",
+    "ochenta vam",
+    "v a m"
+   ],
+   [
+    "replace",
+    "casetes",
+    "cassettes"
+   ]
+  ]
+ },
+ "05_casete_t2": {
+  "segundos": 60.8,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "replace",
+    "casete",
+    "cassettes"
+   ],
+   [
+    "replace",
+    "casetes",
+    "cassettes"
+   ],
+   [
+    "replace",
+    "vam",
+    "bam"
+   ],
+   [
+    "replace",
+    "bran",
+    "brand"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y nueve",
+    ""
+   ],
+   [
+    "replace",
+    "soyapango",
+    "soya pango"
+   ],
+   [
+    "replace",
+    "bran",
+    "brand"
+   ],
+   [
+    "replace",
+    "ochenta vam",
+    "bam"
+   ],
+   [
+    "replace",
+    "casetes",
+    "cassettes"
+   ],
+   [
+    "replace",
+    "oírlos",
+    "irlos"
+   ]
+  ]
+ },
+ "05_casete_t3": {
+  "segundos": 56.4,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "replace",
+    "casetes",
+    "cassettes"
+   ],
+   [
+    "replace",
+    "bran",
+    "brand"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y nueve",
+    ""
+   ],
+   [
+    "replace",
+    "martín",
+    "marcos"
+   ],
+   [
+    "replace",
+    "bran",
+    "brand"
+   ],
+   [
+    "replace",
+    "ochenta vam",
+    "v a m"
+   ],
+   [
+    "replace",
+    "casetes",
+    "cassettes"
+   ]
+  ]
+ }
+}
