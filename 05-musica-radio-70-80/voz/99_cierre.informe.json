@@ -1,0 +1,127 @@
+{
+ "99_cierre_t1": {
+  "segundos": 34.5,
+  "diferencias": [
+   [
+    "replace",
+    "setenta",
+    "s"
+   ],
+   [
+    "replace",
+    "ochenta",
+    "s"
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "replace",
+    "ka ele",
+    "k l"
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "replace",
+    "emisora",
+    "emisor"
+   ]
+  ]
+ },
+ "99_cierre_t2": {
+  "segundos": 37.1,
+  "diferencias": [
+   [
+    "replace",
+    "setenta",
+    "s"
+   ],
+   [
+    "replace",
+    "ochenta",
+    "s"
+   ],
+   [
+    "replace",
+    "encendido",
+    "incendido"
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "replace",
+    "ka ele",
+    "k l"
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "replace",
+    "guardada",
+    "guardadas"
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ },
+ "99_cierre_t3": {
+  "segundos": 39.5,
+  "diferencias": [
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ],
+   [
+    "replace",
+    "ka ele",
+    "cael"
+   ],
+   [
+    "replace",
+    "santa ana",
+    "santana"
+   ],
+   [
+    "replace",
+    "guardada",
+    "guardadas"
+   ],
+   [
+    "replace",
+    "casete",
+    "cassette"
+   ]
+  ]
+ }
+}
