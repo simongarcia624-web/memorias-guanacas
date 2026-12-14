@@ -551,7 +551,7 @@
     {
      "tipo": "E",
      "img": "g_concurso",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: un escenario sencillo al aire libre en San Miguel a fines de los 60, con un grupo de chanchona tocando ante un micrófono de radio antiguo y público de pueblo. Blanco y negro suave. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: un escenario sencillo al aire libre en San Miguel a fines de los 60: una chanchona de cuatro músicos (dos violines, una guitarra y un contrabajo grande de madera; SIN acordeones, SIN trompetas) toca frente a un micrófono de radio antiguo, con público de pueblo alrededor. Blanco y negro suave. SIN letras, SIN logos, SIN números, SIN carteles.",
      "frase": "Radio Chaparrastique lanzó",
      "mov": "lento"
     },
@@ -860,7 +860,7 @@
     {
      "tipo": "E",
      "img": "g_estadio_radio",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: tribuna del Estadio Cuscatlán a fines de los 70, un aficionado salvadoreño con un radio de transistores pegado a la oreja durante el partido. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: tribuna del Estadio Cuscatlán a fines de los 70. Un aficionado salvadoreño sostiene con las dos manos, sobre las rodillas, un radio de transistores rectangular grande con antena larga, y se inclina para escucharlo mientras mira la cancha. El radio es claramente un radio de los 70, del tamaño de un libro grueso, NO un teléfono. SIN letras, SIN logos, SIN números, SIN carteles.",
      "frase": "El programa transmitía",
      "mov": "lento"
     },
