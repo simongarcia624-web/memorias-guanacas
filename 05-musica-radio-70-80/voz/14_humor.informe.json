@@ -1,0 +1,152 @@
+{
+ "14_humor_t1": {
+  "segundos": 72.3,
+  "diferencias": [
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "replace",
+    "terésfora",
+    "teresfora"
+   ],
+   [
+    "replace",
+    "ye ese ka ele",
+    "yskl"
+   ],
+   [
+    "replace",
+    "bojórquez",
+    "bojorquez"
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "replace",
+    "terésfora",
+    "teresfora"
+   ],
+   [
+    "replace",
+    "yanes",
+    "yánez"
+   ],
+   [
+    "replace",
+    "porsisoca",
+    "porcisoca"
+   ],
+   [
+    "replace",
+    "santaneco",
+    "santaneko"
+   ],
+   [
+    "replace",
+    "cujucuyo",
+    "cujucullo"
+   ],
+   [
+    "replace",
+    "puesiyas",
+    "poesías"
+   ]
+  ]
+ },
+ "14_humor_t2": {
+  "segundos": 69.3,
+  "diferencias": [
+   [
+    "replace",
+    "número catorce",
+    "de la hora ójnumero"
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "replace",
+    "porsisoca",
+    "por si soca"
+   ],
+   [
+    "replace",
+    "santaneco",
+    "santaneko"
+   ],
+   [
+    "replace",
+    "cujucuyo",
+    "cujuyo"
+   ],
+   [
+    "replace",
+    "puesiyas",
+    "poesías"
+   ]
+  ]
+ },
+ "14_humor_t3": {
+  "segundos": 65.5,
+  "diferencias": [
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "replace",
+    "terésfora",
+    "teresfora"
+   ],
+   [
+    "replace",
+    "ye ese ka ele",
+    "yskl"
+   ],
+   [
+    "replace",
+    "bojórquez",
+    "bojorquez"
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "replace",
+    "terésfora",
+    "teresfora"
+   ],
+   [
+    "replace",
+    "yanes",
+    "yánez"
+   ],
+   [
+    "replace",
+    "porsisoca",
+    "porzizoca"
+   ],
+   [
+    "replace",
+    "santaneco",
+    "santaneko"
+   ],
+   [
+    "replace",
+    "puesiyas",
+    "pollizas"
+   ]
+  ]
+ }
+}
