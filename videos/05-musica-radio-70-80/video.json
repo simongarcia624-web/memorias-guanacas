@@ -518,6 +518,14 @@
    ],
    "sonidos": [
     {
+     "clip": "m32_carbonero_antiguo",
+     "desde": 19.0,
+     "dur": 8.5,
+     "despues": "con marimba",
+     "video": "v_g_carbonero",
+     "rotulo": "Marimba Panamericana, grabación antigua"
+    },
+    {
      "clip": "m05_hnos_flores_carbonero",
      "desde": 0,
      "dur": 6,
@@ -956,6 +964,15 @@
       0.9
      ],
      "rotulo": "Doña María Fidelina"
+    },
+    {
+     "clip": "m30_la_bala",
+     "desde": 10.8,
+     "dur": 9.4,
+     "despues": "los llevó afuera",
+     "video": "m04_hnos_flores_tv_c",
+     "video_desde": 5,
+     "rotulo": "\"La Bala\", Orquesta Hermanos Flores, LP de DICESA"
     }
    ],
    "placa_img": "f11"
@@ -985,7 +1002,16 @@
      "frase": "Contanos en los"
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "clip": "m30_la_bala",
+     "desde": 36.8,
+     "dur": 7,
+     "despues": "nos faltó",
+     "video": "m04_hnos_flores_tv_b",
+     "video_desde": 30
+    }
+   ]
   }
  ]
 }
