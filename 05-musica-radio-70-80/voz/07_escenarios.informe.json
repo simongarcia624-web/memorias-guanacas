@@ -1,0 +1,20 @@
+{
+ "07_escenarios_t1": {
+  "segundos": 51.3,
+  "diferencias": []
+ },
+ "07_escenarios_t2": {
+  "segundos": 51.3,
+  "diferencias": []
+ },
+ "07_escenarios_t3": {
+  "segundos": 48.7,
+  "diferencias": [
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ]
+  ]
+ }
+}
