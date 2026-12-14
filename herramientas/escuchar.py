@@ -7,7 +7,7 @@ from faster_whisper import WhisperModel
 from comun import medios, pedido, log
 
 p = pedido(); vid = p["video"]; carpeta = medios(vid, "archivo")
-m = WhisperModel("medium", device="cpu", compute_type="int8")
+m = WhisperModel(p.get("modelo", "medium"), device="cpu", compute_type="int8")
 for c in p["clips"]:
     ruta = os.path.join(carpeta, c + ".mp4")
     if not os.path.exists(ruta): log(vid, "no existe", c); continue
