@@ -1,0 +1,152 @@
+{
+ "02_gol_kl_t1": {
+  "segundos": 64.0,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "es el"
+   ],
+   [
+    "replace",
+    "ye ese ka ele",
+    "yskl"
+   ],
+   [
+    "delete",
+    "españa",
+    ""
+   ]
+  ]
+ },
+ "02_gol_kl_t2": {
+  "segundos": 64.1,
+  "diferencias": [
+   [
+    "replace",
+    "ye ese ka ele",
+    "yskl"
+   ],
+   [
+    "replace",
+    "setenta",
+    "setentas"
+   ],
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ],
+   [
+    "replace",
+    "allí",
+    "ahí"
+   ],
+   [
+    "replace",
+    "allí",
+    "ahí"
+   ]
+  ]
+ },
+ "02_gol_kl_t3": {
+  "segundos": 61.9,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "ka ele",
+    "kaele"
+   ],
+   [
+    "replace",
+    "ye ese ka ele",
+    "yskl"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "ka ele",
+    "kaele"
+   ],
+   [
+    "replace",
+    "ka ele",
+    "kaele"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "ka ele",
+    "kaele"
+   ],
+   [
+    "replace",
+    "locutor",
+    "ocutor"
+   ],
+   [
+    "replace",
+    "brizuela",
+    "brisuela"
+   ],
+   [
+    "delete",
+    "sus micrófonos pasaron voces como raúl ernesto pato alfaro",
+    ""
+   ],
+   [
+    "replace",
+    "aparicio",
+    "a parísio"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y dos",
+    ""
+   ],
+   [
+    "replace",
+    "ka ele allí",
+    "kl ahí"
+   ],
+   [
+    "replace",
+    "allí",
+    "ahí"
+   ],
+   [
+    "replace",
+    "ka ele",
+    "kl"
+   ]
+  ]
+ }
+}
