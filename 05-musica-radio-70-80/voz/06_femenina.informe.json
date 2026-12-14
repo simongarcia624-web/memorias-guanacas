@@ -1,0 +1,232 @@
+{
+ "06_femenina_t1": {
+  "segundos": 59.7,
+  "diferencias": [
+   [
+    "delete",
+    "número seis",
+    ""
+   ],
+   [
+    "replace",
+    "radionovelas",
+    "radio novelas"
+   ],
+   [
+    "replace",
+    "ákchon",
+    "action"
+   ],
+   [
+    "replace",
+    "fredi cánon",
+    "freddy cannon"
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ],
+   [
+    "replace",
+    "siéndolo",
+    "haciéndolo"
+   ],
+   [
+    "replace",
+    "ruks",
+    "rooks"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "ochenta a eme",
+    "am"
+   ],
+   [
+    "replace",
+    "efe eme",
+    "fm"
+   ],
+   [
+    "replace",
+    "efe eme",
+    "fm"
+   ],
+   [
+    "replace",
+    "cuín",
+    "queen"
+   ]
+  ]
+ },
+ "06_femenina_t2": {
+  "segundos": 64.1,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "radionovelas",
+    "radio novelas"
+   ],
+   [
+    "replace",
+    "ákchon",
+    "action"
+   ],
+   [
+    "replace",
+    "fredi cánon",
+    "freddy cannon"
+   ],
+   [
+    "replace",
+    "güili",
+    "willie"
+   ],
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ],
+   [
+    "replace",
+    "siéndolo",
+    "haciéndolo"
+   ],
+   [
+    "replace",
+    "ruks",
+    "rooks"
+   ],
+   [
+    "replace",
+    "ochenta a eme",
+    "am"
+   ],
+   [
+    "replace",
+    "efe eme",
+    "fm"
+   ],
+   [
+    "replace",
+    "efe eme",
+    "fm"
+   ],
+   [
+    "delete",
+    "locutor",
+    ""
+   ],
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "replace",
+    "cuín",
+    "queen"
+   ]
+  ]
+ },
+ "06_femenina_t3": {
+  "segundos": 54.5,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "ákchon",
+    "action"
+   ],
+   [
+    "replace",
+    "fredi cánon",
+    "freddy cannon"
+   ],
+   [
+    "replace",
+    "güili",
+    "willy"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "siéndolo",
+    "haciéndolo"
+   ],
+   [
+    "replace",
+    "ruks",
+    "rooks"
+   ],
+   [
+    "replace",
+    "ochenta a eme",
+    "am"
+   ],
+   [
+    "replace",
+    "efe eme",
+    "fm"
+   ],
+   [
+    "replace",
+    "efe eme",
+    "fm"
+   ],
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "replace",
+    "cuín",
+    "queen"
+   ]
+  ]
+ }
+}
