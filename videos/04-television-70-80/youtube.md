@@ -1,7 +1,7 @@
 # Video 04: textos para YouTube
 
-## Título
-Así era la TELEVISIÓN en El Salvador en los años 70 y 80
+## Título (publicado)
+EL SALVADOR: así era la televisión de los 70 y 80
 
 Alternativas: "11 RECUERDOS de la TELE SALVADOREÑA de los 70 y 80" · "La TELE de ANTES en El Salvador: 11 recuerdos de los 70 y 80"
 
@@ -36,7 +36,7 @@ Imágenes de archivo: grabaciones de televisión de la época compartidas por co
 televisión salvadoreña, El Salvador años 80, El Salvador años 70, nostalgia El Salvador, Canal 6 El Salvador, Canal 2 El Salvador, Canal 4, Canal 12 El Salvador, TCS, Teleprensa, teleclase, Miss Universo 1975 San Salvador, Kolashanpan comercial, Mundial 1982 El Salvador, Pelé Zapata, Jardín Infantil, Chirajito, Domingo para Todos, Fin de Semana Willie Maldonado, Tío Memo, Aniceto Porsisoca, comerciales antiguos El Salvador, recuerdos salvadoreños, Memorias Guanacas
 
 ## Miniaturas (3 para probar con "Probar y comparar" de YouTube Studio)
-A: Fin de Semana, "LA TELE DE ANTES" · B: tríptico Fin de Semana / Miss Universo / Canal 6, "¿TE ACORDÁS?" · C: logo del Canal 6 de 1973, "LA TELE DE LOS 70 Y 80"
+A (publicada): tele de época con Fin de Semana · B: con Miss Universo 1975 (para la prueba a los 3-4 días). Ambas: "LA TELE DE LOS 70 Y 80 ¿TE ACORDÁS?" + bandera
 
 ## Comentario fijado
 ¿Qué programa no te perdías por nada en tu casa? Contanos cuál era, en qué canal pasaba y desde dónde nos estás viendo.
