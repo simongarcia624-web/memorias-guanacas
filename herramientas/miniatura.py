@@ -1,10 +1,10 @@
-# Miniaturas estilo canal: televisor de época (imagen generada) mostrando un cuadro REAL de archivo + texto grande a la derecha
+# Miniaturas estilo canal: televisor de época (imagen generada) mostrando un cuadro REAL de archivo + texto grande a la IZQUIERDA (tele espejada a la derecha, bandera arriba a la derecha)
 # (blanco + año amarillo gigante + etiqueta roja). Fuente Anton (npm @fontsource/anton). Dejar libre la esquina inferior derecha.
 import cv2, numpy as np, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 B = 'medios/04-television-70-80/imagenes/'  # cambiar por el video
 A = 'medios/04-television-70-80/archivo/'
-F = '/home/claude/trabajo/fuentes/'
+F = 'motor/fuentes/'
 
 BASES = {
     'sola': dict(img='mini_tele_sola', quad=[(935, 495), (1765, 515), (1775, 1190), (938, 1188)], rad=60,

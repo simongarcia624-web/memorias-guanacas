@@ -60,7 +60,7 @@ Los resultados quedan en la rama `medios`, carpeta `<id>/` (nunca clonar la rama
    `medios/<id>/render/vista_previa.mp4` + `hoja_*.jpg` para revisar, y publica el video final y `subtitulos.srt` como
    Release del repo (calidad completa, sin límite de tamaño).
 9. Título, descripción con capítulos, etiquetas y miniaturas (`herramientas/miniatura.py`). El título empieza con "El Salvador"
-   (o lo dice en las primeras palabras, para que se vea en el celular) y la miniatura lleva la bandera en un círculo
-   arriba a la izquierda (`herramientas/bandera_sv.png`).
+   (o lo dice en las primeras palabras, para que se vea en el celular) y la miniatura lleva el texto a la izquierda, el objeto de época
+   (con un cuadro real de archivo) a la derecha y la bandera en un círculo arriba a la derecha (`herramientas/bandera_sv.png`).
 
 Carpeta en la PC de Simon: `C:\Users\NoxiePC\Descargas\Memorias Guanacas` (copia ordenada del sistema + videos terminados).
