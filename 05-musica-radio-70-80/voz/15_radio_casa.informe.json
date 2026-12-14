@@ -1,0 +1,122 @@
+{
+ "15_radio_casa_t1": {
+  "segundos": 70.3,
+  "diferencias": [
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "cabían",
+    "que habían"
+   ],
+   [
+    "replace",
+    "radionovelas",
+    "radio novelas"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ]
+  ]
+ },
+ "15_radio_casa_t2": {
+  "segundos": 63.0,
+  "diferencias": [
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "radionovelas",
+    "radio novelas"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ]
+  ]
+ },
+ "15_radio_casa_t3": {
+  "segundos": 61.1,
+  "diferencias": [
+   [
+    "delete",
+    "número quince un radio en cada casa a finales de los setenta el país tenía entre",
+    ""
+   ]
+  ]
+ }
+}
