@@ -71,28 +71,18 @@
      "rotulo": "Radio Nivico, 1976"
     },
     {
-     "tipo": "A",
-     "clip": "r10_consola",
+     "tipo": "E",
+     "img": "g_cabina_80",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: cabina de una radio de San Salvador a mediados de los años 80, en color: un locutor de bigote con audífonos grandes habla frente a un micrófono de radio antiguo; consola analógica con perillas, dos tornamesas, una casetera de cinta y cartuchos de cuñas en un estante; luz cálida. SIN letras, SIN logos, SIN números, SIN carteles, SIN computadoras ni pantallas.",
      "frase": "La radio servía",
-     "desde": 44,
-     "recorte": [
-      0,
-      0,
-      0.75,
-      0.75
-     ]
+     "mov": "push"
     },
     {
-     "tipo": "A",
-     "clip": "r10_consola",
+     "tipo": "F",
+     "img": "f37",
      "frase": "El parqueo de",
-     "desde": 80,
-     "recorte": [
-      0,
-      0,
-      0.75,
-      0.75
-     ]
+     "mov": "lento",
+     "rotulo": "Estudio de radio en San Salvador, 1963"
     }
    ],
    "sonidos": [
@@ -109,14 +99,7 @@
      "desde": 395.3,
      "dur": 6.7,
      "despues": "se le perdió el carro",
-     "video": "r10_consola",
-     "video_desde": 2,
-     "recorte": [
-      0,
-      0,
-      0.75,
-      0.75
-     ],
+     "video": "v_g_cabina_80",
      "rotulo": "Aviso de radio, años 80"
     }
    ],
@@ -381,14 +364,7 @@
      "desde": 371.9,
      "dur": 10,
      "despues": "para que la gente las grabara",
-     "video": "r10_consola",
-     "video_desde": 50,
-     "recorte": [
-      0,
-      0,
-      0.75,
-      0.75
-     ],
+     "video": "v_g_cabina_80",
      "rotulo": "Grabación de radio, años 80"
     }
    ],
@@ -657,28 +633,18 @@
      "mov": "lento"
     },
     {
-     "tipo": "A",
-     "clip": "r10_consola",
+     "tipo": "E",
+     "img": "g_cabina_80b",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: cabina de una radio de San Salvador a mediados de los años 80, en color: una locutora joven con audífonos grandes sonríe frente a un micrófono de radio antiguo; consola analógica con perillas, dos tornamesas, una casetera de cinta y cartuchos de cuñas en un estante; luz cálida. SIN letras, SIN logos, SIN números, SIN carteles, SIN computadoras ni pantallas.",
      "frase": "En los ochenta",
-     "desde": 0,
-     "recorte": [
-      0,
-      0,
-      0.75,
-      0.75
-     ]
+     "mov": "push"
     },
     {
-     "tipo": "A",
-     "clip": "r10_consola",
+     "tipo": "F",
+     "img": "f50",
      "frase": "AM y FM",
-     "desde": 88,
-     "recorte": [
-      0,
-      0,
-      0.75,
-      0.75
-     ]
+     "mov": "push",
+     "rotulo": "Radio Nivico, 1976"
     }
    ],
    "sonidos": [
@@ -867,8 +833,8 @@
     },
     {
      "tipo": "E",
-     "img": "g_estadio_radio",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: tribuna del Estadio Cuscatlán a fines de los 70. Un aficionado salvadoreño sostiene con las dos manos, sobre las rodillas, un radio de transistores rectangular grande con antena larga, y se inclina para escucharlo mientras mira la cancha. El radio es claramente un radio de los 70, del tamaño de un libro grueso, NO un teléfono. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "img": "g_estadio_kl",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: primer plano en la tribuna de cemento de un estadio de fútbol salvadoreño a fines de los 70: las manos de un aficionado sostienen un radio de transistores rectangular con antena larga extendida; al fondo, desenfocada por la distancia, la cancha verde y la gente en la tribuna. SIN letras, SIN logos, SIN números, SIN carteles, SIN computadoras ni pantallas.",
      "frase": "El programa transmitía",
      "mov": "lento"
     },
@@ -917,10 +883,8 @@
     },
     {
      "tipo": "A",
-     "clip": "m02_hnos_flores_foto",
+     "clip": "v_m02_bombo",
      "frase": "\"La Bala\" no",
-     "desde": 17,
-     "marco": true,
      "rotulo": "Orquesta Hermanos Flores, San Vicente"
     },
     {
