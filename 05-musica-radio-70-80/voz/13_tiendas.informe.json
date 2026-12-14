@@ -1,0 +1,132 @@
+{
+ "13_tiendas_t1": {
+  "segundos": 78.9,
+  "diferencias": [
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "replace",
+    "cuarta",
+    "ta"
+   ],
+   [
+    "replace",
+    "discohits",
+    "disco hits"
+   ],
+   [
+    "replace",
+    "discoalmacén",
+    "disco almacén"
+   ],
+   [
+    "replace",
+    "discos",
+    "disco"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "delete",
+    "salvador",
+    ""
+   ]
+  ]
+ },
+ "13_tiendas_t2": {
+  "segundos": 68.5,
+  "diferencias": [
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "replace",
+    "discos",
+    "disco"
+   ],
+   [
+    "replace",
+    "cuarta",
+    "cuerta"
+   ],
+   [
+    "replace",
+    "discohits discolito",
+    "disco hits disco lito"
+   ],
+   [
+    "replace",
+    "llegó",
+    "llamó"
+   ],
+   [
+    "replace",
+    "discoalmacén",
+    "disco almacén"
+   ],
+   [
+    "replace",
+    "discos",
+    "disco"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ]
+  ]
+ },
+ "13_tiendas_t3": {
+  "segundos": 72.6,
+  "diferencias": [
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "replace",
+    "discos",
+    "disco"
+   ],
+   [
+    "replace",
+    "cuarta",
+    "ta"
+   ],
+   [
+    "replace",
+    "discohits",
+    "disco hits"
+   ],
+   [
+    "replace",
+    "casa rivas",
+    "casarribas"
+   ],
+   [
+    "replace",
+    "discoalmacén",
+    "disco almacén"
+   ],
+   [
+    "replace",
+    "discos",
+    "disco"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ]
+  ]
+ }
+}
