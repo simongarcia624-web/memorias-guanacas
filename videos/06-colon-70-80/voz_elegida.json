@@ -1,0 +1,47 @@
+{
+ "00_intro_b": {
+  "toma": 1
+ },
+ "13_dulces": {
+  "toma": 1
+ },
+ "12_sencillo": {
+  "toma": 1
+ },
+ "11_bus": {
+  "toma": 2
+ },
+ "10_tienda": {
+  "toma": 3
+ },
+ "09_pupusa": {
+  "toma": 1
+ },
+ "08_mercado_b": {
+  "toma": 1
+ },
+ "07_cine": {
+  "toma": 1
+ },
+ "06_gasolina": {
+  "toma": 3
+ },
+ "05_concierto": {
+  "toma": 1
+ },
+ "04_carro": {
+  "toma": 1
+ },
+ "03_trabajo": {
+  "toma": 3
+ },
+ "02_se_fue": {
+  "toma": 3
+ },
+ "01_colon": {
+  "toma": 2
+ },
+ "99_cierre": {
+  "toma": 3
+ }
+}
