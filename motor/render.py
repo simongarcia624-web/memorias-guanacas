@@ -49,23 +49,6 @@ class Polvo:
         return cv2.GaussianBlur(a, (0, 0), 1.2)
 
 
-def rotulo_img(texto):
-    """Rótulo de lugar y fecha, sobre una franja oscura para que se lea en cualquier fondo."""
-    im = Image.new("RGBA", (1700, 110), (0, 0, 0, 0)); dr = ImageDraw.Draw(im); ft = fuente("PlayfairDisplay-Italic[wght].ttf", 52, 500)
-    an = dr.textbbox((6, 12), texto, font=ft, stroke_width=3)[2]
-    dr.rounded_rectangle((0, 4, min(1699, an + 22), 96), 10, fill=(14, 17, 20, 175))
-    dr.text((12, 12), texto, font=ft, fill=(245, 238, 224, 245), stroke_width=3, stroke_fill=(10, 10, 10, 200))
-    return np.array(im, np.float32) / 255
-
-
-def poner_rotulo(L, f, r):
-    r = r[:, :max(1, L.W - 56)]; ry = L.H - 130; rx = 56
-    a = r[:, :, 3:]; sombra = cv2.GaussianBlur(a[..., 0], (0, 0), 6)[..., None]
-    reg = f[ry:ry + r.shape[0], rx:rx + r.shape[1]] * (1 - sombra * 0.55)
-    f[ry:ry + r.shape[0], rx:rx + r.shape[1]] = reg * (1 - a) + r[:, :, [2, 1, 0]] * a
-    return f
-
-
 class Toma:
     def __init__(self, d, carpeta_imagenes, L):
         self.d, self.L = d, L
@@ -76,8 +59,7 @@ class Toma:
         self.src = img.astype(np.float32) / 255.0
         self.sh, self.sw = img.shape[:2]
         self.epoca = d.get("tipo") in ("E", "F")
-        self.polvo = Polvo(sum(map(ord, d["img"]))) if self.epoca else None
-        self.rot = rotulo_img(d["rotulo"]) if d.get("rotulo") else None
+        self.polvo = Polvo(abs(hash(d["img"])) % 1000) if self.epoca else None
 
     def frame(self, t, dur):
         d, L = self.d, self.L
@@ -97,7 +79,6 @@ class Toma:
         out = cv2.remap(self.src, xs, ys, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         if self.polvo is not None:
             out = out + self.polvo.capa(L, t)[..., None] * np.array([0.75, 0.88, 1.0], np.float32) * 0.18
-        if self.rot is not None: out = poner_rotulo(L, out, self.rot)
         return out
 
 
@@ -127,7 +108,12 @@ class Clip:
         if d.get("caja") and self.bb is not None:   # recuadro fijo de la imagen (cuando hay textos agregados en las bandas)
             W0 = int(self.cap.get(cv2.CAP_PROP_FRAME_WIDTH)); H0 = int(self.cap.get(cv2.CAP_PROP_FRAME_HEIGHT)); x0, y0, x1, y1 = d["caja"]
             self.bb = (int(x0 * W0), int(y0 * H0), int(x1 * W0), int(y1 * H0))
-        self.rot = rotulo_img(d["rotulo"]) if d.get("rotulo") else None
+        self.rot = None
+        if d.get("rotulo"):
+            im = Image.new("RGBA", (1400, 110), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+            dr.text((6, 12), d["rotulo"], font=fuente("PlayfairDisplay-Italic[wght].ttf", 52, 500), fill=(245, 238, 224, 245),
+                    stroke_width=3, stroke_fill=(10, 10, 10, 200))
+            self.rot = np.array(im, np.float32) / 255
 
     def _leer(self, t, dur):
         if dur > self.largo > 0: t = t * self.largo / dur      # si el clip es más corto que la toma, va más lento
@@ -150,7 +136,12 @@ class Clip:
             f = cv2.resize(f, (int(w * esc) + 2, int(h * esc) + 2), interpolation=cv2.INTER_CUBIC)
             y0 = int((f.shape[0] - L.H) * float(self.d.get("cy", 0.5))); x0 = (f.shape[1] - L.W) // 2
             f = f[y0:y0 + L.H, x0:x0 + L.W]
-            if self.rot is not None: f = poner_rotulo(L, f, self.rot)
+            if self.rot is not None:
+                r = self.rot[:, :max(1, L.W - 56)]; ry = L.H - 130; rx = 56
+                a = r[:, :, 3:]; sombra = cv2.GaussianBlur(a, (0, 0), 6)[..., None] if a.ndim == 2 else cv2.GaussianBlur(a[..., 0], (0, 0), 6)[..., None]
+                reg = f[ry:ry + r.shape[0], rx:rx + r.shape[1]]
+                reg = reg * (1 - sombra * 0.55)
+                f[ry:ry + r.shape[0], rx:rx + r.shape[1]] = reg * (1 - a) + r[:, :, [2, 1, 0]] * a
             return f
         out = self.fondo.copy(); z = lerp(1.0, 1.035, suave(t / dur))
         esc = min(L.H * 0.84 / h, L.W * 0.88 / w); fw, fh = int(w * esc), int(h * esc)
@@ -188,27 +179,6 @@ def fuente(nombre, tam, peso=None):
         if peso: f.set_variation_by_axes([peso])
         _fuentes[k] = f
     return _fuentes[k]
-
-
-_carteles = {}
-def cartel(L, f, precio, t):
-    """Precio grande en pantalla (se lee a 3 m): precio = [monto, detalle con el año]. Entra con un fundido corto."""
-    k = tuple(precio)
-    if k not in _carteles:
-        fm = fuente("WorkSans-Bold.ttf", 118); fd = fuente("WorkSans-Bold.ttf", 50)
-        dr = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
-        bm = dr.textbbox((0, 0), precio[0], font=fm); bd = dr.textbbox((0, 0), precio[1], font=fd)
-        an = max(bm[2], bd[2]) + 84; al = 236
-        im = Image.new("RGBA", (an, al), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
-        dr.rounded_rectangle((0, 0, an - 1, al - 1), 14, fill=(14, 17, 20, 218))
-        dr.rectangle((0, 22, 9, al - 22), fill=(245, 200, 90, 255))
-        dr.text((42, 12), precio[0], font=fm, fill=(255, 214, 102, 255))
-        dr.text((44, 156), precio[1], font=fd, fill=(250, 246, 238, 255))
-        _carteles[k] = np.array(im, np.float32) / 255
-    im = _carteles[k]; y = 64; x = 72; a = im[..., 3:] * suave((t - 0.25) / 0.35)
-    f = f.copy(); reg = f[y:y + im.shape[0], x:x + im.shape[1]]
-    f[y:y + im.shape[0], x:x + im.shape[1]] = reg * (1 - a) + im[..., [2, 1, 0]] * a
-    return f
 
 
 def placa(L, numero, titulo, fondo, t, dur):
@@ -255,7 +225,6 @@ def render(plan, medios, salida, total, desde=0.0, hasta=None, ancho=1920, alto=
             f = tm.frame(lt, dur)
             if "placa" in s: f = placa(L, s["placa"][0], s["placa"][1], f, lt, dur)
             f = grado(L, f, tm.epoca, fi)
-            if s.get("precio"): f = cartel(L, f, s["precio"], lt)
             w = suave(lt / fade) if fade > 0 else 1.0
             out = f if out is None else out * (1 - w) + f * w
         if out is None: out = np.zeros((alto, ancho, 3), np.float32)
