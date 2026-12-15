@@ -88,8 +88,8 @@
    "sonidos": [
     {
      "clip": "r01_radios_80",
-     "desde": 87.7,
-     "dur": 5,
+     "desde": 87.8,
+     "dur": 5.6,
      "despues": "mañana cualquiera",
      "video": "v_f48",
      "rotulo": "Cuña de radio, años 80"
@@ -97,7 +97,7 @@
     {
      "clip": "r01_radios_80",
      "desde": 395.3,
-     "dur": 6.7,
+     "dur": 6.8,
      "despues": "se le perdió el carro",
      "video": "v_g_cabina_80",
      "rotulo": "Aviso de radio, años 80"
@@ -172,7 +172,7 @@
     {
      "clip": "r08_jingle_ysr",
      "desde": 2.6,
-     "dur": 8,
+     "dur": 8.8,
      "despues": "corredor de la casa",
      "video": "v_f48",
      "rotulo": "Jingle del Circuito YSR"
@@ -255,7 +255,7 @@
     {
      "clip": "h02_panfilo_teresfora",
      "desde": 207.7,
-     "dur": 7.3,
+     "dur": 7.1,
      "despues": "La hora de la mujer",
      "video": "v_f42",
      "rotulo": "Pánfilo y Doña Terésfora"
@@ -354,15 +354,15 @@
     {
      "clip": "r01_radios_80",
      "desde": 69.4,
-     "dur": 7,
+     "dur": 6.9,
      "despues": "despide así una canción",
      "video": "v_f36",
      "rotulo": "KL La Poderosa, años 80"
     },
     {
      "clip": "r01_radios_80",
-     "desde": 371.9,
-     "dur": 10,
+     "desde": 371.8,
+     "dur": 10.7,
      "despues": "para que la gente las grabara",
      "video": "v_g_cabina_80",
      "rotulo": "Grabación de radio, años 80"
@@ -414,7 +414,7 @@
     {
      "clip": "m27_lito_barrientos",
      "desde": 215,
-     "dur": 11,
+     "dur": 11.7,
      "despues": "Su solución fue la radio",
      "marco": true,
      "rotulo": "Lito Barrientos, entrevista de 2005 (UCA)"
@@ -496,7 +496,7 @@
     {
      "clip": "m32_carbonero_antiguo",
      "desde": 19.0,
-     "dur": 8.5,
+     "dur": 9.2,
      "despues": "con marimba",
      "video": "v_g_carbonero",
      "rotulo": "Marimba Panamericana, grabación antigua"
@@ -564,7 +564,7 @@
     {
      "clip": "r01_radios_80",
      "desde": 56.4,
-     "dur": 4.6,
+     "dur": 4.3,
      "despues": "grupo Bravo, de San Miguel",
      "video": "v_f48",
      "rotulo": "Grabación de radio, años 80"
@@ -917,7 +917,7 @@
     {
      "clip": "m28_fidelina",
      "desde": 18,
-     "dur": 11,
+     "dur": 10.8,
      "despues": "en una entrevista",
      "video": "v_fidelina",
      "rotulo": "Doña María Fidelina"
