@@ -2,9 +2,13 @@
 Guion v2 (aprobado por Simon el 15/12/2026; corregido con la revisión de tres lectores) · [SUENA] = el narrador calla y suena el audio original · [RÓTULO] = precio y año en pantalla · los tiempos de los clips se confirman de oído
 
 ## Intro
-En octubre de 1979, con un colón comprabas un huevo, el periódico y una soda. Y todavía te alcanzaba para una cajita de fósforos.
+"Tenga un colón. Vaya a la tienda, y me trae el vuelto."
 
-Hoy vamos a contar ese dinero: de los cinco centavos en dulces al precio de un carro. Y también cuánto había que trabajar para ganarlo. Cada precio, con su año.
+¿A vos quién te lo decía?
+
+En 1979, con un colón comprabas un huevo, una soda, el periódico y una cajita de fósforos. Con un colón pagabas seis pasajes de bus. Y unos años antes, con un colón entrabas al cine.
+
+Hoy vamos a recordar trece cosas de los setenta y los ochenta, con su precio y su año. Y en el número dos, la cuenta del que se fue a Estados Unidos.
 
 ## Número trece: cinco centavos de dulces
 Número trece: cinco centavos de dulces.
