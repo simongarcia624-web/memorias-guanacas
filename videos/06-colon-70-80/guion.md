@@ -1,28 +1,28 @@
 # EL SALVADOR: lo que comprabas con un colón en los 70 y 80
-Guion nuevo, v1 (15/12/2026), para aprobar · [SUENA] = el narrador calla y suena el audio original · [RÓTULO] = precio y año en pantalla
+Guion nuevo, v2 (15/12/2026), corregido con dos revisiones, para aprobar · [SUENA] = el narrador calla y suena el audio original · [RÓTULO] = precio y año en pantalla
 
 ## Intro
-Diez huevos. Eso comprabas con un colón en 1972. En 1988, con ese mismo colón, te daban dos.
+Diez huevos. Eso comprabas con un colón en San Salvador, en 1972. En 1988, con ese mismo colón, te alcanzaba para dos.
 
-Hoy vamos a subir desde la moneda más chica hasta el carro nuevo. Cuánto costaba la soda, el corte de pelo, el cine, la libra de carne y la entrada para ver a Santana. Cada precio con su año, porque el colón de 1972 y el de 1988 llevaban el mismo nombre, pero no compraban lo mismo.
+Hoy vamos a subir, desde cinco centavos hasta un carro nuevo. La soda, el corte de pelo, el cine, la libra de carne, la entrada para ver a Santana. Son precios de verdad, sacados de registros y anuncios de aquellos años, y casi todos van con su fecha.
 
-Son veinte precios. Y el número uno es el colón.
+En el número dos está la cuenta del que se fue a Estados Unidos. Y en el uno, todo lo que cabía en un solo colón.
 
 ## Número veinte: cinco centavos de dulces
 Número veinte: cinco centavos de dulces.
 
-En Santa Tecla había una fábrica que se llamaba El Pilón. Era de una familia, y trabajaba desde 1955. La gente la reconocía por la camioneta amarilla que repartía los dulces.
+Un cartucho de papel, lleno de dulces quebrados. Eso daban por cinco centavos en la puerta de El Pilón, una fábrica de Santa Tecla. [RÓTULO: Cartucho de dulces quebrados, 5 centavos · Santa Tecla, años 70]
 
-En los setenta, cipotes y grandes llegaban hasta la puerta a buscar los dulces que salían quebrados. No se podían vender igual que los otros, pero sabían igual. Por cinco centavos, se los daban en un cartucho de papel. [RÓTULO: Cartucho de dulces quebrados, 5 centavos · Santa Tecla, años 70]
+Los quebrados no se podían vender igual que los otros. Pero sabían igual. Y en los setenta, cipotes y grandes llegaban a buscarlos.
 
-Ahí estaban el chuloncito, que no llevaba envoltura, los caramelos y las barras de menta.
+Ahí iban el chuloncito, que no llevaba envoltura, los caramelos y las barras de menta. La fábrica era de una familia, y en la calle la conocían por la camioneta amarilla que repartía los dulces.
 
-El Pilón cerró en 1986. Pero el que pasó por esa puerta se acuerda de algo más que del precio: de abrir el cartucho en el camino, y de llegar a la casa con los dedos pegajosos.
+El Pilón cerró en 1986. Pero el que pasó por esa puerta se acuerda de abrir el cartucho en el camino, y de llegar a la casa con los dedos pegajosos. [RÓTULO: El Pilón, Santa Tecla · 1955–1986]
 
 ## Número diecinueve: el huevo
 Número diecinueve: el huevo.
 
-A comienzos de los setenta, en San Salvador, un huevo costaba diez centavos. Lo sabemos porque el gobierno anotaba los precios de la ciudad, y un estudio de 1993 los juntó año por año. De ahí salen muchos de los precios que vas a oír hoy. [RÓTULO: Huevo, 10 centavos · San Salvador, 1972]
+A comienzos de los setenta, en San Salvador, un huevo costaba diez centavos. El gobierno anotaba los precios de la ciudad, año por año, y de esos registros salen muchos de los que vas a oír hoy. [RÓTULO: Huevo, 10 centavos · San Salvador, 1972 · Fuente: precios oficiales, estudio del INCAP, 1993]
 
 Era una cuenta que cualquier cipote podía hacer: una moneda de diez, un huevo. Y una docena, un colón con veinte.
 
@@ -39,18 +39,18 @@ Así cuenta la familia que empezó la Pupusería Margoth, que hoy se llama Típi
 
 De los setenta y los ochenta no encontramos un precio con fecha segura. Hay quien las recuerda a veinticinco centavos. Pero la pupusa nunca costó lo mismo en todo el país: dependía del pueblo, del tamaño, y de quién la echaba.
 
-Así que este precio lo ponés vos. ¿A cuánto las comprabas, en qué año y en qué lugar? Dejalo en los comentarios, y entre todos completamos la lista que no está en ningún archivo.
+Así que este precio lo ponés vos: ¿a cuánto las comprabas, en qué año y en qué lugar?
 
 ## Número diecisiete: la soda
 Número diecisiete: la soda.
 
-En 1972, una soda costaba quince centavos. En 1975 subió a veinte, y ahí se quedó hasta 1978. [RÓTULO: Soda, 15 centavos en 1972 · 20 centavos en 1978]
+En 1972, una soda costaba quince centavos en San Salvador. Con un colón alcanzaba para seis, y sobraba vuelto. [RÓTULO: Soda, 15 centavos · San Salvador, 1972]
 
-Después empezó a subir casi todos los años. Cuarenta centavos en 1982. Sesenta en 1984. Y en 1988, noventa y seis: ya casi un colón por una sola soda. [RÓTULO: 40 centavos en 1982 · 60 en 1984 · 96 en 1988]
+En 1975 subió a veinte, y ahí se quedó unos años. Después empezó a subir casi todos. Y en 1988 ya costaba noventa y seis centavos: casi un colón entero por una sola soda. [RÓTULO: 20 centavos en 1975 · 40 en 1982 · 60 en 1984 · 96 en 1988]
 
-Venía en botella de vidrio, y la botella no era de uno. Había que tomársela ahí mismo, parado en la puerta de la tienda, o dejar el envase. Y si no había envase, muchos se la llevaban en bolsita, con una pajilla.
+Venía en botella de vidrio, y la botella no era de uno. Había que tomársela ahí mismo, parado en la puerta de la tienda, o dejar el envase.
 
-El que se la tomaba despacio era porque sabía que no había para otra.
+Por eso tanta gente recuerda la soda junto con el lugar: la banca de la tienda, la hielera, y la tapita cayendo en el destapador de la pared.
 
 ## Número dieciséis: el pasaje del bus
 Número dieciséis: el pasaje del bus.
@@ -72,11 +72,11 @@ La moneda de veinticinco centavos tenía nombre propio. Era la peseta, y tambié
 
 ¿Qué se hacía con una peseta? En 1972, comprar una libra de azúcar, que costaba más o menos eso. [RÓTULO: Libra de azúcar, unos 25 centavos · San Salvador, 1972]
 
-Y en 1984, una peseta servía para otra cosa. La Pepsi tenía una promoción de botellitas en miniatura, y en la radio la anunciaban así:
+Y en 1984, una peseta servía para otra cosa. La Pepsi tenía una promoción de botellitas, y en la radio la anunciaban así:
 
 [SUENA: r02_pepsi, desde 3,0 s, 4,4 s — "obtengan la botellita por dos tapitas marcadas con una estrella, más 25 centavos"]
 
-Dos tapitas con estrella, y una peseta. Y ahí andaba uno, revisando por dentro cada tapita que se destapaba en la casa.
+Dos tapitas con estrella, y una peseta.
 
 Contanos cómo le decían en tu casa: ¿peseta o choca?
 
@@ -100,31 +100,33 @@ Hagamos una cuenta que nadie hacía, porque era lo de todos los días. ¿Cuánto
 
 Dos huevos, un plato de frijoles, un pedazo de queso fresco, tortillas y café. Con los precios de San Salvador de 1973, todo junto no llegaba a sesenta centavos. [RÓTULO: Dos huevos 0.20 · Frijoles 0.12 · Queso 0.11 · Tortillas 0.04 · Café 0.09 = 56 centavos · cálculo con precios de 1973]
 
-En 1988, ese mismo plato ya pasaba de dos colones y medio. [RÓTULO: El mismo plato, unos ¢2.65 · cálculo con precios de 1988]
+En 1988, ese mismo plato ya pasaba de dos colones y medio. [RÓTULO: El mismo plato, unos ¢2.64 · cálculo con precios de 1988]
 
 Es una cuenta nuestra, con porciones de casa. Y le falta lo que no tenía precio: la señora que se levantaba a oscuras para encender el fuego, y que se sentaba a comer de último, cuando ya todos se habían ido.
 
 ## Número doce: el corte de pelo
 Número doce: el corte de pelo.
 
-Setenta y cinco centavos. Eso pagaba un hombre por cortarse el pelo en San Salvador en 1973. Daba un colón, y le regresaban una peseta. [RÓTULO: Corte de pelo, 75 centavos · San Salvador, 1973]
+Setenta y cinco centavos. Eso pagaba un hombre por cortarse el pelo en San Salvador en 1976. Daba un colón, y le daban de vuelto una peseta. [RÓTULO: Corte de pelo, 75 centavos · San Salvador, 1976]
 
-Después, este fue uno de los precios que más subió. En 1979, un colón con ochenta y dos. En 1985, cuatro con sesenta y tres. Y en 1988, siete colones con cuarenta. [RÓTULO: ¢1.82 en 1979 · ¢4.63 en 1985 · ¢7.40 en 1988]
-
-Al frijol y al arroz el gobierno les ponía precio oficial. Al corte de pelo, no. El peluquero también tenía que comprar frijoles.
+De ahí en adelante, casi ningún precio corrió tanto. Doce años después, el mismo corte costaba siete colones con cuarenta. Casi diez veces más. [RÓTULO: ¢1.82 en 1979 · ¢4.63 en 1985 · ¢7.40 en 1988]
 
 A los cipotes no les preguntaban cómo lo querían. Les ponían una tabla atravesada en los brazos de la silla, para que quedaran más altos, y el papá decidía: "Bien corto, que le dure".
 
 ## Número once: el canasto del mercado
 Número once: el canasto del mercado.
 
-En 1973, con un colón, se podían comprar cuatro cosas en un mercado de San Salvador: una libra de papas, una de tomate, una de repollo y una de güisquil. Cuatro libras de verdura, y sobraban dos centavos. [RÓTULO: Papa 0.25 · Tomate 0.34 · Repollo 0.17 · Güisquil 0.21 · la libra, San Salvador, 1973]
+En 1973, con un colón, se podían comprar cuatro cosas en un mercado de San Salvador: una libra de papas, una de tomate, una de repollo y una de güisquil. Cuatro libras de verdura, y sobraban unos centavos. [RÓTULO: Papa 0.25 · Tomate 0.34 · Repollo 0.17 · Güisquil 0.21 · la libra, San Salvador, 1973]
 
 Quince años después, esas mismas cuatro libras costaban más de cuatro colones. [RÓTULO: Las mismas cuatro libras, unos ¢4.10 · 1988]
 
 Estas fotos son de los mercados de Cojutepeque y de Sonsonate, en 1976 y 1977. La niña de las naranjas. El cipote de los pollitos. El hombre que vendía hierbas para curar. [RÓTULO: Fotos de Carlos B. Cordova, 1976 y 1977]
 
-Ahí el precio no estaba escrito en ningún lado. Se preguntaba, se regateaba y se pedía el ñapo. La que compraba siempre al mismo puesto se llevaba, de regalo, un manojito de cilantro.
+Y así sonaba un mercado, en los ochenta:
+
+[SUENA: amb_mercado, tramo por elegir de oído, 5 s — El Salvador, 1984]
+
+Ahí se preguntaba, se regateaba, y se pedía un poquito más.
 
 ## Número diez: una entrada al cine
 Número diez: una entrada al cine.
@@ -155,20 +157,20 @@ Número ocho: el café.
 
 El Salvador vivía del café. Lo cortaba, lo lavaba, lo secaba y lo mandaba al mundo. Pero hubo unos años en que a los salvadoreños les costó comprarlo.
 
-En 1972, la libra de café molido costaba alrededor de un colón con cuarenta. En 1975, uno con sesenta. [RÓTULO: Libra de café molido, unos ¢1.40 en 1972 · ¢1.60 en 1975]
+En 1972, la libra de café molido costaba alrededor de un colón con cuarenta. [RÓTULO: Libra de café molido, unos ¢1.40 en 1972 · ¢1.60 en 1975]
 
-En julio de ese año cayó una helada en Brasil, el mayor productor del mundo, y quemó buena parte de los cafetales. El precio subió en el mundo entero. Y dos años después, aquí, la misma libra costaba cinco colones: el triple. [RÓTULO: Unos ¢5.00 en 1977 · ¢5.75 en 1978]
+En julio de 1975 cayó una helada en Brasil, el mayor productor del mundo, y quemó buena parte de los cafetales. El precio subió en el mundo entero. Y dos años después, aquí, la misma libra costaba cinco colones: el triple. [RÓTULO: Unos ¢5.00 en 1977 · ¢5.75 en 1978]
 
-Para el país fue una bonanza: las exportaciones de café de 1977 dejaron un dinero excepcional. Pero en la tienda de la esquina, la bolsita subía igual para todos, también para el que lo cortaba.
+Al país le entró mucho dinero. Pero en la tienda, la bolsita subía igual para todos, también para el que lo cortaba.
 
 Y aun así, en muchas casas no faltó. A media tarde, café con pan dulce. Más ralo, si hacía falta, pero café.
 
 ## Número siete: el recibo de la luz
 Número siete: el recibo de la luz.
 
-Entre 1979 y 1983, el consumo básico de una casa en San Salvador, veinte kilovatios hora al mes, costaba dos colones con diez. Cinco años sin moverse. En 1988 eran tres con doce. [RÓTULO: 20 kWh de electricidad, ¢2.10 de 1979 a 1983 · ¢3.12 en 1988]
+Entre 1979 y 1983, veinte kilovatios hora de electricidad costaban dos colones con diez en San Salvador. Cinco años sin moverse. En 1988 eran tres con doce. [RÓTULO: 20 kWh de electricidad, ¢2.10 de 1979 a 1983 · ¢3.12 en 1988]
 
-De todos los precios de esta lista, fue de los que menos subieron en los ochenta. Pero los que vivieron los ochenta saben que lo difícil no era pagar la luz. Era que hubiera. En la guerra botaban los postes y las torres, y barrios enteros se quedaban a oscuras.
+Pero los que vivieron los ochenta saben que lo difícil no era pagar la luz. Era que hubiera. En la guerra botaban los postes y las torres, y barrios enteros se quedaban a oscuras.
 
 Entonces aparecían las candelas, siempre guardadas en la misma gaveta. Se apagaba la tele a media novela, y la familia terminaba platicando en la puerta, hasta que alguien gritaba desde la otra cuadra: "¡Ya vino!".
 
@@ -179,12 +181,27 @@ En marzo de 1979, el gobierno fijó el precio del galón de gasolina extra: dos 
 
 Ese año el petróleo subió en el mundo entero. Y aunque uno no tuviera carro, la gasolina le llegaba igual: en el pasaje, en el camión de la verdura, en el precio del tomate.
 
-Siete años después, en enero de 1986, el galón de súper pasó de seis colones con cuarenta y uno a nueve con setenta. De un día para otro. [RÓTULO: Gasolina súper, de ¢6.41 a ¢9.70 · enero de 1986]
+En enero de 1986 vino otro golpe: el galón de súper pasó de seis colones con cuarenta y uno a nueve con setenta. De un día para otro. [RÓTULO: Gasolina súper, de ¢6.41 a ¢9.70 · enero de 1986]
 
 Con ella subió el gas del candil, el kerosén. Y ese golpe cayó en las casas donde no había luz eléctrica, donde cada noche con el candil encendido se contaba en centavos. [RÓTULO: Kerosén, de ¢3.94 a ¢5.70 el galón · enero de 1986]
 
-## Número cinco: una entrada para el concierto
-Número cinco: una entrada para el concierto.
+## Número cinco: un día de trabajo
+Número cinco: un día de trabajo.
+
+Todos estos precios cambian cuando uno mira el otro lado: cuánto se ganaba.
+
+En San Salvador, el salario mínimo de 1972 era de tres colones con veinte al día. En 1988, de casi diecisiete. [RÓTULO: Salario mínimo urbano por día, promedio del año: ¢3.20 (1972) · ¢7.72 (1979) · ¢16.92 (1988)]
+
+En el trabajo del campo era menos: dos colones con veinticinco. En las cortas de café se ganaba más. Por eso, cuando llegaba la temporada, se iba la familia entera, con los cipotes y el canasto. [RÓTULO: Campo, ¢2.25 al día · 1972 — Corta de café, ¢10.48 al día · 1979]
+
+Midámoslo en frijoles. En 1979, un día de salario mínimo en la ciudad alcanzaba para once libras. En 1988, el frijol se disparó, y el día entero alcanzaba para cinco y media. [RÓTULO: Un día de trabajo = 11 libras de frijol en 1979 · 5 libras y media en 1988]
+
+[SUENA: v_pesa, desde 14,0 s, 5,0 s — la pesa del café, diciembre de 1979]
+
+Se ganaba más del doble de colones, y alcanzaba para la mitad.
+
+## Número cuatro: una entrada para el concierto
+Número cuatro: una entrada para el concierto.
 
 El 28 de septiembre de 1973, Santana tocó en el Gimnasio Nacional de San Salvador, a beneficio de la Cruz Roja. La entrada más barata costaba tres colones, y la más cara, quince. [RÓTULO: Santana, de ¢3 a ¢15 · 28 de septiembre de 1973]
 
@@ -192,70 +209,53 @@ Tres colones era casi un día entero de salario mínimo. Y hubo quien lo pagó f
 
 En diciembre de 1982, en ese mismo gimnasio, se presentó Menudo. Las entradas costaban cinco, doce y veinticinco colones. Si vos estuviste ahí, seguro te acordás de cómo juntaste para la tuya. [RÓTULO: Menudo, ¢5, ¢12 y ¢25 · diciembre de 1982]
 
-Y en 1984, el plan podía ser más sencillo: un Corre Patín, con orquesta y concurso de break dance.
+Y en 1984, el plan podía ser otro: un Corre Patín, con orquesta y concurso de break dance.
 
 [SUENA: r02_patin, desde 3,1 s, 4,85 s — "habrá concurso de break dance y tremendos premios, entrada 10 colones"]
 
 Diez colones por una noche de baile. Y en muchas casas, lo que se discutía no era el precio: era la hora de regreso.
-
-## Número cuatro: un día de trabajo
-Número cuatro: un día de trabajo.
-
-Todos estos precios cambian cuando uno mira el otro lado: cuánto se ganaba.
-
-En San Salvador, el salario mínimo de 1972 era de tres colones con veinte al día. En 1979, de siete con setenta y dos. En 1988, casi diecisiete. [RÓTULO: Salario mínimo urbano por día, promedio del año: ¢3.20 (1972) · ¢7.72 (1979) · ¢16.92 (1988)]
-
-En el campo era menos. En 1972, dos colones con veinticinco. Solo en las cortas se ganaba más: en 1979, el día de cortar café se pagaba a más de diez colones. Por eso, cuando llegaba la temporada, se iba la familia entera, con los cipotes y el canasto. [RÓTULO: Campo, ¢2.25 al día · 1972 — Corta de café, ¢10.48 al día · 1979]
-
-Midámoslo en frijoles. En 1979, un día de salario mínimo en la ciudad alcanzaba para once libras. En 1988, el frijol se disparó, y el día entero alcanzaba para cinco y media. [RÓTULO: Un día de trabajo = 11 libras de frijol en 1979 · 5 libras y media en 1988]
-
-[SUENA: v_pesa, desde 14,0 s, 5,0 s — la pesa del café, diciembre de 1979]
-
-Se ganaba más del doble de colones. Y en la olla cabía la mitad.
 
 ## Número tres: el carro nuevo
 Número tres: el carro nuevo.
 
 Para la Navidad de 1972, un periódico traía este anuncio: Toyota 1000, en oferta, a seis mil novecientos colones. [RÓTULO: Toyota 1000, ¢6,900 · Navidad de 1972]
 
-Hoy ese número parece un regalo. Hagamos la cuenta de entonces. Con el salario mínimo de la ciudad, eran más de dos mil días de trabajo. Más de siete años, sin gastar un solo centavo en comer. [RÓTULO: ¢6,900 ÷ ¢3.20 = 2,156 días de salario mínimo]
+Hoy ese número parece un regalo. Hagamos la cuenta de entonces. Con el salario mínimo de la ciudad, eran más de dos mil días de trabajo. Casi siete años, trabajando de lunes a sábado, y sin gastar un centavo en comer. [RÓTULO: ¢6,900 ÷ ¢3.20 = 2,156 días de salario mínimo]
 
 Por eso, en muchas colonias, un carro nuevo era noticia. Salían los vecinos a verlo, alguien abría la puerta para sentir el olor, y el dueño no dejaba subir a nadie con los zapatos sucios.
 
-El resto de la cuadra conocía otro vehículo. Costaba quince centavos, tenía dos puertas, y uno iba colgado de la de atrás.
+El resto de la cuadra conocía otro vehículo. Costaba unos centavos, tenía dos puertas, y uno iba colgado de la de atrás.
 
 ## Número dos: la cuenta del que se fue
 Número dos: la cuenta del que se fue.
 
-En 1979, un dólar valía dos colones con cincuenta en el cambio oficial. [RÓTULO: 1 dólar = ¢2.50 · cambio oficial, 1979]
+En 1979, un dólar valía dos colones con cincuenta. [RÓTULO: 1 dólar = ¢2.50 · cambio oficial, 1979]
 
 Ese año, en Estados Unidos, el salario mínimo federal era de dos dólares con noventa centavos. Pero no al día. Por hora. [RÓTULO: Estados Unidos, $2.90 la hora · 1979]
 
 En colones, eran siete con veinticinco. Lo que en San Salvador se ganaba trabajando el día entero, allá se ganaba en poco más de una hora.
 
-Nadie deja su tierra por una sola cuenta. Allá la vida también costaba más, y a miles los sacó la guerra, no el salario. Pero esa diferencia explica lo que pesaba un sobre que venía de Los Ángeles, de Houston o de Washington.
+Nadie deja su tierra por una sola cuenta. Allá la vida también costaba más, y a muchísimos los sacó la guerra, no el salario. Pero esa diferencia explica lo que pesaba un sobre que venía de Los Ángeles, de Houston o de Washington.
 
-Con cien dólares de 1979 se juntaban doscientos cincuenta colones: más de un mes de trabajo en la ciudad. Con eso se pagaba la escuela, la medicina y la deuda de la tienda. Y a veces, con muchos sobres juntos, se levantaba una pared. [RÓTULO: $100 = ¢250 = 32 días de salario mínimo · 1979]
+Cien dólares de 1979 eran, en San Salvador, más de un mes de trabajo. Con eso se pagaba la escuela, la medicina y la deuda de la tienda. Y a veces, con muchos sobres juntos, se levantaba una pared. [RÓTULO: $100 = ¢250 = 32 días de salario mínimo · 1979]
 
 Si vos mandaste ese sobre, o si lo esperaste, este número es tuyo.
 
 ## Número uno: un colón
 Número uno: un colón.
 
-Volvamos a 1972, con un solo colón en la mano. Podías escoger. Diez huevos. O seis sodas, y te daban vuelto. O casi tres libras de frijoles. O una libra de pollo. O la entrada al cine de barrio, con una soda adentro. [RÓTULO: Un colón en 1972: 10 huevos · 6 sodas · casi 3 libras de frijol · 1 libra de pollo]
+Volvamos al San Salvador de 1972, con un solo colón en la mano. Podías escoger. Diez huevos. O seis sodas, y te daban vuelto. O casi tres libras de frijoles. O una libra de pollo. O una entrada al cine de barrio, y todavía una soda. [RÓTULO: Un colón en 1972: 10 huevos · 6 sodas · casi 3 libras de frijol · 1 libra de pollo]
 
-Ahora 1988, con el mismo colón. Dos huevos. O una soda. O un tercio de libra de frijoles. Para la libra de pollo hacían falta cuatro. [RÓTULO: Un colón en 1988: 2 huevos · 1 soda · un tercio de libra de frijol]
+Ahora 1988, con el mismo colón. Dos huevos. O una soda. O un tercio de libra de frijoles. Para la libra de pollo hacían falta más de cuatro. [RÓTULO: Un colón en 1988: 2 huevos · 1 soda · un tercio de libra de frijol · San Salvador]
 
-En el medio pasaron el petróleo caro, la guerra, y enero de 1986, cuando el dólar oficial subió de dos cincuenta a cinco colones. El colón siguió diciendo lo mismo. Lo que cambió fue todo lo demás. [RÓTULO: Dólar oficial, de ¢2.50 a ¢5.00 · enero de 1986]
+En el medio pasaron el petróleo caro, la guerra, y enero de 1986, cuando el dólar oficial subió de dos cincuenta a cinco colones. El billete seguía diciendo "un colón". Lo que cambió fue todo lo demás. [RÓTULO: Dólar oficial, de ¢2.50 a ¢5.00 · enero de 1986]
 
 El primero de enero de 2001 entró el dólar, y el colón se fue quedando en las gavetas, en las carteras viejas, adentro de un libro.
 
 Pero antes de ser un recuerdo, fue un encargo: "Tomá un colón. Andá a la tienda, y me traés el vuelto". Uno iba repitiendo la lista por todo el camino, para que no se le olvidara. Y el billete, apretado en la mano, llegaba arrugado al mostrador.
 
 ## Cierre
-Con un colón de 1972 comprabas diez huevos. Y aun así, no eran tiempos fáciles: había que trabajar el día entero para juntar tres.
-
-Lo que uno extraña no es el precio. Es a quien lo mandaba a la tienda, y lo esperaba en la puerta para contar el vuelto.
+No eran tiempos fáciles: había que trabajar el día entero para juntar tres colones. Por eso, lo que uno extraña no es el precio. Es a quien lo mandaba a la tienda, y lo esperaba en la puerta para contar el vuelto.
 
 Si nos estás viendo desde Los Ángeles, desde Houston, desde Virginia, o desde San Miguel, Santa Ana o Chalatenango, contanos: ¿qué comprabas vos con un colón? Decinos el año y el lugar. Tu precio puede ser el que le falta a esta lista.
 

@@ -1,7 +1,7 @@
 # Arma la línea de tiempo de un video: voz elegida de cada sección + tomas ancladas a frases + placas + anuncios.
 # Entrada: videos/<id>/video.json (guion visual aprobado) y videos/<id>/voz_elegida.json (toma de voz por sección).
 # Medios: carpeta con voz/<seccion>_t<k>.wav, voz/<seccion>_t<k>.palabras.json, voz/anuncios/<seccion>.wav, imagenes/<img>.jpg
-import json, os, re, wave, difflib, unicodedata, subprocess
+import json, os, re, wave, difflib, unicodedata, subprocess, tempfile
 import numpy as np
 from .estilo import movimiento
 
@@ -49,7 +49,7 @@ def fin_frase(palabras, frase, desde=0):
 
 def audio_clip(ruta, desde, dur):
     """Audio original de un clip (mono 48 kHz) con fundidos cortos."""
-    tmp = "/tmp/_sonido.wav"
+    tmp = os.path.join(tempfile.gettempdir(), "_sonido.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{desde:.3f}", "-t", f"{dur:.3f}", "-i", ruta, "-vn", "-ac", "1",
                     "-ar", str(SR), "-af", "afade=t=in:d=0.12,areverse,afade=t=in:d=0.25,areverse", tmp], check=True)
     return leer_wav(tmp)
@@ -83,7 +83,7 @@ def voz_seccion(medios, sec, eleccion, tempo=TEMPO, pmax=PAUSA_MAX):
     pal = json.load(open(base + ".palabras.json", encoding="utf-8"))
     ruta = base + ".wav"
     if tempo != 1.0:
-        tmp = f"/tmp/_tempo_{sec['id']}.wav"
+        tmp = os.path.join(tempfile.gettempdir(), f"_tempo_{sec['id']}.wav")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", ruta, "-af", f"atempo={tempo}", "-ar", str(SR), "-ac", "1", tmp], check=True)
         ruta = tmp; pal = [dict(p, a=p["a"] / tempo, b=p["b"] / tempo) for p in pal]
     x = leer_wav(ruta)
@@ -183,7 +183,8 @@ def armar(video, elegida, medios):
         # restos de menos de 1 s que deja un sonido: se sacan y la toma anterior se estira
         limpio = []
         for d in plan_sec:
-            if d["t1"] - d["t0"] < 1.0 and "placa" not in d and not d.get("sonido") and limpio:
+            cola = d is plan_sec[-1] and limpio and limpio[-1].get("sonido")   # la sección termina en un sonido: no volver a la toma
+            if d["t1"] - d["t0"] < (1.4 if cola else 1.0) and "placa" not in d and not d.get("sonido") and limpio:
                 limpio[-1]["t1"] = max(limpio[-1]["t1"], d["t1"]); continue
             limpio.append(d)
         for a_, b_ in zip(limpio, limpio[1:]):

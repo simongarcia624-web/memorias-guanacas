@@ -49,3 +49,12 @@ Lista del BPR de 1979 (reemplazada). Refrigeradora GE (año sin confirmar). Zapa
 
 ## Antes de grabar
 Confirmar de oído los cinco [SUENA]. "Toyota 1000" o "Toyota Mil": mirar el aviso en grande.
+
+## Cambios de la v2 (tras dos revisiones)
+- Numeración: el día de trabajo pasó al #5 y el concierto al #4.
+- Corte de pelo: se cuenta desde 1976 (0.75), porque 1974 y 1975 bajaron. 7.40 / 0.75 = 9.9 veces.
+- Toyota: 2,156 días / 312 (lunes a sábado) = 6.9 años. Antes decía "más de siete".
+- Fuera: soda en bolsita, "consumo básico" de luz, precio oficial contra peluquero, "ñapo" (sin respaldo).
+- Desayuno de 1988: 2.64.
+- No se aceptó: "la cerveza no tiene dato de 1969" (la tabla completa, pág. 21, da 0.50) ni sacar "choca" (lo da la UTEC).
+- Nuevo [SUENA] en el #11: amb_mercado. Hay que confirmar de oído el tramo y que sea de 1984.
