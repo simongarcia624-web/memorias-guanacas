@@ -55,1489 +55,1489 @@ los saludos y las cuñas.
 Así sonaba una mañana cualquiera, a
 
 15
-00:00:48,593 --> 00:00:51,505
+00:00:49,193 --> 00:00:52,105
 mediados de los ochenta: Póngase las pilas:
 
 16
-00:00:51,555 --> 00:00:52,411
+00:00:52,155 --> 00:00:53,011
 era Rayovac.
 
 17
-00:00:52,461 --> 00:00:55,675
+00:00:53,061 --> 00:00:56,275
 En la Femenina, la Pepsi cambiaba botellitas
 
 18
-00:00:55,725 --> 00:00:58,392
+00:00:56,325 --> 00:00:58,992
 lapicero por dos tapitas marcadas con una
 
 19
-00:00:58,442 --> 00:01:00,788
+00:00:59,042 --> 00:01:01,388
 estrella, más veinticinco centavos.
 
 20
-00:01:00,838 --> 00:01:03,279
+00:01:01,438 --> 00:01:03,879
 Y el equipo de fútbol de la UCA invitaba
 
 21
-00:01:03,329 --> 00:01:05,961
+00:01:03,929 --> 00:01:06,561
 al Corre Patín, con concurso de break dance
 
 22
-00:01:06,011 --> 00:01:08,659
+00:01:06,611 --> 00:01:09,259
 y entradas a diez colones, que se compraban
 
 23
-00:01:08,709 --> 00:01:10,037
+00:01:09,309 --> 00:01:10,637
 en Kismet.
 
 24
-00:01:10,087 --> 00:01:13,055
+00:01:10,687 --> 00:01:13,655
 La radio servía hasta para buscar lo perdido.
 
 25
-00:01:13,105 --> 00:01:15,697
+00:01:13,705 --> 00:01:16,297
 En una de esas grabaciones, el locutor pide
 
 26
-00:01:15,747 --> 00:01:17,904
+00:01:16,347 --> 00:01:18,504
 ayuda para una señora a la que se le perdió
 
 27
-00:01:17,954 --> 00:01:18,338
+00:01:18,554 --> 00:01:18,938
 el carro.
 
 28
-00:01:18,388 --> 00:01:19,543
+00:01:18,988 --> 00:01:20,143
 El
 
 29
-00:01:26,543 --> 00:01:28,587
+00:01:27,243 --> 00:01:29,287
 parqueo de la Feria del Hogar, el número
 
 30
-00:01:28,637 --> 00:01:31,361
+00:01:29,337 --> 00:01:32,061
 de placa y un teléfono para avisar.
 
 31
-00:01:31,411 --> 00:01:34,396
+00:01:32,111 --> 00:01:35,096
 Así de cerca estaba la radio de la gente.
 
 32
-00:01:35,596 --> 00:01:38,958
+00:01:36,296 --> 00:01:39,658
 Número quince: un radio en cada casa.
 
 33
-00:01:39,108 --> 00:01:41,662
+00:01:39,808 --> 00:01:42,362
 A finales de los setenta, el país tenía
 
 34
-00:01:41,712 --> 00:01:45,115
+00:01:42,412 --> 00:01:45,815
 entre cincuenta y setenta emisoras; los
 
 35
-00:01:45,165 --> 00:01:47,568
+00:01:45,865 --> 00:01:48,268
 estudios de la época no coinciden en el
 
 36
-00:01:47,618 --> 00:01:48,603
+00:01:48,318 --> 00:01:49,303
 número exacto.
 
 37
-00:01:48,753 --> 00:01:50,929
+00:01:49,453 --> 00:01:51,629
 La mayoría estaba en San Salvador, pero
 
 38
-00:01:50,979 --> 00:01:54,174
+00:01:51,679 --> 00:01:54,874
 Santa Ana, San Miguel, Usulután y Sonsonate
 
 39
-00:01:54,224 --> 00:01:55,587
+00:01:54,924 --> 00:01:56,287
 tenían las suyas.
 
 40
-00:01:55,737 --> 00:01:57,762
+00:01:56,437 --> 00:01:58,462
 Una tesis de la Universidad de El Salvador
 
 41
-00:01:57,812 --> 00:02:00,611
+00:01:58,512 --> 00:02:01,311
 encuestó en esos años los hogares de la
 
 42
-00:02:00,661 --> 00:02:03,649
+00:02:01,361 --> 00:02:04,349
 zona metropolitana: casi todos tenían por
 
 43
-00:02:03,699 --> 00:02:04,970
+00:02:04,399 --> 00:02:05,670
 lo menos un radio.
 
 44
-00:02:05,020 --> 00:02:08,422
+00:02:05,720 --> 00:02:09,122
 Y otro estudio calculó que en el país había
 
 45
-00:02:08,472 --> 00:02:11,875
+00:02:09,172 --> 00:02:12,575
 alrededor de un millón y medio de aparatos.
 
 46
-00:02:11,925 --> 00:02:14,385
+00:02:12,625 --> 00:02:15,085
 Muchos eran radios de transistores.
 
 47
-00:02:14,435 --> 00:02:16,573
+00:02:15,135 --> 00:02:17,273
 Funcionaban con pilas, cabían en la mano
 
 48
-00:02:16,623 --> 00:02:19,403
+00:02:17,323 --> 00:02:20,103
 y se llevaban a la cocina, al taller, a
 
 49
-00:02:19,453 --> 00:02:22,061
+00:02:20,153 --> 00:02:22,761
 la tienda o al corredor de la casa.
 
 50
-00:02:30,911 --> 00:02:32,311
+00:02:32,411 --> 00:02:33,811
 Música y novelas.
 
 51
-00:02:32,461 --> 00:02:35,071
+00:02:33,961 --> 00:02:36,571
 Las radionovelas habían sido reinas de la
 
 52
-00:02:35,121 --> 00:02:37,694
+00:02:36,621 --> 00:02:39,194
 radio, pero a finales de los setenta ya
 
 53
-00:02:37,744 --> 00:02:40,562
+00:02:39,244 --> 00:02:42,062
 casi no quedaban: en una encuesta de esos
 
 54
-00:02:40,612 --> 00:02:44,034
+00:02:42,112 --> 00:02:45,534
 años, de veintisiete emisoras, solo una
 
 55
-00:02:44,084 --> 00:02:45,392
+00:02:45,584 --> 00:02:46,892
 pasaba novelas.
 
 56
-00:02:45,442 --> 00:02:47,788
+00:02:46,942 --> 00:02:49,288
 Lo que mandaba era la música, el deporte
 
 57
-00:02:47,838 --> 00:02:49,125
+00:02:49,338 --> 00:02:50,625
 y las noticias.
 
 58
-00:02:50,133 --> 00:02:53,102
+00:02:51,633 --> 00:02:54,602
 Número catorce: Pánfilo, Doña Terésfora
 
 59
-00:02:53,152 --> 00:02:54,740
+00:02:54,652 --> 00:02:56,240
 y Aniceto.
 
 60
-00:02:54,890 --> 00:02:56,576
+00:02:56,390 --> 00:02:58,076
 Antes de que la televisión llegara a todas
 
 61
-00:02:56,626 --> 00:02:58,802
+00:02:58,126 --> 00:03:00,302
 las casas, muchos de los humoristas más
 
 62
-00:02:58,852 --> 00:03:01,479
+00:03:00,352 --> 00:03:02,979
 queridos del país se hicieron en la radio.
 
 63
-00:03:01,629 --> 00:03:04,881
+00:03:03,129 --> 00:03:06,381
 Pánfilo a Puras Cachas nació en la YSKL
 
 64
-00:03:04,931 --> 00:03:06,897
+00:03:06,431 --> 00:03:08,397
 en 1966.
 
 65
-00:03:07,047 --> 00:03:10,072
+00:03:08,547 --> 00:03:11,572
 Detrás del personaje estaba Mauricio Bojórquez,
 
 66
-00:03:10,122 --> 00:03:12,355
+00:03:11,622 --> 00:03:13,855
 que hizo unos treinta años de radio.
 
 67
-00:03:12,405 --> 00:03:15,525
+00:03:13,905 --> 00:03:17,025
 Su pareja en los chistes era Doña Terésfora,
 
 68
-00:03:15,575 --> 00:03:18,544
+00:03:17,075 --> 00:03:20,044
 María Teresa Yanes Moreira, que además conducía
 
 69
-00:03:18,594 --> 00:03:21,183
+00:03:20,094 --> 00:03:22,683
 en las mañanas "La hora de la mujer".
 
 70
-00:03:29,103 --> 00:03:31,355
+00:03:30,403 --> 00:03:32,655
 Los dos salieron de la cabina y recorrieron
 
 71
-00:03:31,405 --> 00:03:33,088
+00:03:32,705 --> 00:03:34,388
 pueblos de todo el país.
 
 72
-00:03:33,235 --> 00:03:35,450
+00:03:34,535 --> 00:03:36,750
 Después llevaron sus presentaciones a los
 
 73
-00:03:35,500 --> 00:03:38,544
+00:03:36,800 --> 00:03:39,844
 salvadoreños en Estados Unidos y Canadá.
 
 74
-00:03:38,594 --> 00:03:41,487
+00:03:39,894 --> 00:03:42,787
 Aniceto Porsisoca también nació en la radio.
 
 75
-00:03:41,537 --> 00:03:44,940
+00:03:42,837 --> 00:03:46,240
 Lo hacía Carlos Álvarez Pineda, un santaneco
 
 76
-00:03:44,990 --> 00:03:47,223
+00:03:46,290 --> 00:03:48,523
 que inventó a un campesino de Cujucuyo,
 
 77
-00:03:47,273 --> 00:03:49,884
+00:03:48,573 --> 00:03:51,184
 en Santa Ana, y que decía sus "puesiyas"
 
 78
-00:03:49,934 --> 00:03:51,997
+00:03:51,234 --> 00:03:53,297
 en el programa "La Ruleta Musical".
 
 79
-00:03:52,047 --> 00:03:55,805
+00:03:53,347 --> 00:03:57,105
 Con los años, Aniceto pasó a la televisión.
 
 80
-00:03:55,934 --> 00:03:58,204
+00:03:57,234 --> 00:03:59,504
 En este sketch de aquellos años, llama por
 
 81
-00:03:58,254 --> 00:04:00,390
+00:03:59,554 --> 00:04:01,690
 teléfono a una cabina de radio:
 
 82
-00:04:09,640 --> 00:04:11,647
+00:04:10,940 --> 00:04:12,947
 Pero para mucha gente, Aniceto se quedó
 
 83
-00:04:11,697 --> 00:04:13,817
+00:04:12,997 --> 00:04:15,117
 para siempre como esa voz que salía del
 
 84
-00:04:13,867 --> 00:04:15,172
+00:04:15,167 --> 00:04:16,472
 radio de la cocina.
 
 85
-00:04:16,197 --> 00:04:18,788
+00:04:17,497 --> 00:04:20,088
 Número trece: las tiendas de discos del
 
 86
-00:04:18,838 --> 00:04:19,635
+00:04:20,138 --> 00:04:20,935
 centro.
 
 87
-00:04:19,785 --> 00:04:21,961
+00:04:21,085 --> 00:04:23,261
 Para comprar discos, mucha gente iba al
 
 88
-00:04:22,011 --> 00:04:23,486
+00:04:23,311 --> 00:04:24,786
 centro de San Salvador.
 
 89
-00:04:23,636 --> 00:04:26,568
+00:04:24,936 --> 00:04:27,868
 Hacia 1980, por la cuarta avenida norte
 
 90
-00:04:26,618 --> 00:04:29,077
+00:04:27,918 --> 00:04:30,377
 y los alrededores del parque Morazán estaban
 
 91
-00:04:29,127 --> 00:04:33,096
+00:04:30,427 --> 00:04:34,396
 Mercado de Discos, Discohits, Discolito,
 
 92
-00:04:33,146 --> 00:04:34,907
+00:04:34,446 --> 00:04:36,207
 Casa Rivas y Kismet.
 
 93
-00:04:34,957 --> 00:04:37,058
+00:04:36,257 --> 00:04:38,358
 Kismet llegó a tener un bar musical, donde
 
 94
-00:04:37,108 --> 00:04:38,983
+00:04:38,408 --> 00:04:40,283
 uno podía escuchar las canciones nuevas
 
 95
-00:04:39,033 --> 00:04:40,832
+00:04:40,333 --> 00:04:42,132
 antes de decidir cuál llevarse.
 
 96
-00:04:40,882 --> 00:04:45,152
+00:04:42,182 --> 00:04:46,453
 Y en 1976 abrió Discoalmacén, en la esquina
 
 97
-00:04:45,202 --> 00:04:47,247
+00:04:46,503 --> 00:04:48,547
 de la primera calle oriente y la cuarta
 
 98
-00:04:47,297 --> 00:04:49,907
+00:04:48,597 --> 00:04:51,207
 avenida norte, donde se vendían discos y
 
 99
-00:04:49,957 --> 00:04:51,832
+00:04:51,257 --> 00:04:53,132
 también aparatos electrónicos.
 
 100
-00:04:51,882 --> 00:04:53,643
+00:04:53,182 --> 00:04:54,943
 Y mucha de la música salvadoreña que se
 
 101
-00:04:53,693 --> 00:04:56,433
+00:04:54,993 --> 00:04:57,733
 vendía ahí se grababa en el mismo país.
 
 102
-00:04:56,583 --> 00:04:59,306
+00:04:57,883 --> 00:05:00,606
 DICESA, Discos Centroamericanos, funcionaba
 
 103
-00:04:59,356 --> 00:05:01,737
+00:05:00,656 --> 00:05:03,037
 en San Salvador desde mediados de los sesenta.
 
 104
-00:05:01,866 --> 00:05:04,608
+00:05:03,166 --> 00:05:05,908
 Grababa a las orquestas y a los grupos salvadoreños,
 
 105
-00:05:04,658 --> 00:05:07,419
+00:05:05,958 --> 00:05:08,719
 y en sus etiquetas se leía: "Grabado en
 
 106
-00:05:07,469 --> 00:05:09,643
+00:05:08,769 --> 00:05:10,943
 Estudios DICESA, El Salvador".
 
 107
-00:05:16,493 --> 00:05:18,761
+00:05:17,793 --> 00:05:20,061
 Ese disco es de 1981.
 
 108
-00:05:18,870 --> 00:05:21,330
+00:05:20,170 --> 00:05:22,630
 El grupo se llamaba Macho y la canción,
 
 109
-00:05:21,380 --> 00:05:22,704
+00:05:22,680 --> 00:05:24,004
 "San Salvador".
 
 110
-00:05:22,795 --> 00:05:24,707
+00:05:24,095 --> 00:05:26,007
 Y en la portada de un disco del grupo se
 
 111
-00:05:24,757 --> 00:05:27,195
+00:05:26,057 --> 00:05:28,495
 leía: la música de San Salvador.
 
 112
-00:05:28,294 --> 00:05:31,490
+00:05:29,594 --> 00:05:32,790
 Número doce: lo que venía de afuera.
 
 113
-00:05:31,540 --> 00:05:34,468
+00:05:32,840 --> 00:05:35,768
 La radio salvadoreña también traía el mundo.
 
 114
-00:05:34,521 --> 00:05:37,225
+00:05:35,821 --> 00:05:38,525
 Entre una cumbia y otra sonaban las baladas,
 
 115
-00:05:37,275 --> 00:05:39,279
+00:05:38,575 --> 00:05:40,579
 los boleros y las rancheras.
 
 116
-00:05:39,389 --> 00:05:41,244
+00:05:40,689 --> 00:05:42,544
 En una grabación de radio de mediados de
 
 117
-00:05:41,294 --> 00:05:44,807
+00:05:42,594 --> 00:05:46,107
 los ochenta, la KL despide así una canción:
 
 118
-00:05:52,657 --> 00:05:55,928
+00:05:53,857 --> 00:05:57,128
 Y en la Femenina de esos años sonaban Chicago,
 
 119
-00:05:55,978 --> 00:05:57,890
+00:05:57,178 --> 00:05:59,090
 Mocedades y Queen.
 
 120
-00:05:57,940 --> 00:06:01,551
+00:05:59,140 --> 00:06:02,751
 En otra emisora, el locutor anunciaba Madonna,
 
 121
-00:06:01,601 --> 00:06:04,683
+00:06:02,801 --> 00:06:05,883
 Stevie Wonder y a-ha, y avisaba que iban
 
 122
-00:06:04,733 --> 00:06:06,872
+00:06:05,933 --> 00:06:08,072
 a sonar seguidas, para que la gente las
 
 123
-00:06:06,922 --> 00:06:07,793
+00:06:08,122 --> 00:06:08,993
 grabara.
 
 124
-00:06:18,508 --> 00:06:20,590
+00:06:20,408 --> 00:06:22,490
 Para el que no tenía cómo comprar el disco,
 
 125
-00:06:20,640 --> 00:06:22,965
+00:06:22,540 --> 00:06:24,865
 la radio era la tienda de discos.
 
 126
-00:06:23,920 --> 00:06:27,283
+00:06:25,820 --> 00:06:29,183
 Número once: las orquestas de antes.
 
 127
-00:06:27,433 --> 00:06:29,458
+00:06:29,333 --> 00:06:31,358
 Cuando llegaron los setenta, las orquestas
 
 128
-00:06:29,508 --> 00:06:31,647
+00:06:31,408 --> 00:06:33,547
 que habían puesto a bailar al país ya tenían
 
 129
-00:06:31,697 --> 00:06:32,550
+00:06:33,597 --> 00:06:34,450
 años.
 
 130
-00:06:32,678 --> 00:06:35,436
+00:06:34,578 --> 00:06:37,336
 Lito Barrientos era de Armenia, Sonsonate.
 
 131
-00:06:35,489 --> 00:06:37,930
+00:06:37,389 --> 00:06:39,830
 Su orquesta cumplía veinticinco años en
 
 132
-00:06:37,980 --> 00:06:41,703
+00:06:39,880 --> 00:06:43,603
 1970, y su "Cumbia en do menor" ya circulaba
 
 133
-00:06:41,753 --> 00:06:44,021
+00:06:43,653 --> 00:06:45,921
 en México en 1966.
 
 134
-00:06:44,171 --> 00:06:46,102
+00:06:46,071 --> 00:06:48,002
 Él mismo contó que la cumbia la trajo de
 
 135
-00:06:46,152 --> 00:06:48,517
+00:06:48,052 --> 00:06:50,417
 Colombia, y que al principio la gente no
 
 136
-00:06:48,567 --> 00:06:49,253
+00:06:50,467 --> 00:06:51,153
 sabía bailarla.
 
 137
-00:06:49,303 --> 00:06:52,401
+00:06:51,203 --> 00:06:54,301
 Su solución fue la radio: Y
 
 138
-00:07:03,701 --> 00:07:05,802
+00:07:06,301 --> 00:07:08,402
 recordaba cuáles eran las dos orquestas
 
 139
-00:07:05,852 --> 00:07:08,576
+00:07:08,452 --> 00:07:11,176
 que de veras pegaban en esa época: la suya
 
 140
-00:07:08,626 --> 00:07:11,387
+00:07:11,226 --> 00:07:13,987
 y la Internacional Polío, la de Paquito
 
 141
-00:07:11,437 --> 00:07:12,592
+00:07:14,037 --> 00:07:15,192
 Palaviccini.
 
 142
-00:07:12,742 --> 00:07:14,897
+00:07:15,342 --> 00:07:17,497
 La Polío seguía grabando en los setenta.
 
 143
-00:07:14,987 --> 00:07:19,579
+00:07:17,587 --> 00:07:22,179
 En 1971 sacó con DICESA "Pantalón campana".
 
 144
-00:07:19,629 --> 00:07:22,654
+00:07:22,229 --> 00:07:25,254
 Y sus discos de antes se volvían a sacar:
 
 145
-00:07:22,704 --> 00:07:26,088
+00:07:25,304 --> 00:07:28,688
 "¡Que siga la fiesta!", de 1962, volvió
 
 146
-00:07:26,138 --> 00:07:28,614
+00:07:28,738 --> 00:07:31,214
 a salir en 1982.
 
 147
-00:07:35,464 --> 00:07:37,109
+00:07:38,064 --> 00:07:39,709
 Eran canciones de antes.
 
 148
-00:07:37,259 --> 00:07:38,926
+00:07:39,859 --> 00:07:41,526
 Pero en los setenta y en los ochenta se
 
 149
-00:07:38,976 --> 00:07:40,187
+00:07:41,576 --> 00:07:42,787
 seguían bailando.
 
 150
-00:07:41,092 --> 00:07:43,740
+00:07:43,692 --> 00:07:46,340
 Número diez: las canciones que nombraban
 
 151
-00:07:43,790 --> 00:07:44,737
+00:07:46,390 --> 00:07:47,337
 al país.
 
 152
-00:07:44,866 --> 00:07:47,004
+00:07:47,466 --> 00:07:49,604
 Si uno mira los discos salvadoreños de esos
 
 153
-00:07:47,054 --> 00:07:49,589
+00:07:49,654 --> 00:07:52,189
 años, aparece el mapa entero.
 
 154
-00:07:49,639 --> 00:07:53,743
+00:07:52,239 --> 00:07:56,343
 En 1975, DICESA juntó en un mismo disco
 
 155
-00:07:53,793 --> 00:07:56,853
+00:07:56,393 --> 00:07:59,453
 a los Hermanos Flores y a la Orquesta Casino,
 
 156
-00:07:56,906 --> 00:07:59,724
+00:07:59,506 --> 00:08:02,324
 y le puso de nombre "El Salvador: música
 
 157
-00:07:59,774 --> 00:08:01,083
+00:08:02,374 --> 00:08:03,683
 y ritmos".
 
 158
-00:08:01,133 --> 00:08:04,158
+00:08:03,733 --> 00:08:06,758
 Ahí venían "San Vicente", "Cumbia cutuqueña"
 
 159
-00:08:04,208 --> 00:08:05,495
+00:08:06,808 --> 00:08:08,095
 y "El Zunzal".
 
 160
-00:08:12,345 --> 00:08:14,578
+00:08:14,945 --> 00:08:17,178
 La Orquesta Casino grabó con DICESA a lo
 
 161
-00:08:14,628 --> 00:08:15,820
+00:08:17,228 --> 00:08:18,420
 largo de los setenta.
 
 162
-00:08:15,873 --> 00:08:17,936
+00:08:18,473 --> 00:08:20,536
 Y el disco de la Polío que volvió a salir
 
 163
-00:08:17,986 --> 00:08:22,521
+00:08:20,586 --> 00:08:25,121
 en 1982 traía "Playas del Cuco", "Xuc Usulután"
 
 164
-00:08:22,571 --> 00:08:24,915
+00:08:25,171 --> 00:08:27,515
 y "Cuarto Carnaval en San Miguel".
 
 165
-00:08:25,065 --> 00:08:27,486
+00:08:27,665 --> 00:08:30,086
 Para el que vivía en Usulután, en La Libertad
 
 166
-00:08:27,536 --> 00:08:29,732
+00:08:30,136 --> 00:08:32,332
 o en San Miguel, oír el nombre de su tierra
 
 167
-00:08:29,782 --> 00:08:31,845
+00:08:32,382 --> 00:08:34,445
 en una canción que sonaba en todo el país
 
 168
-00:08:31,895 --> 00:08:33,071
+00:08:34,495 --> 00:08:35,671
 era un orgullo.
 
 169
-00:08:33,121 --> 00:08:35,842
+00:08:35,721 --> 00:08:38,442
 Y para el que se fue, todavía lo es.
 
 170
-00:08:36,757 --> 00:08:39,405
+00:08:39,357 --> 00:08:42,005
 Número nueve: "El Carbonero".
 
 171
-00:08:39,455 --> 00:08:41,877
+00:08:42,055 --> 00:08:44,477
 "El Carbonero" la compuso Pancho Lara, un
 
 172
-00:08:41,927 --> 00:08:43,914
+00:08:44,527 --> 00:08:46,514
 santaneco que escribió más de trescientas
 
 173
-00:08:43,964 --> 00:08:45,046
+00:08:46,564 --> 00:08:47,646
 canciones.
 
 174
-00:08:45,096 --> 00:08:48,254
+00:08:47,696 --> 00:08:50,854
 Ya se grababa en 1939, en Nueva York, con
 
 175
-00:08:48,304 --> 00:08:49,478
+00:08:50,904 --> 00:08:52,078
 marimba.
 
 176
-00:08:58,636 --> 00:09:01,058
+00:09:01,936 --> 00:09:04,358
 En los setenta y en los ochenta volvió a
 
 177
-00:09:01,108 --> 00:09:02,831
+00:09:04,408 --> 00:09:06,131
 sonar con otro ritmo.
 
 178
-00:09:02,881 --> 00:09:06,567
+00:09:06,181 --> 00:09:09,867
 En 1981 el grupo Macho la grabó en versión
 
 179
-00:09:06,617 --> 00:09:08,926
+00:09:09,917 --> 00:09:12,226
 disco, del otro lado de "San Salvador".
 
 180
-00:09:08,976 --> 00:09:12,454
+00:09:12,276 --> 00:09:15,754
 Y la cumbia de los Hermanos Flores en 1982
 
 181
-00:09:12,504 --> 00:09:15,621
+00:09:15,804 --> 00:09:18,921
 ya salía en disco hasta en Estados Unidos.
 
 182
-00:09:22,449 --> 00:09:25,097
+00:09:25,749 --> 00:09:28,397
 La misma canción, con marimba, con disco
 
 183
-00:09:25,147 --> 00:09:26,248
+00:09:28,447 --> 00:09:29,548
 y con cumbia.
 
 184
-00:09:26,298 --> 00:09:28,739
+00:09:29,598 --> 00:09:32,039
 Y en cualquiera de sus versiones, el que
 
 185
-00:09:28,789 --> 00:09:30,774
+00:09:32,089 --> 00:09:34,074
 la oía sabía de dónde era.
 
 186
-00:09:31,703 --> 00:09:34,671
+00:09:35,003 --> 00:09:37,971
 Número ocho: la chanchona y la radio de
 
 187
-00:09:34,721 --> 00:09:35,555
+00:09:38,021 --> 00:09:38,855
 oriente.
 
 188
-00:09:35,705 --> 00:09:37,769
+00:09:39,005 --> 00:09:41,069
 En el oriente del país, la música tenía
 
 189
-00:09:37,819 --> 00:09:38,917
+00:09:41,119 --> 00:09:42,217
 otro sonido.
 
 190
-00:09:38,970 --> 00:09:41,240
+00:09:42,270 --> 00:09:44,540
 En San Miguel, en Morazán y en La Unión
 
 191
-00:09:41,290 --> 00:09:44,092
+00:09:44,590 --> 00:09:47,392
 se tocaba la chanchona: violines, guitarras
 
 192
-00:09:44,142 --> 00:09:46,205
+00:09:47,442 --> 00:09:49,505
 y un contrabajo grande al que le decían,
 
 193
-00:09:46,255 --> 00:09:48,335
+00:09:49,555 --> 00:09:51,635
 justamente, la chanchona.
 
 194
-00:09:48,485 --> 00:09:50,642
+00:09:51,785 --> 00:09:53,942
 Una de las radios pioneras de oriente era
 
 195
-00:09:50,692 --> 00:09:53,548
+00:09:53,992 --> 00:09:56,848
 Radio Chaparrastique, de San Miguel, parte
 
 196
-00:09:53,598 --> 00:09:56,038
+00:09:56,898 --> 00:09:59,338
 del Circuito Radiofónico de Oriente, junto
 
 197
-00:09:56,088 --> 00:09:58,303
+00:09:59,388 --> 00:10:01,603
 con Radio La Pantera y Radio Novedades,
 
 198
-00:09:58,353 --> 00:09:59,491
+00:10:01,653 --> 00:10:02,791
 de Usulután.
 
 199
-00:09:59,541 --> 00:10:03,944
+00:10:02,841 --> 00:10:07,244
 En 1969, Radio Chaparrastique lanzó un concurso
 
 200
-00:10:03,994 --> 00:10:06,567
+00:10:07,294 --> 00:10:09,867
 para buscar talentos, y llegaron unas veinte
 
 201
-00:10:06,617 --> 00:10:07,602
+00:10:09,917 --> 00:10:10,902
 chanchonas.
 
 202
-00:10:07,752 --> 00:10:09,928
+00:10:11,052 --> 00:10:13,228
 Al año siguiente organizó el primer festival
 
 203
-00:10:09,978 --> 00:10:12,318
+00:10:13,278 --> 00:10:15,618
 solo para ellas, y compitieron treinta y
 
 204
-00:10:12,368 --> 00:10:13,416
+00:10:15,668 --> 00:10:16,716
 seis grupos.
 
 205
-00:10:20,150 --> 00:10:22,304
+00:10:23,450 --> 00:10:25,604
 Y San Miguel tenía su carnaval.
 
 206
-00:10:22,414 --> 00:10:24,553
+00:10:25,714 --> 00:10:27,853
 En una grabación de radio de los ochenta,
 
 207
-00:10:24,603 --> 00:10:27,119
+00:10:27,903 --> 00:10:30,419
 el locutor presenta a Marito Rivera y su
 
 208
-00:10:27,169 --> 00:10:29,682
+00:10:30,469 --> 00:10:32,982
 grupo Bravo, de San Miguel: En
 
 209
-00:10:34,582 --> 00:10:38,381
+00:10:37,582 --> 00:10:41,381
 1986, Marito Rivera y Bravo le dedicaron
 
 210
-00:10:38,431 --> 00:10:40,721
+00:10:41,431 --> 00:10:43,721
 al carnaval su propia canción: "Carnaval
 
 211
-00:10:40,771 --> 00:10:41,755
+00:10:43,771 --> 00:10:44,755
 de mi tierra".
 
 212
-00:10:41,905 --> 00:10:44,138
+00:10:44,905 --> 00:10:47,138
 De Radio Chaparrastique salió también una
 
 213
-00:10:44,188 --> 00:10:47,305
+00:10:47,188 --> 00:10:50,305
 de las voces más conocidas del deporte salvadoreño:
 
 214
-00:10:47,377 --> 00:10:50,629
+00:10:50,377 --> 00:10:53,629
 Ernesto "Neto Neto" Aparicio, que empezó
 
 215
-00:10:50,679 --> 00:10:52,362
+00:10:53,679 --> 00:10:55,362
 ahí a los dieciséis años.
 
 216
-00:10:53,274 --> 00:10:56,674
+00:10:56,274 --> 00:10:59,674
 Número siete: los grandes escenarios.
 
 217
-00:10:56,764 --> 00:10:58,828
+00:10:59,764 --> 00:11:01,828
 En los setenta, el gran escenario estaba
 
 218
-00:10:58,878 --> 00:11:01,054
+00:11:01,878 --> 00:11:04,054
 en el kilómetro veintidós, rumbo a Santa
 
 219
-00:11:01,104 --> 00:11:03,148
+00:11:04,104 --> 00:11:06,148
 Ana: El Poliedro.
 
 220
-00:11:03,198 --> 00:11:06,394
+00:11:06,198 --> 00:11:09,394
 Por ahí pasaron espectáculos de todo tipo.
 
 221
-00:11:06,444 --> 00:11:10,488
+00:11:09,444 --> 00:11:13,488
 En 1975, por ejemplo, llegaron Los Polivoces,
 
 222
-00:11:10,538 --> 00:11:13,035
+00:11:13,538 --> 00:11:16,035
 y en diciembre de ese año, Chespirito y
 
 223
-00:11:13,085 --> 00:11:13,979
+00:11:16,085 --> 00:11:16,979
 su elenco.
 
 224
-00:11:14,029 --> 00:11:16,450
+00:11:17,029 --> 00:11:19,450
 En los ochenta, a pesar de todo, los artistas
 
 225
-00:11:16,500 --> 00:11:17,262
+00:11:19,500 --> 00:11:20,262
 seguían viniendo.
 
 226
-00:11:17,312 --> 00:11:21,733
+00:11:20,312 --> 00:11:24,733
 En diciembre de 1982, Menudo llenó el Gimnasio
 
 227
-00:11:21,783 --> 00:11:23,865
+00:11:24,783 --> 00:11:26,865
 Nacional dos días seguidos.
 
 228
-00:11:23,915 --> 00:11:28,375
+00:11:26,915 --> 00:11:31,375
 Y en 1983 volvió, esta vez al Estadio Cuscatlán.
 
 229
-00:11:28,425 --> 00:11:30,695
+00:11:31,425 --> 00:11:33,695
 También hubo voces salvadoreñas en los escenarios
 
 230
-00:11:30,745 --> 00:11:31,730
+00:11:33,745 --> 00:11:34,730
 de afuera.
 
 231
-00:11:31,802 --> 00:11:35,585
+00:11:34,802 --> 00:11:38,585
 En octubre de 1983, en el Festival OTI de
 
 232
-00:11:35,635 --> 00:11:38,302
+00:11:38,635 --> 00:11:41,302
 la Canción, celebrado en Washington, Ernesto
 
 233
-00:11:38,352 --> 00:11:40,944
+00:11:41,352 --> 00:11:43,944
 Guerra cantó por El Salvador "Del principio
 
 234
-00:11:40,994 --> 00:11:41,771
+00:11:43,994 --> 00:11:44,771
 al final".
 
 235
-00:11:49,479 --> 00:11:52,256
+00:11:52,479 --> 00:11:55,256
 Número seis: la Femenina.
 
 236
-00:11:52,406 --> 00:11:54,431
+00:11:55,406 --> 00:11:57,431
 Radio Femenina salió al aire el 2 de febrero
 
 237
-00:11:54,481 --> 00:11:56,297
+00:11:57,481 --> 00:11:59,297
 de 1966.
 
 238
-00:11:56,447 --> 00:11:58,453
+00:11:59,447 --> 00:12:01,453
 La idea era una radio para la mujer, con
 
 239
-00:11:58,503 --> 00:12:00,170
+00:12:01,503 --> 00:12:03,170
 recetas y radionovelas.
 
 240
-00:12:00,220 --> 00:12:02,812
+00:12:03,220 --> 00:12:05,812
 Pero la primera canción que sonó fue "Action",
 
 241
-00:12:02,862 --> 00:12:05,302
+00:12:05,862 --> 00:12:08,302
 de Freddy Cannon, y con Willie Maldonado
 
 242
-00:12:05,352 --> 00:12:07,680
+00:12:08,352 --> 00:12:10,680
 y Leonardo Heredia la emisora terminó siendo
 
 243
-00:12:07,730 --> 00:12:09,262
+00:12:10,730 --> 00:12:12,262
 la radio de los jóvenes.
 
 244
-00:12:09,412 --> 00:12:11,437
+00:12:12,412 --> 00:12:14,437
 En los ochenta seguía siéndolo.
 
 245
-00:12:11,487 --> 00:12:14,230
+00:12:14,487 --> 00:12:17,230
 Daniel Rucks entró a la Femenina en 1980.
 
 246
-00:12:14,280 --> 00:12:17,230
+00:12:17,280 --> 00:12:20,230
 Años después contó que le tocó transmitir
 
 247
-00:12:17,280 --> 00:12:19,664
+00:12:20,280 --> 00:12:22,664
 en estado de sitio, quedarse a dormir en
 
 248
-00:12:19,714 --> 00:12:22,286
+00:12:22,714 --> 00:12:25,286
 la radio y evacuar la cabina en el terremoto
 
 249
-00:12:22,336 --> 00:12:24,132
+00:12:25,336 --> 00:12:27,132
 de 1986.
 
 250
-00:12:24,282 --> 00:12:26,874
+00:12:27,282 --> 00:12:29,874
 Así sonaba una mañana de la Femenina a mediados
 
 251
-00:12:26,924 --> 00:12:27,947
+00:12:29,924 --> 00:12:30,947
 de los ochenta:
 
 252
-00:12:37,881 --> 00:12:40,321
+00:12:40,881 --> 00:12:43,321
 AM y FM al mismo tiempo: para esos años,
 
 253
-00:12:40,371 --> 00:12:42,151
+00:12:43,371 --> 00:12:45,151
 la FM ya había empezado a crecer.
 
 254
-00:12:42,201 --> 00:12:45,000
+00:12:45,201 --> 00:12:48,000
 Y en esa misma grabación, el locutor avisa
 
 255
-00:12:45,050 --> 00:12:47,000
+00:12:48,050 --> 00:12:50,000
 que esa noche, a partir de las siete, cambia
 
 256
-00:12:47,050 --> 00:12:49,151
+00:12:50,050 --> 00:12:52,151
 la lista de "Las 11 del 11", y que puede
 
 257
-00:12:49,201 --> 00:12:50,318
+00:12:52,201 --> 00:12:53,318
 entrar Queen.
 
 258
-00:12:51,333 --> 00:12:53,695
+00:12:54,333 --> 00:12:56,695
 Número cinco: prepare su casete.
 
 259
-00:12:53,845 --> 00:12:56,248
+00:12:56,845 --> 00:12:59,248
 En los ochenta, la grabadora de casete ya
 
 260
-00:12:56,298 --> 00:12:58,078
+00:12:59,298 --> 00:13:01,078
 estaba en muchas casas, y con ella llegó
 
 261
-00:12:58,128 --> 00:13:00,908
+00:13:01,128 --> 00:13:03,908
 una costumbre: grabar las canciones directo
 
 262
-00:13:00,958 --> 00:13:01,946
+00:13:03,958 --> 00:13:04,946
 de la radio.
 
 263
-00:13:01,996 --> 00:13:04,456
+00:13:04,996 --> 00:13:07,456
 Uno esperaba con el dedo listo en el botón,
 
 264
-00:13:04,506 --> 00:13:06,679
+00:13:07,506 --> 00:13:09,679
 y a veces hasta el locutor ayudaba.
 
 265
-00:13:11,026 --> 00:13:13,354
+00:13:14,026 --> 00:13:16,354
 A mediados de esa década aparecieron también
 
 266
-00:13:13,404 --> 00:13:15,146
+00:13:16,404 --> 00:13:18,146
 los casetes de mezclas.
 
 267
-00:13:15,196 --> 00:13:18,222
+00:13:18,196 --> 00:13:21,222
 Producciones VAM, que Nelson Bran armó con
 
 268
-00:13:18,272 --> 00:13:20,863
+00:13:21,272 --> 00:13:23,863
 sus hermanos, grababa mezclas de sesenta
 
 269
-00:13:20,913 --> 00:13:23,920
+00:13:23,913 --> 00:13:26,920
 y de noventa minutos, en tiempo real, canción
 
 270
-00:13:23,970 --> 00:13:25,108
+00:13:26,970 --> 00:13:28,108
 tras canción.
 
 271
-00:13:25,158 --> 00:13:28,637
+00:13:28,158 --> 00:13:31,637
 El "Pop Mix 89" era de las más pedidas.
 
 272
-00:13:28,687 --> 00:13:30,580
+00:13:31,687 --> 00:13:33,580
 Los primeros clientes fueron motoristas
 
 273
-00:13:30,630 --> 00:13:32,995
+00:13:33,630 --> 00:13:35,995
 de buses de Soyapango, San Martín y San
 
 274
-00:13:33,045 --> 00:13:33,917
+00:13:36,045 --> 00:13:36,917
 Marcos.
 
 275
-00:13:34,008 --> 00:13:36,674
+00:13:37,008 --> 00:13:39,674
 Nelson Bran lo contó así: "Eran mi propaganda
 
 276
-00:13:36,724 --> 00:13:37,936
+00:13:39,724 --> 00:13:40,936
 en las unidades".
 
 277
-00:13:38,026 --> 00:13:41,241
+00:13:41,026 --> 00:13:44,241
 A finales de los ochenta, VAM también salía
 
 278
-00:13:41,291 --> 00:13:43,033
+00:13:44,291 --> 00:13:46,033
 con su discomóvil a las fiestas.
 
 279
-00:13:43,083 --> 00:13:43,992
+00:13:46,083 --> 00:13:46,992
 Esos
 
 280
-00:13:52,292 --> 00:13:55,525
+00:13:55,292 --> 00:13:58,525
 casetes se copiaban, se prestaban y se gastaban
 
 281
-00:13:55,575 --> 00:13:56,938
+00:13:58,575 --> 00:13:59,938
 de tanto oírlos.
 
 282
-00:13:58,106 --> 00:14:00,547
+00:14:01,106 --> 00:14:03,547
 Número cuatro: los grupos de las buenas
 
 283
-00:14:00,597 --> 00:14:01,377
+00:14:03,597 --> 00:14:04,377
 épocas.
 
 284
-00:14:01,427 --> 00:14:03,622
+00:14:04,427 --> 00:14:06,622
 A finales de los sesenta y en los setenta,
 
 285
-00:14:03,672 --> 00:14:06,132
+00:14:06,672 --> 00:14:09,132
 El Salvador se llenó de grupos jóvenes con
 
 286
-00:14:06,182 --> 00:14:07,471
+00:14:09,182 --> 00:14:10,471
 guitarras eléctricas.
 
 287
-00:14:07,521 --> 00:14:10,509
+00:14:10,521 --> 00:14:13,509
 A esos años mucha gente les dice "las buenas
 
 288
-00:14:10,559 --> 00:14:11,433
+00:14:13,559 --> 00:14:14,433
 épocas".
 
 289
-00:14:11,483 --> 00:14:14,169
+00:14:14,483 --> 00:14:17,169
 Un músico de entonces, Ángel Gutiérrez,
 
 290
-00:14:14,219 --> 00:14:16,886
+00:14:17,219 --> 00:14:19,886
 de Los Beats, llegó a decir que El Salvador
 
 291
-00:14:16,936 --> 00:14:19,547
+00:14:19,936 --> 00:14:22,547
 era "el Liverpool de Centroamérica".
 
 292
-00:14:19,597 --> 00:14:22,150
+00:14:22,597 --> 00:14:25,150
 De San Miguel salió Hielo Ardiente, que
 
 293
-00:14:22,200 --> 00:14:23,905
+00:14:25,200 --> 00:14:26,905
 empezó como grupo San Miguel.
 
 294
-00:14:23,955 --> 00:14:26,924
+00:14:26,955 --> 00:14:29,924
 En 1973 grabó "Señora".
 
 295
-00:14:26,974 --> 00:14:27,751
+00:14:29,974 --> 00:14:30,751
 En
 
 296
-00:14:34,051 --> 00:14:38,190
+00:14:37,051 --> 00:14:41,190
 1974 sacó con DICESA "Ritmo Ardiente", un
 
 297
-00:14:38,240 --> 00:14:40,470
+00:14:41,240 --> 00:14:43,470
 disco que hoy buscan los coleccionistas.
 
 298
-00:14:40,620 --> 00:14:42,834
+00:14:43,620 --> 00:14:45,834
 Fiebre Amarilla grabó su primer disco en
 
 299
-00:14:42,884 --> 00:14:48,322
+00:14:45,884 --> 00:14:51,322
 1971, y en 1974 sacó "Mundo sin amor".
 
 300
-00:14:53,886 --> 00:14:56,815
+00:14:56,886 --> 00:14:59,815
 Muchas de esas canciones todavía se dedican.
 
 301
-00:14:57,765 --> 00:15:01,187
+00:15:00,765 --> 00:15:04,187
 Número tres: Espíritu Libre.
 
 302
-00:15:01,237 --> 00:15:04,580
+00:15:04,237 --> 00:15:07,580
 Espíritu Libre nació en 1975.
 
 303
-00:15:04,730 --> 00:15:07,718
+00:15:07,730 --> 00:15:10,718
 Lo fundó Luis Felipe Aguiñada, y el nombre
 
 304
-00:15:07,768 --> 00:15:11,356
+00:15:10,768 --> 00:15:14,356
 salió del libro "Juan Salvador Gaviota".
 
 305
-00:15:11,466 --> 00:15:14,208
+00:15:14,466 --> 00:15:17,208
 Nació en los setenta, pero su gran década
 
 306
-00:15:14,258 --> 00:15:15,715
+00:15:17,258 --> 00:15:18,715
 fueron los ochenta.
 
 307
-00:15:15,824 --> 00:15:18,416
+00:15:18,824 --> 00:15:21,416
 Tocaban en fiestas patronales y en centros
 
 308
-00:15:18,466 --> 00:15:19,510
+00:15:21,466 --> 00:15:22,510
 comerciales.
 
 309
-00:15:19,560 --> 00:15:22,454
+00:15:22,560 --> 00:15:25,454
 Y con la guerra, tuvieron que acomodar los
 
 310
-00:15:22,504 --> 00:15:25,114
+00:15:25,504 --> 00:15:28,114
 horarios de sus presentaciones al toque
 
 311
-00:15:25,164 --> 00:15:26,036
+00:15:28,164 --> 00:15:29,036
 de queda.
 
 312
-00:15:26,186 --> 00:15:30,497
+00:15:29,186 --> 00:15:33,497
 En 1984 sacaron una canción que muchos salvadoreños
 
 313
-00:15:30,547 --> 00:15:33,629
+00:15:33,547 --> 00:15:36,629
 todavía cantan de memoria: "Me gustan las
 
 314
-00:15:33,679 --> 00:15:34,950
+00:15:36,679 --> 00:15:37,950
 pupusas".
 
 315
-00:15:35,000 --> 00:15:39,570
+00:15:38,000 --> 00:15:42,570
 Y en 1987 vino "Arquitecto de tu amor".
 
 316
-00:15:46,420 --> 00:15:48,124
+00:15:49,420 --> 00:15:51,124
 Esa grabación es de la televisión de aquellos
 
 317
-00:15:48,174 --> 00:15:51,725
+00:15:51,174 --> 00:15:54,725
 años, con el cartel del grupo y de la canción.
 
 318
-00:15:52,742 --> 00:15:55,069
+00:15:55,742 --> 00:15:58,069
 Número dos: ¡Gol de KL!
 
 319
-00:15:55,119 --> 00:15:57,824
+00:15:58,119 --> 00:16:00,824
 La YSKL, La Poderosa, estaba al aire desde
 
 320
-00:15:57,874 --> 00:15:59,670
+00:16:00,874 --> 00:16:02,670
 mediados de los cincuenta.
 
 321
-00:15:59,723 --> 00:16:02,107
+00:16:02,723 --> 00:16:05,107
 Pero para el aficionado al fútbol, la KL
 
 322
-00:16:02,157 --> 00:16:05,069
+00:16:05,157 --> 00:16:08,069
 era una sola cosa: el Gol de KL.
 
 323
-00:16:05,119 --> 00:16:07,334
+00:16:08,119 --> 00:16:10,334
 El programa transmitía partidos de cinco
 
 324
-00:16:07,384 --> 00:16:08,673
+00:16:10,384 --> 00:16:11,673
 canchas a la vez.
 
 325
-00:16:08,723 --> 00:16:11,654
+00:16:11,723 --> 00:16:14,654
 Y tenía su grito, el "¡Gol de KL!", que
 
 326
-00:16:11,704 --> 00:16:13,145
+00:16:14,704 --> 00:16:16,145
 se volvió su sello.
 
 327
-00:16:13,195 --> 00:16:15,579
+00:16:16,195 --> 00:16:18,579
 Lo había grabado el locutor Francisco Brizuela
 
 328
-00:16:15,629 --> 00:16:16,428
+00:16:18,629 --> 00:16:19,428
 Flores.
 
 329
-00:16:16,478 --> 00:16:19,145
+00:16:19,478 --> 00:16:22,145
 Por sus micrófonos pasaron voces como Raúl
 
 330
-00:16:19,195 --> 00:16:22,107
+00:16:22,195 --> 00:16:25,107
 Ernesto "Pato" Alfaro, Hugo Adiel Castro
 
 331
-00:16:22,157 --> 00:16:24,104
+00:16:25,157 --> 00:16:27,104
 y Rosalío Hernández.
 
 332
-00:16:24,251 --> 00:16:28,692
+00:16:27,251 --> 00:16:31,692
 Y en 1971 llegó Neto Neto Aparicio, el mismo
 
 333
-00:16:28,742 --> 00:16:31,107
+00:16:31,742 --> 00:16:34,107
 que había empezado en Radio Chaparrastique
 
 334
-00:16:31,157 --> 00:16:32,217
+00:16:34,157 --> 00:16:35,217
 de San Miguel.
 
 335
-00:16:32,367 --> 00:16:34,468
+00:16:35,367 --> 00:16:37,468
 Narró ahí los setenta y buena parte de los
 
 336
-00:16:34,518 --> 00:16:35,393
+00:16:37,518 --> 00:16:38,393
 ochenta.
 
 337
-00:16:35,443 --> 00:16:38,223
+00:16:38,443 --> 00:16:41,223
 La Selecta fue a dos Mundiales, México 70
 
 338
-00:16:38,273 --> 00:16:41,450
+00:16:41,273 --> 00:16:44,450
 y España 82, y los goles se gritaban en
 
 339
-00:16:41,500 --> 00:16:42,347
+00:16:44,500 --> 00:16:45,347
 la KL.
 
 340
-00:16:42,397 --> 00:16:45,245
+00:16:45,397 --> 00:16:48,245
 "Allí donde hay deporte, allí está el Gol
 
 341
-00:16:45,295 --> 00:16:47,849
+00:16:48,295 --> 00:16:50,849
 de KL." Ese lema todavía se usa.
 
 342
-00:16:47,899 --> 00:16:51,226
+00:16:50,899 --> 00:16:54,226
 Y para muchos era la verdad: el fútbol del
 
 343
-00:16:51,276 --> 00:16:52,865
+00:16:54,276 --> 00:16:55,865
 domingo se oía.
 
 344
-00:16:53,843 --> 00:16:56,790
+00:16:56,843 --> 00:16:59,790
 Número uno: "La Bala" y los Hermanos Flores.
 
 345
-00:16:56,940 --> 00:16:59,739
+00:16:59,940 --> 00:17:02,739
 En San Vicente, una familia armó una orquesta.
 
 346
-00:16:59,789 --> 00:17:02,135
+00:17:02,789 --> 00:17:05,135
 Era la familia de don Andrés de Jesús Rodríguez
 
 347
-00:17:02,185 --> 00:17:03,963
+00:17:05,185 --> 00:17:06,963
 y de doña María Fidelina.
 
 348
-00:17:04,015 --> 00:17:06,189
+00:17:07,015 --> 00:17:09,189
 Ella misma lo contó en una entrevista:
 
 349
-00:17:17,753 --> 00:17:19,870
+00:17:20,553 --> 00:17:22,670
 Así nacieron los Hermanos Flores.
 
 350
-00:17:19,942 --> 00:17:22,514
+00:17:22,742 --> 00:17:25,314
 Empezaron tocando en ferias, fiestas patronales
 
 351
-00:17:22,564 --> 00:17:23,889
+00:17:25,364 --> 00:17:26,689
 y bailes de pueblo.
 
 352
-00:17:24,036 --> 00:17:26,436
+00:17:26,836 --> 00:17:29,236
 Y a comienzos de los setenta llegó la
 
 353
-00:17:36,136 --> 00:17:38,350
+00:17:38,936 --> 00:17:41,150
 canción que los llevó afuera.
 
 354
-00:17:38,400 --> 00:17:40,388
+00:17:41,200 --> 00:17:43,188
 "La Bala" no la compusieron ellos.
 
 355
-00:17:40,438 --> 00:17:42,520
+00:17:43,238 --> 00:17:45,320
 Pero el arreglo de Tito Flores la volvió
 
 356
-00:17:42,570 --> 00:17:42,935
+00:17:45,370 --> 00:17:45,735
 suya.
 
 357
-00:17:42,985 --> 00:17:46,765
+00:17:45,785 --> 00:17:49,565
 La grabó DICESA, se editó en México en 1971
 
 358
-00:17:46,815 --> 00:17:50,784
+00:17:49,615 --> 00:17:53,584
 y en Colombia en 1972, y les dio su primer
 
 359
-00:17:50,834 --> 00:17:52,124
+00:17:53,634 --> 00:17:54,924
 disco de oro.
 
 360
-00:17:52,174 --> 00:17:54,237
+00:17:54,974 --> 00:17:57,037
 Desde entonces, "La Bala" no faltó en las
 
 361
-00:17:54,287 --> 00:17:56,350
+00:17:57,087 --> 00:17:59,150
 fiestas patronales, en las bodas ni en los
 
 362
-00:17:56,400 --> 00:17:58,897
+00:17:59,200 --> 00:18:01,697
 quince años, y mucha gente se sabe todavía
 
 363
-00:17:58,947 --> 00:17:59,935
+00:18:01,747 --> 00:18:02,735
 sus pasos.
 
 364
-00:17:59,985 --> 00:18:03,747
+00:18:02,785 --> 00:18:06,547
 En 1985, Tito Flores fundó también la Orquesta
 
 365
-00:18:03,797 --> 00:18:04,747
+00:18:06,597 --> 00:18:07,547
 San Vicente.
 
 366
-00:18:04,797 --> 00:18:07,482
+00:18:07,597 --> 00:18:10,282
 Y en 2018, San Vicente le puso a una de
 
 367
-00:18:07,532 --> 00:18:09,445
+00:18:10,332 --> 00:18:12,245
 sus calles el nombre de la orquesta.
 
 368
-00:18:09,495 --> 00:18:12,199
+00:18:12,295 --> 00:18:14,999
 Ligia de Flores, viuda de Tito Flores, lo
 
 369
-00:18:12,249 --> 00:18:14,841
+00:18:15,049 --> 00:18:17,641
 resumió así: "La cumbia es el ritmo que
 
 370
-00:18:14,891 --> 00:18:16,784
+00:18:17,691 --> 00:18:19,584
 sigue reinando en todas las celebraciones
 
 371
-00:18:16,834 --> 00:18:18,083
+00:18:19,634 --> 00:18:20,883
 de los salvadoreños".
 
 372
-00:18:18,742 --> 00:18:21,258
+00:18:21,542 --> 00:18:24,058
 Así sonaban los setenta y los ochenta en
 
 373
-00:18:21,308 --> 00:18:23,673
+00:18:24,108 --> 00:18:26,473
 El Salvador: con el radio encendido en la
 
 374
-00:18:23,723 --> 00:18:26,579
+00:18:26,523 --> 00:18:29,379
 cocina, el casete listo para grabar, el
 
 375
-00:18:26,629 --> 00:18:29,220
+00:18:29,429 --> 00:18:32,020
 Gol de KL el domingo y una cumbia de San
 
 376
-00:18:29,270 --> 00:18:31,258
+00:18:32,070 --> 00:18:34,058
 Vicente en cada fiesta.
 
 377
-00:18:31,308 --> 00:18:34,616
+00:18:34,108 --> 00:18:37,416
 Si hoy estás lejos, en Los Ángeles, en Washington,
 
 378
-00:18:34,666 --> 00:18:37,147
+00:18:37,466 --> 00:18:39,947
 en Nueva York o en Houston, o si seguís
 
 379
-00:18:37,197 --> 00:18:40,390
+00:18:39,997 --> 00:18:43,190
 allá, en San Miguel, en Santa Ana o en Chalatenango,
 
 380
-00:18:40,480 --> 00:18:42,902
+00:18:43,280 --> 00:18:45,702
 a lo mejor todavía tenés alguna de estas
 
 381
-00:18:42,952 --> 00:18:45,013
+00:18:45,752 --> 00:18:47,813
 canciones guardada en un casete.
 
 382
-00:18:45,163 --> 00:18:47,832
+00:18:47,963 --> 00:18:50,632
 Contanos en los comentarios: ¿qué emisora
 
 383
-00:18:47,882 --> 00:18:49,962
+00:18:50,682 --> 00:18:52,762
 estaba siempre puesta en tu casa?
 
 384
-00:18:50,112 --> 00:18:51,986
+00:18:52,912 --> 00:18:54,786
 ¿Cómo se llamaba el locutor que despertaba
 
 385
-00:18:52,036 --> 00:18:53,040
+00:18:54,836 --> 00:18:55,840
 a tu familia?
 
 386
-00:18:53,149 --> 00:18:56,059
+00:18:55,949 --> 00:18:58,859
 ¿Y qué canción o qué programa nos faltó?
