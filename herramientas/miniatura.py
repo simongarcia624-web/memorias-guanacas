@@ -83,13 +83,10 @@ def preparar_derecha(img_base='mini_tele_sola', quad=((935, 495), (1765, 515), (
                         rad=60, crop=(W - crop_x - ancho, crop_y, ancho))
 
 
-def bandera(im, D=150, margen=34):
-    x, y = im.size[0] - margen - D, 30
+def bandera(im, D=165, margen=26):
+    """Bandera circular con brillo y sombra propios (PNG con transparencia), arriba a la derecha."""
     fl = Image.open(BANDERA).convert('RGBA').resize((D, D), Image.LANCZOS)
-    m = Image.new('L', (D, D), 0); ImageDraw.Draw(m).ellipse((0, 0, D-1, D-1), fill=255)
-    sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((x+5, y+7, x+D+11, y+D+13), fill=(0, 0, 0, 160))
-    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
-    ImageDraw.Draw(im).ellipse((x-6, y-6, x+D+5, y+D+5), fill='white'); im.paste(fl, (x, y), m)
+    im.alpha_composite(fl, (im.size[0] - margen - D, 20))
 
 
 def miniatura(salida, clip, t, rec=None, arriba=('LA TELE', 'DE LOS'), grande='70 Y 80', etiqueta_txt='¿TE ACORDÁS?'):
