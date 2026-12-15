@@ -82,7 +82,7 @@ En el mercado se compraba por libra, y la balanza mandaba.
 
 En aquella lista de octubre de 1979, la libra de frijoles estaba a ochenta centavos. El arroz y el azúcar, a setenta. La botella de leche fresca, también a setenta. Y la botella de aceite ya era otra cosa: dos colones con cuarenta. [RÓTULO: Frijoles 0.80 · Arroz 0.70 · Azúcar 0.70 · Leche 0.70 · Aceite ¢2.40 · oct. 1979]
 
-Estas fotos son de los mercados de Cojutepeque y de Sonsonate, en 1976 y 1977: la señora de las naranjas, la que vendía pollitos, la que vendía hierbas para curar. [RÓTULO: Fotos de Carlos B. Cordova, 1976–1977]
+Estas fotos son de los mercados de Cojutepeque y de Sonsonate, en 1976 y 1977: la niña de las naranjas, el cipote de los pollitos, el hombre que vendía hierbas para curar. [RÓTULO: Fotos de Carlos B. Cordova, 1976–1977]
 
 En enero de 1986, el gobierno publicó los precios oficiales de la comida. La libra de frijoles, a sesenta centavos. La de arroz, a cincuenta y cinco. El huevo, a treinta. La libra de pollo, dos colones con noventa. Y la de lomo, ocho colones. [RÓTULO: Precios oficiales, enero de 1986: Frijoles 0.60 · Arroz 0.55 · Huevo 0.30 · Pollo ¢2.90 · Lomo ¢8.00]
 
