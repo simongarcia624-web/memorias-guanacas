@@ -1,0 +1,62 @@
+{
+ "02_se_fue_t1": {
+  "segundos": 74.3,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "el dinero que se ganaba en"
+   ],
+   [
+    "replace",
+    "jiúston",
+    "houston"
+   ],
+   [
+    "insert",
+    "",
+    "dos"
+   ]
+  ]
+ },
+ "02_se_fue_t2": {
+  "segundos": 67.0,
+  "diferencias": [
+   [
+    "delete",
+    "número dos la cuenta del que se fue en el dólar tenía un precio fijo",
+    ""
+   ]
+  ]
+ },
+ "02_se_fue_t3": {
+  "segundos": 71.6,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "colones"
+   ],
+   [
+    "replace",
+    "los",
+    "lo"
+   ],
+   [
+    "replace",
+    "jiúston",
+    "houston"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ }
+}
