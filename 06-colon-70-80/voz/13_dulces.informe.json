@@ -1,0 +1,77 @@
+{
+ "13_dulces_t1": {
+  "segundos": 49.3,
+  "diferencias": [
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "que"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "los",
+    "lo"
+   ]
+  ]
+ },
+ "13_dulces_t2": {
+  "segundos": 50.5,
+  "diferencias": [
+   [
+    "delete",
+    "trece cinco",
+    ""
+   ],
+   [
+    "replace",
+    "amarilla",
+    "maría"
+   ],
+   [
+    "replace",
+    "setenta",
+    "s"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ]
+  ]
+ },
+ "13_dulces_t3": {
+  "segundos": 59.8,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "houettenumero"
+   ],
+   [
+    "replace",
+    "los",
+    "houettelos"
+   ],
+   [
+    "replace",
+    "los",
+    "houettelos"
+   ]
+  ]
+ }
+}
