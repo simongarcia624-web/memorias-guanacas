@@ -1,0 +1,62 @@
+{
+ "10_tienda_t1": {
+  "segundos": 41.9,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "replace",
+    "treinta y cinco sumalos",
+    "sumarlos"
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
+   ]
+  ]
+ },
+ "10_tienda_t2": {
+  "segundos": 48.5,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "itnumero diez lo que daba la tienda itnumero"
+   ],
+   [
+    "replace",
+    "sumalos",
+    "umalos"
+   ]
+  ]
+ },
+ "10_tienda_t3": {
+  "segundos": 45.6,
+  "diferencias": [
+   [
+    "replace",
+    "soda treinta y cinco",
+    "sola treinticinco"
+   ]
+  ]
+ }
+}
