@@ -3,29 +3,119 @@
   "segundos": 35.2,
   "diferencias": [
    [
-    "replace",
-    "setenta",
-    "ispheresetenta"
-   ],
-   [
-    "replace",
-    "de",
-    "ispherede"
-   ],
-   [
-    "replace",
-    "doce",
-    "ispheredose"
-   ],
-   [
-    "replace",
-    "casi",
-    "ispherecasi"
+    "delete",
+    "setenta y cinco",
+    ""
    ]
   ]
  },
  "12_pelo_t2": {
   "segundos": 36.8,
+  "diferencias": [
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "setenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "de vuelto",
+    "devuelto"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ]
+  ]
+ },
+ "12_pelo_t3": {
+  "segundos": 34.3,
+  "diferencias": [
+   [
+    "delete",
+    "número doce",
+    ""
+   ],
+   [
+    "delete",
+    "setenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "de vuelto",
+    "devuelto"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "delete",
+    "para que quedaran más altos",
+    ""
+   ]
+  ]
+ },
+ "12_pelo_t4": {
+  "segundos": 38.0,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "en san salvador"
+   ]
+  ]
+ },
+ "12_pelo_t5": {
+  "segundos": 37.1,
   "diferencias": [
    [
     "delete",
@@ -70,17 +160,32 @@
    [
     "replace",
     "cipotes",
-    "hipotes"
+    "hipóteses"
    ]
   ]
  },
- "12_pelo_t3": {
-  "segundos": 34.3,
+ "12_pelo_t6": {
+  "segundos": 37.0,
   "diferencias": [
    [
     "delete",
-    "para que quedaran más altos",
+    "doce",
     ""
+   ],
+   [
+    "delete",
+    "setenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "de vuelto",
+    "devuelto"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
    ]
   ]
  }
