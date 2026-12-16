@@ -1,0 +1,82 @@
+{
+ "08_cafe_t1": {
+  "segundos": 52.1,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "mundo",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "aun",
+    "aún"
+   ],
+   [
+    "replace",
+    "ralo si",
+    "raro se"
+   ]
+  ]
+ },
+ "08_cafe_t2": {
+  "segundos": 58.3,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "houettenúmero"
+   ],
+   [
+    "replace",
+    "en",
+    "houetteen"
+   ],
+   [
+    "replace",
+    "en",
+    "houetteen"
+   ]
+  ]
+ },
+ "08_cafe_t3": {
+  "segundos": 51.3,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "una",
+    "un"
+   ],
+   [
+    "replace",
+    "aun",
+    "aún"
+   ],
+   [
+    "replace",
+    "ralo si",
+    "raro se"
+   ]
+  ]
+ }
+}
