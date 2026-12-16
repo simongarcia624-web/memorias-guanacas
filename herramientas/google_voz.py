@@ -17,9 +17,10 @@ def sintetizar(texto, cfg):
             if r.status_code == 200:
                 d = base64.b64decode(r.json()["audioContent"]); d = d[44:] if d[:4] == b"RIFF" else d
                 return np.frombuffer(d, np.int16).astype(np.float32) / 32768
+            if r.status_code == 401 and i < 2: cabeceras(renovar=True); continue
             if r.status_code in (400, 401, 403, 404): raise RuntimeError(r.text[:400])
             print("  Google", r.status_code, r.text[:200], flush=True)
-        except requests.RequestException as e: print("  conexión:", e, flush=True)
+        except (requests.RequestException, ValueError, KeyError) as e: print("  conexión:", str(e)[:200], flush=True)
         time.sleep(8 * (i + 1))
     return None
 

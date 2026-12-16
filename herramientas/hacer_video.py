@@ -1,7 +1,7 @@
 # Hace un video entero en la PC, de una sola vez: voz -> control con Whisper -> imágenes -> armado -> render -> un solo archivo.
 # Uso: python hacer_video.py <video> <carpeta_de_salida> [prueba]
 # Todo lo terminado se guarda: si se cierra la ventana o se corrige algo, la próxima vez hace solo lo que falta.
-import os, sys, json, time, wave, difflib, re, subprocess, threading, hashlib, shutil, glob
+import multiprocessing, os, sys, json, time, wave, difflib, re, subprocess, threading, hashlib, shutil, glob
 from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor, as_completed
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 import comun
@@ -10,7 +10,7 @@ from comun import RAIZ, video, medios
 VID, SALIDA = sys.argv[1], sys.argv[2]; PRUEBA = "prueba" in sys.argv[3:]; ENSAYO = "ensayo" in sys.argv[3:]
 NUCLEOS = os.cpu_count() or 4
 OBREROS = max(2, min(8, NUCLEOS // 2 + 1)) if NUCLEOS > 2 else 2   # deja aire para usar la PC
-TOMAS_MAX = 4
+TOMAS_MAX = 5
 t_ini = time.time()
 
 
@@ -54,19 +54,26 @@ def voz_seccion(sec, sintetizar, cortada):
     txt = sec.get("texto_voz", sec["texto"]); h = huella(txt); dv = medios(VID, "voz"); el = os.path.join(dv, f"{sec['id']}.elegida.json")
     e = leer(el)
     if e and e.get("texto") == h: return e
-    n = len(norm(txt)); limite = max(2, round(0.025 * n)); pruebas = []
+    n = len(norm(txt)); limite = max(2, round(0.025 * n)); pruebas, cortadas = [], []
     for k in range(1, TOMAS_MAX + 1):
         base = os.path.join(dv, f"{sec['id']}_{h}_t{k}")
         if not os.path.exists(base + ".wav"):
             x = sintetizar(txt)
             if x is None: continue
-            if cortada(x): print(f"  {sec['id']}: toma {k} cortada, pido otra", flush=True); continue
+            if cortada(x):
+                print(f"  {sec['id']}: toma {k} con el final cortado, pido otra", flush=True); cortadas.append((base, x)); continue
             with wave.open(base + ".tmp", "wb") as w:
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
             os.replace(base + ".tmp", base + ".wav")
         malas, pal, d = transcribir(base + ".wav", txt)
         pruebas.append((malas, k, pal, d)); print(f"  {sec['id']}: toma {k}, {malas} palabras distintas de {n}", flush=True)
         if malas <= limite: break
+    if not pruebas and cortadas:                   # todas cortadas al final: se usa la mejor con un cierre suave, en vez de frenar
+        for base, x in cortadas:
+            m = min(len(x), 1900); x = x.copy(); x[-m:] *= np.linspace(1, 0, m); x = np.concatenate([x, np.zeros(12000, x.dtype)])
+            with wave.open(base + ".wav", "wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
+            malas, pal, d = transcribir(base + ".wav", txt); pruebas.append((malas + 1, int(base.rsplit("_t", 1)[1]), pal, d))
     if not pruebas: raise RuntimeError(f"Google no devolvió la voz de {sec['id']}")
     malas, k, pal, d = min(pruebas, key=lambda p: p[0])
     shutil.copyfile(os.path.join(dv, f"{sec['id']}_{h}_t{k}.wav"), os.path.join(dv, f"{sec['id']}_t{k}.wav"))
@@ -175,7 +182,7 @@ def hacer_render(plan, total, m, dr):
         f = os.path.join(dp, f"p_{huella([sub, a, b, total, med, motor])}.mp4"); fs.append(f)
         if not os.path.exists(f): trabajos.append((plan, m, f, total, a, b))
     print(f"  {n - len(trabajos)} de {n} partes ya estaban; trabajo con {OBREROS} núcleos a la vez", flush=True); t0 = time.time()
-    with ProcessPoolExecutor(OBREROS) as p:
+    with ProcessPoolExecutor(OBREROS, mp_context=multiprocessing.get_context("spawn")) as p:   # igual que en Windows
         for i, q in enumerate(as_completed([p.submit(parte, x) for x in trabajos])):
             q.result(); falta = (time.time() - t0) / (i + 1) * (len(trabajos) - i - 1) / 60
             print(f"  parte {i + 1}/{len(trabajos)}  (faltan unos {falta:.0f} min)", flush=True)
@@ -188,7 +195,7 @@ def unir(fs, dr, total, nombre):
     lis = os.path.join(dr, "lista.txt"); open(lis, "w", encoding="utf-8").write("".join("file '" + f.replace("\\", "/").replace("'", "'\\''") + "'\n" for f in fs))
     fin = os.path.join(SALIDA, nombre + ".mp4"); q = lambda *a: subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *a], check=True)
     q("-f", "concat", "-safe", "0", "-i", lis, "-i", os.path.join(dr, "audio.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}", "-movflags", "+faststart", fin + ".tmp.mp4"); os.replace(fin + ".tmp.mp4", fin)
-    rv = os.path.join(SALIDA, "revision"); os.makedirs(rv, exist_ok=True); cu = os.path.join(dr, "cuadros"); shutil.rmtree(cu, ignore_errors=True); os.makedirs(cu)
+    rv = os.path.join(SALIDA, "revision"); os.makedirs(rv, exist_ok=True); cu = os.path.join(dr, "cuadros"); shutil.rmtree(cu, ignore_errors=True); os.makedirs(cu, exist_ok=True); [os.remove(x) for x in glob.glob(os.path.join(cu, "*.jpg"))]
     q("-i", fin, "-vf", "fps=1/3,scale=426:240", os.path.join(cu, "c_%04d.jpg")); cs = sorted(glob.glob(os.path.join(cu, "*.jpg")))
     for i, c in enumerate(cs): os.replace(c, os.path.join(cu, f"{i * 3 // 60:02d}m{i * 3 % 60:02d}s.jpg"))
     for f in glob.glob(os.path.join(rv, nombre + "_hoja_*.jpg")): os.remove(f)

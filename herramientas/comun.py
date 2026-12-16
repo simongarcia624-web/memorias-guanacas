@@ -1,6 +1,6 @@
 # Utilidades compartidas por las herramientas que corren en GitHub Actions.
-import os, sys, json, time
-import requests, google.auth
+import os, sys, json, time, threading
+import requests, google.auth, google.auth.exceptions
 from google.auth.transport.requests import Request
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -17,12 +17,19 @@ def medios(vid, *sub):
     p = os.path.join(RAIZ, "medios", vid, *sub); os.makedirs(p, exist_ok=True); return p
 
 
-_cred = [None]
-def cabeceras():
-    if _cred[0] is None:
-        _cred[0], _ = google.auth.default(scopes=["https://www.googleapis.com/auth/cloud-platform"])
-    if not _cred[0].valid: _cred[0].refresh(Request())
-    return {"Authorization": "Bearer " + _cred[0].token, "x-goog-user-project": PROYECTO, "Content-Type": "application/json"}
+_cred, _candado = [None], threading.Lock()
+def cabeceras(renovar=False):
+    """Permiso de Google. Con candado: varios pedidos a la vez esperan a que el permiso esté listo."""
+    with _candado:
+        if _cred[0] is None:
+            _cred[0], _ = google.auth.default(scopes=["https://www.googleapis.com/auth/cloud-platform"])
+        if renovar or not _cred[0].valid or not _cred[0].token:
+            for i in range(5):
+                try: _cred[0].refresh(Request()); break
+                except google.auth.exceptions.TransportError:
+                    if i == 4: raise
+                    time.sleep(4 * (i + 1))
+        return {"Authorization": "Bearer " + _cred[0].token, "x-goog-user-project": PROYECTO, "Content-Type": "application/json"}
 
 
 def log(vid, *a):
