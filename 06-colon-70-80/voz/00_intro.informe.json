@@ -1,0 +1,72 @@
+{
+ "00_intro_t1": {
+  "segundos": 36.7,
+  "diferencias": [
+   [
+    "replace",
+    "tomá",
+    "toma"
+   ],
+   [
+    "replace",
+    "andá",
+    "anda"
+   ],
+   [
+    "replace",
+    "traés",
+    "traes"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ]
+  ]
+ },
+ "00_intro_t2": {
+  "segundos": 34.8,
+  "diferencias": [
+   [
+    "replace",
+    "tomá",
+    "toma"
+   ],
+   [
+    "replace",
+    "andá",
+    "anda"
+   ],
+   [
+    "replace",
+    "traés",
+    "traes"
+   ],
+   [
+    "replace",
+    "está",
+    "están"
+   ]
+  ]
+ },
+ "00_intro_t3": {
+  "segundos": 31.7,
+  "diferencias": [
+   [
+    "replace",
+    "tomá",
+    "itomá"
+   ]
+  ]
+ }
+}
