@@ -24,38 +24,28 @@
   "diferencias": [
    [
     "replace",
-    "número",
-    "hut no mero"
-   ],
-   [
-    "insert",
-    "",
-    "aired"
+    "número uno",
+    "no"
    ],
    [
     "replace",
-    "podías",
-    "occaspodías"
+    "volvamos",
+    "vamos"
    ],
    [
-    "insert",
-    "",
-    "besondere"
+    "delete",
+    "diez",
+    ""
    ],
    [
-    "insert",
-    "",
-    "assadors"
+    "delete",
+    "seis",
+    ""
    ],
    [
-    "replace",
-    "o",
-    "iada"
-   ],
-   [
-    "replace",
-    "ahora",
-    "undaiahora"
+    "delete",
+    "tres",
+    ""
    ],
    [
     "replace",
@@ -91,6 +81,216 @@
     "replace",
     "traés",
     "traes"
+   ]
+  ]
+ },
+ "01_colon_t4": {
+  "segundos": 77.9,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "undainumero"
+   ],
+   [
+    "replace",
+    "volvamos",
+    "issippivolvamos"
+   ],
+   [
+    "replace",
+    "podías",
+    "earthqupodías"
+   ],
+   [
+    "replace",
+    "o casi",
+    "flancasi"
+   ],
+   [
+    "replace",
+    "o",
+    "flanco"
+   ],
+   [
+    "insert",
+    "",
+    "flanco"
+   ],
+   [
+    "replace",
+    "ahora",
+    "flancaahora"
+   ],
+   [
+    "insert",
+    "",
+    "flanc"
+   ],
+   [
+    "insert",
+    "",
+    "flanco"
+   ],
+   [
+    "delete",
+    "dos cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "primero",
+    ""
+   ],
+   [
+    "replace",
+    "al",
+    "el"
+   ],
+   [
+    "replace",
+    "andá",
+    "anda"
+   ],
+   [
+    "replace",
+    "traés",
+    "traes"
+   ],
+   [
+    "replace",
+    "iba",
+    "lleva"
+   ]
+  ]
+ },
+ "01_colon_t5": {
+  "segundos": 71.7,
+  "diferencias": [
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "de libra",
+    "libras"
+   ],
+   [
+    "delete",
+    "dos cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "adentro",
+    "dentro"
+   ],
+   [
+    "replace",
+    "al",
+    "el"
+   ],
+   [
+    "replace",
+    "andá",
+    "anda"
+   ],
+   [
+    "replace",
+    "traés",
+    "traes"
+   ],
+   [
+    "replace",
+    "le",
+    "lo"
+   ]
+  ]
+ },
+ "01_colon_t6": {
+  "segundos": 75.0,
+  "diferencias": [
+   [
+    "delete",
+    "número uno",
+    ""
+   ],
+   [
+    "replace",
+    "colón volvamos",
+    "colon polvamos"
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
+   ],
+   [
+    "replace",
+    "ahora",
+    "ylie"
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
+   ],
+   [
+    "delete",
+    "dos cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "andá",
+    "anda"
+   ],
+   [
+    "replace",
+    "traés",
+    "traes"
+   ],
+   [
+    "replace",
+    "le",
+    "lo"
    ]
   ]
  }
