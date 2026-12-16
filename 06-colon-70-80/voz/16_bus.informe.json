@@ -1,0 +1,81 @@
+{
+ "16_bus_t1": {
+  "segundos": 30.7,
+  "diferencias": [
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "comienzos",
+    "comienzo"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "mediodía cuando ya no cabía nadie siempre cabía",
+    ""
+   ]
+  ]
+ },
+ "16_bus_t2": {
+  "segundos": 39.7,
+  "diferencias": []
+ },
+ "16_bus_t3": {
+  "segundos": 39.0,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "oweena"
+   ],
+   [
+    "insert",
+    "",
+    "sdkc"
+   ],
+   [
+    "replace",
+    "así",
+    "isí"
+   ]
+  ]
+ }
+}
