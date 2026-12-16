@@ -1,0 +1,82 @@
+{
+ "05_trabajo_t1": {
+  "segundos": 53.8,
+  "diferencias": [
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ]
+  ]
+ },
+ "05_trabajo_t2": {
+  "segundos": 48.4,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "isphere"
+   ],
+   [
+    "insert",
+    "",
+    "isphere"
+   ],
+   [
+    "insert",
+    "",
+    "isphere"
+   ],
+   [
+    "insert",
+    "",
+    "isphere"
+   ],
+   [
+    "replace",
+    "midámoslo",
+    "mirámoslo"
+   ]
+  ]
+ },
+ "05_trabajo_t3": {
+  "segundos": 50.4,
+  "diferencias": [
+   [
+    "delete",
+    "con",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "midámoslo",
+    "mídamolo"
+   ]
+  ]
+ }
+}
