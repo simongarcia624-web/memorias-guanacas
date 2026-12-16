@@ -1,0 +1,122 @@
+{
+ "02_se_fue_t1": {
+  "segundos": 62.4,
+  "diferencias": [
+   [
+    "delete",
+    "número dos",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "siete con veinticinco",
+    ""
+   ],
+   [
+    "replace",
+    "sola",
+    "la"
+   ],
+   [
+    "replace",
+    "muchísimos los",
+    "muchísimo lo"
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "replace",
+    "vos",
+    "los"
+   ]
+  ]
+ },
+ "02_se_fue_t2": {
+  "segundos": 63.1,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "centavos"
+   ],
+   [
+    "delete",
+    "una",
+    ""
+   ],
+   [
+    "replace",
+    "muchísimos los",
+    "muchísimo lo"
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "replace",
+    "levantaba",
+    "levanta"
+   ]
+  ]
+ },
+ "02_se_fue_t3": {
+  "segundos": 62.3,
+  "diferencias": [
+   [
+    "replace",
+    "los",
+    "lo"
+   ],
+   [
+    "replace",
+    "o",
+    "lo"
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "veces",
+    ""
+   ]
+  ]
+ }
+}
