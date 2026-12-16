@@ -1,0 +1,87 @@
+{
+ "12_pelo_t1": {
+  "segundos": 35.2,
+  "diferencias": [
+   [
+    "replace",
+    "setenta",
+    "ispheresetenta"
+   ],
+   [
+    "replace",
+    "de",
+    "ispherede"
+   ],
+   [
+    "replace",
+    "doce",
+    "ispheredose"
+   ],
+   [
+    "replace",
+    "casi",
+    "ispherecasi"
+   ]
+  ]
+ },
+ "12_pelo_t2": {
+  "segundos": 36.8,
+  "diferencias": [
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "setenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
+   ],
+   [
+    "replace",
+    "de vuelto",
+    "devuelto"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ]
+  ]
+ },
+ "12_pelo_t3": {
+  "segundos": 34.3,
+  "diferencias": [
+   [
+    "delete",
+    "para que quedaran más altos",
+    ""
+   ]
+  ]
+ }
+}
