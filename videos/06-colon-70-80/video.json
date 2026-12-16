@@ -1,0 +1,2545 @@
+{
+ "id": "06-colon-70-80",
+ "titulo": "EL SALVADOR: lo que comprabas con un colón en los 70 y 80",
+ "voz": {
+  "nombre": "Iapetus",
+  "estilo": "Hablá con acento salvadoreño muy marcado, el de un hombre de San Salvador: voseo, la s final aspirada y suave como en el habla salvadoreña de la calle, la j suave, y la entonación cantadita típica de El Salvador, bien notoria. Nada de español neutro, mexicano ni de locutor. Es un señor salvadoreño de unos 50 años que le cuenta a un amigo cuánto costaban las cosas en los setenta y los ochenta: cálido, cercano, con una sonrisa en la voz, ritmo ágil y conversado, sin pausas largas. Misma voz, mismo tono y misma energía de principio a fin."
+ },
+ "secciones": [
+  {
+   "id": "00_intro",
+   "texto": "Diez huevos. Eso comprabas con un colón en San Salvador, en 1972. En 1988, con ese mismo colón, te alcanzaba para dos.\n\nHoy vamos a subir, desde cinco centavos hasta un carro nuevo. La soda, el corte de pelo, el cine, la libra de carne, la entrada para ver a Santana. Son precios de verdad, sacados de registros y anuncios de aquellos años, y casi todos van con su fecha.\n\nEn el número dos está la cuenta del que se fue a Estados Unidos. Y en el uno, todo lo que cabía en un solo colón.",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_huevos10",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1972. Primer plano cenital: diez huevos de gallina, marrones y blancos, en un huacal de morro sobre una mesa de madera con mantel plástico floreado; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "1 colón",
+      "10 huevos · San Salvador, 1972"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "billete79",
+     "frase": "con un colón",
+     "desde": 3,
+     "rotulo": "Billete de un colón, 22 de febrero de 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_dos_huevos",
+     "frase": "con ese mismo colón",
+     "mov": "push",
+     "prompt": "Año 1988. Primer plano: solo dos huevos de gallina, marrones, sobre la misma mesa de madera con mantel plástico floreado; mucho espacio vacío en la mesa; luz suave de ventana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "1 colón",
+      "2 huevos · San Salvador, 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_gente",
+     "frase": "Hoy vamos a subir",
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "n_coca_botellas",
+     "frase": "La soda",
+     "desde": 6.6,
+     "recorte": [
+      0.04,
+      0.1,
+      1,
+      0.92
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "cine_caribe",
+     "frase": "el cine",
+     "mov": "push",
+     "rotulo": "Cine Caribe, 1980"
+    },
+    {
+     "tipo": "A",
+     "clip": "n_santana_letrero",
+     "frase": "la entrada para ver",
+     "desde": 0.4,
+     "cy": 1.0
+    },
+    {
+     "tipo": "F",
+     "img": "toyota2",
+     "frase": "Son precios de verdad",
+     "mov": "push",
+     "z": [
+      1.0,
+      1.1
+     ],
+     "c0": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_rev79",
+     "frase": "y casi todos van",
+     "desde": 4.5
+    },
+    {
+     "tipo": "A",
+     "clip": "v_aero2",
+     "frase": "está la cuenta",
+     "desde": 0,
+     "rotulo": "Aeropuerto de Ilopango, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_sonrisa",
+     "frase": "se fue a Estados",
+     "desde": 0.2
+    },
+    {
+     "tipo": "A",
+     "clip": "v_bill79b",
+     "frase": "todo lo que cabía",
+     "desde": 9
+    }
+   ]
+  },
+  {
+   "id": "20_dulces",
+   "numero": 20,
+   "titulo": "cinco centavos de dulces",
+   "texto": "Número veinte: cinco centavos de dulces.\n\nUn cartucho de papel, lleno de dulces quebrados. Eso daban por cinco centavos en la puerta de El Pilón, una fábrica de Santa Tecla.\n\nLos quebrados no se podían vender igual que los otros. Pero sabían igual. Y en los setenta, cipotes y grandes llegaban a buscarlos.\n\nAhí iban el chuloncito, que no llevaba envoltura, los caramelos y las barras de menta. La fábrica era de una familia, y en la calle la conocían por la camioneta amarilla que repartía los dulces.\n\nEl Pilón cerró en 1986. Pero el que pasó por esa puerta se acuerda de abrir el cartucho en el camino, y de llegar a la casa con los dedos pegajosos.",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_cartucho",
+     "frase": null,
+     "mov": "lento",
+     "prompt": "Años 70. Primer plano: las manos de un niño salvadoreño sostienen un cartucho en forma de cono hecho de papel de empaque café, lleno hasta arriba de pedazos quebrados de caramelos de colores; fondo de calle de pueblo desenfocado. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_pilon_puerta",
+     "frase": "Eso daban por",
+     "mov": "izq",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: años 70, una calle de Santa Tecla, El Salvador: niños y adultos amontonados en la puerta de madera abierta de una fábrica pequeña de dulces, esperando que les despachen; fachada pintada de color crema y zócalo, día soleado. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "precio": [
+      "5 centavos",
+      "Cartucho de dulces · Santa Tecla, años 70"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_dulces_mano",
+     "frase": "Los quebrados no",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: años 70, interior de un taller pequeño y artesanal de dulces en Santa Tecla, El Salvador: dos trabajadoras y un señor con delantal blanco estiran y cortan a mano dulce de azúcar de colores sobre una mesa larga; peroles de cobre, vapor, paredes pintadas de verde agua. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_risas",
+     "frase": "Pero sabían igual",
+     "desde": 0.3
+    },
+    {
+     "tipo": "E",
+     "img": "g_pilon_puerta",
+     "frase": "cipotes y grandes",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: años 70, una calle de Santa Tecla, El Salvador: niños y adultos amontonados en la puerta de madera abierta de una fábrica pequeña de dulces, esperando que les despachen; fachada pintada de color crema y zócalo, día soleado. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "c0": [
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "cc_dulces",
+     "frase": "Ahí iban el",
+     "mov": "baja",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ],
+     "rotulo": "Venta de dulces, Sonsonate, 1977"
+    },
+    {
+     "tipo": "F",
+     "img": "cc_dulces",
+     "frase": "los caramelos y las",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.35
+     ],
+     "c0": [
+      0.4,
+      0.75
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_camioneta",
+     "frase": "La fábrica era",
+     "mov": "der",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: años 60 o 70, una camioneta de reparto cerrada (panel) de color amarillo, vieja y lisa, sin ningún rótulo, estacionada frente a una tienda de pueblo en El Salvador; un repartidor baja cajas de cartón lisas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "F",
+     "img": "cc_ninos",
+     "frase": "El Pilón cerró",
+     "mov": "push",
+     "rotulo": "Sonsonate, 1977"
+    },
+    {
+     "tipo": "E",
+     "img": "g_mandado",
+     "frase": "Pero el que pasó",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1975, una calle empedrada de un pueblo salvadoreño con casas de colores y techo de teja: un niño de unos 8 años camina de espaldas hacia la tienda de la esquina con una bolsa de mandado en la mano. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_risas",
+     "frase": "con los dedos pegajosos",
+     "desde": 2.5
+    }
+   ],
+   "placa_img": "cc_dulces"
+  },
+  {
+   "id": "19_huevo",
+   "numero": 19,
+   "titulo": "el huevo",
+   "texto": "Número diecinueve: el huevo.\n\nA comienzos de los setenta, en San Salvador, un huevo costaba diez centavos. El gobierno anotaba los precios de la ciudad, año por año, y de esos registros salen muchos de los que vas a oír hoy.\n\nEra una cuenta que cualquier cipote podía hacer: una moneda de diez, un huevo. Y una docena, un colón con veinte.\n\nPara 1979 ya costaba quince. Y en 1988, treinta y siete.\n\nClaro, en muchas casas el huevo no se compraba. Se buscaba temprano en el patio, debajo de la gallina.",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_huevo",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1979. Primer plano: un huevo de gallina entero, de cáscara color café claro, sobre el mostrador de madera gastada de una tienda salvadoreña, junto a un canasto de mimbre con más huevos; luz natural. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "precio": [
+      "10 centavos",
+      "Un huevo · San Salvador, 1972"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_esquina",
+     "frase": "El gobierno anotaba",
+     "desde": 5.8,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_precios",
+     "frase": "muchos de los que",
+     "desde": 7.2,
+     "cy": 0.35
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cipote",
+     "frase": "Era una cuenta que",
+     "desde": 3.2
+    },
+    {
+     "tipo": "E",
+     "img": "g_mano",
+     "frase": "una moneda de",
+     "mov": "push",
+     "prompt": "Año 1975. Primer plano: la mano de una mujer salvadoreña mayor pone una moneda plateada pequeña en la palma abierta de un niño; fondo de puerta de madera pintada, desenfocado. Manos anatómicamente correctas, cinco dedos. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_huevos10",
+     "frase": "Y una docena",
+     "mov": "push",
+     "prompt": "Año 1972. Primer plano cenital: diez huevos de gallina, marrones y blancos, en un huacal de morro sobre una mesa de madera con mantel plástico floreado; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.1,
+      1.2
+     ],
+     "precio": [
+      "1.20 colones",
+      "Una docena · 1972"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_huevo",
+     "frase": "ya costaba quince",
+     "mov": "lento",
+     "prompt": "Año 1979. Primer plano: un huevo de gallina entero, de cáscara color café claro, sobre el mostrador de madera gastada de una tienda salvadoreña, junto a un canasto de mimbre con más huevos; luz natural. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "z": [
+      1.15,
+      1.2
+     ],
+     "precio": [
+      "37 centavos",
+      "Un huevo en 1988 · 15 en 1979"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_gallina",
+     "frase": "en muchas casas",
+     "mov": "push",
+     "prompt": "Año 1975. Patio de una casa salvadoreña humilde: una niña de unos 7 años, agachada, saca con cuidado un huevo de un nido de zacate debajo de una gallina; pared repellada celeste, macetas en latas, luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_gallina",
+     "frase": "debajo de la gallina",
+     "mov": "push",
+     "prompt": "Año 1975. Patio de una casa salvadoreña humilde: una niña de unos 7 años, agachada, saca con cuidado un huevo de un nido de zacate debajo de una gallina; pared repellada celeste, macetas en latas, luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.2,
+      1.32
+     ],
+     "c0": [
+      0.5,
+      0.6
+     ]
+    }
+   ],
+   "placa_img": "g_huevos10"
+  },
+  {
+   "id": "18_pupusa",
+   "numero": 18,
+   "titulo": "la pupusa",
+   "texto": "Número dieciocho: la pupusa.\n\nEn 1962, en un portal de Santa Tecla, doña Margoth estaba haciendo la cena de sus hijos. Unos clientes la vieron echar pupusas, que no estaban en el menú, y le preguntaron si vendía. Se las dio a diez centavos cada una. Al día siguiente regresaron por más.\n\nAsí cuenta la familia que empezó la Pupusería Margoth, que hoy se llama Típicos Margoth.\n\nDe los setenta y los ochenta no encontramos un precio con fecha segura. Hay quien las recuerda a veinticinco centavos. Pero la pupusa nunca costó lo mismo en todo el país: dependía del pueblo, del tamaño, y de quién la echaba.\n\nAsí que este precio lo ponés vos: ¿a cuánto las comprabas, en qué año y en qué lugar?",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_comal",
+     "frase": null,
+     "desde": 1,
+     "rotulo": "El Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_portal62",
+     "frase": "doña Margoth",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1962, de noche, bajo un portal con columnas de madera en Santa Tecla, El Salvador: una mujer salvadoreña de unos 35 años, con delantal, hace pupusas a mano frente a un comal de barro con leña; a un lado, sus hijos pequeños sentados en una mesa esperan la cena; luz de bombillo cálida. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_comal2",
+     "frase": "Unos clientes la vieron",
+     "desde": 0.5
+    },
+    {
+     "tipo": "E",
+     "img": "g_clientes62",
+     "frase": "y le preguntaron",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1962, de noche, bajo un portal de Santa Tecla, El Salvador: tres clientes, dos hombres con sombrero y una señora, parados frente a una mujer con delantal que hace pupusas en un comal; uno le pregunta señalando el comal; ambiente amable, luz de bombillo. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_clientes62",
+     "frase": "a diez centavos cada",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1962, de noche, bajo un portal de Santa Tecla, El Salvador: tres clientes, dos hombres con sombrero y una señora, parados frente a una mujer con delantal que hace pupusas en un comal; uno le pregunta señalando el comal; ambiente amable, luz de bombillo. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "z": [
+      1.18,
+      1.28
+     ],
+     "precio": [
+      "10 centavos",
+      "Una pupusa · Santa Tecla, 1962"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "cc_tecla75",
+     "frase": "Así cuenta la familia",
+     "mov": "lento",
+     "rotulo": "Santa Tecla, 1975"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_comal2",
+     "frase": "De los setenta y",
+     "desde": 5
+    },
+    {
+     "tipo": "A",
+     "clip": "v_comal",
+     "frase": "Hay quien las recuerda",
+     "desde": 5
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cocinera",
+     "frase": "Pero la pupusa nunca",
+     "desde": 3.4
+    },
+    {
+     "tipo": "A",
+     "clip": "v_come",
+     "frase": "del tamaño",
+     "desde": 4.2,
+     "rotulo": "El Salvador, años 70"
+    },
+    {
+     "tipo": "F",
+     "img": "cc_tecla75",
+     "frase": "Así que este precio",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "c0": [
+      0.35,
+      0.8
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_caras",
+     "frase": "en qué año",
+     "desde": 0
+    }
+   ],
+   "placa_img": "cc_tecla75"
+  },
+  {
+   "id": "17_soda",
+   "numero": 17,
+   "titulo": "la soda",
+   "texto": "Número diecisiete: la soda.\n\nEn 1972, una soda costaba quince centavos en San Salvador. Con un colón alcanzaba para seis, y sobraba vuelto.\n\nEn 1975 subió a veinte, y ahí se quedó unos años. Después empezó a subir casi todos. Y en 1988 ya costaba noventa y seis centavos: casi un colón entero por una sola soda.\n\nVenía en botella de vidrio, y la botella no era de uno. Había que tomársela ahí mismo, parado en la puerta de la tienda, o dejar el envase.\n\nPor eso tanta gente recuerda la soda junto con el lugar: la banca de la tienda, la hielera, y la tapita cayendo en el destapador de la pared.",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_soda_tienda",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1975. Dos niños salvadoreños parados en la puerta de una tienda de esquina toman soda roja en botellas de vidrio lisas, sin etiqueta; detrás, un mostrador de madera y una hielera metálica; luz de la tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "15 centavos",
+      "Una soda · San Salvador, 1972"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_manos2",
+     "frase": "Con un colón alcanzaba",
+     "desde": 0.2
+    },
+    {
+     "tipo": "A",
+     "clip": "v_vitrina",
+     "frase": "subió a veinte",
+     "desde": 0.3,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_kiosco",
+     "frase": "y ahí se quedó",
+     "desde": 3.5,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_quiosco",
+     "frase": "Después empezó a subir",
+     "desde": 1
+    },
+    {
+     "tipo": "A",
+     "clip": "n_coca_botellas",
+     "frase": "casi un colón entero",
+     "desde": 6.6,
+     "recorte": [
+      0.04,
+      0.1,
+      1,
+      0.92
+     ],
+     "precio": [
+      "96 centavos",
+      "Una soda en 1988 · 60 en 1984"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "n_coca_botellas",
+     "frase": "Venía en botella",
+     "desde": 7,
+     "recorte": [
+      0.04,
+      0.1,
+      1,
+      0.92
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "n_coca_botellas",
+     "frase": "y la botella no",
+     "desde": 15.6,
+     "recorte": [
+      0.04,
+      0.1,
+      1,
+      0.92
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_soda_tienda",
+     "frase": "Había que tomársela",
+     "mov": "push",
+     "prompt": "Año 1975. Dos niños salvadoreños parados en la puerta de una tienda de esquina toman soda roja en botellas de vidrio lisas, sin etiqueta; detrás, un mostrador de madera y una hielera metálica; luz de la tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_coca",
+     "frase": "o dejar el envase",
+     "desde": 4.5,
+     "cy": 0.6
+    },
+    {
+     "tipo": "A",
+     "clip": "v_esperan",
+     "frase": "Por eso tanta gente",
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_quiosco",
+     "frase": "la banca de la",
+     "desde": 4
+    },
+    {
+     "tipo": "E",
+     "img": "g_destapador",
+     "frase": "y la tapita cayendo",
+     "mov": "push",
+     "prompt": "Año 1976. Primer plano: la mano de un hombre abre una botella de vidrio lisa de soda en un destapador metálico atornillado a la pared pintada de una tienda; la tapita sale. Mano anatómicamente correcta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "placa_img": "pl_tienda"
+  },
+  {
+   "id": "16_bus",
+   "numero": 16,
+   "titulo": "el pasaje del bus",
+   "texto": "Número dieciséis: el pasaje del bus.\n\nA finales de los setenta, el bus urbano en San Salvador costaba quince centavos. Con un colón se pagaban seis pasajes, y todavía sobraban diez centavos.\n\nA comienzos de los ochenta, con el petróleo más caro, subió a veinte. Y en los años de Duarte llegó a veinticinco.\n\nAsí se oía un bus en San Salvador, en 1979:\n\nEl cobrador iba en la puerta, gritando la ruta y guardando las monedas. Y al mediodía, cuando ya no cabía nadie, siempre cabía uno más.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "ap_bus_tecla",
+     "frase": null,
+     "desde": 5.5,
+     "precio": [
+      "15 centavos",
+      "Pasaje urbano · finales de los 70"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_ventanas",
+     "frase": "se pagaban",
+     "desde": 3,
+     "cy": 0.2
+    },
+    {
+     "tipo": "A",
+     "clip": "bus80_calle",
+     "frase": "A comienzos de los",
+     "desde": 5.6,
+     "recorte": [
+      0.13,
+      0,
+      0.85,
+      1
+     ],
+     "precio": [
+      "20 centavos",
+      "Comienzos de los 80"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "bus80_puerta",
+     "frase": "Y en los años de",
+     "desde": 8.7,
+     "recorte": [
+      0.13,
+      0,
+      0.85,
+      0.86
+     ],
+     "precio": [
+      "25 centavos",
+      "Años de Duarte"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ss70b",
+     "frase": "Así se oía",
+     "desde": 0,
+     "recorte": [
+      0.07,
+      0,
+      0.95,
+      1
+     ],
+     "rotulo": "San Salvador, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_cobrador",
+     "frase": "El cobrador iba",
+     "desde": 7
+    },
+    {
+     "tipo": "A",
+     "clip": "bus80_techo",
+     "frase": "Y al mediodía",
+     "desde": 14.8,
+     "recorte": [
+      0.13,
+      0,
+      0.85,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "bus80_usulutan",
+     "frase": "siempre cabía uno",
+     "desde": 17.6,
+     "recorte": [
+      0.03,
+      0.2,
+      0.97,
+      1
+     ],
+     "cy": 0.3
+    }
+   ],
+   "placa_img": "pl_bus",
+   "sonidos": [
+    {
+     "despues": "Así se oía un bus en San Salvador",
+     "clip": "ap_cobrador",
+     "desde": 8.9,
+     "dur": 4.8,
+     "rotulo": "San Salvador, 1979"
+    }
+   ]
+  },
+  {
+   "id": "15_peseta",
+   "numero": 15,
+   "titulo": "la peseta",
+   "texto": "Número quince: la peseta.\n\nLa moneda de veinticinco centavos tenía nombre propio. Era la peseta, y también le decían choca. La de cincuenta era el tostón. Y al colón, mucha gente le decía peso.\n\n¿Qué se hacía con una peseta? En 1972, comprar una libra de azúcar, que costaba más o menos eso.\n\nY en 1984, una peseta servía para otra cosa. La Pepsi tenía una promoción de botellitas, y en la radio la anunciaban así:\n\nDos tapitas con estrella, y una peseta.\n\nContanos cómo le decían en tu casa: ¿peseta o choca?",
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "mtodas",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "m25",
+     "frase": "Era la peseta",
+     "mov": "push",
+     "precio": [
+      "25 centavos",
+      "La peseta, o la choca"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m50",
+     "frase": "era el tostón",
+     "mov": "push",
+     "precio": [
+      "50 centavos",
+      "El tostón"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_manos2",
+     "frase": "Y al colón",
+     "desde": 0.2,
+     "precio": [
+      "1 colón",
+      "El peso"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_uvas",
+     "frase": "se hacía con una",
+     "desde": 2.8,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_azucar",
+     "frase": "comprar una libra",
+     "mov": "push",
+     "prompt": "Año 1972. Primer plano: una vendedora de tienda sirve azúcar blanca con una cuchara de metal en una bolsa de papel de empaque, sobre el platillo de una balanza antigua; mostrador de madera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "25 centavos",
+      "Libra de azúcar · San Salvador, 1972"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_80puesto",
+     "frase": "una peseta servía",
+     "desde": 1.2
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_kiosco",
+     "frase": "La Pepsi tenía",
+     "desde": 3.5,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "F",
+     "img": "m25",
+     "frase": "y una peseta",
+     "mov": "push",
+     "z": [
+      1.1,
+      1.2
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_nina",
+     "frase": "Contanos cómo",
+     "desde": 2,
+     "rotulo": "San Salvador, 1979"
+    }
+   ],
+   "placa_img": "mtodas",
+   "sonidos": [
+    {
+     "despues": "la anunciaban así",
+     "clip": "r02_pepsi",
+     "desde": 3.0,
+     "dur": 4.4,
+     "video": "v_g_tapitas",
+     "rotulo": "Radio Femenina, 1984"
+    }
+   ]
+  },
+  {
+   "id": "14_cerveza",
+   "numero": 14,
+   "titulo": "un tostón de cerveza",
+   "texto": "Número catorce: un tostón de cerveza.\n\nHay un precio que casi no se movió en diez años. Desde 1969 hasta 1978, la cerveza costó cincuenta centavos en San Salvador. Un tostón.\n\nPensalo un momento. Un cipote que empezó la escuela en 1969 ya era un muchacho de bigote en 1978, y la cerveza del papá seguía costando lo mismo.\n\nEn 1979 subió a sesenta y cinco. En 1983 ya pasaba del colón.\n\nPor eso, cuando los mayores dicen que antes las cosas no subían, no es solo nostalgia. Hubo años en que, con algunas cosas, así fue.\n\nEse mismo tostón, en 1972, pagaba un litro de leche.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_gente",
+     "frase": null,
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "n_pils_vaso",
+     "frase": "casi no se movió",
+     "desde": 0,
+     "cy": 0.0
+    },
+    {
+     "tipo": "A",
+     "clip": "n_pils_etiqueta",
+     "frase": "la cerveza costó",
+     "desde": 0,
+     "rotulo": "Comercial de Pilsener, 1989",
+     "cy": 0.0,
+     "precio": [
+      "50 centavos",
+      "Una cerveza · de 1969 a 1978"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ninos03",
+     "frase": "Pensalo un momento",
+     "desde": 0.2
+    },
+    {
+     "tipo": "E",
+     "img": "g_cerveza_mesa",
+     "frase": "ya era un muchacho",
+     "mov": "push",
+     "prompt": "Año 1974. Un papá salvadoreño de unos 40 años, con camisa de trabajo, descansa el sábado en el corredor de su casa con una botella de cerveza de vidrio marrón lisa, sin etiqueta, y un vaso sobre la mesa; su hijo de 12 años conversa con él. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "n_pils_chorro",
+     "frase": "subió a sesenta",
+     "desde": 0,
+     "cy": 0.0,
+     "precio": [
+      "1.16 colones",
+      "Una cerveza en 1983 · 0.65 en 1979"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_puerta",
+     "frase": "Por eso cuando los",
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_calle2",
+     "frase": "Hubo años en que",
+     "desde": 1,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_leche",
+     "frase": "Ese mismo tostón",
+     "mov": "push",
+     "prompt": "Año 1972. Primer plano: un litro de leche en botella de vidrio lisa y un vaso servido, sobre una mesa con mantel plástico; una mano de niño toma el vaso; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "50 centavos",
+      "Un litro de leche · 1972"
+     ]
+    }
+   ],
+   "placa_img": "g_cerveza_mesa"
+  },
+  {
+   "id": "13_desayuno",
+   "numero": 13,
+   "titulo": "el desayuno de la casa",
+   "texto": "Número trece: el desayuno de la casa.\n\nHagamos una cuenta que nadie hacía, porque era lo de todos los días. ¿Cuánto costaba el desayuno de una persona?\n\nDos huevos, un plato de frijoles, un pedazo de queso fresco, tortillas y café. Con los precios de San Salvador de 1973, todo junto no llegaba a sesenta centavos.\n\nEn 1988, ese mismo plato ya pasaba de dos colones y medio.\n\nEs una cuenta nuestra, con porciones de casa. Y le falta lo que no tenía precio: la señora que se levantaba a oscuras para encender el fuego, y que se sentaba a comer de último, cuando ya todos se habían ido.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "n_casa_sv",
+     "frase": null,
+     "desde": 0,
+     "rotulo": "El Salvador, años 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_come_ultima",
+     "frase": "Cuánto costaba el",
+     "mov": "push",
+     "prompt": "Año 1978. Una señora salvadoreña de unos 45 años, con delantal, se sienta sola a desayunar en la mesa de la cocina, con varios platos vacíos alrededor; luz suave de media mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "C",
+     "img": "g_desayuno",
+     "frase": "un plato de frijoles",
+     "mov": "push",
+     "prompt": "Desayuno salvadoreño servido en un plato de peltre: dos huevos estrellados, frijoles refritos, un trozo de queso fresco, dos tortillas gruesas de maíz envueltas en una manta y una taza de café negro, sobre mesa de madera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "C",
+     "img": "g_desayuno2",
+     "frase": "Con los precios",
+     "mov": "push",
+     "prompt": "Primer plano de un plato de peltre con frijoles refritos, queso fresco desmoronado y huevo estrellado, y al lado una tortilla salvadoreña gruesa de maíz; vapor suave. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "56 centavos",
+      "Un desayuno · precios de 1973"
+     ]
+    },
+    {
+     "tipo": "C",
+     "img": "g_desayuno",
+     "frase": "ese mismo plato",
+     "mov": "lento",
+     "prompt": "Desayuno salvadoreño servido en un plato de peltre: dos huevos estrellados, frijoles refritos, un trozo de queso fresco, dos tortillas gruesas de maíz envueltas en una manta y una taza de café negro, sobre mesa de madera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.22
+     ],
+     "precio": [
+      "2.64 colones",
+      "El mismo desayuno · 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cocinera",
+     "frase": "Es una cuenta nuestra",
+     "desde": 3.4
+    },
+    {
+     "tipo": "E",
+     "img": "g_fuego",
+     "frase": "la señora que se",
+     "mov": "push",
+     "prompt": "Año 1973, antes del amanecer. Una señora salvadoreña con delantal enciende la leña de una plancha de ladrillo repellado con comal, en la cocina de su casa; la única luz es la del fuego y un poco de azul en la ventana; está sola. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_come_ultima",
+     "frase": "y que se sentaba",
+     "mov": "push",
+     "prompt": "Año 1978. Una señora salvadoreña de unos 45 años, con delantal, se sienta sola a desayunar en la mesa de la cocina, con varios platos vacíos alrededor; luz suave de media mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.12,
+      1.22
+     ]
+    }
+   ],
+   "placa_img": "g_desayuno"
+  },
+  {
+   "id": "12_pelo",
+   "numero": 12,
+   "titulo": "el corte de pelo",
+   "texto": "Número doce: el corte de pelo.\n\nSetenta y cinco centavos. Eso pagaba un hombre por cortarse el pelo en San Salvador en 1976. Daba un colón, y le daban de vuelto una peseta.\n\nDe ahí en adelante, casi ningún precio corrió tanto. Doce años después, el mismo corte costaba siete colones con cuarenta. Casi diez veces más.\n\nA los cipotes no les preguntaban cómo lo querían. Les ponían una tabla atravesada en los brazos de la silla, para que quedaran más altos, y el papá decidía: \"Bien corto, que le dure\".",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_peluqueria",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1976. Interior de una peluquería de barrio en San Salvador: un peluquero con bata celeste le corta el pelo a un hombre sentado en un sillón antiguo de hierro y cuero; espejo grande, frascos de vidrio, paredes color verde agua, ventilador. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "75 centavos",
+      "Un corte de pelo · San Salvador, 1976"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m25",
+     "frase": "le daban de vuelto",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "g_pelo_mano",
+     "frase": "De ahí en adelante",
+     "mov": "push",
+     "prompt": "Año 1976. Primer plano: un peluquero con tijera y peine de metal corta el pelo negro de la nuca de un hombre salvadoreño cubierto con una capa blanca. Manos anatómicamente correctas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_peluqueria",
+     "frase": "el mismo corte",
+     "mov": "push",
+     "prompt": "Año 1976. Interior de una peluquería de barrio en San Salvador: un peluquero con bata celeste le corta el pelo a un hombre sentado en un sillón antiguo de hierro y cuero; espejo grande, frascos de vidrio, paredes color verde agua, ventilador. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ],
+     "c0": [
+      0.5,
+      0.45
+     ],
+     "precio": [
+      "7.40 colones",
+      "El mismo corte · 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cipotes2",
+     "frase": "A los cipotes no",
+     "desde": 0.6,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_tabla",
+     "frase": "Les ponían una tabla",
+     "mov": "push",
+     "prompt": "Año 1976. En una peluquería de barrio, un niño salvadoreño de unos 5 años, serio, está sentado sobre una tabla de madera atravesada en los brazos del sillón, con una capa blanca; el peluquero le corta el pelo y el papá mira de pie con los brazos cruzados. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_tabla",
+     "frase": "y el papá decidía",
+     "mov": "push",
+     "prompt": "Año 1976. En una peluquería de barrio, un niño salvadoreño de unos 5 años, serio, está sentado sobre una tabla de madera atravesada en los brazos del sillón, con una capa blanca; el peluquero le corta el pelo y el papá mira de pie con los brazos cruzados. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "c0": [
+      0.5,
+      0.4
+     ]
+    }
+   ],
+   "placa_img": "g_peluqueria"
+  },
+  {
+   "id": "11_mercado",
+   "numero": 11,
+   "titulo": "el canasto del mercado",
+   "texto": "Número once: el canasto del mercado.\n\nEn 1973, con un colón, se podían comprar cuatro cosas en un mercado de San Salvador: una libra de papas, una de tomate, una de repollo y una de güisquil. Cuatro libras de verdura, y sobraban unos centavos.\n\nQuince años después, esas mismas cuatro libras costaban más de cuatro colones.\n\nEstas fotos son de los mercados de Cojutepeque y de Sonsonate, en 1976 y 1977. La niña de las naranjas. El cipote de los pollitos. El hombre que vendía hierbas para curar.\n\nY así sonaba un mercado, en los ochenta:\n\nAhí se preguntaba, se regateaba, y se pedía un poquito más.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_merc1",
+     "frase": null,
+     "desde": 0.2,
+     "rotulo": "Mercado, El Salvador, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "g_verduras",
+     "frase": "una libra de papas",
+     "mov": "push",
+     "prompt": "Año 1973. Primer plano cenital: papas, tomates, un repollo partido y güisquiles verdes (chayotes) en cuatro montones sobre un canasto de mimbre en un mercado salvadoreño. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_balanza",
+     "frase": "Cuatro libras de verdura",
+     "mov": "push",
+     "prompt": "Año 1974. Una vendedora de mercado salvadoreña con delantal de vuelos pesa papas en una balanza de platillos colgante; canastos de verdura alrededor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "98 centavos",
+      "Las cuatro libras · 1973"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_verduras",
+     "frase": "esas mismas cuatro",
+     "mov": "push",
+     "prompt": "Año 1973. Primer plano cenital: papas, tomates, un repollo partido y güisquiles verdes (chayotes) en cuatro montones sobre un canasto de mimbre en un mercado salvadoreño. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ],
+     "precio": [
+      "4.10 colones",
+      "Las mismas cuatro libras · 1988"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "cc_cojute",
+     "frase": "Estas fotos son",
+     "mov": "baja",
+     "c0": [
+      0.5,
+      0.28
+     ],
+     "c1": [
+      0.5,
+      0.4
+     ],
+     "rotulo": "Mercado de Cojutepeque, 1977"
+    },
+    {
+     "tipo": "F",
+     "img": "cc_sonso2",
+     "frase": "y de Sonsonate",
+     "mov": "lento",
+     "rotulo": "Mercado de Sonsonate, 1977"
+    },
+    {
+     "tipo": "F",
+     "img": "cc_naranjas",
+     "frase": "La niña de las",
+     "mov": "push",
+     "c0": [
+      0.55,
+      0.5
+     ],
+     "rotulo": "Cojutepeque, 1976"
+    },
+    {
+     "tipo": "F",
+     "img": "cc_pollitos",
+     "frase": "El cipote de los",
+     "mov": "baja",
+     "c0": [
+      0.5,
+      0.28
+     ],
+     "c1": [
+      0.5,
+      0.55
+     ],
+     "rotulo": "Sonsonate, 1977"
+    },
+    {
+     "tipo": "F",
+     "img": "cc_hierbas2",
+     "frase": "El hombre que vendía",
+     "mov": "lento",
+     "rotulo": "Sonsonate, 1977"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_merc3",
+     "frase": "Y así sonaba",
+     "desde": 0
+    },
+    {
+     "tipo": "A",
+     "clip": "v_merc6",
+     "frase": "Ahí se preguntaba",
+     "desde": 0
+    },
+    {
+     "tipo": "A",
+     "clip": "v_merc1",
+     "frase": "y se pedía un",
+     "desde": 4
+    }
+   ],
+   "placa_img": "cc_sonso2",
+   "sonidos": [
+    {
+     "despues": "Y así sonaba un mercado en los ochenta",
+     "clip": "amb_mercado",
+     "desde": 0.45,
+     "dur": 3.4,
+     "rotulo": "El Salvador, 1984"
+    }
+   ]
+  },
+  {
+   "id": "10_cine",
+   "numero": 10,
+   "titulo": "una entrada al cine",
+   "texto": "Número diez: una entrada al cine.\n\nEn 1973, una revista de la UCA publicó lo que cobraban los cines de San Salvador. En los de barrio, la entrada iba de cuarenta a ochenta centavos. En el Nacional, el Fausto y el Roxy, un colón. El Apolo, en el centro, cobraba uno con cincuenta. Y en el Caribe y el Deluxe, que eran los elegantes, dos con cincuenta.\n\nO sea que la misma película costaba distinto según cuánto se esperaba. El que tenía pisto la veía en el estreno. El que no, la esperaba en su barrio.\n\nUn salvadoreño dejó escrito lo que él hacía de cipote, unos años antes. Con un peso veía la película, se compraba una soda y un hot dog, y todavía guardaba diez centavos para el bus de regreso.\n\nEn noviembre de 1974 llegó \"El Exorcista\". El boleto costaba cinco colones. Con ese dinero, un año antes, se entraba cinco veces al Roxy.",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_cine_cola",
+     "frase": null,
+     "mov": "izq",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1973, noche, frente a un cine de barrio en San Salvador: jóvenes y familias hacen fila en la taquilla iluminada; marquesina con bombillos y SIN texto; ropa de los 70, pantalones acampanados. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ss70b",
+     "frase": "En los de barrio",
+     "desde": 0,
+     "recorte": [
+      0.07,
+      0,
+      0.95,
+      1
+     ],
+     "rotulo": "San Salvador, años 70",
+     "precio": [
+      "0.40 a 0.80",
+      "Cines de barrio · 1973"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_cine_sala",
+     "frase": "En el Nacional",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1973, interior de una sala de cine grande en San Salvador llena de gente, vista desde atrás: el haz de luz del proyector cruza el humo y las butacas de madera; en la pantalla solo se ve un paisaje borroso. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "precio": [
+      "1 colón",
+      "Nacional, Fausto y Roxy · 1973"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "cine_apolo",
+     "frase": "El Apolo",
+     "mov": "lento",
+     "rotulo": "El edificio del Apolo, hoy",
+     "precio": [
+      "1.50 colones",
+      "Cine Apolo · 1973"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "cine_caribe",
+     "frase": "Y en el Caribe",
+     "mov": "push",
+     "rotulo": "Cine Caribe, 1980",
+     "precio": [
+      "2.50 colones",
+      "Caribe y Deluxe · 1973"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_vitrina",
+     "frase": "O sea que la",
+     "desde": 0.3,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cine_cola",
+     "frase": "El que no la",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1973, noche, frente a un cine de barrio en San Salvador: jóvenes y familias hacen fila en la taquilla iluminada; marquesina con bombillos y SIN texto; ropa de los 70, pantalones acampanados. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cipote",
+     "frase": "Un salvadoreño dejó",
+     "desde": 0.2
+    },
+    {
+     "tipo": "E",
+     "img": "g_cine_galeria",
+     "frase": "veía la película",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1973, sala de cine en San Salvador: cinco amigos adolescentes salvadoreños sentados en butacas, riéndose, con gaseosas de vidrio sin etiqueta y un hot dog en la mano, iluminados por la luz de la pantalla. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_coca",
+     "frase": "se compraba una soda",
+     "desde": 4.5,
+     "cy": 0.6
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_ventanas",
+     "frase": "para el bus",
+     "desde": 8.5,
+     "cy": 0.2
+    },
+    {
+     "tipo": "E",
+     "img": "g_exorcista",
+     "frase": "llegó El Exorcista",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: noviembre de 1974, de noche, calle del centro de San Salvador: una fila larguísima de personas que da vuelta a la esquina para entrar a un cine; farol amarillo, algo de neblina; marquesina iluminada SIN texto. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_exorcista",
+     "frase": "El boleto costaba",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: noviembre de 1974, de noche, calle del centro de San Salvador: una fila larguísima de personas que da vuelta a la esquina para entrar a un cine; farol amarillo, algo de neblina; marquesina iluminada SIN texto. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "z": [
+      1.16,
+      1.26
+     ],
+     "precio": [
+      "5 colones",
+      "El Exorcista · noviembre de 1974"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_cine_sala",
+     "frase": "se entraba cinco",
+     "mov": "pull",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1973, interior de una sala de cine grande en San Salvador llena de gente, vista desde atrás: el haz de luz del proyector cruza el humo y las butacas de madera; en la pantalla solo se ve un paisaje borroso. SIN letras, SIN logos, SIN números, SIN carteles."
+    }
+   ],
+   "placa_img": "cine_caribe"
+  },
+  {
+   "id": "09_carne",
+   "numero": 9,
+   "titulo": "la libra de carne",
+   "texto": "Número nueve: la libra de carne.\n\nEn 1972, con un colón comprabas una libra de pollo, y te sobraba un centavo. La libra de posta de res andaba por un colón con cuarenta.\n\nSuena barato. Pero ese año, el salario mínimo en la ciudad era de tres colones con veinte al día. Una libra de posta se llevaba casi la mitad de un día de trabajo.\n\nPor eso la carne tenía su día. En muchas casas era la del domingo, y una libra se estiraba en sopa, con güisquil, papa, elote y repollo, hasta que alcanzara para todos.\n\nEn 1988, la libra de posta ya pasaba de nueve colones. La de pollo, de cuatro.\n\nY había un orden que nadie explicaba, pero todos conocían: la pieza más grande iba al plato del que había trabajado. Y la mamá casi siempre decía que a ella le gustaban las alitas.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "n_pollo_indio",
+     "frase": null,
+     "desde": 4.2,
+     "rotulo": "Comercial de Pollo Indio, años 80",
+     "recorte": [
+      0.04,
+      0.1,
+      1,
+      0.92
+     ],
+     "precio": [
+      "99 centavos",
+      "Libra de pollo · San Salvador, 1972"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_carne",
+     "frase": "La libra de posta de res",
+     "mov": "push",
+     "prompt": "Año 1972. Puesto de carne en un mercado de San Salvador: un carnicero con delantal blanco corta un trozo de res sobre un tronco de madera; piezas colgadas de ganchos, balanza; una señora con canasto espera. Sin sangre a la vista. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "1.40 colones",
+      "Libra de posta · San Salvador, 1972"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_costura",
+     "frase": "Suena barato",
+     "desde": 0.5,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_fabrica",
+     "frase": "el salario mínimo",
+     "desde": 4
+    },
+    {
+     "tipo": "E",
+     "img": "g_carne",
+     "frase": "se llevaba casi",
+     "mov": "push",
+     "prompt": "Año 1972. Puesto de carne en un mercado de San Salvador: un carnicero con delantal blanco corta un trozo de res sobre un tronco de madera; piezas colgadas de ganchos, balanza; una señora con canasto espera. Sin sangre a la vista. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_almuerzo",
+     "frase": "Por eso la carne",
+     "mov": "push",
+     "prompt": "Año 1975. Almuerzo de domingo: una familia salvadoreña de seis personas sentada a la mesa; la mamá le sirve sopa al papá; mantel plástico, platos de peltre, sillas de madera distintas entre sí. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "C",
+     "img": "g_sopa",
+     "frase": "una libra se estiraba",
+     "mov": "push",
+     "prompt": "Sopa de res salvadoreña servida en un plato hondo, con trozos de carne, elote, güisquil, papa, zanahoria y repollo, con limón y tortillas al lado, sobre una mesa familiar. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_almuerzo",
+     "frase": "hasta que alcanzara",
+     "mov": "push",
+     "prompt": "Año 1975. Almuerzo de domingo: una familia salvadoreña de seis personas sentada a la mesa; la mamá le sirve sopa al papá; mantel plástico, platos de peltre, sillas de madera distintas entre sí. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.14,
+      1.24
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_carne",
+     "frase": "la libra de posta",
+     "mov": "lento",
+     "prompt": "Año 1972. Puesto de carne en un mercado de San Salvador: un carnicero con delantal blanco corta un trozo de res sobre un tronco de madera; piezas colgadas de ganchos, balanza; una señora con canasto espera. Sin sangre a la vista. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.2,
+      1.28
+     ],
+     "precio": [
+      "9.30 colones",
+      "Libra de posta · 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "n_pollo_indio",
+     "frase": "La de pollo",
+     "desde": 4.2,
+     "recorte": [
+      0.04,
+      0.1,
+      1,
+      0.92
+     ],
+     "precio": [
+      "4.05 colones",
+      "Libra de pollo · 1988"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_almuerzo",
+     "frase": "Y había un orden",
+     "mov": "der",
+     "prompt": "Año 1975. Almuerzo de domingo: una familia salvadoreña de seis personas sentada a la mesa; la mamá le sirve sopa al papá; mantel plástico, platos de peltre, sillas de madera distintas entre sí. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "C",
+     "img": "g_sopa",
+     "frase": "la pieza más grande",
+     "mov": "push",
+     "prompt": "Sopa de res salvadoreña servida en un plato hondo, con trozos de carne, elote, güisquil, papa, zanahoria y repollo, con limón y tortillas al lado, sobre una mesa familiar. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_come_ultima",
+     "frase": "Y la mamá casi",
+     "mov": "lento",
+     "prompt": "Año 1978. Una señora salvadoreña de unos 45 años, con delantal, se sienta sola a desayunar en la mesa de la cocina, con varios platos vacíos alrededor; luz suave de media mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "placa_img": "g_carne"
+  },
+  {
+   "id": "08_cafe",
+   "numero": 8,
+   "titulo": "el café",
+   "texto": "Número ocho: el café.\n\nEl Salvador vivía del café. Lo cortaba, lo lavaba, lo secaba y lo mandaba al mundo. Pero hubo unos años en que a los salvadoreños les costó comprarlo.\n\nEn 1972, la libra de café molido costaba alrededor de un colón con cuarenta.\n\nEn julio de 1975 cayó una helada en Brasil, el mayor productor del mundo, y quemó buena parte de los cafetales. El precio subió en el mundo entero. Y dos años después, aquí, la misma libra costaba cinco colones: el triple.\n\nAl país le entró mucho dinero. Pero en la tienda, la bolsita subía igual para todos, también para el que lo cortaba.\n\nY aun así, en muchas casas no faltó. A media tarde, café con pan dulce. Más ralo, si hacía falta, pero café.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_corta2",
+     "frase": null,
+     "desde": 4,
+     "rotulo": "Corta de café, El Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_canasto_cafe",
+     "frase": "Lo cortaba",
+     "desde": 2
+    },
+    {
+     "tipo": "A",
+     "clip": "v_sacos",
+     "frase": "y lo mandaba",
+     "desde": 8.5
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cara",
+     "frase": "Pero hubo unos",
+     "desde": 0.5
+    },
+    {
+     "tipo": "E",
+     "img": "g_cafe_bolsa",
+     "frase": "la libra de café",
+     "mov": "push",
+     "prompt": "Año 1977. Primer plano: una mano de mujer recibe en el mostrador de una tienda una bolsita de papel con café molido; granos de café sobre la madera. Mano anatómicamente correcta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "1.40 colones",
+      "Libra de café molido · 1972"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_helada",
+     "frase": "cayó una helada",
+     "mov": "push",
+     "prompt": "Año 1975. Un cafetal de Brasil después de una helada: hileras de cafetos con las hojas secas y quemadas color café oscuro, escarcha en el suelo, amanecer frío; un agricultor brasileño de espaldas mira su plantación. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_helada",
+     "frase": "y quemó buena",
+     "mov": "push",
+     "prompt": "Año 1975. Un cafetal de Brasil después de una helada: hileras de cafetos con las hojas secas y quemadas color café oscuro, escarcha en el suelo, amanecer frío; un agricultor brasileño de espaldas mira su plantación. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cortadores",
+     "frase": "El precio subió",
+     "desde": 4.5
+    },
+    {
+     "tipo": "E",
+     "img": "g_cafe_bolsa",
+     "frase": "la misma libra",
+     "mov": "push",
+     "prompt": "Año 1977. Primer plano: una mano de mujer recibe en el mostrador de una tienda una bolsita de papel con café molido; granos de café sobre la madera. Mano anatómicamente correcta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ],
+     "precio": [
+      "5 colones",
+      "Libra de café molido · 1977"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_pesa2",
+     "frase": "Al país le entró",
+     "desde": 35
+    },
+    {
+     "tipo": "A",
+     "clip": "v_esquina",
+     "frase": "Pero en la tienda",
+     "desde": 2
+    },
+    {
+     "tipo": "A",
+     "clip": "v_canasto_cafe",
+     "frase": "también para el que",
+     "desde": 19.5
+    },
+    {
+     "tipo": "A",
+     "clip": "n_cafe_sv",
+     "frase": "Y aun así",
+     "desde": 5.6,
+     "rotulo": "El Salvador, años 80"
+    },
+    {
+     "tipo": "C",
+     "img": "g_cafe_pan",
+     "frase": "A media tarde",
+     "mov": "push",
+     "prompt": "Media tarde en una casa salvadoreña: una taza de peltre con café negro humeante y una semita salvadoreña y pan dulce en un plato, sobre una mesa con mantel de cuadros. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "placa_img": "pl_corta"
+  },
+  {
+   "id": "07_luz",
+   "numero": 7,
+   "titulo": "el recibo de la luz",
+   "texto": "Número siete: el recibo de la luz.\n\nEntre 1979 y 1983, veinte kilovatios hora de electricidad costaban dos colones con diez en San Salvador. Cinco años sin moverse. En 1988 eran tres con doce.\n\nPero los que vivieron los ochenta saben que lo difícil no era pagar la luz. Era que hubiera. En la guerra botaban los postes y las torres, y barrios enteros se quedaban a oscuras.\n\nEntonces aparecían las candelas, siempre guardadas en la misma gaveta. Se apagaba la tele a media novela, y la familia terminaba platicando en la puerta, hasta que alguien gritaba desde la otra cuadra: \"¡Ya vino!\".",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_contador",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1980. Primer plano de un contador de luz eléctrica antiguo, redondo, de vidrio y metal, en la pared exterior repellada color crema de una casa de colonia, con cables. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "2.10 colones",
+      "20 kWh de luz · de 1979 a 1983"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "ciudad80",
+     "frase": "Cinco años sin",
+     "desde": 1,
+     "recorte": [
+      0.13,
+      0,
+      0.85,
+      1
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_contador",
+     "frase": "eran tres con",
+     "mov": "push",
+     "prompt": "Año 1980. Primer plano de un contador de luz eléctrica antiguo, redondo, de vidrio y metal, en la pared exterior repellada color crema de una casa de colonia, con cables. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.22
+     ],
+     "precio": [
+      "3.12 colones",
+      "20 kWh de luz · 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_soldado",
+     "frase": "Pero los que vivieron",
+     "desde": 1
+    },
+    {
+     "tipo": "A",
+     "clip": "bus80_calle",
+     "frase": "En la guerra botaban",
+     "desde": 5.6,
+     "recorte": [
+      0.13,
+      0,
+      0.85,
+      1
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_apagon",
+     "frase": "y barrios enteros",
+     "mov": "push",
+     "prompt": "Año 1984, de noche, durante un apagón. Una familia salvadoreña en la sala de su casa, alrededor de una mesa con dos candelas blancas encendidas; el televisor está apagado al fondo; sombras largas, luz solo de las candelas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_gaveta_candela",
+     "frase": "Entonces aparecían",
+     "mov": "push",
+     "prompt": "Año 1984, de noche. Primer plano: la mano de una señora saca candelas blancas y una caja de fósforos lisa de la gaveta de un mueble de madera, alumbrada por un fósforo encendido. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_apagon",
+     "frase": "Se apagaba la tele",
+     "mov": "push",
+     "prompt": "Año 1984, de noche, durante un apagón. Una familia salvadoreña en la sala de su casa, alrededor de una mesa con dos candelas blancas encendidas; el televisor está apagado al fondo; sombras largas, luz solo de las candelas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_puerta_noche",
+     "frase": "la familia terminaba",
+     "mov": "push",
+     "prompt": "Año 1984, noche de apagón. Vecinos salvadoreños platican sentados en sillas en la acera, frente a la puerta de una casa de colonia; calle oscura, una candela en el piso, cielo azul oscuro. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_puerta_noche",
+     "frase": "hasta que alguien",
+     "mov": "push",
+     "prompt": "Año 1984, noche de apagón. Vecinos salvadoreños platican sentados en sillas en la acera, frente a la puerta de una casa de colonia; calle oscura, una candela en el piso, cielo azul oscuro. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.14,
+      1.24
+     ]
+    }
+   ],
+   "placa_img": "g_apagon"
+  },
+  {
+   "id": "06_gasolina",
+   "numero": 6,
+   "titulo": "el galón de gasolina",
+   "texto": "Número seis: el galón de gasolina.\n\nEn marzo de 1979, el gobierno fijó el precio del galón de gasolina extra: dos colones con noventa y siete.\n\nEse año el petróleo subió en el mundo entero. Y aunque uno no tuviera carro, la gasolina le llegaba igual: en el pasaje, en el camión de la verdura, en el precio del tomate.\n\nEn enero de 1986 vino otro golpe: el galón de súper pasó de seis colones con cuarenta y uno a nueve con setenta. De un día para otro.\n\nCon ella subió el gas del candil, el kerosén. Y ese golpe cayó en las casas donde no había luz eléctrica, donde cada noche con el candil encendido se contaba en centavos.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "ap_trafico",
+     "frase": null,
+     "desde": 4.2,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_gasolinera",
+     "frase": "gasolina extra",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1979, una gasolinera en San Salvador: un empleado con gorra llena el tanque de un carro compacto japonés de los 70; bomba de gasolina antigua de carátula redonda, sin marca y sin números legibles; volcán al fondo. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "precio": [
+      "2.97 colones",
+      "Galón de extra · marzo de 1979"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_trafico2",
+     "frase": "Ese año el petróleo",
+     "desde": 1,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_ventanas",
+     "frase": "Y aunque uno no",
+     "desde": 3,
+     "cy": 0.2
+    },
+    {
+     "tipo": "A",
+     "clip": "v_descarga",
+     "frase": "en el camión",
+     "desde": 1.5
+    },
+    {
+     "tipo": "A",
+     "clip": "v_merc2",
+     "frase": "en el precio del",
+     "desde": 0.3
+    },
+    {
+     "tipo": "A",
+     "clip": "n_protesta1",
+     "frase": "vino otro golpe",
+     "desde": 1.2,
+     "cy": 1.0,
+     "rotulo": "San Salvador, mayo de 1986"
+    },
+    {
+     "tipo": "E",
+     "img": "g_bomba",
+     "frase": "el galón de súper",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: enero de 1986, gasolinera en San Salvador: un taxista preocupado mira la bomba de gasolina mientras el empleado llena el tanque de su taxi amarillo de los 70; fila de carros detrás; sin marcas. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "precio": [
+      "De 6.41 a 9.70",
+      "Galón de súper · enero de 1986"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "n_protesta3",
+     "frase": "De un día para",
+     "desde": 0.3,
+     "cy": 1.0
+    },
+    {
+     "tipo": "E",
+     "img": "g_candil",
+     "frase": "Con ella subió",
+     "mov": "push",
+     "prompt": "Año 1986, de noche, casa humilde de un cantón salvadoreño sin luz eléctrica: un candil de kerosén de lata con llama, sobre la mesa, ilumina a una niña que hace la tarea en su cuaderno y a su mamá que cose a su lado. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "precio": [
+      "De 3.94 a 5.70",
+      "Galón de kerosén · enero de 1986"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_candil",
+     "frase": "donde cada noche",
+     "mov": "pull",
+     "prompt": "Año 1986, de noche, casa humilde de un cantón salvadoreño sin luz eléctrica: un candil de kerosén de lata con llama, sobre la mesa, ilumina a una niña que hace la tarea en su cuaderno y a su mamá que cose a su lado. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "c0": [
+      0.45,
+      0.5
+     ]
+    }
+   ],
+   "placa_img": "pl_carros"
+  },
+  {
+   "id": "05_trabajo",
+   "numero": 5,
+   "titulo": "un día de trabajo",
+   "texto": "Número cinco: un día de trabajo.\n\nTodos estos precios cambian cuando uno mira el otro lado: cuánto se ganaba.\n\nEn San Salvador, el salario mínimo de 1972 era de tres colones con veinte al día. En 1988, de casi diecisiete.\n\nEn el trabajo del campo era menos: dos colones con veinticinco. En las cortas de café se ganaba más. Por eso, cuando llegaba la temporada, se iba la familia entera, con los cipotes y el canasto.\n\nMidámoslo en frijoles. En 1979, un día de salario mínimo en la ciudad alcanzaba para once libras. En 1988, el frijol se disparó, y el día entero alcanzaba para cinco y media.\n\nSe ganaba más del doble de colones, y alcanzaba para la mitad.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_puerta",
+     "frase": null,
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_pago",
+     "frase": "el otro lado",
+     "desde": 0.6
+    },
+    {
+     "tipo": "A",
+     "clip": "v_fabrica",
+     "frase": "el salario mínimo",
+     "desde": 4,
+     "precio": [
+      "3.20 colones",
+      "Salario mínimo urbano por día · 1972"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_costura",
+     "frase": "de casi diecisiete",
+     "desde": 8,
+     "precio": [
+      "16.92 colones",
+      "Salario mínimo urbano por día · 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_campo",
+     "frase": "En el trabajo del",
+     "desde": 2.2,
+     "precio": [
+      "2.25 colones",
+      "Día de trabajo en el campo · 1972"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_corta2",
+     "frase": "En las cortas",
+     "desde": 4
+    },
+    {
+     "tipo": "A",
+     "clip": "v_canasto_cafe",
+     "frase": "Por eso cuando llegaba",
+     "desde": 19.5
+    },
+    {
+     "tipo": "A",
+     "clip": "v_pesa2",
+     "frase": "con los cipotes",
+     "desde": 35
+    },
+    {
+     "tipo": "E",
+     "img": "g_frijoles",
+     "frase": "Midámoslo en frijoles",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1979, mercado salvadoreño: primer plano de una balanza de reloj colgante con el plato metálico lleno de frijoles rojos secos, y las manos de la vendedora con un cucharón; costales de granos detrás. La carátula de la balanza no se lee. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_fabrica",
+     "frase": "un día de salario",
+     "desde": 14,
+     "precio": [
+      "11 libras",
+      "Lo que alcanzaba en frijol · 1979"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_frijoles",
+     "frase": "el frijol se disparó",
+     "mov": "lento",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1979, mercado salvadoreño: primer plano de una balanza de reloj colgante con el plato metálico lleno de frijoles rojos secos, y las manos de la vendedora con un cucharón; costales de granos detrás. La carátula de la balanza no se lee. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "z": [
+      1.18,
+      1.28
+     ],
+     "precio": [
+      "5 libras y media",
+      "Lo que alcanzaba en frijol · 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_comida",
+     "frase": "Se ganaba más del",
+     "desde": 7.6
+    }
+   ],
+   "placa_img": "pl_corta",
+   "sonidos": [
+    {
+     "despues": "alcanzaba para cinco y media",
+     "tras": "se disparó",
+     "clip": "v_pesa",
+     "desde": 14.0,
+     "dur": 5.0,
+     "rotulo": "Pesa del café, diciembre de 1979"
+    }
+   ]
+  },
+  {
+   "id": "04_concierto",
+   "numero": 4,
+   "titulo": "una entrada para el concierto",
+   "texto": "Número cuatro: una entrada para el concierto.\n\nEl 28 de septiembre de 1973, Santana tocó en el Gimnasio Nacional de San Salvador, a beneficio de la Cruz Roja. La entrada más barata costaba tres colones, y la más cara, quince.\n\nTres colones era casi un día entero de salario mínimo. Y hubo quien lo pagó feliz.\n\nEn diciembre de 1982, en ese mismo gimnasio, se presentó Menudo. Las entradas costaban cinco, doce y veinticinco colones. Si vos estuviste ahí, seguro te acordás de cómo juntaste para la tuya.\n\nY en 1984, el plan podía ser otro: un Corre Patín, con orquesta y concurso de break dance.\n\nDiez colones por una noche de baile. Y en muchas casas, lo que se discutía no era el precio: era la hora de regreso.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "n_santana_letrero",
+     "frase": null,
+     "desde": 1.4,
+     "cy": 1.0
+    },
+    {
+     "tipo": "A",
+     "clip": "n_santana_publico",
+     "frase": "a beneficio de",
+     "desde": 4,
+     "cy": 0.4
+    },
+    {
+     "tipo": "A",
+     "clip": "n_santana_guitarra",
+     "frase": "La entrada más barata",
+     "desde": 5,
+     "cy": 0.4,
+     "precio": [
+      "De 3 a 15 colones",
+      "Santana · 28 de septiembre de 1973"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "n_santana_avion",
+     "frase": "Tres colones era",
+     "desde": 10,
+     "cy": 0.4
+    },
+    {
+     "tipo": "A",
+     "clip": "n_santana_perc",
+     "frase": "Y hubo quien",
+     "desde": 1,
+     "cy": 0.4
+    },
+    {
+     "tipo": "F",
+     "img": "menudo4",
+     "frase": "en ese mismo gimnasio",
+     "mov": "lento",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "rotulo": "Menudo en El Salvador"
+    },
+    {
+     "tipo": "F",
+     "img": "menudo_aviso",
+     "frase": "Las entradas costaban",
+     "mov": "lento",
+     "c0": [
+      0.5,
+      0.28
+     ],
+     "precio": [
+      "5, 12 y 25 colones",
+      "Menudo · diciembre de 1982"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "menudo3",
+     "frase": "Si vos estuviste",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_patin",
+     "frase": "el plan podía ser",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1984, pista de patinaje bajo techo en San Salvador: jóvenes salvadoreños con patines de cuatro ruedas, licras y camisetas de colores de los 80 patinan bajo luces de colores; un muchacho baila break dance en el centro rodeado de amigos. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_patin",
+     "frase": "por una noche",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1984, pista de patinaje bajo techo en San Salvador: jóvenes salvadoreños con patines de cuatro ruedas, licras y camisetas de colores de los 80 patinan bajo luces de colores; un muchacho baila break dance en el centro rodeado de amigos. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "z": [
+      1.15,
+      1.25
+     ],
+     "precio": [
+      "10 colones",
+      "Corre Patín · 1984"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_puerta_noche",
+     "frase": "lo que se discutía",
+     "mov": "lento",
+     "prompt": "Año 1984, noche de apagón. Vecinos salvadoreños platican sentados en sillas en la acera, frente a la puerta de una casa de colonia; calle oscura, una candela en el piso, cielo azul oscuro. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "placa_img": "menudo3",
+   "sonidos": [
+    {
+     "despues": "con orquesta y concurso de break dance",
+     "tras": "un Corre Patín",
+     "clip": "r02_patin",
+     "desde": 3.1,
+     "dur": 4.85,
+     "video": "v_g_patin",
+     "rotulo": "Radio Femenina, 1984"
+    }
+   ]
+  },
+  {
+   "id": "03_carro",
+   "numero": 3,
+   "titulo": "el carro nuevo",
+   "texto": "Número tres: el carro nuevo.\n\nPara la Navidad de 1972, un periódico traía este anuncio: Toyota 1000, en oferta, a seis mil novecientos colones.\n\nHoy ese número parece un regalo. Hagamos la cuenta de entonces. Con el salario mínimo de la ciudad, eran más de dos mil días de trabajo. Casi siete años, trabajando de lunes a sábado, y sin gastar un centavo en comer.\n\nPor eso, en muchas colonias, un carro nuevo era noticia. Salían los vecinos a verlo, alguien abría la puerta para sentir el olor, y el dueño no dejaba subir a nadie con los zapatos sucios.\n\nEl resto de la cuadra conocía otro vehículo. Costaba unos centavos, tenía dos puertas, y uno iba colgado de la de atrás.",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_anuncio_lee",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Navidad de 1972. Un hombre salvadoreño sentado a la mesa de su casa lee un periódico abierto, con los textos borrosos e ilegibles; al fondo, un arbolito de Navidad sencillo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "toyota2",
+     "frase": "este anuncio",
+     "mov": "push",
+     "z": [
+      1.0,
+      1.1
+     ],
+     "c0": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "toyota2",
+     "frase": "en oferta a",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.38
+     ],
+     "c0": [
+      0.5,
+      0.2
+     ],
+     "rotulo": "Anuncio de periódico, Navidad de 1972"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_costura",
+     "frase": "Hagamos la cuenta",
+     "desde": 0.5
+    },
+    {
+     "tipo": "A",
+     "clip": "v_fabrica",
+     "frase": "días de trabajo",
+     "desde": 4,
+     "precio": [
+      "Casi 7 años",
+      "de salario mínimo, de lunes a sábado"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_comida",
+     "frase": "y sin gastar",
+     "desde": 7.6
+    },
+    {
+     "tipo": "E",
+     "img": "g_carro_nuevo",
+     "frase": "Por eso en muchas",
+     "mov": "push",
+     "prompt": "Año 1972. En una calle de una colonia de San Salvador, una docena de vecinos, adultos y niños, rodea y admira un carro sedán pequeño, rojo y nuevo, genérico; un hombre con camisa blanca muestra la puerta abierta, orgulloso. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_carro_nuevo",
+     "frase": "alguien abría la",
+     "mov": "push",
+     "prompt": "Año 1972. En una calle de una colonia de San Salvador, una docena de vecinos, adultos y niños, rodea y admira un carro sedán pequeño, rojo y nuevo, genérico; un hombre con camisa blanca muestra la puerta abierta, orgulloso. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_80carro",
+     "frase": "El resto de la",
+     "desde": 0
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_cobrador",
+     "frase": "Costaba unos centavos",
+     "desde": 7
+    },
+    {
+     "tipo": "A",
+     "clip": "bus80_usulutan",
+     "frase": "y uno iba",
+     "desde": 17.6,
+     "recorte": [
+      0.03,
+      0.2,
+      0.97,
+      1
+     ],
+     "cy": 0.3
+    }
+   ],
+   "placa_img": "toyota2"
+  },
+  {
+   "id": "02_se_fue",
+   "numero": 2,
+   "titulo": "la cuenta del que se fue",
+   "texto": "Número dos: la cuenta del que se fue.\n\nEn 1979, un dólar valía dos colones con cincuenta.\n\nEse año, en Estados Unidos, el salario mínimo federal era de dos dólares con noventa centavos. Pero no al día. Por hora.\n\nEn colones, eran siete con veinticinco. Lo que en San Salvador se ganaba trabajando el día entero, allá se ganaba en poco más de una hora.\n\nNadie deja su tierra por una sola cuenta. Allá la vida también costaba más, y a muchísimos los sacó la guerra, no el salario. Pero esa diferencia explica lo que pesaba un sobre que venía de Los Ángeles, de Houston o de Washington.\n\nCien dólares de 1979 eran, en San Salvador, más de un mes de trabajo. Con eso se pagaba la escuela, la medicina y la deuda de la tienda. Y a veces, con muchos sobres juntos, se levantaba una pared.\n\nSi vos mandaste ese sobre, o si lo esperaste, este número es tuyo.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_aero",
+     "frase": null,
+     "desde": 0,
+     "rotulo": "Aeropuerto de Ilopango, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_manos2",
+     "frase": "un dólar valía",
+     "desde": 0,
+     "precio": [
+      "1 dólar = 2.50",
+      "colones · 1979"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_calle_la",
+     "frase": "en Estados Unidos",
+     "mov": "der",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1980, amanecer en una calle de Los Ángeles, California, con palmeras y edificios bajos de apartamentos: un grupo pequeño de inmigrantes salvadoreños con loncheras espera el bus en la parada; carros americanos de los 70. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_restaurante",
+     "frase": "salario mínimo federal",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1979, cocina de un restaurante en Los Ángeles, California: un inmigrante salvadoreño joven, de bigote y delantal blanco, lava una montaña de platos con agua y vapor; cocina industrial de acero. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "precio": [
+      "2.90 dólares",
+      "la hora · Estados Unidos, 1979"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_restaurante",
+     "frase": "En colones eran",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1979, cocina de un restaurante en Los Ángeles, California: un inmigrante salvadoreño joven, de bigote y delantal blanco, lava una montaña de platos con agua y vapor; cocina industrial de acero. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "z": [
+      1.18,
+      1.28
+     ],
+     "precio": [
+      "7.25 colones",
+      "la hora · Estados Unidos, 1979"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_costura",
+     "frase": "Lo que en San",
+     "desde": 10
+    },
+    {
+     "tipo": "E",
+     "img": "g_restaurante",
+     "frase": "allá se ganaba",
+     "mov": "pull",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1979, cocina de un restaurante en Los Ángeles, California: un inmigrante salvadoreño joven, de bigote y delantal blanco, lava una montaña de platos con agua y vapor; cocina industrial de acero. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cara",
+     "frase": "Nadie deja su tierra",
+     "desde": 0.5
+    },
+    {
+     "tipo": "E",
+     "img": "g_apto",
+     "frase": "Allá la vida",
+     "mov": "push",
+     "prompt": "Año 1980, de noche, apartamento pequeño en Los Ángeles: tres inmigrantes salvadoreños jóvenes comparten la cena en una mesa sencilla; uno escribe una carta a mano junto a un sobre aéreo; un colchón contra la pared. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_soldado",
+     "frase": "y a muchísimos",
+     "desde": 1
+    },
+    {
+     "tipo": "A",
+     "clip": "v_usa",
+     "frase": "Pero esa diferencia",
+     "desde": 0,
+     "rotulo": "El Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_sobre",
+     "frase": "lo que pesaba un",
+     "mov": "push",
+     "prompt": "Año 1982. Primer plano: las manos de una señora salvadoreña mayor abren un sobre de correo aéreo con borde rojo y azul sobre una mesa con mantel plástico; adentro se asoma una carta doblada; un niño mira de cerca. Texto ilegible. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_manos3",
+     "frase": "dólares de",
+     "desde": 0,
+     "precio": [
+      "100 dólares",
+      "Más de un mes de trabajo · 1979"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_escuela",
+     "frase": "Con eso se pagaba",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: años 80, mañana en un pueblo salvadoreño: una mamá acomoda el cuello de la camisa blanca del uniforme a su hija en la puerta de la escuela pintada de celeste y blanco; cuadernos en la mano. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_pared",
+     "frase": "Y a veces",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: años 80, un pueblo de El Salvador: un albañil y dos familiares levantan una pared de bloques de cemento en el patio de una casa humilde de bahareque pintado; una abuela mira contenta. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_remesa_lee",
+     "frase": "Si vos mandaste",
+     "mov": "push",
+     "prompt": "Año 1979. Una mamá salvadoreña de unos 50 años lee una carta de papel junto a la ventana de su casa, con un sobre de correo aéreo en la otra mano; emoción contenida; la carta no se lee. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_sonrisa",
+     "frase": "este número es",
+     "desde": 0.2
+    }
+   ],
+   "placa_img": "pl_aero"
+  },
+  {
+   "id": "01_colon",
+   "numero": 1,
+   "titulo": "un colón",
+   "texto": "Número uno: un colón.\n\nVolvamos al San Salvador de 1972, con un solo colón en la mano. Podías escoger. Diez huevos. O seis sodas, y te daban vuelto. O casi tres libras de frijoles. O una libra de pollo. O una entrada al cine de barrio, y todavía una soda.\n\nAhora 1988, con el mismo colón. Dos huevos. O una soda. O un tercio de libra de frijoles. Para la libra de pollo hacían falta más de cuatro.\n\nEn el medio pasaron el petróleo caro, la guerra, y enero de 1986, cuando el dólar oficial subió de dos cincuenta a cinco colones. El billete seguía diciendo \"un colón\". Lo que cambió fue todo lo demás.\n\nEl primero de enero de 2001 entró el dólar, y el colón se fue quedando en las gavetas, en las carteras viejas, adentro de un libro.\n\nPero antes de ser un recuerdo, fue un encargo: \"Tomá un colón. Andá a la tienda, y me traés el vuelto\". Uno iba repitiendo la lista por todo el camino, para que no se le olvidara. Y el billete, apretado en la mano, llegaba arrugado al mostrador.",
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "cc_mellow",
+     "frase": null,
+     "mov": "lento",
+     "rotulo": "San Salvador, 1972"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_bill79b",
+     "frase": "con un solo colón",
+     "desde": 2,
+     "precio": [
+      "1 colón",
+      "San Salvador, 1972"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_huevos10",
+     "frase": "Diez huevos",
+     "mov": "push",
+     "prompt": "Año 1972. Primer plano cenital: diez huevos de gallina, marrones y blancos, en un huacal de morro sobre una mesa de madera con mantel plástico floreado; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "10 huevos",
+      "Un colón en 1972"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_soda_tienda",
+     "frase": "sodas y te",
+     "mov": "push",
+     "prompt": "Año 1975. Dos niños salvadoreños parados en la puerta de una tienda de esquina toman soda roja en botellas de vidrio lisas, sin etiqueta; detrás, un mostrador de madera y una hielera metálica; luz de la tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "6 sodas",
+      "Un colón en 1972"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_frijoles",
+     "frase": "libras de frijoles",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1979, mercado salvadoreño: primer plano de una balanza de reloj colgante con el plato metálico lleno de frijoles rojos secos, y las manos de la vendedora con un cucharón; costales de granos detrás. La carátula de la balanza no se lee. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "precio": [
+      "Casi 3 libras",
+      "de frijoles · un colón en 1972"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "n_pollo_indio",
+     "frase": "una libra de pollo",
+     "desde": 4.2,
+     "recorte": [
+      0.04,
+      0.1,
+      1,
+      0.92
+     ],
+     "precio": [
+      "1 libra de pollo",
+      "Un colón en 1972"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_cine_sala",
+     "frase": "O una entrada",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1973, interior de una sala de cine grande en San Salvador llena de gente, vista desde atrás: el haz de luz del proyector cruza el humo y las butacas de madera; en la pantalla solo se ve un paisaje borroso. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "billete79",
+     "frase": "con el mismo colón",
+     "desde": 3,
+     "precio": [
+      "1 colón",
+      "San Salvador, 1988"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_dos_huevos",
+     "frase": "huevos O una",
+     "mov": "push",
+     "prompt": "Año 1988. Primer plano: solo dos huevos de gallina, marrones, sobre la misma mesa de madera con mantel plástico floreado; mucho espacio vacío en la mesa; luz suave de ventana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "2 huevos",
+      "Un colón en 1988"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_frijoles",
+     "frase": "un tercio de",
+     "mov": "lento",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1979, mercado salvadoreño: primer plano de una balanza de reloj colgante con el plato metálico lleno de frijoles rojos secos, y las manos de la vendedora con un cucharón; costales de granos detrás. La carátula de la balanza no se lee. SIN letras, SIN logos, SIN números, SIN carteles.",
+     "z": [
+      1.18,
+      1.28
+     ],
+     "precio": [
+      "Un tercio de libra",
+      "de frijoles · un colón en 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "n_protesta2",
+     "frase": "En el medio pasaron",
+     "desde": 1.2,
+     "cy": 1.0,
+     "rotulo": "San Salvador, mayo de 1986"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_soldado",
+     "frase": "la guerra y",
+     "desde": 2
+    },
+    {
+     "tipo": "A",
+     "clip": "v_manos3",
+     "frase": "el dólar oficial",
+     "desde": 2.5
+    },
+    {
+     "tipo": "A",
+     "clip": "v_bill79b",
+     "frase": "El billete seguía",
+     "desde": 9
+    },
+    {
+     "tipo": "A",
+     "clip": "v_billetes200",
+     "frase": "entró el dólar",
+     "desde": 0.8
+    },
+    {
+     "tipo": "E",
+     "img": "g_gaveta",
+     "frase": "y el colón se",
+     "mov": "push",
+     "prompt": "Año 2001. Primer plano: una gaveta de madera vieja entreabierta en un dormitorio salvadoreño, con un rosario, llaves, botones, fotos familiares viejas en blanco y negro y unas monedas sueltas; luz de ventana. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_manda",
+     "frase": "Pero antes de ser",
+     "mov": "push",
+     "prompt": "Año 1975. Una mamá salvadoreña con delantal, en la puerta de su casa de colonia, se inclina y le pone una moneda en la mano a su hijo de unos 8 años, que va a hacer el mandado; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_mano",
+     "frase": "Andá a la tienda",
+     "mov": "push",
+     "prompt": "Año 1975. Primer plano: la mano de una mujer salvadoreña mayor pone una moneda plateada pequeña en la palma abierta de un niño; fondo de puerta de madera pintada, desenfocado. Manos anatómicamente correctas, cinco dedos. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_billete_mano",
+     "frase": "Uno iba repitiendo",
+     "mov": "push",
+     "prompt": "Año 1972. Un niño salvadoreño de 8 años, visto de espaldas, camina por una calle empedrada de su barrio con el puño cerrado apretando un billete doblado que casi no se ve; lleva una bolsa de manta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_billete_mano",
+     "frase": "apretado en la",
+     "mov": "push",
+     "prompt": "Año 1972. Un niño salvadoreño de 8 años, visto de espaldas, camina por una calle empedrada de su barrio con el puño cerrado apretando un billete doblado que casi no se ve; lleva una bolsa de manta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "c0": [
+      0.5,
+      0.6
+     ]
+    }
+   ],
+   "placa_img": "pl_bill"
+  },
+  {
+   "id": "99_cierre",
+   "texto": "No eran tiempos fáciles: había que trabajar el día entero para juntar tres colones. Por eso, lo que uno extraña no es el precio. Es a quien lo mandaba a la tienda, y lo esperaba en la puerta para contar el vuelto.\n\nSi nos estás viendo desde Los Ángeles, desde Houston, desde Virginia, o desde San Miguel, Santa Ana o Chalatenango, contanos: ¿qué comprabas vos con un colón? Decinos el año y el lugar. Tu precio puede ser el que le falta a esta lista.\n\nY si todavía tenés un colón guardado, sacalo hoy, y enseñáselo a tus nietos. Contales cuántos huevos cabían ahí.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_calle2",
+     "frase": null,
+     "desde": 1,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_costura",
+     "frase": "el día entero",
+     "desde": 3
+    },
+    {
+     "tipo": "E",
+     "img": "g_espera_puerta",
+     "frase": "lo que uno extraña",
+     "mov": "push",
+     "prompt": "Año 1975. Una abuela salvadoreña con delantal espera parada en la puerta de madera pintada de su casa, mirando hacia la calle, con una sonrisa leve; luz de la tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_espera_puerta",
+     "frase": "y lo esperaba",
+     "mov": "push",
+     "prompt": "Año 1975. Una abuela salvadoreña con delantal espera parada en la puerta de madera pintada de su casa, mirando hacia la calle, con una sonrisa leve; luz de la tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.14,
+      1.24
+     ]
+    },
+    {
+     "tipo": "H",
+     "img": "g_h_abuelo",
+     "frase": "Si nos estás viendo",
+     "mov": "push",
+     "prompt": "Un señor salvadoreño de unos 72 años, en la sala de su casa en Los Ángeles, le cuenta una historia a su nieta adolescente; él tiene en la mano una fotografía vieja; ambos sonríen; tarde, luz cálida. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "H",
+     "img": "g_h_cocina",
+     "frase": "desde Houston",
+     "mov": "push",
+     "prompt": "Una señora salvadoreña de unos 68 años, en la cocina de su casa en Houston, Texas, mira por la ventana con una taza de café en las manos, pensativa y con media sonrisa; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "F",
+     "img": "cc_sonso77",
+     "frase": "o desde San Miguel",
+     "mov": "lento",
+     "rotulo": "Sonsonate, 1977"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_grupo",
+     "frase": "qué comprabas vos",
+     "desde": 1.2
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ninos03",
+     "frase": "Tu precio puede",
+     "desde": 0.2
+    },
+    {
+     "tipo": "A",
+     "clip": "v_bill79b",
+     "frase": "Y si todavía tenés",
+     "desde": 2
+    },
+    {
+     "tipo": "E",
+     "img": "g_mesa79",
+     "frase": "enseñáselo a tus",
+     "mov": "push",
+     "prompt": "Año 1979. Una familia salvadoreña humilde (abuela, papá, mamá y tres niños) come frijoles, huevo y tortillas alrededor de la mesa de la cocina; luz cálida del atardecer por la ventana. SIN letras, SIN logos, SIN números, SIN carteles."
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "cuántos huevos cabían ahí",
+     "clip": "v_cipotes2",
+     "desde": 0.6,
+     "dur": 5.5,
+     "rotulo": "San Salvador, 1979"
+    }
+   ]
+  }
+ ],
+ "imagenes_extra": [
+  {
+   "img": "g_tapitas",
+   "tipo": "E",
+   "prompt": "Año 1984. Primer plano sobre el mostrador de una tienda salvadoreña: dos tapitas metálicas de gaseosa (corcholatas), lisas y sin dibujo, y una botellita pequeña de vidrio de juguete sin etiqueta; mano de un niño al lado. SIN letras, SIN logos, SIN números, SIN carteles."
+  },
+  {
+   "img": "g_patin",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1984, pista de patinaje bajo techo en San Salvador: jóvenes salvadoreños con patines de cuatro ruedas, licras y camisetas de colores de los 80 patinan bajo luces de colores; un muchacho baila break dance en el centro rodeado de amigos. SIN letras, SIN logos, SIN números, SIN carteles."
+  }
+ ],
+ "prueba": [
+  "00_intro",
+  "15_peseta"
+ ]
+}
