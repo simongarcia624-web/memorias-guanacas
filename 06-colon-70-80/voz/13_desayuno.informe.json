@@ -1,0 +1,36 @@
+{
+ "13_desayuno_t1": {
+  "segundos": 44.5,
+  "diferencias": [
+   [
+    "replace",
+    "cuánto",
+    "cuanto"
+   ]
+  ]
+ },
+ "13_desayuno_t2": {
+  "segundos": 40.1,
+  "diferencias": [
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "delete",
+    "y",
+    ""
+   ]
+  ]
+ },
+ "13_desayuno_t3": {
+  "segundos": 41.6,
+  "diferencias": []
+ }
+}
