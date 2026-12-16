@@ -11,9 +11,9 @@ $prog = Join-Path $aqui 'programas'
 $salida = Join-Path $raiz "Videos\$Carpeta"
 function Paso($t) { Write-Host ''; Write-Host "== $t" -ForegroundColor Cyan }
 function Primero($rutas) { foreach ($r in $rutas) { if ($r -and (Test-Path $r)) { return $r } }; return $null }
-function Winget($id) {
-  if (-not (Get-Command winget -ErrorAction SilentlyContinue)) { throw "Falta winget (Instalador de aplicacion, en Microsoft Store)." }
-  & winget install --id $id -e --source winget --accept-package-agreements --accept-source-agreements | Out-Host
+function InstalarPrograma($id) {
+  if (-not (Get-Command winget.exe -ErrorAction SilentlyContinue)) { throw "Falta winget (Instalador de aplicacion, en Microsoft Store)." }
+  & winget.exe install --id $id -e --source winget --accept-package-agreements --accept-source-agreements | Out-Host
 }
 $codigo = 1
 try {
@@ -31,7 +31,7 @@ try {
   if (-not (Test-Path (Join-Path $prog 'listo.txt'))) {
     Paso 'Primera vez: instalo Python y sus librerias (unos minutos)'
     $base = Primero $pys
-    if (-not $base) { Winget 'Python.Python.3.12'; $base = Primero $pys }
+    if (-not $base) { InstalarPrograma 'Python.Python.3.12'; $base = Primero $pys }
     if (-not $base) { throw 'No se pudo instalar Python 3.12' }
     if (-not (Test-Path $py)) { & $base -m venv $venv; if ($LASTEXITCODE) { throw 'No se pudo preparar Python' } }
     & $py -m pip install -q --disable-pip-version-check numpy opencv-python-headless pillow requests google-auth faster-whisper
@@ -62,7 +62,7 @@ try {
     Paso 'Entrar a Google (una sola vez)'
     $gcs = @("$env:LOCALAPPDATA\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.cmd", "${env:ProgramFiles(x86)}\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.cmd", "$env:ProgramFiles\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.cmd")
     $gc = Primero $gcs
-    if (-not $gc) { Write-Host 'Instalo el programa oficial de Google Cloud...'; Winget 'Google.CloudSDK'; $gc = Primero $gcs }
+    if (-not $gc) { Write-Host 'Instalo el programa oficial de Google Cloud...'; InstalarPrograma 'Google.CloudSDK'; $gc = Primero $gcs }
     if (-not $gc) { throw 'No se pudo instalar Google Cloud' }
     Write-Host 'Se abre el navegador. Entra con la cuenta de Google que tiene el credito de prueba y acepta los permisos.' -ForegroundColor Yellow
     $ErrorActionPreference = 'Continue'
