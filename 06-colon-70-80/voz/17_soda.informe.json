@@ -1,0 +1,97 @@
+{
+ "17_soda_t1": {
+  "segundos": 42.7,
+  "diferencias": [
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "noventa y seis",
+    ""
+   ]
+  ]
+ },
+ "17_soda_t2": {
+  "segundos": 46.5,
+  "diferencias": [
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "noventa y seis",
+    ""
+   ]
+  ]
+ },
+ "17_soda_t3": {
+  "segundos": 46.5,
+  "diferencias": [
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "para",
+    "par"
+   ],
+   [
+    "replace",
+    "vuelto",
+    "huelto"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "noventa y seis",
+    ""
+   ],
+   [
+    "delete",
+    "entero",
+    ""
+   ]
+  ]
+ }
+}
