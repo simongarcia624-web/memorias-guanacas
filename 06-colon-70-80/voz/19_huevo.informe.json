@@ -1,0 +1,142 @@
+{
+ "19_huevo_t1": {
+  "segundos": 40.5,
+  "diferencias": [
+   [
+    "delete",
+    "diecinueve",
+    ""
+   ],
+   [
+    "replace",
+    "comienzos",
+    "comienzo"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "muchos",
+    "mucho"
+   ],
+   [
+    "replace",
+    "oír",
+    "huir"
+   ],
+   [
+    "replace",
+    "hacer",
+    "ser"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y siete",
+    ""
+   ]
+  ]
+ },
+ "19_huevo_t2": {
+  "segundos": 42.3,
+  "diferencias": [
+   [
+    "delete",
+    "diecinueve",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "oír",
+    "huir"
+   ],
+   [
+    "replace",
+    "hacer",
+    "ser"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y siete",
+    ""
+   ],
+   [
+    "replace",
+    "el",
+    "del"
+   ]
+  ]
+ },
+ "19_huevo_t3": {
+  "segundos": 39.2,
+  "diferencias": [
+   [
+    "replace",
+    "setenta",
+    "setentas"
+   ],
+   [
+    "delete",
+    "treinta y siete",
+    ""
+   ],
+   [
+    "replace",
+    "gallina",
+    "galina"
+   ]
+  ]
+ }
+}
