@@ -1,0 +1,61 @@
+{
+ "04_concierto_t1": {
+  "segundos": 58.0,
+  "diferencias": [
+   [
+    "delete",
+    "cinco doce",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ]
+  ]
+ },
+ "04_concierto_t2": {
+  "segundos": 54.8,
+  "diferencias": []
+ },
+ "04_concierto_t3": {
+  "segundos": 52.1,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "quince tres",
+    ""
+   ],
+   [
+    "delete",
+    "cinco doce",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "replace",
+    "break dance diez",
+    "breakdance"
+   ]
+  ]
+ }
+}
