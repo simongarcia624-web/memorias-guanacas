@@ -118,5 +118,75 @@
     ""
    ]
   ]
+ },
+ "02_se_fue_t4": {
+  "segundos": 61.5,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "en"
+   ],
+   [
+    "replace",
+    "los",
+    "lo"
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "levantaba una pared",
+    ""
+   ]
+  ]
+ },
+ "02_se_fue_t5": {
+  "segundos": 57.9,
+  "diferencias": [
+   [
+    "replace",
+    "los",
+    "lo"
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ]
+  ]
+ },
+ "02_se_fue_t6": {
+  "segundos": 60.3,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "centavos"
+   ],
+   [
+    "insert",
+    "",
+    "y nueve"
+   ],
+   [
+    "replace",
+    "los",
+    "lo"
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "replace",
+    "es tuyo",
+    "estudio"
+   ]
+  ]
  }
 }
