@@ -1,0 +1,97 @@
+{
+ "01_colon_t1": {
+  "segundos": 79.5,
+  "diferencias": [
+   [
+    "delete",
+    "número uno",
+    ""
+   ],
+   [
+    "replace",
+    "demás",
+    "que había pasado"
+   ],
+   [
+    "replace",
+    "le",
+    "lo"
+   ]
+  ]
+ },
+ "01_colon_t2": {
+  "segundos": 76.2,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "hut no mero"
+   ],
+   [
+    "insert",
+    "",
+    "aired"
+   ],
+   [
+    "replace",
+    "podías",
+    "occaspodías"
+   ],
+   [
+    "insert",
+    "",
+    "besondere"
+   ],
+   [
+    "insert",
+    "",
+    "assadors"
+   ],
+   [
+    "replace",
+    "o",
+    "iada"
+   ],
+   [
+    "replace",
+    "ahora",
+    "undaiahora"
+   ],
+   [
+    "replace",
+    "andá",
+    "anda"
+   ],
+   [
+    "replace",
+    "traés",
+    "traes"
+   ]
+  ]
+ },
+ "01_colon_t3": {
+  "segundos": 78.0,
+  "diferencias": [
+   [
+    "delete",
+    "ahora",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "o"
+   ],
+   [
+    "replace",
+    "andá",
+    "anda"
+   ],
+   [
+    "replace",
+    "traés",
+    "traes"
+   ]
+  ]
+ }
+}
