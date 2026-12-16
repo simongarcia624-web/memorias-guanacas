@@ -1,0 +1,72 @@
+{
+ "09_carne_t1": {
+  "segundos": 55.1,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "güisquil",
+    "whisky"
+   ]
+  ]
+ },
+ "09_carne_t2": {
+  "segundos": 61.0,
+  "diferencias": [
+   [
+    "replace",
+    "número nueve la libra de carne",
+    "nismo"
+   ],
+   [
+    "insert",
+    "",
+    "centi"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "güisquil",
+    "whisky"
+   ]
+  ]
+ },
+ "09_carne_t3": {
+  "segundos": 57.6,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "nonderno"
+   ],
+   [
+    "insert",
+    "",
+    "acuniembre"
+   ],
+   [
+    "replace",
+    "güisquil",
+    "whisky"
+   ]
+  ]
+ }
+}
