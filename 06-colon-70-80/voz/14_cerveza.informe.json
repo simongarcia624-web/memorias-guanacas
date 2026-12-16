@@ -1,0 +1,87 @@
+{
+ "14_cerveza_t1": {
+  "segundos": 49.3,
+  "diferencias": [
+   [
+    "replace",
+    "lo mismo",
+    "los mismos"
+   ]
+  ]
+ },
+ "14_cerveza_t2": {
+  "segundos": 51.8,
+  "diferencias": [
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "pensalo",
+    "pénsalo"
+   ],
+   [
+    "replace",
+    "del",
+    "el"
+   ],
+   [
+    "delete",
+    "sesenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ]
+  ]
+ },
+ "14_cerveza_t3": {
+  "segundos": 52.1,
+  "diferencias": [
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ]
+  ]
+ }
+}
