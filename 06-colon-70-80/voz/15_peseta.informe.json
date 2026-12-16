@@ -3,19 +3,19 @@
   "segundos": 40.3,
   "diferencias": [
    [
-    "replace",
-    "número",
-    "undainúmero"
+    "insert",
+    "",
+    "testostera"
    ],
    [
     "insert",
     "",
-    "satellide"
+    "roportion"
    ],
    [
     "replace",
-    "contanos cómo",
-    "contamos como"
+    "contanos",
+    "roportioncontanos"
    ]
   ]
  },
@@ -53,19 +53,134 @@
   "segundos": 43.0,
   "diferencias": [
    [
-    "insert",
-    "",
-    "quince la peseta roportionnúmero"
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "moneda",
+    "monida"
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "o",
+    ""
+   ],
+   [
+    "replace",
+    "peseta",
+    "peceta"
+   ],
+   [
+    "replace",
+    "peseta",
+    "peceta"
+   ]
+  ]
+ },
+ "15_peseta_t4": {
+  "segundos": 42.2,
+  "diferencias": [
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
+   ],
+   [
+    "delete",
+    "o",
+    ""
+   ]
+  ]
+ },
+ "15_peseta_t5": {
+  "segundos": 42.2,
+  "diferencias": [
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
    ],
    [
     "replace",
     "qué",
-    "roportionnúmero que"
+    "que"
    ],
    [
-    "insert",
-    "",
-    "roportionnúmero"
+    "delete",
+    "cosa",
+    ""
+   ]
+  ]
+ },
+ "15_peseta_t6": {
+  "segundos": 41.1,
+  "diferencias": [
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "delete",
+    "cosa",
+    ""
    ]
   ]
  }
