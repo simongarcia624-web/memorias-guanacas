@@ -1,0 +1,112 @@
+{
+ "10_cine_t1": {
+  "segundos": 67.4,
+  "diferencias": [
+   [
+    "delete",
+    "los",
+    ""
+   ],
+   [
+    "replace",
+    "salvadoreño",
+    "salvadorello"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ]
+  ]
+ },
+ "10_cine_t2": {
+  "segundos": 61.1,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "barrio",
+    "mario"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "uno con cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "dos con cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ]
+  ]
+ },
+ "10_cine_t3": {
+  "segundos": 56.7,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "uno con cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "dos con cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "pisto la",
+    "pistola"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "se",
+    ""
+   ]
+  ]
+ }
+}
