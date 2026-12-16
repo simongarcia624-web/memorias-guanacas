@@ -3,10 +3,10 @@
   "toma": 2
  },
  "01_colon": {
-  "toma": 3
+  "toma": 5
  },
  "02_se_fue": {
-  "toma": 1
+  "toma": 5
  },
  "03_carro": {
   "toma": 1
@@ -36,7 +36,7 @@
   "toma": 1
  },
  "12_pelo": {
-  "toma": 1
+  "toma": 5
  },
  "13_desayuno": {
   "toma": 3
@@ -45,7 +45,7 @@
   "toma": 3
  },
  "15_peseta": {
-  "toma": 2
+  "toma": 6
  },
  "16_bus": {
   "toma": 2
