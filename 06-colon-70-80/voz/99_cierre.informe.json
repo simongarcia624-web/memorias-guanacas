@@ -1,0 +1,77 @@
+{
+ "99_cierre_t1": {
+  "segundos": 39.0,
+  "diferencias": [
+   [
+    "replace",
+    "eran",
+    "era"
+   ]
+  ]
+ },
+ "99_cierre_t2": {
+  "segundos": 38.3,
+  "diferencias": [
+   [
+    "replace",
+    "tres",
+    "tex"
+   ],
+   [
+    "replace",
+    "santa ana",
+    "santana"
+   ],
+   [
+    "replace",
+    "comprabas",
+    "compraba"
+   ],
+   [
+    "replace",
+    "sacalo",
+    "sácalo"
+   ],
+   [
+    "replace",
+    "contales",
+    "contáles"
+   ],
+   [
+    "replace",
+    "cabían",
+    "que habían"
+   ]
+  ]
+ },
+ "99_cierre_t3": {
+  "segundos": 47.7,
+  "diferencias": [
+   [
+    "replace",
+    "comprabas",
+    "compravas"
+   ],
+   [
+    "replace",
+    "colón decinos",
+    "desinos"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "contales cuántos",
+    "con tales cuantos"
+   ],
+   [
+    "replace",
+    "cabían",
+    "que habían"
+   ]
+  ]
+ }
+}
