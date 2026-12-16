@@ -8,12 +8,34 @@
  "secciones": [
   {
    "id": "00_intro",
-   "texto": "Diez huevos. Eso comprabas con un colón en San Salvador, en 1972. En 1988, con ese mismo colón, te alcanzaba para dos.\n\nHoy vamos a subir, desde cinco centavos hasta un carro nuevo. La soda, el corte de pelo, el cine, la libra de carne, la entrada para ver a Santana. Son precios de verdad, sacados de registros y anuncios de aquellos años, y casi todos van con su fecha.\n\nEn el número dos está la cuenta del que se fue a Estados Unidos. Y en el uno, todo lo que cabía en un solo colón.",
+   "texto": "\"Tomá un colón. Andá a la tienda, y me traés el vuelto.\"\n\nEn 1972, con ese billete, volvías a la casa con diez huevos. En 1988, apenas con dos.\n\n¿Qué pasó en el medio? Está en estos veinte precios, desde un cartucho de dulces de cinco centavos hasta un carro nuevo. Precios reales, con su año, sacados de los registros de San Salvador.\n\nY si vos, o alguien de tu familia, estaba en Estados Unidos, el número dos es para vos.",
    "tomas": [
+    {
+     "tipo": "A",
+     "clip": "billete79",
+     "frase": null,
+     "desde": 3,
+     "rotulo": "Billete de un colón, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_billete_mano",
+     "frase": "Andá a la tienda",
+     "mov": "push",
+     "prompt": "Año 1972. Un niño salvadoreño de 8 años, visto de espaldas, camina por una calle empedrada de su barrio con el puño cerrado apretando un billete doblado que casi no se ve; lleva una bolsa de manta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "c0": [
+      0.5,
+      0.6
+     ]
+    },
     {
      "tipo": "E",
      "img": "g_huevos10",
-     "frase": null,
+     "frase": "volvías a la casa",
      "mov": "push",
      "prompt": "Año 1972. Primer plano cenital: diez huevos de gallina, marrones y blancos, en un huacal de morro sobre una mesa de madera con mantel plástico floreado; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
      "precio": [
@@ -22,16 +44,9 @@
      ]
     },
     {
-     "tipo": "A",
-     "clip": "billete79",
-     "frase": "con un colón",
-     "desde": 3,
-     "rotulo": "Billete de un colón, 22 de febrero de 1979"
-    },
-    {
      "tipo": "E",
      "img": "g_dos_huevos",
-     "frase": "con ese mismo colón",
+     "frase": "apenas con",
      "mov": "push",
      "prompt": "Año 1988. Primer plano: solo dos huevos de gallina, marrones, sobre la misma mesa de madera con mantel plástico floreado; mucho espacio vacío en la mesa; luz suave de ventana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
      "precio": [
@@ -42,40 +57,20 @@
     {
      "tipo": "A",
      "clip": "v_gente",
-     "frase": "Hoy vamos a subir",
+     "frase": "Qué pasó en el medio",
      "desde": 0,
      "rotulo": "San Salvador, 1979"
     },
     {
-     "tipo": "A",
-     "clip": "n_coca_botellas",
-     "frase": "La soda",
-     "desde": 6.6,
-     "recorte": [
-      0.04,
-      0.1,
-      1,
-      0.92
-     ]
-    },
-    {
      "tipo": "F",
-     "img": "cine_caribe",
-     "frase": "el cine",
-     "mov": "push",
-     "rotulo": "Cine Caribe, 1980"
-    },
-    {
-     "tipo": "A",
-     "clip": "n_santana_letrero",
-     "frase": "la entrada para ver",
-     "desde": 0.4,
-     "cy": 1.0
+     "img": "cc_dulces",
+     "frase": "un cartucho de dulces",
+     "mov": "push"
     },
     {
      "tipo": "F",
      "img": "toyota2",
-     "frase": "Son precios de verdad",
+     "frase": "hasta un carro nuevo",
      "mov": "push",
      "z": [
       1.0,
@@ -89,27 +84,21 @@
     {
      "tipo": "A",
      "clip": "v_rev79",
-     "frase": "y casi todos van",
+     "frase": "Precios reales",
      "desde": 4.5
     },
     {
      "tipo": "A",
      "clip": "v_aero2",
-     "frase": "está la cuenta",
+     "frase": "Y si vos",
      "desde": 0,
      "rotulo": "Aeropuerto de Ilopango, 1979"
     },
     {
      "tipo": "A",
      "clip": "v_sonrisa",
-     "frase": "se fue a Estados",
+     "frase": "es para vos",
      "desde": 0.2
-    },
-    {
-     "tipo": "A",
-     "clip": "v_bill79b",
-     "frase": "todo lo que cabía",
-     "desde": 9
     }
    ]
   },
@@ -473,7 +462,7 @@
      "tipo": "A",
      "clip": "n_coca_botellas",
      "frase": "casi un colón entero",
-     "desde": 6.6,
+     "desde": 0,
      "recorte": [
       0.04,
       0.1,
@@ -489,7 +478,7 @@
      "tipo": "A",
      "clip": "n_coca_botellas",
      "frase": "Venía en botella",
-     "desde": 7,
+     "desde": 2.5,
      "recorte": [
       0.04,
       0.1,
@@ -501,7 +490,7 @@
      "tipo": "A",
      "clip": "n_coca_botellas",
      "frase": "y la botella no",
-     "desde": 15.6,
+     "desde": 11,
      "recorte": [
       0.04,
       0.1,
@@ -859,7 +848,13 @@
      "clip": "n_casa_sv",
      "frase": null,
      "desde": 0,
-     "rotulo": "El Salvador, años 80"
+     "rotulo": "El Salvador, años 80",
+     "recorte": [
+      0.04,
+      0.1,
+      1,
+      0.92
+     ]
     },
     {
      "tipo": "E",
@@ -1290,7 +1285,7 @@
      "tipo": "A",
      "clip": "n_pollo_indio",
      "frase": null,
-     "desde": 4.2,
+     "desde": 6,
      "rotulo": "Comercial de Pollo Indio, años 80",
      "recorte": [
       0.04,
@@ -1382,7 +1377,7 @@
      "tipo": "A",
      "clip": "n_pollo_indio",
      "frase": "La de pollo",
-     "desde": 4.2,
+     "desde": 8,
      "recorte": [
       0.04,
       0.1,
@@ -1525,8 +1520,14 @@
      "tipo": "A",
      "clip": "n_cafe_sv",
      "frase": "Y aun así",
-     "desde": 5.6,
-     "rotulo": "El Salvador, años 80"
+     "desde": 0,
+     "rotulo": "El Salvador, años 80",
+     "recorte": [
+      0.04,
+      0.1,
+      1,
+      0.92
+     ]
     },
     {
      "tipo": "C",
@@ -1700,7 +1701,7 @@
      "tipo": "A",
      "clip": "n_protesta1",
      "frase": "vino otro golpe",
-     "desde": 1.2,
+     "desde": 0.5,
      "cy": 1.0,
      "rotulo": "San Salvador, mayo de 1986"
     },
@@ -1875,21 +1876,21 @@
      "tipo": "A",
      "clip": "n_santana_letrero",
      "frase": null,
-     "desde": 1.4,
+     "desde": 0.4,
      "cy": 1.0
     },
     {
      "tipo": "A",
      "clip": "n_santana_publico",
      "frase": "a beneficio de",
-     "desde": 4,
+     "desde": 0.5,
      "cy": 0.4
     },
     {
      "tipo": "A",
      "clip": "n_santana_guitarra",
      "frase": "La entrada más barata",
-     "desde": 5,
+     "desde": 0.5,
      "cy": 0.4,
      "precio": [
       "De 3 a 15 colones",
@@ -1900,14 +1901,14 @@
      "tipo": "A",
      "clip": "n_santana_avion",
      "frase": "Tres colones era",
-     "desde": 10,
+     "desde": 6,
      "cy": 0.4
     },
     {
      "tipo": "A",
      "clip": "n_santana_perc",
      "frase": "Y hubo quien",
-     "desde": 1,
+     "desde": 0.5,
      "cy": 0.4
     },
     {
@@ -2244,7 +2245,7 @@
    "id": "01_colon",
    "numero": 1,
    "titulo": "un colón",
-   "texto": "Número uno: un colón.\n\nVolvamos al San Salvador de 1972, con un solo colón en la mano. Podías escoger. Diez huevos. O seis sodas, y te daban vuelto. O casi tres libras de frijoles. O una libra de pollo. O una entrada al cine de barrio, y todavía una soda.\n\nAhora 1988, con el mismo colón. Dos huevos. O una soda. O un tercio de libra de frijoles. Para la libra de pollo hacían falta más de cuatro.\n\nEn el medio pasaron el petróleo caro, la guerra, y enero de 1986, cuando el dólar oficial subió de dos cincuenta a cinco colones. El billete seguía diciendo \"un colón\". Lo que cambió fue todo lo demás.\n\nEl primero de enero de 2001 entró el dólar, y el colón se fue quedando en las gavetas, en las carteras viejas, adentro de un libro.\n\nPero antes de ser un recuerdo, fue un encargo: \"Tomá un colón. Andá a la tienda, y me traés el vuelto\". Uno iba repitiendo la lista por todo el camino, para que no se le olvidara. Y el billete, apretado en la mano, llegaba arrugado al mostrador.",
+   "texto": "Número uno: un colón.\n\nVolvamos al San Salvador de 1972, con un solo colón en la mano. Podías escoger. Diez huevos. O seis sodas, y te daban vuelto. O casi tres libras de frijoles. O una libra de pollo. O una entrada al cine de barrio, y todavía una soda.\n\nAhora 1988, con el mismo colón. Dos huevos. O una soda. O un tercio de libra de frijoles. Para la libra de pollo hacían falta más de cuatro.\n\nEn el medio pasaron el petróleo caro, la guerra, y enero de 1986, cuando el dólar oficial subió de dos cincuenta a cinco colones. El billete seguía diciendo \"un colón\". Lo que cambió fue todo lo demás.\n\nEl primero de enero de 2001 entró el dólar, y el colón se fue quedando en las gavetas, en las carteras viejas, adentro de un libro.\n\nPero antes de ser un recuerdo, fue un encargo, como al principio: \"Andá a la tienda, y me traés el vuelto\". Uno iba repitiendo la lista por todo el camino, para que no se le olvidara. Y el billete, apretado en la mano, llegaba arrugado al mostrador.",
    "tomas": [
     {
      "tipo": "F",
@@ -2300,7 +2301,7 @@
      "tipo": "A",
      "clip": "n_pollo_indio",
      "frase": "una libra de pollo",
-     "desde": 4.2,
+     "desde": 6,
      "recorte": [
       0.04,
       0.1,
@@ -2359,7 +2360,7 @@
      "tipo": "A",
      "clip": "n_protesta2",
      "frase": "En el medio pasaron",
-     "desde": 1.2,
+     "desde": 0.5,
      "cy": 1.0,
      "rotulo": "San Salvador, mayo de 1986"
     },

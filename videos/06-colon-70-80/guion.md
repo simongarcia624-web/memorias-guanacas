@@ -1,12 +1,14 @@
 # EL SALVADOR: lo que comprabas con un colón en los 70 y 80
-Guion nuevo, v2 (15/12/2026), corregido con dos revisiones, para aprobar · [SUENA] = el narrador calla y suena el audio original · [RÓTULO] = precio y año en pantalla
+Guion v3 (15/12/2026): intro nueva, aprobado por Simon · [SUENA] = el narrador calla y suena el audio original · [RÓTULO] = precio y año en pantalla
 
 ## Intro
-Diez huevos. Eso comprabas con un colón en San Salvador, en 1972. En 1988, con ese mismo colón, te alcanzaba para dos.
+"Tomá un colón. Andá a la tienda, y me traés el vuelto."
 
-Hoy vamos a subir, desde cinco centavos hasta un carro nuevo. La soda, el corte de pelo, el cine, la libra de carne, la entrada para ver a Santana. Son precios de verdad, sacados de registros y anuncios de aquellos años, y casi todos van con su fecha.
+En 1972, con ese billete, volvías a la casa con diez huevos. En 1988, apenas con dos.
 
-En el número dos está la cuenta del que se fue a Estados Unidos. Y en el uno, todo lo que cabía en un solo colón.
+¿Qué pasó en el medio? Está en estos veinte precios, desde un cartucho de dulces de cinco centavos hasta un carro nuevo. Precios reales, con su año, sacados de los registros de San Salvador.
+
+Y si vos, o alguien de tu familia, estaba en Estados Unidos, el número dos es para vos.
 
 ## Número veinte: cinco centavos de dulces
 Número veinte: cinco centavos de dulces.
@@ -252,7 +254,7 @@ En el medio pasaron el petróleo caro, la guerra, y enero de 1986, cuando el dó
 
 El primero de enero de 2001 entró el dólar, y el colón se fue quedando en las gavetas, en las carteras viejas, adentro de un libro.
 
-Pero antes de ser un recuerdo, fue un encargo: "Tomá un colón. Andá a la tienda, y me traés el vuelto". Uno iba repitiendo la lista por todo el camino, para que no se le olvidara. Y el billete, apretado en la mano, llegaba arrugado al mostrador.
+Pero antes de ser un recuerdo, fue un encargo, como al principio: "Andá a la tienda, y me traés el vuelto". Uno iba repitiendo la lista por todo el camino, para que no se le olvidara. Y el billete, apretado en la mano, llegaba arrugado al mostrador.
 
 ## Cierre
 No eran tiempos fáciles: había que trabajar el día entero para juntar tres colones. Por eso, lo que uno extraña no es el precio. Es a quien lo mandaba a la tienda, y lo esperaba en la puerta para contar el vuelto.

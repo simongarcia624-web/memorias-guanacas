@@ -181,6 +181,28 @@ def fuente(nombre, tam, peso=None):
     return _fuentes[k]
 
 
+_carteles = {}
+def cartel(L, f, precio, t):
+    """Precio grande en pantalla (se lee a 3 m): precio = [monto, detalle con el año]. Entra con un fundido corto."""
+    k = tuple(precio)
+    if k not in _carteles:
+        fm = fuente("WorkSans-Bold.ttf", 118); fd = fuente("WorkSans-Bold.ttf", 50)
+        dr = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
+        bm = dr.textbbox((0, 0), precio[0], font=fm); bd = dr.textbbox((0, 0), precio[1], font=fd)
+        an = max(bm[2], bd[2]) + 84; al = 236
+        im = Image.new("RGBA", (an, al), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+        dr.rounded_rectangle((0, 0, an - 1, al - 1), 14, fill=(14, 17, 20, 218))
+        dr.rectangle((0, 22, 9, al - 22), fill=(245, 200, 90, 255))
+        dr.text((42, 12), precio[0], font=fm, fill=(255, 214, 102, 255))
+        dr.text((44, 156), precio[1], font=fd, fill=(250, 246, 238, 255))
+        a = np.array(im, np.float32) / 255
+        _carteles[k] = (a[..., [2, 1, 0]], a[..., 3:])
+    rgb, a = _carteles[k]; a = a * suave((t - 0.25) / 0.35)
+    h, w = a.shape[:2]; y, x = 64, 72
+    f = f.copy(); f[y:y + h, x:x + w] = f[y:y + h, x:x + w] * (1 - a) + rgb * a
+    return f
+
+
 def placa(L, numero, titulo, fondo, t, dur):
     """Placa de número: fondo desenfocado y oscurecido + '#12' + nombre de la comida."""
     a_in = suave(t / 0.6)
@@ -225,6 +247,7 @@ def render(plan, medios, salida, total, desde=0.0, hasta=None, ancho=1920, alto=
             f = tm.frame(lt, dur)
             if "placa" in s: f = placa(L, s["placa"][0], s["placa"][1], f, lt, dur)
             f = grado(L, f, tm.epoca, fi)
+            if s.get("precio"): f = cartel(L, f, s["precio"], lt)
             w = suave(lt / fade) if fade > 0 else 1.0
             out = f if out is None else out * (1 - w) + f * w
         if out is None: out = np.zeros((alto, ancho, 3), np.float32)
