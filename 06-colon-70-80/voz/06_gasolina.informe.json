@@ -1,0 +1,97 @@
+{
+ "06_gasolina_t1": {
+  "segundos": 49.3,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "número seis"
+   ]
+  ]
+ },
+ "06_gasolina_t2": {
+  "segundos": 51.1,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "noventa y siete",
+    "centavos"
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta y uno",
+    ""
+   ],
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "kerosén",
+    "querosén"
+   ]
+  ]
+ },
+ "06_gasolina_t3": {
+  "segundos": 47.0,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "de gasolina",
+    ""
+   ],
+   [
+    "replace",
+    "noventa y siete",
+    "centavos"
+   ],
+   [
+    "replace",
+    "súper",
+    "super"
+   ],
+   [
+    "delete",
+    "cuarenta y uno",
+    ""
+   ],
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "kerosén",
+    "querocén"
+   ]
+  ]
+ }
+}
