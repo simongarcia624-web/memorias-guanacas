@@ -370,7 +370,7 @@
     {
      "tipo": "E",
      "img": "g_clientes62",
-     "frase": "a diez centavos cada",
+     "frase": "Se las dio a",
      "mov": "push",
      "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1962, de noche, bajo un portal de Santa Tecla, El Salvador: tres clientes, dos hombres con sombrero y una señora, parados frente a una mujer con delantal que hace pupusas en un comal; uno le pregunta señalando el comal; ambiente amable, luz de bombillo. SIN letras, SIN logos, SIN números, SIN carteles.",
      "z": [
@@ -392,7 +392,7 @@
     {
      "tipo": "A",
      "clip": "v_comal2",
-     "frase": "De los setenta y",
+     "frase": "De los",
      "desde": 5
     },
     {
@@ -969,7 +969,7 @@
     {
      "tipo": "F",
      "img": "m25",
-     "frase": "le daban de vuelto",
+     "frase": "Daba un",
      "mov": "push"
     },
     {
@@ -1597,7 +1597,7 @@
     {
      "tipo": "E",
      "img": "g_contador",
-     "frase": "eran tres con",
+     "frase": "En 1988 eran",
      "mov": "push",
      "prompt": "Año 1980. Primer plano de un contador de luz eléctrica antiguo, redondo, de vidrio y metal, en la pared exterior repellada color crema de una casa de colonia, con cables. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
      "z": [
@@ -1883,7 +1883,7 @@
    "placa_img": "pl_corta",
    "sonidos": [
     {
-     "despues": "alcanzaba para cinco y media",
+     "despues": "y el día entero alcanzaba para",
      "tras": "se disparó",
      "clip": "v_pesa",
      "desde": 14.0,
@@ -2293,7 +2293,7 @@
     {
      "tipo": "E",
      "img": "g_huevos10",
-     "frase": "Diez huevos",
+     "frase": "Podías escoger",
      "mov": "push",
      "prompt": "Año 1972. Primer plano cenital: diez huevos de gallina, marrones y blancos, en un huacal de morro sobre una mesa de madera con mantel plástico floreado; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
      "precio": [
