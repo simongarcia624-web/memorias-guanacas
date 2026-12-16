@@ -40,5 +40,10 @@ Material de archivo: AP Archive, comerciales de los 80 recopilados por El Salvad
 
 #ElSalvador #Nostalgia #Colón #Años80 #Años70 #MemoriasGuanacas
 
+## Comentario fijado
+¿Qué comprabas vos con un colón? 🇸🇻 Contanos qué era, en qué año y en qué pueblo o ciudad: ¿la pupusa, la soda en botella, el pasaje del bus, los dulces de la tienda? Y si en tu casa le decían "choca" o "peseta" a la moneda de 25 centavos, también contanos. Vamos a leer todos los comentarios, y los precios que nos manden pueden aparecer en un próximo video.
+
+Si te trajo recuerdos, suscribite al canal y activá la campanita 🔔 para no perderte los próximos recuerdos de El Salvador.
+
 ## Etiquetas
 colón salvadoreño, qué comprabas con un colón, precios El Salvador años 70, precios El Salvador años 80, El Salvador 1972, El Salvador 1988, la peseta El Salvador, tostón, pasaje de bus San Salvador, salario mínimo El Salvador, remesas años 80, nostalgia El Salvador, El Pilón Santa Tecla, Típicos Margoth, Santana San Salvador 1973, Menudo El Salvador 1982, Memorias Guanacas
