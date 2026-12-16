@@ -1,0 +1,67 @@
+{
+ "03_carro_t1": {
+  "segundos": 49.9,
+  "diferencias": [
+   [
+    "replace",
+    "de",
+    "del"
+   ]
+  ]
+ },
+ "03_carro_t2": {
+  "segundos": 45.5,
+  "diferencias": [
+   [
+    "replace",
+    "número tres el carro nuevo para",
+    "adaspara"
+   ],
+   [
+    "replace",
+    "hoy",
+    "yondinsulahoy"
+   ],
+   [
+    "replace",
+    "con",
+    "ptsacon"
+   ],
+   [
+    "delete",
+    "en",
+    ""
+   ]
+  ]
+ },
+ "03_carro_t3": {
+  "segundos": 48.8,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "seis mil novecientos",
+    ""
+   ],
+   [
+    "delete",
+    "dos mil",
+    ""
+   ],
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "suscríbete"
+   ]
+  ]
+ }
+}
