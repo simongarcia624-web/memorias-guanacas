@@ -1,0 +1,132 @@
+{
+ "07_luz_t1": {
+  "segundos": 44.5,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "tres con doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "oscuras",
+    "osculas"
+   ]
+  ]
+ },
+ "07_luz_t2": {
+  "segundos": 43.5,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "salvador cinco",
+    "sabador"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "botaban",
+    "votaban"
+   ],
+   [
+    "delete",
+    "torres",
+    ""
+   ]
+  ]
+ },
+ "07_luz_t3": {
+  "segundos": 40.8,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "dos colones",
+    "cuelones"
+   ],
+   [
+    "replace",
+    "diez",
+    "centados"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "tres con doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "quedaban",
+    ""
+   ]
+  ]
+ }
+}
