@@ -1,0 +1,107 @@
+{
+ "11_mercado_t1": {
+  "segundos": 48.5,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "replace",
+    "güisquil",
+    "whiskil"
+   ],
+   [
+    "replace",
+    "cojutepeque",
+    "coguteteque"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ]
+  ]
+ },
+ "11_mercado_t2": {
+  "segundos": 45.4,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "iénumero"
+   ],
+   [
+    "replace",
+    "cuatro",
+    "cuadro"
+   ],
+   [
+    "replace",
+    "quince",
+    "quirce"
+   ],
+   [
+    "replace",
+    "cojutepeque",
+    "cujutepeque"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "replace",
+    "pollitos",
+    "polletos"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ },
+ "11_mercado_t3": {
+  "segundos": 48.3,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "anúmero"
+   ],
+   [
+    "replace",
+    "en",
+    "adasen"
+   ],
+   [
+    "insert",
+    "",
+    "gregubernetes"
+   ],
+   [
+    "insert",
+    "",
+    "bokki"
+   ],
+   [
+    "replace",
+    "quince",
+    "cincinco"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ]
+  ]
+ }
+}
