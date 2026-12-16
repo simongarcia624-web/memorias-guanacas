@@ -1,0 +1,46 @@
+{
+ "20_dulces_t1": {
+  "segundos": 46.1,
+  "diferencias": [
+   [
+    "replace",
+    "pilón",
+    "pigón"
+   ],
+   [
+    "replace",
+    "iban",
+    "va"
+   ]
+  ]
+ },
+ "20_dulces_t2": {
+  "segundos": 44.1,
+  "diferencias": [
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "dulces",
+    "dulce"
+   ],
+   [
+    "replace",
+    "pilón",
+    "pilon"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ]
+  ]
+ },
+ "20_dulces_t3": {
+  "segundos": 47.2,
+  "diferencias": []
+ }
+}
