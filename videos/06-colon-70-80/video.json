@@ -33,25 +33,47 @@
      ]
     },
     {
+     "tipo": "A",
+     "clip": "v_ss70",
+     "frase": "En 1972",
+     "desde": 1,
+     "rotulo": "San Salvador, años 70"
+    },
+    {
      "tipo": "E",
      "img": "g_huevos10",
-     "frase": "En 1972",
+     "frase": "volvías a la casa",
      "mov": "push",
      "prompt": "Año 1972. Primer plano cenital: diez huevos de gallina, marrones y blancos, en un huacal de morro sobre una mesa de madera con mantel plástico floreado; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
      "precio": [
       "1 colón",
       "10 huevos · San Salvador, 1972"
+     ],
+     "z": [
+      1.0,
+      1.15
      ]
+    },
+    {
+     "tipo": "A",
+     "clip": "ciudad80",
+     "frase": "En 1988",
+     "desde": 2,
+     "rotulo": "San Salvador, años 80"
     },
     {
      "tipo": "E",
      "img": "g_dos_huevos",
-     "frase": "En 1988",
+     "frase": "apenas con",
      "mov": "push",
      "prompt": "Año 1988. Primer plano: solo dos huevos de gallina, marrones, sobre la misma mesa de madera con mantel plástico floreado; mucho espacio vacío en la mesa; luz suave de ventana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
      "precio": [
       "1 colón",
       "2 huevos · San Salvador, 1988"
+     ],
+     "z": [
+      1.0,
+      1.15
      ]
     },
     {
