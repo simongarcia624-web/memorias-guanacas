@@ -464,10 +464,10 @@
      "frase": "casi un colón entero",
      "desde": 0,
      "recorte": [
-      0.04,
-      0.1,
-      1,
-      0.92
+      0.16,
+      0.12,
+      0.84,
+      0.88
      ],
      "precio": [
       "96 centavos",
@@ -480,10 +480,10 @@
      "frase": "Venía en botella",
      "desde": 2.5,
      "recorte": [
-      0.04,
-      0.1,
-      1,
-      0.92
+      0.16,
+      0.12,
+      0.84,
+      0.88
      ]
     },
     {
@@ -492,10 +492,10 @@
      "frase": "y la botella no",
      "desde": 11,
      "recorte": [
-      0.04,
-      0.1,
-      1,
-      0.92
+      0.16,
+      0.12,
+      0.84,
+      0.88
      ]
     },
     {
@@ -658,9 +658,13 @@
    "tomas": [
     {
      "tipo": "F",
-     "img": "mtodas",
+     "img": "mtodas_b",
      "frase": null,
-     "mov": "push"
+     "mov": "lento",
+     "z": [
+      1.0,
+      1.04
+     ]
     },
     {
      "tipo": "F",
@@ -850,10 +854,10 @@
      "desde": 0,
      "rotulo": "El Salvador, años 80",
      "recorte": [
-      0.04,
-      0.1,
-      1,
-      0.92
+      0.16,
+      0.12,
+      0.84,
+      0.88
      ]
     },
     {
@@ -1288,10 +1292,10 @@
      "desde": 6,
      "rotulo": "Comercial de Pollo Indio, años 80",
      "recorte": [
-      0.04,
-      0.1,
-      1,
-      0.92
+      0.16,
+      0.12,
+      0.84,
+      0.88
      ],
      "precio": [
       "99 centavos",
@@ -1379,10 +1383,10 @@
      "frase": "La de pollo",
      "desde": 8,
      "recorte": [
-      0.04,
-      0.1,
-      1,
-      0.92
+      0.16,
+      0.12,
+      0.84,
+      0.88
      ],
      "precio": [
       "4.05 colones",
@@ -1523,10 +1527,10 @@
      "desde": 0,
      "rotulo": "El Salvador, años 80",
      "recorte": [
-      0.04,
-      0.1,
-      1,
-      0.92
+      0.16,
+      0.12,
+      0.84,
+      0.88
      ]
     },
     {
@@ -2303,10 +2307,10 @@
      "frase": "una libra de pollo",
      "desde": 6,
      "recorte": [
-      0.04,
-      0.1,
-      1,
-      0.92
+      0.16,
+      0.12,
+      0.84,
+      0.88
      ],
      "precio": [
       "1 libra de pollo",
