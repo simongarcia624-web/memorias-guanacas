@@ -1,0 +1,68 @@
+{
+ "00_intro": {
+  "toma": 2
+ },
+ "01_colon": {
+  "toma": 3
+ },
+ "02_se_fue": {
+  "toma": 1
+ },
+ "03_carro": {
+  "toma": 1
+ },
+ "04_concierto": {
+  "toma": 2
+ },
+ "05_trabajo": {
+  "toma": 1
+ },
+ "06_gasolina": {
+  "toma": 2
+ },
+ "07_luz": {
+  "toma": 1
+ },
+ "08_cafe": {
+  "toma": 3
+ },
+ "09_carne": {
+  "toma": 1
+ },
+ "10_cine": {
+  "toma": 2
+ },
+ "11_mercado": {
+  "toma": 1
+ },
+ "12_pelo": {
+  "toma": 1
+ },
+ "13_desayuno": {
+  "toma": 3
+ },
+ "14_cerveza": {
+  "toma": 3
+ },
+ "15_peseta": {
+  "toma": 2
+ },
+ "16_bus": {
+  "toma": 2
+ },
+ "17_soda": {
+  "toma": 2
+ },
+ "18_pupusa": {
+  "toma": 2
+ },
+ "19_huevo": {
+  "toma": 3
+ },
+ "20_dulces": {
+  "toma": 3
+ },
+ "99_cierre": {
+  "toma": 1
+ }
+}
