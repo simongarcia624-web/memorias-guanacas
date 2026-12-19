@@ -8,6 +8,18 @@ if (-not (Test-Path $lista)) { Write-Host "No encuentro lista.txt en $aqui"; exi
 Write-Host "Actualizando yt-dlp..."
 & $ytdlp -U | Out-Null
 
+# Deno (motor JavaScript oficial que yt-dlp necesita para YouTube). Se baja una sola vez desde el GitHub oficial de Deno.
+$deno = Join-Path $aqui 'deno.exe'
+if (-not (Test-Path $deno)) {
+  Write-Host "Bajando Deno (una sola vez, desde github.com/denoland/deno)..."
+  $zip = Join-Path $env:TEMP 'deno.zip'
+  try {
+    Invoke-WebRequest -UseBasicParsing -Uri 'https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip' -OutFile $zip
+    Expand-Archive -Path $zip -DestinationPath $aqui -Force
+    Remove-Item $zip -ErrorAction SilentlyContinue
+  } catch { Write-Host "No pude bajar Deno: $_" }
+}
+
 # Leer la lista una vez
 $carpeta = $null; $items = @()
 foreach ($linea in Get-Content $lista -Encoding UTF8) {
@@ -24,7 +36,7 @@ function Listo($carp, $nombre) {
   return (Test-Path $f) -and ((Get-Item $f).Length -gt 20000)
 }
 
-$maxVueltas = 15
+$maxVueltas = 8
 for ($vuelta = 1; $vuelta -le $maxVueltas; $vuelta++) {
   $faltan = @($items | Where-Object { -not (Listo $_[0] $_[1][0]) })
   if ($faltan.Count -eq 0) { break }
@@ -35,18 +47,19 @@ for ($vuelta = 1; $vuelta -le $maxVueltas; $vuelta++) {
     $destino = Join-Path $carp ($nombre + '.%(ext)s')
     $opts = @('--no-playlist', '-f', 'bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4',
               '--retries', '10', '--fragment-retries', '20', '--retry-sleep', '5',
-              '--socket-timeout', '30', '--ffmpeg-location', $aqui, '-o', $destino)
+              '--socket-timeout', '30', '--sleep-requests', '2', '--ffmpeg-location', $aqui, '-o', $destino)
+    if (Test-Path $deno) { $opts += @('--js-runtimes', ('deno:' + $deno)) }
     if ($p.Count -ge 4 -and $p[2] -ne '' -and $p[3] -ne '') {
       $opts += @('--download-sections', ('*' + $p[2] + '-' + $p[3]), '--force-keyframes-at-cuts')
     }
     Write-Host ""
     Write-Host "=== $nombre ==="
     & $ytdlp @opts $url
-    Start-Sleep -Seconds 3
+    Start-Sleep -Seconds 15
   }
   $quedan = @($items | Where-Object { -not (Listo $_[0] $_[1][0]) })
   if ($quedan.Count -gt 0 -and $vuelta -lt $maxVueltas) {
-    $espera = [Math]::Min(20 * $vuelta, 120)
+    $espera = [Math]::Min(180 * $vuelta, 900)
     Write-Host ""
     Write-Host "Quedan $($quedan.Count). Espero $espera s y vuelvo a intentar (no cierres la ventana)..."
     Start-Sleep -Seconds $espera
