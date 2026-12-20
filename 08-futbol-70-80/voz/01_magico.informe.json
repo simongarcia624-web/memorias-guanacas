@@ -1,0 +1,102 @@
+{
+ "01_magico_t1": {
+  "segundos": 77.7,
+  "diferencias": [
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "veintiocho",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ]
+  ]
+ },
+ "01_magico_t2": {
+  "segundos": 78.4,
+  "diferencias": [
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "replace",
+    "el",
+    "san"
+   ],
+   [
+    "delete",
+    "veintiocho",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ]
+  ]
+ },
+ "01_magico_t3": {
+  "segundos": 76.7,
+  "diferencias": [
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "replace",
+    "el",
+    "san"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "veintiocho",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ]
+  ]
+ }
+}
