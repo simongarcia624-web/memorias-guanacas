@@ -75,7 +75,7 @@ try {
     $desde = Seg $(if ($p.Count -ge 3) { $p[2] }); if (-not $desde) { $desde = 0 }
     $hasta = Seg $(if ($p.Count -ge 4) { $p[3] }); $dur = $(if ($hasta) { $hasta - $desde } else { $sinFin })
     $ini = [int][Math]::Max(0, $desde - $antes); $fin = [int]($desde + $dur + $despues)
-    $dirUrl = "https://www.youtube-nocookie.com/embed/$id" + "?autoplay=1&start=$ini&end=$fin&controls=0&rel=0&modestbranding=1&iv_load_policy=3&playsinline=1"
+    $dirUrl = "https://simongarcia624-web.github.io/memorias-guanacas/reproductor.html?v=$id&start=$ini&end=$fin"
     Write-Host ""; Write-Host "=== $n de $($yt.Count): $nombre ($([int]($fin - $ini)) s) ==="
     $null = Pedir 'SetInputSettings' @{ inputName = $fuente; inputSettings = @{ url = $dirUrl } }
     Start-Sleep -Seconds $carga
