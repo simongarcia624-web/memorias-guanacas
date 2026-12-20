@@ -30,8 +30,9 @@ Más de 55 años, **81 % mira en el televisor**, 48 % desde Estados Unidos y 40 
 - Repo **público** `simongarcia624-web/memorias-guanacas` (agregar con `add_repo`, access push; clonar con `--depth 1`). Su `CLAUDE.md` tiene las reglas vigentes: leelo primero, gana sobre esta skill si difieren.
   - Es público desde el video 06 porque en privado se acabaron los ~2.000 min/mes gratis de Actions (todos los procesos fallaban con *"recent account payments have failed or your spending limit needs to be increased"*). En público los minutos son gratis e ilimitados; las claves siguen ocultas en *secrets*. Si un proceso falla al instante sin log, mirá primero las anotaciones del job (`gh api .../check-runs/<job>/annotations`) y decíselo a Simon: **nunca armes un sistema paralelo para hacer el video en su PC** (otra sesión lo hizo, falló y le desordenó la carpeta).
   - Si encontrás cambios de otra sesión en `motor/` o `herramientas/` que no se probaron en un render completo, volvé a la última versión que funcionó (la del último video entregado) y preguntá antes de usar los nuevos.
+- Copia de referencia de esta skill en el repo: `skill/memorias-guanacas-video-largo/` (fecha en `skill/VERSION`). Si la tuya es distinta, avisá y seguí la del repo; si cambiás la skill, actualizá esa copia.
 - Medios en la rama `medios` (clon sparse por video). Video final y `subtitulos.srt` en los Releases.
-- Carpeta `Memorias Guanacas` conectada a Claude en la PC de quien trabaja (la ruta cambia en cada PC: usá la real, también en `carpeta=` de `lista.txt`), con `Videos\`, `Investigacion\`, `Archivo\<tema>\` (clips que baja él) y `Sistema\`.
+- Carpeta `Memorias Guanacas` conectada a Claude en la PC de quien trabaja (la ruta cambia en cada PC: usá la real, también en `carpeta=` de `lista.txt`), con `Videos\`, `Investigacion\`, `Archivo\<tema>\` (clips) y `Sistema\`.
 
 ## Flujo (en este orden)
 Marcá cada etapa en la lista de tareas. Entre corchetes, el archivo con el detalle.
