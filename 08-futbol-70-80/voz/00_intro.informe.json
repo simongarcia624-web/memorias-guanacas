@@ -1,0 +1,92 @@
+{
+ "00_intro_t1": {
+  "segundos": 36.8,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "replace",
+    "a el",
+    "al"
+   ],
+   [
+    "replace",
+    "cuscatlán",
+    "kuzklatlán"
+   ]
+  ]
+ },
+ "00_intro_t2": {
+  "segundos": 39.5,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "replace",
+    "a el",
+    "al"
+   ]
+  ]
+ },
+ "00_intro_t3": {
+  "segundos": 36.5,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "replace",
+    "a el",
+    "al"
+   ]
+  ]
+ }
+}
