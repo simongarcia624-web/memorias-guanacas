@@ -1,0 +1,102 @@
+{
+ "11_album_t1": {
+  "segundos": 56.5,
+  "diferencias": [
+   [
+    "replace",
+    "número once",
+    "icelentero"
+   ],
+   [
+    "replace",
+    "en",
+    "in"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "autoadhesivas",
+    "autoadesivas"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ]
+  ]
+ },
+ "11_album_t2": {
+  "segundos": 61.4,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "replace",
+    "con once",
+    "conocen"
+   ],
+   [
+    "replace",
+    "gualberto",
+    "hualberto"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "autoadhesivas",
+    "autoadesivas"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ]
+  ]
+ },
+ "11_album_t3": {
+  "segundos": 56.2,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "replace",
+    "manzano",
+    "manzaño"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "autoadhesivas",
+    "autoadesivas"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "mariona",
+    "marioma"
+   ]
+  ]
+ }
+}
