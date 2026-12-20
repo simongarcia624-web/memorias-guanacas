@@ -66,9 +66,14 @@ Los resultados quedan en la rama `medios`, carpeta `<id>/` (nunca clonar la rama
    (o lo dice en las primeras palabras, para que se vea en el celular) y la miniatura lleva el texto a la izquierda, el objeto de época
    (con un cuadro real de archivo) a la derecha y la bandera en un círculo arriba a la derecha (`herramientas/bandera_sv.png`).
 
-Carpeta en la PC de Simon: `C:\Users\NoxiePC\Descargas\Memorias Guanacas` (copia ordenada del sistema + videos terminados):
+Carpeta en la PC de quien trabaja (Simon o su socio): la carpeta `Memorias Guanacas` que esté conectada a Claude. **La ruta cambia en cada PC**: averiguala con las herramientas del dispositivo (carpetas conectadas) y usala tal cual, también en la línea `carpeta=` de `Sistema\descargas\lista.txt`; nunca copies la ruta de otra PC. Contenido (copia ordenada del sistema + videos terminados):
 `Videos\<nn> - <tema>\` (final.mp4, guion, guion_datos, textos para YouTube, subtitulos.srt, miniaturas finales),
 `Investigacion\<tema>\`, `Archivo\<tema>\` (clips originales), `Canal\` (análisis), `Sistema\` (copia de este repo + `descargas\`).
 **Al terminar cada video, limpiar:** queda solo lo final; versiones viejas de miniaturas, pruebas y descargas rotas se
 borran (Claude no puede borrar: escribe un `.bat` que las mueve a `_para_borrar` y Simon lo ejecuta). Actualizar `Sistema\`
 con la versión actual del repo. `Archivo\<tema>` se conserva mientras pueda haber una parte 2.
+
+## La skill de videos largos
+La copia de referencia de la skill `memorias-guanacas-video-largo` está en `skill/memorias-guanacas-video-largo/` (con la fecha en `skill/VERSION`).
+Al empezar un video, compará la skill que tenés cargada con esa copia. Si la del repo es más nueva o distinta, avisale al usuario en una línea
+("tu skill está desactualizada: subí la de `skill/` del repo") y seguí las reglas de la copia del repo. Si mejorás la skill, actualizá también esta copia.
