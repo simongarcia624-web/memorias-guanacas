@@ -1,0 +1,197 @@
+{
+ "07_mexico70_t1": {
+  "segundos": 84.1,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "replace",
+    "tres a dos",
+    "a"
+   ],
+   [
+    "replace",
+    "pipo rodríguez",
+    "pippo lodriguez"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "tres a cero",
+    ""
+   ],
+   [
+    "delete",
+    "cero a cero",
+    ""
+   ],
+   [
+    "replace",
+    "kandíl",
+    "kandil"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "cuatro a cero",
+    ""
+   ],
+   [
+    "delete",
+    "dos a cero",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ },
+ "07_mexico70_t2": {
+  "segundos": 81.2,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "delete",
+    "tres a dos",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "tres a cero",
+    "a"
+   ],
+   [
+    "replace",
+    "cero a cero",
+    "a"
+   ],
+   [
+    "replace",
+    "kandíl",
+    "kandil"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "cuatro a cero",
+    ""
+   ],
+   [
+    "delete",
+    "dos a cero",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ },
+ "07_mexico70_t3": {
+  "segundos": 91.1,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "delete",
+    "tres a dos",
+    ""
+   ],
+   [
+    "replace",
+    "el",
+    "al"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "tres a cero",
+    ""
+   ],
+   [
+    "replace",
+    "cero a cero",
+    "a"
+   ],
+   [
+    "replace",
+    "medio tiempo",
+    "mediotiempo"
+   ],
+   [
+    "replace",
+    "kandíl",
+    "kandil"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "cuatro a cero",
+    "a"
+   ],
+   [
+    "replace",
+    "dos a cero",
+    "a"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ }
+}
