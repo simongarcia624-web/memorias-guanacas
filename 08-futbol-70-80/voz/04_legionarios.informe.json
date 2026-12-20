@@ -1,0 +1,127 @@
+{
+ "04_legionarios_t1": {
+  "segundos": 71.4,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "báyer uérdinguen",
+    "bayer werdingen"
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "replace",
+    "huezo",
+    "hueso"
+   ],
+   [
+    "replace",
+    "huezo",
+    "hueso"
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "replace",
+    "éver",
+    "ever"
+   ],
+   [
+    "replace",
+    "alemanes",
+    "alemares"
+   ],
+   [
+    "delete",
+    "chelona siguió su camino en méxico en el",
+    ""
+   ]
+  ]
+ },
+ "04_legionarios_t2": {
+  "segundos": 77.7,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "báyer uérdinguen",
+    "bayer werdingen"
+   ],
+   [
+    "replace",
+    "huezo",
+    "hueso"
+   ],
+   [
+    "replace",
+    "a huezo",
+    "agüeso"
+   ],
+   [
+    "replace",
+    "pipo",
+    "pippo"
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ]
+  ]
+ },
+ "04_legionarios_t3": {
+  "segundos": 75.1,
+  "diferencias": [
+   [
+    "replace",
+    "la",
+    "el"
+   ],
+   [
+    "replace",
+    "báyer uérdinguen",
+    "bayer werdingen"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "huezo",
+    "hueso"
+   ],
+   [
+    "replace",
+    "a huezo",
+    "agüeso"
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "replace",
+    "éver",
+    "ever"
+   ]
+  ]
+ }
+}
