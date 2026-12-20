@@ -1,0 +1,187 @@
+{
+ "05_tegucigalpa_t1": {
+  "segundos": 82.0,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "selecciones",
+    "elecciones"
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "éver",
+    "ever"
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "replace",
+    "huezo",
+    "hueso"
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ]
+  ]
+ },
+ "05_tegucigalpa_t2": {
+  "segundos": 74.9,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "selecciones",
+    "elecciones"
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "éver",
+    "eber"
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "uno a cero",
+    ""
+   ],
+   [
+    "replace",
+    "huezo",
+    "hueso"
+   ],
+   [
+    "delete",
+    "cero a cero",
+    ""
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "delete",
+    "cero a cero",
+    ""
+   ]
+  ]
+ },
+ "05_tegucigalpa_t3": {
+  "segundos": 79.1,
+  "diferencias": [
+   [
+    "replace",
+    "número cinco",
+    "n"
+   ],
+   [
+    "insert",
+    "",
+    "en"
+   ],
+   [
+    "replace",
+    "el técnico",
+    "ernciel ténico"
+   ],
+   [
+    "replace",
+    "del desempate",
+    "en el partido de méxico"
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ }
+}
