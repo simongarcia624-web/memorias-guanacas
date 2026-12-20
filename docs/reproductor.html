@@ -12,7 +12,7 @@ function onYouTubeIframeAPIReady(){
   if(e)vars.end=e;
   new YT.Player('p',{videoId:v,playerVars:vars,events:{
     onReady:ev=>{sinSubs(ev.target);ev.target.playVideo();},
-    onStateChange:ev=>{if(ev.data===1)sinSubs(ev.target);},
+    onStateChange:ev=>{if(ev.data===1){sinSubs(ev.target);document.body.style.visibility='visible';}if(ev.data===0||ev.data===2)document.body.style.visibility='hidden';},
     onApiChange:ev=>sinSubs(ev.target)}});
 }
 if(v){const t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.head.appendChild(t);}
