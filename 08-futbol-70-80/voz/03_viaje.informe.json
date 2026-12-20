@@ -1,0 +1,97 @@
+{
+ "03_viaje_t1": {
+  "segundos": 50.3,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "hacer",
+    "ser"
+   ]
+  ]
+ },
+ "03_viaje_t2": {
+  "segundos": 57.3,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "tegucigalpa",
+    "teusigalpa"
+   ],
+   [
+    "replace",
+    "hacer",
+    "ser"
+   ]
+  ]
+ },
+ "03_viaje_t3": {
+  "segundos": 52.2,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "debut",
+    "butaque"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "el"
+   ],
+   [
+    "replace",
+    "tegucigalpa",
+    "tebucigalpa"
+   ],
+   [
+    "replace",
+    "hacer",
+    "ser"
+   ]
+  ]
+ }
+}
