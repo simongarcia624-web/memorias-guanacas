@@ -47,15 +47,24 @@ for ($vuelta = 1; $vuelta -le $maxVueltas; $vuelta++) {
     $destino = Join-Path $carp ($nombre + '.%(ext)s')
     $opts = @('--no-playlist', '-f', 'bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4',
               '--retries', '10', '--fragment-retries', '20', '--retry-sleep', '5',
-              '--socket-timeout', '30', '--sleep-requests', '2', '--ffmpeg-location', $aqui, '-o', $destino)
+              '--socket-timeout', '30', '--sleep-requests', '4', '--sleep-interval', '10', '--max-sleep-interval', '25', '--ffmpeg-location', $aqui, '-o', $destino)
     if (Test-Path $deno) { $opts += @('--js-runtimes', ('deno:' + $deno)) }
     if ($p.Count -ge 4 -and $p[2] -ne '' -and $p[3] -ne '') {
       $opts += @('--download-sections', ('*' + $p[2] + '-' + $p[3]), '--force-keyframes-at-cuts')
     }
     Write-Host ""
     Write-Host "=== $nombre ==="
-    & $ytdlp @opts $url
-    Start-Sleep -Seconds 15
+    $salida = & $ytdlp @opts $url 2>&1 | Tee-Object -Variable lineas | ForEach-Object { Write-Host $_ }
+    if (($lineas | Out-String) -match "confirm you.re not a bot|HTTP Error 429|Too Many Requests") {
+      Write-Host ""
+      Write-Host "YouTube bloqueo la conexion por unas horas (cree que es un bot)."
+      Write-Host "Cerra esta ventana y proba de nuevo mas tarde (esta noche o manana)."
+      Write-Host "Seguir intentando ahora solo alarga el bloqueo. Lo que ya se bajo queda guardado."
+      $listos = @($items | Where-Object { Listo $_[0] $_[1][0] }).Count
+      Write-Host "Bajados hasta ahora: $listos de $($items.Count)."
+      exit 2
+    }
+    Start-Sleep -Seconds 30
   }
   $quedan = @($items | Where-Object { -not (Listo $_[0] $_[1][0]) })
   if ($quedan.Count -gt 0 -and $vuelta -lt $maxVueltas) {
