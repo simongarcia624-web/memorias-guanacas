@@ -1,0 +1,172 @@
+{
+ "10_cuscatlan_t1": {
+  "segundos": 68.7,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "delete",
+    "de",
+    ""
+   ],
+   [
+    "replace",
+    "de",
+    "del"
+   ],
+   [
+    "replace",
+    "mónchenglábaj",
+    "m nchengladbach"
+   ],
+   [
+    "replace",
+    "bou",
+    "bouw"
+   ],
+   [
+    "replace",
+    "jovel",
+    "jobel"
+   ],
+   [
+    "replace",
+    "fagoaga",
+    "faguaga"
+   ],
+   [
+    "delete",
+    "cincuenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "álan símonsen",
+    "alan simonsen"
+   ],
+   [
+    "replace",
+    "monserrat",
+    "montserrat"
+   ]
+  ]
+ },
+ "10_cuscatlan_t2": {
+  "segundos": 71.3,
+  "diferencias": [
+   [
+    "replace",
+    "número diez",
+    "el"
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "replace",
+    "inauguración",
+    "selección"
+   ],
+   [
+    "replace",
+    "mónchenglábaj",
+    "m nchengladbach"
+   ],
+   [
+    "delete",
+    "cincuenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "álan símonsen",
+    "alan simonsen"
+   ],
+   [
+    "replace",
+    "monserrat",
+    "montserrat"
+   ]
+  ]
+ },
+ "10_cuscatlan_t3": {
+  "segundos": 78.9,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "replace",
+    "de",
+    "del"
+   ],
+   [
+    "replace",
+    "mónchenglábaj",
+    "m nchengladbach"
+   ],
+   [
+    "replace",
+    "bou",
+    "bowe"
+   ],
+   [
+    "delete",
+    "jovel",
+    ""
+   ],
+   [
+    "replace",
+    "fagoaga",
+    "fagoa"
+   ],
+   [
+    "delete",
+    "cincuenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "álan símonsen",
+    "alan simonsen"
+   ],
+   [
+    "delete",
+    "oro",
+    ""
+   ],
+   [
+    "replace",
+    "monserrat",
+    "montserrat"
+   ]
+  ]
+ }
+}
