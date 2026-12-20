@@ -1,0 +1,97 @@
+{
+ "06_honduras80_t1": {
+  "segundos": 53.5,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "veintitrés",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta mil",
+    ""
+   ],
+   [
+    "replace",
+    "tegucigalpa",
+    "tegucidalpa"
+   ],
+   [
+    "replace",
+    "yimi béili",
+    "jimmy bailey"
+   ],
+   [
+    "replace",
+    "toda",
+    "todo"
+   ]
+  ]
+ },
+ "06_honduras80_t2": {
+  "segundos": 50.3,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "houettenumero"
+   ],
+   [
+    "replace",
+    "once",
+    "houetteonce"
+   ],
+   [
+    "replace",
+    "el",
+    "houetteel"
+   ],
+   [
+    "replace",
+    "a",
+    "houettea"
+   ],
+   [
+    "replace",
+    "en",
+    "houetteen"
+   ],
+   [
+    "replace",
+    "una",
+    "houetteuna"
+   ],
+   [
+    "replace",
+    "esa",
+    "houetteesa"
+   ]
+  ]
+ },
+ "06_honduras80_t3": {
+  "segundos": 54.1,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "houettenúmero"
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ]
+  ]
+ }
+}
