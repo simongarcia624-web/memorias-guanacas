@@ -135,7 +135,7 @@ Detrás de los concursantes había un sobre gigante de correo aéreo, con el map
 
 A fines de los ochenta, solo en Los Ángeles había al menos treinta oficinas de estas agencias, según un estudio de dos universidades de allá. Un domingo de 1989, la gente llegaba bien vestida, escribía rápido una carta en el mostrador y la mandaba junto con el giro. El envío costaba unos diez dólares. Y esas oficinas se volvieron un lugar para encontrarse y pasarse las noticias de la tierra.
 
-Para llegar a las zonas de guerra, una de esas agencias anunciaba por las radios locales que había llegado un giro, para que la familia fuera a retirarlo a la oficina de correos de su zona.
+Para llegar a las zonas de guerra, una de esas agencias, Pipil Express, anunciaba por las radios locales que había llegado un giro, para que la familia fuera a retirarlo a la oficina de correos de su zona.
 
 ## Número tres: el vuelo cargado
 Número tres: el vuelo cargado.
