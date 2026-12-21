@@ -1,0 +1,97 @@
+{
+ "01_meois_t1": {
+  "segundos": 53.8,
+  "diferencias": [
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "delete",
+    "primero",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ },
+ "01_meois_t2": {
+  "segundos": 53.9,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "inumero"
+   ],
+   [
+    "replace",
+    "que",
+    "ique"
+   ],
+   [
+    "replace",
+    "en",
+    "tattoen"
+   ],
+   [
+    "replace",
+    "tenía",
+    "tenia"
+   ],
+   [
+    "replace",
+    "las llamadas",
+    "la llamada"
+   ],
+   [
+    "replace",
+    "esperadas",
+    "esperada"
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "delete",
+    "primero",
+    ""
+   ]
+  ]
+ },
+ "01_meois_t3": {
+  "segundos": 51.3,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "lumero"
+   ],
+   [
+    "insert",
+    "",
+    "lol"
+   ],
+   [
+    "replace",
+    "las llamadas",
+    "mellaba la llamada"
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "delete",
+    "primero",
+    ""
+   ]
+  ]
+ }
+}
