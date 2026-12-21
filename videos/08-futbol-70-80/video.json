@@ -60,10 +60,22 @@
     },
     {
      "tipo": "F",
-     "img": "cusca76_a",
+     "img": "cusca76_hem3",
      "frase": "el día que se estrenó",
      "mov": "push",
-     "rotulo": "Estadio Cuscatlán, 1976"
+     "rotulo": "Estadio Cuscatlán, 24 de julio de 1976",
+     "z": [
+      1.35,
+      1.45
+     ],
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.33
+     ]
     },
     {
      "tipo": "A",
@@ -236,16 +248,21 @@
    "texto": "Número diez: el estadio Cuscatlán.\n\nLa primera piedra se puso el veinticuatro de marzo de 1971. Y la obra tardó cinco años.\n\nHasta entonces, la casa de la Selecta era el Estadio Nacional de la Flor Blanca. El Cuscatlán se pensó más grande, para los partidos que juntaban a todo el país.\n\nSe estrenó el sábado veinticuatro de julio de 1976. Para la inauguración trajeron a un rival de lujo: el Borussia Mönchengladbach, el campeón de Alemania.\n\nEn la Selecta jugaron, entre otros, Tomás Pineda, Guillermo Rodríguez Bou, Paco Jovel, Ramón Fagoaga y Carlos Recinos.\n\nSegún El Diario de Hoy, los alemanes dominaron el partido, y la Selecta se cerró atrás para aguantar. Aguantó casi una hora. A los cincuenta y cinco minutos, Allan Simonsen hizo el primer gol de la historia del estadio. Al año siguiente, ese mismo jugador ganó el Balón de Oro.\n\nPerdimos. Pero ese día el país estrenó su estadio, el que después la gente llamó el Coloso de Monserrat.",
    "tomas": [
     {
-     "tipo": "F",
-     "img": "cusca76_hem3",
+     "tipo": "E",
+     "img": "g_obra",
      "frase": "La primera piedra",
-     "mov": "lento"
+     "mov": "push",
+     "prompt": "Año 1974. Vista amplia de la construcción de un gran estadio de concreto en una colina de San Salvador: graderías curvas a medio construir, andamios de madera, grúas y obreros con casco; volcán al fondo, cielo azul con nubes. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
-     "tipo": "F",
-     "img": "cusca76_b",
+     "tipo": "E",
+     "img": "g_obra",
      "frase": "Hasta entonces",
-     "mov": "push"
+     "mov": "lento",
+     "z": [
+      1.2,
+      1.3
+     ]
     },
     {
      "tipo": "F",
@@ -256,33 +273,31 @@
     },
     {
      "tipo": "F",
-     "img": "cusca76_borussia",
+     "img": "cusca76_hem1",
      "frase": "Para la inauguración",
      "mov": "push",
-     "rotulo": "Borussia Mönchengladbach · Estadio Cuscatlán, 1976"
-    },
-    {
-     "tipo": "F",
-     "img": "cusca76_a",
-     "frase": "En la selecta jugaron",
-     "mov": "push",
-     "rotulo": "Estadio Cuscatlán, 24 de julio de 1976"
-    },
-    {
-     "tipo": "F",
-     "img": "cusca76_pineda",
-     "frase": "Según el diario",
-     "mov": "push",
-     "rotulo": "Tomás \"Flaco\" Pineda, 1976"
+     "z": [
+      1.4,
+      1.5
+     ],
+     "c0": [
+      0.5,
+      0.45
+     ],
+     "c1": [
+      0.5,
+      0.48
+     ],
+     "rotulo": "Borussia Mönchengladbach, campeón de Alemania"
     },
     {
      "tipo": "F",
      "img": "cusca76_hem3",
-     "frase": "minutos, Alan",
+     "frase": "En la selecta jugaron",
      "mov": "push",
      "z": [
-      1.3,
-      1.4
+      1.35,
+      1.45
      ],
      "c0": [
       0.5,
@@ -290,24 +305,47 @@
      ],
      "c1": [
       0.5,
-      0.35
-     ]
+      0.33
+     ],
+     "rotulo": "Estadio Cuscatlán, 24 de julio de 1976"
     },
     {
      "tipo": "F",
-     "img": "cusca76_b",
-     "frase": "Perdimos",
+     "img": "cusca76_hem3",
+     "frase": "Según el diario",
      "mov": "lento",
+     "rotulo": "El Diario de Hoy, 26 de julio de 1976"
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_hem3",
+     "frase": "minutos, Alan",
+     "mov": "push",
      "z": [
-      1.1,
-      1.2
+      1.35,
+      1.45
+     ],
+     "c0": [
+      0.5,
+      0.72
+     ],
+     "c1": [
+      0.5,
+      0.75
      ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g80_hon",
+     "frase": "Perdimos",
+     "desde": 0,
+     "rotulo": "Estadio Cuscatlán"
     }
    ],
    "numero": 10,
    "titulo": "el Cuscatlán",
    "texto_voz": "Número diez: el estadio Cuscatlán.\n\nLa primera piedra se puso el veinticuatro de marzo de 1971. Y la obra tardó cinco años.\n\nHasta entonces, la casa de la Selecta era el Estadio Nacional de la Flor Blanca. El Cuscatlán se pensó más grande, para los partidos que juntaban a todo el país.\n\nSe estrenó el sábado veinticuatro de julio de 1976. Para la inauguración trajeron a un rival de lujo: el Borussia Mónchenglábaj, el campeón de Alemania.\n\nEn la Selecta jugaron, entre otros, Tomás Pineda, Guillermo Rodríguez Bou, Paco Jovel, Ramón Fagoaga y Carlos Recinos.\n\nSegún El Diario de Hoy, los alemanes dominaron el partido, y la Selecta se cerró atrás para aguantar. Aguantó casi una hora. A los cincuenta y cinco minutos, Álan Símonsen hizo el primer gol de la historia del estadio. Al año siguiente, ese mismo jugador ganó el Balón de Oro.\n\nPerdimos. Pero ese día el país estrenó su estadio, el que después la gente llamó el Coloso de Monserrat.",
-   "placa_img": "cusca76_b"
+   "placa_img": "cusca76_hem3"
   },
   {
    "id": "09_aguila",
