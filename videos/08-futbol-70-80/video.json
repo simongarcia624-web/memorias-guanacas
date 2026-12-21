@@ -36,7 +36,7 @@
     {
      "tipo": "A",
      "clip": "g81_hex",
-     "frase": "Y a El Salvador",
+     "frase": "a un paso de España",
      "desde": 19.3,
      "recorte": [
       0.145,
@@ -123,7 +123,7 @@
      "al_inicio": true,
      "clip": "g81_hex",
      "desde": 6.95,
-     "dur": 7.3,
+     "dur": 7.35,
      "recorte": [
       0.145,
       0.02,
@@ -193,11 +193,17 @@
      "rotulo": "Estadio Nacional, Tegucigalpa, 1981"
     },
     {
-     "tipo": "F",
-     "img": "pipo",
+     "tipo": "A",
+     "clip": "g81_mex",
      "frase": "El técnico era",
-     "mov": "push",
-     "rotulo": "Mauricio \"Pipo\" Rodríguez"
+     "desde": 44
+    },
+    {
+     "tipo": "F",
+     "img": "haiti69",
+     "frase": "el mismo que había hecho",
+     "mov": "lento",
+     "rotulo": "El Diario de Hoy, septiembre de 1969"
     },
     {
      "tipo": "A",
@@ -209,7 +215,7 @@
     {
      "tipo": "A",
      "clip": "g81_hex",
-     "frase": "Faltaban ocho minutos",
+     "frase": "minutos cuando",
      "desde": 0.5,
      "recorte": [
       0.145,
@@ -221,7 +227,7 @@
     {
      "tipo": "A",
      "clip": "g81_hex",
-     "frase": "México cero",
+     "frase": "hizo el gol",
      "desde": 9,
      "recorte": [
       0.145,
@@ -242,10 +248,9 @@
     },
     {
      "tipo": "A",
-     "clip": "g81_hon",
+     "clip": "g81_mex",
      "frase": "A Haití se le",
-     "desde": 40,
-     "rotulo": "Tegucigalpa, 1981"
+     "desde": 100
     },
     {
      "tipo": "E",
@@ -258,12 +263,23 @@
      "tipo": "A",
      "clip": "g81_hon",
      "frase": "Fue el domingo",
-     "desde": 4
+     "desde": 4,
+     "rotulo": "Tegucigalpa, 1981"
+    },
+    {
+     "tipo": "E",
+     "img": "g_radio81",
+     "frase": "nos quedábamos afuera",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.32
+     ]
     },
     {
      "tipo": "E",
      "img": "g_festejo81",
-     "frase": "Terminó cero",
+     "frase": "Con ese empate",
      "mov": "push",
      "prompt": "Año 1981, noche de domingo en El Salvador. La misma sala humilde pero digna de una casa salvadoreña: la familia salta y se abraza de alegría frente al radio de transistores, el papá levanta los brazos, un vecino entra por la puerta abierta gritando de felicidad. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
      "precio": [
@@ -274,7 +290,7 @@
     {
      "tipo": "A",
      "clip": "g81_hex",
-     "frase": "Con ese empate",
+     "frase": "Los dos iban",
      "desde": 21,
      "recorte": [
       0.145,
@@ -302,7 +318,7 @@
      "despues": "El Salvador uno.",
      "clip": "g81_hex",
      "desde": 20.9,
-     "dur": 5.4,
+     "dur": 5.5,
      "recorte": [
       0.145,
       0.02,
