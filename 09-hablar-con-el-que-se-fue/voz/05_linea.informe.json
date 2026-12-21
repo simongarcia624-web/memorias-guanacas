@@ -1,0 +1,172 @@
+{
+ "05_linea_t1": {
+  "segundos": 95.3,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "télex",
+    "telex"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "treinta mil",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "quinientos",
+    ""
+   ],
+   [
+    "replace",
+    "el los ányeles táims",
+    "en los ángeles times"
+   ]
+  ]
+ },
+ "05_linea_t2": {
+  "segundos": 90.6,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "destruido",
+    "destruida"
+   ],
+   [
+    "replace",
+    "télex",
+    "télix"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "treinta mil",
+    ""
+   ],
+   [
+    "replace",
+    "unas veinte",
+    "una"
+   ],
+   [
+    "delete",
+    "quinientos",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "el los ányeles táims",
+    "en los ángeles times"
+   ]
+  ]
+ },
+ "05_linea_t3": {
+  "segundos": 96.9,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "télex",
+    "telex"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "treinta mil",
+    ""
+   ],
+   [
+    "replace",
+    "unas veinte",
+    "una"
+   ],
+   [
+    "delete",
+    "quinientos",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "el los ányeles táims",
+    "en los ángeles times"
+   ]
+  ]
+ }
+}
