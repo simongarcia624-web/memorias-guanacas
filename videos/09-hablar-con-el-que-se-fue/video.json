@@ -24,16 +24,10 @@
     },
     {
      "tipo": "A",
-     "clip": "n_casa_sv",
+     "clip": "v_esquina",
      "frase": "Con esa frase",
-     "desde": 0,
-     "recorte": [
-      0.12,
-      0,
-      1,
-      1
-     ],
-     "rotulo": "El Salvador, años 80"
+     "desde": 6,
+     "rotulo": "San Salvador, 1979"
     },
     {
      "tipo": "E",
@@ -71,12 +65,12 @@
      "prompt": "Año 1985. Sobre una mesa de madera con mantel plástico, un sobre de correo aéreo con el borde de rayitas rojas y azules, abierto, y una carta escrita a mano doblada al lado. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
-     "tipo": "F",
-     "img": "antel78c",
+     "tipo": "A",
+     "clip": "v_antel78",
      "frase": "con colas en ANTEL",
-     "mov": "push",
-     "rotulo": "Cabinas de ANTEL, 1978",
-     "marco": true
+     "desde": 0,
+     "marco": true,
+     "rotulo": "Cabinas de ANTEL, 1978"
     },
     {
      "tipo": "A",
@@ -605,12 +599,12 @@
      "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1980, un salón público con una fila de cabinas telefónicas de aluminio y vidrio, gente salvadoreña haciendo cola frente a ellas. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
-     "tipo": "F",
-     "img": "antel78c",
+     "tipo": "A",
+     "clip": "v_antel78",
      "frase": "Hay una postal",
-     "mov": "push",
-     "rotulo": "Cabinas de ANTEL, 1978",
-     "marco": true
+     "desde": 0,
+     "marco": true,
+     "rotulo": "Cabinas de ANTEL, 1978"
     },
     {
      "tipo": "E",
@@ -1166,12 +1160,12 @@
      "prompt": "Hoy: una abuela salvadoreña en la sala de su casa en El Salvador hace una videollamada en un celular con su nieto que vive en Estados Unidos; los dos sonríen. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
-     "tipo": "F",
-     "img": "antel78c",
+     "tipo": "A",
+     "clip": "v_antel78",
      "frase": "Pero los que vivieron",
-     "mov": "push",
-     "rotulo": "Cabinas de ANTEL, 1978",
-     "marco": true
+     "desde": 2,
+     "marco": true,
+     "rotulo": "Cabinas de ANTEL, 1978"
     },
     {
      "tipo": "A",

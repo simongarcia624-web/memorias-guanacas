@@ -16,13 +16,13 @@ T, SON, PLACA = {}, {}, {}
 
 T["00_intro"] = [
     E("g_te_hablan", None, "Año 1985. Una muchacha salvadoreña en la puerta de una casa de colonia, con un teléfono negro de disco en la mano y el cable estirado, gritando hacia el patio para llamar a alguien; corredor con macetas.", "push"),
-    A("n_casa_sv", "Con esa frase", 0, recorte=RCASA, rotulo="El Salvador, años 80"),
+    A("v_esquina", "Con esa frase", 6, rotulo="San Salvador, 1979"),
     E("g_mama_delantal", "y la mamá llegaba", "Año 1985. Una señora salvadoreña de unos 45 años, con delantal, cruza apurada el corredor de su casa secándose las manos en el delantal; al fondo la cocina con plancha de leña.", "der"),
     A("ciudad80", "todo El Salvador tenía", 1, rotulo="San Salvador, años 80"),
     E("g_telefono_unico", "Una por cada", "Año 1985. Una sala sencilla de casa salvadoreña: un único teléfono negro de disco sobre una mesita con carpeta tejida, junto a la ventana; nadie en la sala.", "push"),
     A("v_esperan", "Y aun así", 0, rotulo="San Salvador, 1979"),
     E("g_carta_mesa", "con cartas", "Año 1985. Sobre una mesa de madera con mantel plástico, un sobre de correo aéreo con el borde de rayitas rojas y azules, abierto, y una carta escrita a mano doblada al lado.", "push"),
-    F("antel78c", "con colas en ANTEL", rotulo="Cabinas de ANTEL, 1978", marco=True),
+    A("v_antel78", "con colas en ANTEL", 0, marco=True, rotulo="Cabinas de ANTEL, 1978"),
     A("v_usa", "con viajeros", 0, rotulo="El Salvador, 1979"),
     A("v_aero2", "Si vos fuiste", 0, rotulo="Aeropuerto de Ilopango, 1979"),
     A("v_sonrisa", "esta historia también", 0),
@@ -99,7 +99,7 @@ T["07_telegrama"] = [
 T["06_cola"] = [
     E("g_telegrafo_edificio", None, "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1980, el gran edificio neoclásico de paredes claras del Telégrafo, en una esquina del centro de San Salvador, con columnas y ventanas altas; gente en la acera, buses de la época.", "sube"),
     E("g_cabinas", "Ahí ANTEL tenía cabinas", "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1980, un salón público con una fila de cabinas telefónicas de aluminio y vidrio, gente salvadoreña haciendo cola frente a ellas.", "izq"),
-    F("antel78c", "Hay una postal", rotulo="Cabinas de ANTEL, 1978", marco=True),
+    A("v_antel78", "Hay una postal", 0, marco=True, rotulo="Cabinas de ANTEL, 1978"),
     E("g_espera_banca", "Se esperaba el turno", "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1980, una banca larga de madera en una sala de espera pública, señoras y señores salvadoreños sentados esperando, uno mira el reloj de pared.", "der"),
     E("g_antel_pueblo", "No solo en la capital", "Año 1980. En la calle principal de un pueblo del oriente salvadoreño, una pequeña oficina pública de teléfonos con puerta de metal abierta y tres personas esperando afuera.", "push"),
     E("g_senor_pueblo", "lo resumió en pocas palabras", "Año 1980. Un señor salvadoreño de unos 60 años con sombrero de palma, sentado en el corredor de su casa de pueblo, mira a lo lejos.", "push"),
@@ -182,7 +182,7 @@ T["99_cierre"] = [
     E("g_llegue", "por fin llegué", "Año 1984. Una señora salvadoreña lee una carta en el corredor y se lleva la mano al pecho, aliviada, sonriendo con lágrimas.", "push"),
     A("ciudad80", "se levantó un monumento", 8, rotulo="San Salvador, años 80"),
     H("g_videollamada", "Hoy una llamada", "Hoy: una abuela salvadoreña en la sala de su casa en El Salvador hace una videollamada en un celular con su nieto que vive en Estados Unidos; los dos sonríen.", "push"),
-    F("antel78c", "Pero los que vivieron", rotulo="Cabinas de ANTEL, 1978", marco=True),
+    A("v_antel78", "Pero los que vivieron", 2, marco=True, rotulo="Cabinas de ANTEL, 1978"),
     A("v_sonrisa", "Si vos fuiste", 1),
     A("v_nina", "ese recuerdo no está", 0),
 ]
