@@ -58,9 +58,14 @@
     "la noticia"
    ],
    [
-    "delete",
-    "el",
-    ""
+    "replace",
+    "intipucá",
+    "intipucal"
+   ],
+   [
+    "replace",
+    "intipucá",
+    "intipucal"
    ],
    [
     "delete",
@@ -69,18 +74,13 @@
    ],
    [
     "delete",
-    "estadio",
+    "escuela",
     ""
    ],
    [
     "replace",
     "intipucá síti",
     "intipuca city"
-   ],
-   [
-    "delete",
-    "cinco mil",
-    ""
    ]
   ]
  },
@@ -99,17 +99,7 @@
    ],
    [
     "delete",
-    "el",
-    ""
-   ],
-   [
-    "delete",
     "cien",
-    ""
-   ],
-   [
-    "delete",
-    "estadio",
     ""
    ],
    [
