@@ -53,24 +53,9 @@
   "segundos": 90.6,
   "diferencias": [
    [
-    "delete",
-    "cinco",
-    ""
-   ],
-   [
-    "delete",
-    "ochenta",
-    ""
-   ],
-   [
-    "insert",
-    "",
-    "a"
-   ],
-   [
-    "delete",
-    "cinco",
-    ""
+    "replace",
+    "número",
+    "de la noche la de la noche la de la noche icutnumero"
    ],
    [
     "replace",
@@ -79,28 +64,8 @@
    ],
    [
     "replace",
-    "télex",
-    "télix"
-   ],
-   [
-    "delete",
-    "diez",
-    ""
-   ],
-   [
-    "delete",
-    "treinta mil",
-    ""
-   ],
-   [
-    "replace",
-    "unas veinte",
-    "una"
-   ],
-   [
-    "delete",
-    "quinientos",
-    ""
+    "y",
+    "icuty"
    ],
    [
     "delete",
