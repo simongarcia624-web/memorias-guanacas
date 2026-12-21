@@ -55,6 +55,10 @@ Transcribe el audio original de clips de `archivo/` → `<clip>.escucha.json` (`
 ```json
 {"tipo":"render","video":"04-television-70-80","partes":20}
 ```
+Prueba de 1 minuto (secciones de `video.json["prueba"]`, en `medios/<id>/prueba/`, Release `<id>-prueba-<fecha>` con `prueba.mp4`):
+```json
+{"tipo":"render","video":"04-television-70-80","prueba":true,"partes":8}
+```
 Jobs: `armar` (baja **toda** la carpeta del video y arma la línea de tiempo) → `parte` ×N en paralelo → `unir` (vista previa, hojas, Release).
 
 ## 3. `video.json`
