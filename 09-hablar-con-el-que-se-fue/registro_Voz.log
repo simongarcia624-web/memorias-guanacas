@@ -61,3 +61,11 @@
 20:46:04 99_cierre toma 1: 54.0 s
 20:46:38 99_cierre toma 2: 56.9 s
 20:47:12 99_cierre toma 3: 53.0 s
+20:56:05 00_intro toma descartada (falló o salió cortada)
+20:56:06 00_intro toma 6: 31.9 s
+20:56:09 00_intro toma 4: 38.1 s
+20:56:27 00_intro toma descartada (falló o salió cortada)
+20:56:34 09_telefono toma 5: 80.7 s
+20:56:38 09_telefono toma 4: 88.9 s
+20:56:42 09_telefono toma 6: 92.7 s
+20:56:49 00_intro toma 5: 35.4 s
