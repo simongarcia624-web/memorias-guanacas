@@ -3,14 +3,24 @@
   "segundos": 69.3,
   "diferencias": [
    [
-    "replace",
-    "número",
-    "siempre siempre siempre nutridonumero"
+    "delete",
+    "seis",
+    ""
    ],
    [
-    "replace",
-    "tenía",
-    "tenia"
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
    ],
    [
     "replace",
@@ -26,6 +36,11 @@
     "delete",
     "número seis",
     ""
+   ],
+   [
+    "replace",
+    "darío",
+    "dario"
    ],
    [
     "delete",
@@ -48,6 +63,11 @@
     ""
    ],
    [
+    "delete",
+    "palabras",
+    ""
+   ],
+   [
     "replace",
     "qué",
     "que"
@@ -57,6 +77,11 @@
  "06_cola_t3": {
   "segundos": 60.8,
   "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
    [
     "replace",
     "darío",
