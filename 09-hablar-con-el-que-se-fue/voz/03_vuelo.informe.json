@@ -1,0 +1,57 @@
+{
+ "03_vuelo_t1": {
+  "segundos": 51.4,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ]
+  ]
+ },
+ "03_vuelo_t2": {
+  "segundos": 50.8,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "dijo",
+    "elijo"
+   ],
+   [
+    "replace",
+    "grandes",
+    "brandes"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ]
+  ]
+ },
+ "03_vuelo_t3": {
+  "segundos": 51.7,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ]
+  ]
+ }
+}
