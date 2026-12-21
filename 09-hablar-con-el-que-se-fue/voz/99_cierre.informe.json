@@ -1,18 +1,7 @@
 {
  "99_cierre_t1": {
   "segundos": 54.0,
-  "diferencias": [
-   [
-    "delete",
-    "noventa",
-    ""
-   ],
-   [
-    "delete",
-    "en",
-    ""
-   ]
-  ]
+  "diferencias": []
  },
  "99_cierre_t2": {
   "segundos": 56.9,
@@ -28,9 +17,9 @@
   "segundos": 53.0,
   "diferencias": [
    [
-    "insert",
-    "",
-    "gracias por ver el vídeo"
+    "delete",
+    "nada",
+    ""
    ]
   ]
  }
