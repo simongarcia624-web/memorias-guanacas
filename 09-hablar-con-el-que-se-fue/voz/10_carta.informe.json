@@ -4,7 +4,7 @@
   "diferencias": [
    [
     "delete",
-    "número diez",
+    "diez",
     ""
    ],
    [
@@ -14,7 +14,7 @@
    ],
    [
     "delete",
-    "leer",
+    "el",
     ""
    ],
    [
@@ -64,12 +64,17 @@
    ],
    [
     "replace",
-    "las cartas eran",
-    "la carta serán"
+    "las",
+    "la"
    ],
    [
     "delete",
     "cincuenta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "voz",
     ""
    ],
    [
@@ -98,13 +103,18 @@
     "larry sims"
    ],
    [
+    "delete",
+    "libro",
+    ""
+   ],
+   [
     "replace",
     "bitúin de láins",
     "between the lines"
    ],
    [
     "delete",
-    "de",
+    "niño",
     ""
    ]
   ]
@@ -113,54 +123,39 @@
   "segundos": 85.6,
   "diferencias": [
    [
-    "delete",
-    "diez",
-    ""
+    "replace",
+    "número diez",
+    "ndes"
    ],
    [
-    "delete",
-    "cincuenta y nueve",
-    ""
-   ],
-   [
-    "delete",
-    "otro",
-    ""
-   ],
-   [
-    "delete",
-    "ochenta y seis",
-    ""
+    "insert",
+    "",
+    "ndes"
    ],
    [
     "replace",
-    "cómo",
-    "como"
+    "y",
+    "ispherey"
    ],
    [
-    "delete",
-    "noventa",
-    ""
-   ],
-   [
-    "replace",
-    "lárri síms",
-    "larry simms"
+    "insert",
+    "",
+    "ndes"
    ],
    [
     "replace",
     "bitúin de láins",
-    "between the lines"
+    "ndes"
+   ],
+   [
+    "insert",
+    "",
+    "mil novecientos ochenta y ocho"
    ],
    [
     "replace",
     "les",
     "le"
-   ],
-   [
-    "replace",
-    "guarda",
-    "guarde"
    ]
   ]
  }
