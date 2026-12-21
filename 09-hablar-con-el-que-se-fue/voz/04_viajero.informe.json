@@ -4,8 +4,8 @@
   "diferencias": [
    [
     "replace",
-    "número cuatro el viajero",
-    "el"
+    "cuatro el",
+    "el viajero da de la gente que tiene que ser"
    ],
    [
     "replace",
@@ -93,19 +93,9 @@
   "segundos": 119.4,
   "diferencias": [
    [
-    "replace",
-    "número",
-    "vero"
-   ],
-   [
-    "insert",
-    "",
-    "milligramas dos años después de la"
-   ],
-   [
-    "insert",
-    "",
-    "ouflá calvado"
+    "delete",
+    "número cuatro",
+    ""
    ],
    [
     "replace",
@@ -113,13 +103,13 @@
     "express"
    ],
    [
-    "delete",
-    "ochenta",
-    ""
+    "replace",
+    "encomiendas",
+    "en comiendas"
    ],
    [
     "delete",
-    "rifaban",
+    "ochenta",
     ""
    ],
    [
