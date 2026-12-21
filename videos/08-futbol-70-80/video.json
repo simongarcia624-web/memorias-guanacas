@@ -137,49 +137,483 @@
   {
    "id": "11_album",
    "texto": "Número once: el álbum.\n\nAntes de ver a la Selecta en un Mundial, muchos la vieron en un álbum de estampas.\n\nEn 1970, el álbum del Mundial de México le dedicó a El Salvador dos páginas, con once jugadores. Ahí estaban, entre otros, Gualberto Fernández, Roberto Rivas, Salvador Mariona, Mauricio Manzano y Mauricio Rodríguez, el Pipo.\n\nDoce años después, en el álbum de España 82, la Selecta salió otra vez, ahora en una sola página. Y ese fue el primer álbum del Mundial con estampas autoadhesivas: se acabó la goma y el dedo pegajoso.\n\nEl trato era el de siempre: sobre que se abría, estampa que se revisaba. \"Esta la tengo, esta no.\" Y la repetida se cambiaba en el recreo.\n\nPara muchos cipotes, la cara de Mariona o la del Pelé Zapata fue primero una estampa. Después vino el partido.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "panini70_1",
+     "frase": "Antes de ver",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "panini70_1",
+     "frase": "En 1970",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "c0": [
+      0.5,
+      0.2
+     ],
+     "c1": [
+      0.5,
+      0.25
+     ],
+     "rotulo": "Álbum del Mundial · México 1970"
+    },
+    {
+     "tipo": "F",
+     "img": "panini70_2",
+     "frase": "Ahí estaban",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "panini82_2",
+     "frase": "años después",
+     "mov": "push",
+     "rotulo": "Álbum del Mundial · España 1982"
+    },
+    {
+     "tipo": "E",
+     "img": "g_estampas",
+     "frase": "Se acabó la goma",
+     "mov": "push",
+     "prompt": "Año 1982. Primer plano de manos de niños salvadoreños de 10 años sobre un pupitre de madera de escuela: sostienen sobres de estampas abiertos y estampas de futbolistas sin rostro reconocible, de espaldas; uniforme escolar blanco y azul. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_recreo",
+     "frase": "El trato era",
+     "mov": "push",
+     "prompt": "Año 1982. Patio de tierra de una escuela pública salvadoreña en el recreo: un grupo de niños con uniforme de camisa blanca y pantalón azul, sentados en el piso, intercambian estampas con emoción y las comparan; al fondo, un muro pintado de blanco y un árbol de almendro. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_estampas",
+     "frase": "Esta la tengo",
+     "mov": "lento",
+     "prompt": "Año 1982. Primer plano de manos de niños salvadoreños de 10 años sobre un pupitre de madera de escuela: sostienen sobres de estampas abiertos y estampas de futbolistas sin rostro reconocible, de espaldas; uniforme escolar blanco y azul. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "panini70_1",
+     "frase": "Para muchos",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.45
+     ],
+     "c0": [
+      0.18,
+      0.5
+     ],
+     "c1": [
+      0.18,
+      0.55
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "después vino el partido",
+     "desde": 14,
+     "rotulo": "Elche, 1982"
+    }
+   ],
    "numero": 11,
-   "titulo": "el álbum"
+   "titulo": "el álbum",
+   "placa_img": "panini70_1"
   },
   {
    "id": "10_cuscatlan",
    "texto": "Número diez: el estadio Cuscatlán.\n\nLa primera piedra se puso el veinticuatro de marzo de 1971. Y la obra tardó cinco años.\n\nHasta entonces, la casa de la Selecta era el Estadio Nacional de la Flor Blanca. El Cuscatlán se pensó más grande, para los partidos que juntaban a todo el país.\n\nSe estrenó el sábado veinticuatro de julio de 1976. Para la inauguración trajeron a un rival de lujo: el Borussia Mönchengladbach, el campeón de Alemania.\n\nEn la Selecta jugaron, entre otros, Tomás Pineda, Guillermo Rodríguez Bou, Paco Jovel, Ramón Fagoaga y Carlos Recinos.\n\nSegún El Diario de Hoy, los alemanes dominaron el partido, y la Selecta se cerró atrás para aguantar. Aguantó casi una hora. A los cincuenta y cinco minutos, Allan Simonsen hizo el primer gol de la historia del estadio. Al año siguiente, ese mismo jugador ganó el Balón de Oro.\n\nPerdimos. Pero ese día el país estrenó su estadio, el que después la gente llamó el Coloso de Monserrat.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "cusca76_hem3",
+     "frase": "La primera piedra",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_b",
+     "frase": "Hasta entonces",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_hem1",
+     "frase": "Se estrenó",
+     "mov": "lento",
+     "rotulo": "El Diario de Hoy, julio de 1976"
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_borussia",
+     "frase": "Para la inauguración",
+     "mov": "push",
+     "rotulo": "Borussia Mönchengladbach · Estadio Cuscatlán, 1976"
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_a",
+     "frase": "En la selecta jugaron",
+     "mov": "push",
+     "rotulo": "Estadio Cuscatlán, 24 de julio de 1976"
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_pineda",
+     "frase": "Según el diario",
+     "mov": "push",
+     "rotulo": "Tomás \"Flaco\" Pineda, 1976"
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_hem3",
+     "frase": "minutos, Alan",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.35
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_b",
+     "frase": "Perdimos",
+     "mov": "lento",
+     "z": [
+      1.1,
+      1.2
+     ]
+    }
+   ],
    "numero": 10,
    "titulo": "el Cuscatlán",
-   "texto_voz": "Número diez: el estadio Cuscatlán.\n\nLa primera piedra se puso el veinticuatro de marzo de 1971. Y la obra tardó cinco años.\n\nHasta entonces, la casa de la Selecta era el Estadio Nacional de la Flor Blanca. El Cuscatlán se pensó más grande, para los partidos que juntaban a todo el país.\n\nSe estrenó el sábado veinticuatro de julio de 1976. Para la inauguración trajeron a un rival de lujo: el Borussia Mónchenglábaj, el campeón de Alemania.\n\nEn la Selecta jugaron, entre otros, Tomás Pineda, Guillermo Rodríguez Bou, Paco Jovel, Ramón Fagoaga y Carlos Recinos.\n\nSegún El Diario de Hoy, los alemanes dominaron el partido, y la Selecta se cerró atrás para aguantar. Aguantó casi una hora. A los cincuenta y cinco minutos, Álan Símonsen hizo el primer gol de la historia del estadio. Al año siguiente, ese mismo jugador ganó el Balón de Oro.\n\nPerdimos. Pero ese día el país estrenó su estadio, el que después la gente llamó el Coloso de Monserrat."
+   "texto_voz": "Número diez: el estadio Cuscatlán.\n\nLa primera piedra se puso el veinticuatro de marzo de 1971. Y la obra tardó cinco años.\n\nHasta entonces, la casa de la Selecta era el Estadio Nacional de la Flor Blanca. El Cuscatlán se pensó más grande, para los partidos que juntaban a todo el país.\n\nSe estrenó el sábado veinticuatro de julio de 1976. Para la inauguración trajeron a un rival de lujo: el Borussia Mónchenglábaj, el campeón de Alemania.\n\nEn la Selecta jugaron, entre otros, Tomás Pineda, Guillermo Rodríguez Bou, Paco Jovel, Ramón Fagoaga y Carlos Recinos.\n\nSegún El Diario de Hoy, los alemanes dominaron el partido, y la Selecta se cerró atrás para aguantar. Aguantó casi una hora. A los cincuenta y cinco minutos, Álan Símonsen hizo el primer gol de la historia del estadio. Al año siguiente, ese mismo jugador ganó el Balón de Oro.\n\nPerdimos. Pero ese día el país estrenó su estadio, el que después la gente llamó el Coloso de Monserrat.",
+   "placa_img": "cusca76_b"
   },
   {
    "id": "09_aguila",
    "texto": "Número nueve: el Águila de San Miguel, campeón de la Concacaf.\n\nLa Copa de Campeones de la Concacaf juntaba a los mejores clubes de Norteamérica, Centroamérica y el Caribe. Alianza ya la había ganado en 1967. En los setenta le tocó al Oriente.\n\nEn la edición de 1976, el Águila le ganó la serie al Diriangén de Nicaragua, y en la semifinal dejó afuera al León de México.\n\nLa final fue contra el Robinhood de Surinam, y se jugó a comienzos de 1977. En la ida, el Águila ganó cinco a uno. Y la copa se quedó en San Miguel.\n\nEn ese equipo jugaba Ismael Díaz, el Cisco. Lo habían encontrado en un cantón de Oriente, El Tecomatal, como a tantos jugadores de la época: los técnicos salían a los pueblos a buscar talento.\n\nEra el mismo Águila que había ganado la liga de 1975 a 1976, tres a uno al Alianza en la final. Un equipo de San Miguel, campeón de todo el país y de toda la región.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "alianza67",
+     "frase": "La Copa de Campeones",
+     "mov": "push",
+     "rotulo": "Alianza F.C."
+    },
+    {
+     "tipo": "F",
+     "img": "aguila76",
+     "frase": "En la edición",
+     "mov": "push",
+     "rotulo": "Águila de San Miguel, 1976"
+    },
+    {
+     "tipo": "F",
+     "img": "aguila77",
+     "frase": "La final fue",
+     "mov": "push",
+     "rotulo": "Águila, campeón de la Concacaf · febrero de 1977"
+    },
+    {
+     "tipo": "E",
+     "img": "g_canton",
+     "frase": "En ese equipo",
+     "mov": "push",
+     "prompt": "Año 1975. Cancha de tierra en un cantón del oriente de El Salvador al atardecer: muchachos descalzos y con camisetas gastadas juegan fútbol con una pelota de cuero vieja, porterías de palos de madera, cerros secos y árboles de morro al fondo; un señor de sombrero mira desde la orilla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "aguila76",
+     "frase": "Era el mismo",
+     "mov": "lento",
+     "z": [
+      1.15,
+      1.25
+     ]
+    }
+   ],
    "numero": 9,
    "titulo": "Águila, campeón de la Concacaf",
-   "texto_voz": "Número nueve: el Águila de San Miguel, campeón de la Concacaf.\n\nLa Copa de Campeones de la Concacaf juntaba a los mejores clubes de Norteamérica, Centroamérica y el Caribe. Alianza ya la había ganado en 1967. En los setenta le tocó al Oriente.\n\nEn la edición de 1976, el Águila le ganó la serie al Diriangén de Nicaragua, y en la semifinal dejó afuera al León de México.\n\nLa final fue contra el Róbinjud de Surinam, y se jugó a comienzos de 1977. En la ida, el Águila ganó cinco a uno. Y la copa se quedó en San Miguel.\n\nEn ese equipo jugaba Ismael Díaz, el Cisco. Lo habían encontrado en un cantón de Oriente, El Tecomatal, como a tantos jugadores de la época: los técnicos salían a los pueblos a buscar talento.\n\nEra el mismo Águila que había ganado la liga de 1975 a 1976, tres a uno al Alianza en la final. Un equipo de San Miguel, campeón de todo el país y de toda la región."
+   "texto_voz": "Número nueve: el Águila de San Miguel, campeón de la Concacaf.\n\nLa Copa de Campeones de la Concacaf juntaba a los mejores clubes de Norteamérica, Centroamérica y el Caribe. Alianza ya la había ganado en 1967. En los setenta le tocó al Oriente.\n\nEn la edición de 1976, el Águila le ganó la serie al Diriangén de Nicaragua, y en la semifinal dejó afuera al León de México.\n\nLa final fue contra el Róbinjud de Surinam, y se jugó a comienzos de 1977. En la ida, el Águila ganó cinco a uno. Y la copa se quedó en San Miguel.\n\nEn ese equipo jugaba Ismael Díaz, el Cisco. Lo habían encontrado en un cantón de Oriente, El Tecomatal, como a tantos jugadores de la época: los técnicos salían a los pueblos a buscar talento.\n\nEra el mismo Águila que había ganado la liga de 1975 a 1976, tres a uno al Alianza en la final. Un equipo de San Miguel, campeón de todo el país y de toda la región.",
+   "placa_img": "aguila76"
   },
   {
    "id": "08_fas",
    "texto": "Número ocho: el FAS, campeón de la Concacaf.\n\nTres años después del Águila, le tocó a Santa Ana.\n\nEn 1979, el FAS llegó a la final de la Copa de Campeones de la Concacaf, y le tocó el Jong Colombia, de las Antillas Holandesas. La ida, allá, terminó uno a uno.\n\nLa vuelta se jugó el veintinueve de diciembre de 1979, en el Cuscatlán. Y el FAS ganó siete a uno.\n\nOcho a dos en el global. Hasta hoy, es la última vez que un club salvadoreño ganó ese torneo.\n\nEn el equipo estaban, entre otros, David Cabrera, Héctor Pichioni, Amado Abraham y Chalo Henríquez. Y había un muchacho de veintiún años que ya era la figura: Jorge González. En Santa Ana le decían el Mago.\n\nFue el regalo de fin de año para todo el occidente. Ese diciembre, en Santa Ana, se celebró dos veces.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "fas79_marte",
+     "frase": "Tres años después",
+     "desde": 2,
+     "marco": true,
+     "rotulo": "FAS, 1979 · película casera"
+    },
+    {
+     "tipo": "A",
+     "clip": "fas79_fotos",
+     "frase": "En 1979",
+     "desde": 16
+    },
+    {
+     "tipo": "A",
+     "clip": "fas79_fotos",
+     "frase": "La vuelta se jugó",
+     "desde": 62
+    },
+    {
+     "tipo": "A",
+     "clip": "fas79_marte",
+     "frase": "Y el FAS ganó",
+     "desde": 22,
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "fas79_equipo",
+     "frase": "En el equipo",
+     "mov": "push",
+     "rotulo": "FAS, campeón de la Concacaf 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "fas79_fotos",
+     "frase": "Y había un muchacho",
+     "desde": 104
+    },
+    {
+     "tipo": "A",
+     "clip": "fas79_marte",
+     "frase": "Fue el regalo",
+     "desde": 30,
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "fas79_fotos",
+     "frase": "Ese diciembre",
+     "desde": 140
+    }
+   ],
    "numero": 8,
    "titulo": "FAS, campeón de la Concacaf",
-   "texto_voz": "Número ocho: el FAS, campeón de la Concacaf.\n\nTres años después del Águila, le tocó a Santa Ana.\n\nEn 1979, el FAS llegó a la final de la Copa de Campeones de la Concacaf, y le tocó el Yong Colombia, de las Antillas Holandesas. La ida, allá, terminó uno a uno.\n\nLa vuelta se jugó el veintinueve de diciembre de 1979, en el Cuscatlán. Y el FAS ganó siete a uno.\n\nOcho a dos en el global. Hasta hoy, es la última vez que un club salvadoreño ganó ese torneo.\n\nEn el equipo estaban, entre otros, David Cabrera, Héctor Pikioni, Amado Abraham y Chalo Henríquez. Y había un muchacho de veintiún años que ya era la figura: Jorge González. En Santa Ana le decían el Mago.\n\nFue el regalo de fin de año para todo el occidente. Ese diciembre, en Santa Ana, se celebró dos veces."
+   "texto_voz": "Número ocho: el FAS, campeón de la Concacaf.\n\nTres años después del Águila, le tocó a Santa Ana.\n\nEn 1979, el FAS llegó a la final de la Copa de Campeones de la Concacaf, y le tocó el Yong Colombia, de las Antillas Holandesas. La ida, allá, terminó uno a uno.\n\nLa vuelta se jugó el veintinueve de diciembre de 1979, en el Cuscatlán. Y el FAS ganó siete a uno.\n\nOcho a dos en el global. Hasta hoy, es la última vez que un club salvadoreño ganó ese torneo.\n\nEn el equipo estaban, entre otros, David Cabrera, Héctor Pikioni, Amado Abraham y Chalo Henríquez. Y había un muchacho de veintiún años que ya era la figura: Jorge González. En Santa Ana le decían el Mago.\n\nFue el regalo de fin de año para todo el occidente. Ese diciembre, en Santa Ana, se celebró dos veces.",
+   "placa_img": "fas79_equipo"
   },
   {
    "id": "07_mexico70",
    "texto": "Número siete: México 70, el primer Mundial.\n\nPara llegar a México, la Selecta tuvo que pasar por Honduras, en una eliminatoria que se jugó en medio de un conflicto entre los dos países. El desempate fue el veintisiete de junio de 1969, en el Estadio Azteca. Ganamos tres a dos, con gol de Pipo Rodríguez en el tiempo extra. Después vino Haití, y también quedó atrás.\n\nEsa eliminatoria la dirigió el argentino Gregorio Bundio. En el Mundial, el técnico fue el chileno Hernán Carrasco, y el capitán, Salvador Mariona, el Chamba.\n\nEl debut fue el tres de junio de 1970, en el Azteca, contra Bélgica. Perdimos tres a cero.\n\nEl segundo partido fue contra el dueño de casa. Y ahí pasó lo que nadie olvida.\n\nIban cero a cero y faltaba poco para el medio tiempo. El árbitro egipcio, Ali Kandil, pitó un tiro libre a favor de El Salvador. Pero la pelota la tomó un mexicano. La jugó rápido, vino el centro, y Javier Valdivia hizo el gol.\n\nLos nuestros reclamaron. El gol quedó. Y a Mariona y a Cabeza los amonestaron por protestar.\n\nEse día perdimos cuatro a cero. Y el último partido, dos a cero con la Unión Soviética.\n\nTres partidos, ningún gol. Pero el país había jugado su primer Mundial. Y el gol de aquel tiro libre se sigue discutiendo más de cincuenta años después.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "haiti69",
+     "frase": "Para llegar a México",
+     "mov": "lento",
+     "rotulo": "El Diario de Hoy, septiembre de 1969"
+    },
+    {
+     "tipo": "F",
+     "img": "panini70_2",
+     "frase": "Esa eliminatoria",
+     "mov": "push",
+     "z": [
+      1.1,
+      1.2
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m70_bel_a",
+     "frase": "El debut fue",
+     "desde": 4,
+     "recorte": [
+      0.085,
+      0,
+      0.915,
+      1
+     ],
+     "rotulo": "Bélgica – El Salvador · Estadio Azteca, 3 de junio de 1970"
+    },
+    {
+     "tipo": "A",
+     "clip": "m70_mex",
+     "frase": "El segundo partido",
+     "desde": 5,
+     "recorte": [
+      0.085,
+      0,
+      0.915,
+      1
+     ],
+     "rotulo": "México – El Salvador · 7 de junio de 1970"
+    },
+    {
+     "tipo": "A",
+     "clip": "m70_mex",
+     "frase": "El árbitro egipcio",
+     "desde": 25,
+     "recorte": [
+      0.085,
+      0,
+      0.915,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m70_mex",
+     "frase": "Los nuestros reclamaron",
+     "desde": 55,
+     "recorte": [
+      0.085,
+      0,
+      0.915,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m70_mex",
+     "frase": "Ese día perdimos",
+     "desde": 120,
+     "recorte": [
+      0.085,
+      0,
+      0.915,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m70_bel_b",
+     "frase": "con la Unión Soviética",
+     "desde": 10,
+     "recorte": [
+      0.085,
+      0,
+      0.915,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m70_mex",
+     "frase": "Tres partidos",
+     "desde": 50,
+     "recorte": [
+      0.085,
+      0,
+      0.915,
+      1
+     ]
+    }
+   ],
    "numero": 7,
    "titulo": "México 70, el primer Mundial",
-   "texto_voz": "Número siete: México 70, el primer Mundial.\n\nPara llegar a México, la Selecta tuvo que pasar por Honduras, en una eliminatoria que se jugó en medio de un conflicto entre los dos países. El desempate fue el veintisiete de junio de 1969, en el Estadio Azteca. Ganamos tres a dos, con gol de Pipo Rodríguez en el tiempo extra. Después vino Haití, y también quedó atrás.\n\nEsa eliminatoria la dirigió el argentino Gregorio Bundio. En el Mundial, el técnico fue el chileno Hernán Carrasco, y el capitán, Salvador Mariona, el Chamba.\n\nEl debut fue el tres de junio de 1970, en el Azteca, contra Bélgica. Perdimos tres a cero.\n\nEl segundo partido fue contra el dueño de casa. Y ahí pasó lo que nadie olvida.\n\nIban cero a cero y faltaba poco para el medio tiempo. El árbitro egipcio, Ali Kandíl, pitó un tiro libre a favor de El Salvador. Pero la pelota la tomó un mexicano. La jugó rápido, vino el centro, y Javier Valdivia hizo el gol.\n\nLos nuestros reclamaron. El gol quedó. Y a Mariona y a Cabeza los amonestaron por protestar.\n\nEse día perdimos cuatro a cero. Y el último partido, dos a cero con la Unión Soviética.\n\nTres partidos, ningún gol. Pero el país había jugado su primer Mundial. Y el gol de aquel tiro libre se sigue discutiendo más de cincuenta años después."
+   "texto_voz": "Número siete: México 70, el primer Mundial.\n\nPara llegar a México, la Selecta tuvo que pasar por Honduras, en una eliminatoria que se jugó en medio de un conflicto entre los dos países. El desempate fue el veintisiete de junio de 1969, en el Estadio Azteca. Ganamos tres a dos, con gol de Pipo Rodríguez en el tiempo extra. Después vino Haití, y también quedó atrás.\n\nEsa eliminatoria la dirigió el argentino Gregorio Bundio. En el Mundial, el técnico fue el chileno Hernán Carrasco, y el capitán, Salvador Mariona, el Chamba.\n\nEl debut fue el tres de junio de 1970, en el Azteca, contra Bélgica. Perdimos tres a cero.\n\nEl segundo partido fue contra el dueño de casa. Y ahí pasó lo que nadie olvida.\n\nIban cero a cero y faltaba poco para el medio tiempo. El árbitro egipcio, Ali Kandíl, pitó un tiro libre a favor de El Salvador. Pero la pelota la tomó un mexicano. La jugó rápido, vino el centro, y Javier Valdivia hizo el gol.\n\nLos nuestros reclamaron. El gol quedó. Y a Mariona y a Cabeza los amonestaron por protestar.\n\nEse día perdimos cuatro a cero. Y el último partido, dos a cero con la Unión Soviética.\n\nTres partidos, ningún gol. Pero el país había jugado su primer Mundial. Y el gol de aquel tiro libre se sigue discutiendo más de cincuenta años después.",
+   "placa_img": "panini70_1"
   },
   {
    "id": "06_honduras80",
    "texto": "Número seis: noviembre de 1980, Honduras en el Cuscatlán.\n\nOnce años después de aquel desempate, El Salvador y Honduras se volvieron a cruzar en una eliminatoria. Esta vez, rumbo a España 82.\n\nEl veintitrés de noviembre de 1980, Honduras jugó por primera vez en el Cuscatlán. El estadio se llenó: más de cuarenta mil personas.\n\nA los nueve minutos, el Mágico González abrió el marcador. En el segundo tiempo, Gustavo Guerrero hizo el segundo. Honduras descontó al final, pero no alcanzó. Dos a uno.\n\nUna semana después, en Tegucigalpa, Honduras ganó dos a cero, con dos goles de Jimmy Bailey. Y los dos equipos pasaron a la ronda final.\n\nEsa ronda final se jugó un año después. Y toda en la casa de ellos.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "g80_hon",
+     "frase": "después de aquel",
+     "desde": 8,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g80_hon",
+     "frase": "Honduras jugó por primera",
+     "desde": 40,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ],
+     "rotulo": "Estadio Cuscatlán, 23 de noviembre de 1980"
+    },
+    {
+     "tipo": "A",
+     "clip": "g80_hon",
+     "frase": "minutos, el mágico",
+     "desde": 20,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ],
+     "precio": [
+      "El Salvador 1 – Honduras 0",
+      "Gol de Mágico González"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g80_hon",
+     "frase": "En el segundo tiempo",
+     "desde": 60,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g80_hon",
+     "frase": "Una semana después",
+     "desde": 80,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_hon",
+     "frase": "Esa ronda final",
+     "desde": 2,
+     "rotulo": "Tegucigalpa, 1981"
+    }
+   ],
    "numero": 6,
    "titulo": "Honduras en el Cuscatlán",
-   "texto_voz": "Número seis: noviembre de 1980, Honduras en el Cuscatlán.\n\nOnce años después de aquel desempate, El Salvador y Honduras se volvieron a cruzar en una eliminatoria. Esta vez, rumbo a España 82.\n\nEl veintitrés de noviembre de 1980, Honduras jugó por primera vez en el Cuscatlán. El estadio se llenó: más de cuarenta mil personas.\n\nA los nueve minutos, el Mágico González abrió el marcador. En el segundo tiempo, Gustavo Guerrero hizo el segundo. Honduras descontó al final, pero no alcanzó. Dos a uno.\n\nUna semana después, en Tegucigalpa, Honduras ganó dos a cero, con dos goles de Yimi Béili. Y los dos equipos pasaron a la ronda final.\n\nEsa ronda final se jugó un año después. Y toda en la casa de ellos."
+   "texto_voz": "Número seis: noviembre de 1980, Honduras en el Cuscatlán.\n\nOnce años después de aquel desempate, El Salvador y Honduras se volvieron a cruzar en una eliminatoria. Esta vez, rumbo a España 82.\n\nEl veintitrés de noviembre de 1980, Honduras jugó por primera vez en el Cuscatlán. El estadio se llenó: más de cuarenta mil personas.\n\nA los nueve minutos, el Mágico González abrió el marcador. En el segundo tiempo, Gustavo Guerrero hizo el segundo. Honduras descontó al final, pero no alcanzó. Dos a uno.\n\nUna semana después, en Tegucigalpa, Honduras ganó dos a cero, con dos goles de Yimi Béili. Y los dos equipos pasaron a la ronda final.\n\nEsa ronda final se jugó un año después. Y toda en la casa de ellos.",
+   "placa_img": "fr_g81_tribuna"
   },
   {
    "id": "05_tegucigalpa",
@@ -274,7 +708,8 @@
      "z": [
       1.2,
       1.32
-     ]
+     ],
+     "prompt": "Año 1981, noche de domingo en El Salvador. Sala humilde pero digna de una casa salvadoreña: un papá, una mamá y dos hijos adolescentes sentados muy atentos y nerviosos alrededor de un radio de transistores sobre una mesa de madera; luz amarilla de foco, cortinas de tela floreada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -307,7 +742,8 @@
      "z": [
       1.15,
       1.25
-     ]
+     ],
+     "prompt": "Año 1981, noche de domingo en El Salvador. La misma sala humilde pero digna de una casa salvadoreña: la familia salta y se abraza de alegría frente al radio de transistores, el papá levanta los brazos, un vecino entra por la puerta abierta gritando de felicidad. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
    "numero": 5,
@@ -331,37 +767,373 @@
   {
    "id": "04_legionarios",
    "texto": "Número cuatro: la Chelona y el Pájaro.\n\nCuando la Selecta llegó a España, uno de sus jugadores ya vivía en Europa: Jaime Rodríguez, la Chelona. Estaba en el Bayer Uerdingen, de Alemania.\n\nFue el único salvadoreño que llegó a un Mundial jugando en un club del extranjero. Jugó los tres partidos. Y en el último le tocó marcar a Maradona.\n\nAl lado tenía a Norberto Huezo, el Pájaro. A Huezo lo descubrió Pipo Rodríguez en un partido contra el colegio Don Bosco, y se lo llevó con dieciséis años.\n\nCuando terminó el Mundial, varios se quedaron en España a escuchar ofertas: el Mágico, la Chelona, el Pájaro y Éver Hernández.\n\nEl Cádiz quería a dos: al Mágico y a la Chelona. Pero los alemanes no soltaron a la Chelona, y el Mágico se fue solo. La Chelona siguió su camino en México, en el León y en el Atlas, y hasta en Finlandia. El Pájaro jugó en España, en el Palencia y en el Cartagena.\n\nEran amigos dentro y fuera de la cancha. Y después del Mundial, cada uno se fue a buscar su suerte lejos de casa.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "chelona82",
+     "frase": "Cuando la selecta",
+     "mov": "push",
+     "rotulo": "La Selecta en España, 1982"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_bel",
+     "frase": "Fue el único",
+     "desde": 12
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_arg_b",
+     "frase": "le tocó marcar",
+     "desde": 10,
+     "rotulo": "Argentina – El Salvador · Alicante, 1982"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "Al lado tenía",
+     "desde": 118
+    },
+    {
+     "tipo": "F",
+     "img": "huezo_magico",
+     "frase": "Cuando terminó",
+     "mov": "push",
+     "rotulo": "\"Pájaro\" Huezo y \"Mágico\" González en España"
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "El Cádiz quería",
+     "desde": 5,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "chelona_leon",
+     "frase": "siguió su camino",
+     "mov": "push",
+     "rotulo": "\"Chelona\" Rodríguez en el León de México"
+    },
+    {
+     "tipo": "F",
+     "img": "huezo_magico_b",
+     "frase": "Eran amigos",
+     "mov": "lento"
+    }
+   ],
    "numero": 4,
    "titulo": "los que se fueron a Europa",
-   "texto_voz": "Número cuatro: la Chelona y el Pájaro.\n\nCuando la Selecta llegó a España, uno de sus jugadores ya vivía en Europa: Jaime Rodríguez, la Chelona. Estaba en el Báyer Uérdinguen, de Alemania.\n\nFue el único salvadoreño que llegó a un Mundial jugando en un club del extranjero. Jugó los tres partidos. Y en el último le tocó marcar a Maradona.\n\nAl lado tenía a Norberto Huezo, el Pájaro. A Huezo lo descubrió Pipo Rodríguez en un partido contra el colegio Don Bosco, y se lo llevó con dieciséis años.\n\nCuando terminó el Mundial, varios se quedaron en España a escuchar ofertas: el Mágico, la Chelona, el Pájaro y Éver Hernández.\n\nEl Cádiz quería a dos: al Mágico y a la Chelona. Pero los alemanes no soltaron a la Chelona, y el Mágico se fue solo. La Chelona siguió su camino en México, en el León y en el Atlas, y hasta en Finlandia. El Pájaro jugó en España, en el Palencia y en el Cartagena.\n\nEran amigos dentro y fuera de la cancha. Y después del Mundial, cada uno se fue a buscar su suerte lejos de casa."
+   "texto_voz": "Número cuatro: la Chelona y el Pájaro.\n\nCuando la Selecta llegó a España, uno de sus jugadores ya vivía en Europa: Jaime Rodríguez, la Chelona. Estaba en el Báyer Uérdinguen, de Alemania.\n\nFue el único salvadoreño que llegó a un Mundial jugando en un club del extranjero. Jugó los tres partidos. Y en el último le tocó marcar a Maradona.\n\nAl lado tenía a Norberto Huezo, el Pájaro. A Huezo lo descubrió Pipo Rodríguez en un partido contra el colegio Don Bosco, y se lo llevó con dieciséis años.\n\nCuando terminó el Mundial, varios se quedaron en España a escuchar ofertas: el Mágico, la Chelona, el Pájaro y Éver Hernández.\n\nEl Cádiz quería a dos: al Mágico y a la Chelona. Pero los alemanes no soltaron a la Chelona, y el Mágico se fue solo. La Chelona siguió su camino en México, en el León y en el Atlas, y hasta en Finlandia. El Pájaro jugó en España, en el Palencia y en el Cartagena.\n\nEran amigos dentro y fuera de la cancha. Y después del Mundial, cada uno se fue a buscar su suerte lejos de casa.",
+   "placa_img": "chelona82"
   },
   {
    "id": "03_viaje",
    "texto": "Número tres: el viaje a España.\n\nClasificar fue una cosa. Llegar fue otra.\n\nEl país estaba en guerra, y la Federación tenía poco. Los propios jugadores lo contaron después. El Pelé Zapata recuerda que llegaron a España apenas unos días antes del debut: \"fueron cinco días apenas\".\n\nY la lista quedó corta: la delegación inscribió veinte jugadores, cuando el reglamento permitía veintidós.\n\nEn España, la prensa los trató mal desde el primer día. Tanto, que horas antes del primer partido la delegación repartió una protesta por escrito en Elche y en Alicante, contra la forma humillante en que se estaba tratando a la Selecta.\n\nZapata ni siquiera había ido a la eliminatoria de Tegucigalpa. Lo llamaron después, para el Mundial. Él no lo sabía todavía, pero iba a hacer el gol más recordado de la historia del país.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "hun82_06",
+     "frase": "Clasificar fue",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "Los propios jugadores",
+     "desde": 6,
+     "rotulo": "Elche, 15 de junio de 1982"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "Y la lista",
+     "desde": 10
+    },
+    {
+     "tipo": "F",
+     "img": "hun82_09",
+     "frase": "En España, la prensa",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "Zapata ni siquiera",
+     "desde": 146
+    },
+    {
+     "tipo": "F",
+     "img": "hun82_07",
+     "frase": "Él no lo sabía",
+     "mov": "lento"
+    }
+   ],
    "numero": 3,
-   "titulo": "el viaje a España"
+   "titulo": "el viaje a España",
+   "placa_img": "hun82_06"
   },
   {
    "id": "02_espana82",
    "texto": "Número dos: España 82, los tres partidos.\n\nEl debut fue el martes quince de junio de 1982, en Elche. En El Salvador eran las tres de la tarde. Enfrente estaba Hungría.\n\nEse día cayeron diez goles. Tres los hizo László Kiss en pocos minutos: el triplete más rápido de la historia de los Mundiales.\n\nPero cuando el partido iba cinco a cero, Luis Ramírez Zapata hizo el gol de El Salvador.\n\nEs el único gol de El Salvador en un Mundial. Hasta hoy.\n\nDespués del partido, Pipo Rodríguez lo dijo sin vueltas: \"Nosotros sabíamos que éramos inferiores, pero no tanto\".\n\nLo que muchos olvidan es lo que vino después. Cuatro días más tarde, la misma Selecta jugó contra Bélgica, que era subcampeona de Europa. Perdió uno a cero, con un gol de Ludo Coeck en la primera media hora.\n\nY el último partido fue en Alicante, contra la Argentina campeona del mundo, la de Menotti, con Maradona en la cancha. Dos a cero: un penal de Passarella y un gol de Bertoni.\n\nEl equipo que había perdido diez a uno, en los dos partidos siguientes le aguantó a Bélgica y a Argentina. Eso también es parte de la historia.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "El debut fue",
+     "desde": 2,
+     "rotulo": "Hungría – El Salvador · Elche, 15 de junio de 1982"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "Ese día cayeron",
+     "desde": 40
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "Pero cuando el partido",
+     "desde": 90
+    },
+    {
+     "tipo": "F",
+     "img": "hun82_08",
+     "frase": "Es el único gol",
+     "mov": "lento",
+     "rotulo": "El Diario de Hoy, 16 de junio de 1982"
+    },
+    {
+     "tipo": "F",
+     "img": "hun82_07",
+     "frase": "Después del partido",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_bel",
+     "frase": "Lo que muchos olvidan",
+     "desde": 0,
+     "rotulo": "Bélgica – El Salvador · Elche, 19 de junio de 1982"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_bel",
+     "frase": "Perdió",
+     "desde": 40
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_arg_a",
+     "frase": "Y el último partido",
+     "desde": 15,
+     "rotulo": "Argentina – El Salvador · Alicante, 23 de junio de 1982"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_arg_b",
+     "frase": "con Maradona",
+     "desde": 10
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_arg_a",
+     "frase": "El equipo que había",
+     "desde": 45
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_bel",
+     "frase": "Eso también",
+     "desde": 100
+    }
+   ],
    "numero": 2,
    "titulo": "España 82, los tres partidos",
-   "texto_voz": "Número dos: España 82, los tres partidos.\n\nEl debut fue el martes quince de junio de 1982, en Elche. En El Salvador eran las tres de la tarde. Enfrente estaba Hungría.\n\nEse día cayeron diez goles. Tres los hizo Laslo Kis en pocos minutos: el triplete más rápido de la historia de los Mundiales.\n\nPero cuando el partido iba cinco a cero, Luis Ramírez Zapata hizo el gol de El Salvador.\n\nEs el único gol de El Salvador en un Mundial. Hasta hoy.\n\nDespués del partido, Pipo Rodríguez lo dijo sin vueltas: \"Nosotros sabíamos que éramos inferiores, pero no tanto\".\n\nLo que muchos olvidan es lo que vino después. Cuatro días más tarde, la misma Selecta jugó contra Bélgica, que era subcampeona de Europa. Perdió uno a cero, con un gol de Ludo Cuk en la primera media hora.\n\nY el último partido fue en Alicante, contra la Argentina campeona del mundo, la de Menotti, con Maradona en la cancha. Dos a cero: un penal de Pasarela y un gol de Bertoni.\n\nEl equipo que había perdido diez a uno, en los dos partidos siguientes le aguantó a Bélgica y a Argentina. Eso también es parte de la historia."
+   "texto_voz": "Número dos: España 82, los tres partidos.\n\nEl debut fue el martes quince de junio de 1982, en Elche. En El Salvador eran las tres de la tarde. Enfrente estaba Hungría.\n\nEse día cayeron diez goles. Tres los hizo Laslo Kis en pocos minutos: el triplete más rápido de la historia de los Mundiales.\n\nPero cuando el partido iba cinco a cero, Luis Ramírez Zapata hizo el gol de El Salvador.\n\nEs el único gol de El Salvador en un Mundial. Hasta hoy.\n\nDespués del partido, Pipo Rodríguez lo dijo sin vueltas: \"Nosotros sabíamos que éramos inferiores, pero no tanto\".\n\nLo que muchos olvidan es lo que vino después. Cuatro días más tarde, la misma Selecta jugó contra Bélgica, que era subcampeona de Europa. Perdió uno a cero, con un gol de Ludo Cuk en la primera media hora.\n\nY el último partido fue en Alicante, contra la Argentina campeona del mundo, la de Menotti, con Maradona en la cancha. Dos a cero: un penal de Pasarela y un gol de Bertoni.\n\nEl equipo que había perdido diez a uno, en los dos partidos siguientes le aguantó a Bélgica y a Argentina. Eso también es parte de la historia.",
+   "placa_img": "hun82_01",
+   "sonidos": [
+    {
+     "despues": "hizo el gol del Salvador.",
+     "clip": "m82_gol_zapata",
+     "desde": 8.0,
+     "dur": 5.0,
+     "rotulo": "Gol de Luis Ramírez Zapata · Elche, 1982"
+    }
+   ]
   },
   {
    "id": "01_magico",
    "texto": "Número uno: Jorge González, el Mágico.\n\nNació en San Salvador, en 1958, en una familia de futbolistas. Debutó muy joven en Primera, con el equipo de ANTEL. Pasó al Independiente de San Vicente, y en 1977 llegó al FAS.\n\nCon el FAS ganó tres ligas y la Copa de la Concacaf del 79. En El Salvador le decían el Mago.\n\nEn España 82 el equipo perdió los tres partidos. Pero a él lo vieron jugar. Y en España se fijaron.\n\nLo quiso el Atlético de Madrid. Pero el veintiocho de julio de 1982 firmó con el Cádiz. En su primer partido oficial, contra el Murcia, hizo el gol del empate.\n\nEn Cádiz, el Mago pasó a ser el Mágico. Jugaba como nadie y vivía a su manera, y la ciudad lo quiso así. Se quedó casi toda la década de los ochenta. Y más de cuarenta años después, el club todavía lo recuerda como el fichaje que cambió su historia.\n\nVolvió al FAS en los noventa y se retiró en su país.\n\nHoy, el viejo Estadio Nacional de la Flor Blanca lleva su nombre: Estadio Jorge \"Mágico\" González.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "magico_indep",
+     "frase": "Nació en San Salvador",
+     "mov": "lento",
+     "rotulo": "Jorge González con el Independiente de San Vicente"
+    },
+    {
+     "tipo": "A",
+     "clip": "fas79_fotos",
+     "frase": "con el equipo de Antel",
+     "desde": 104
+    },
+    {
+     "tipo": "A",
+     "clip": "fas79_marte",
+     "frase": "Con el FAS",
+     "desde": 8,
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "En España",
+     "desde": 60
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "Lo quiso el Atlético",
+     "desde": 30,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "En su primer partido",
+     "desde": 140,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "En Cádiz, el mago",
+     "desde": 87,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ],
+     "rotulo": "Mágico González · Cádiz, años ochenta"
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "Se quedó casi",
+     "desde": 200,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "huezo_magico",
+     "frase": "Volvió al FAS",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "estadio_magico",
+     "frase": "Hoy, el viejo",
+     "mov": "push",
+     "rotulo": "Estadio Jorge \"Mágico\" González, San Salvador"
+    }
+   ],
    "numero": 1,
-   "titulo": "el Mágico"
+   "titulo": "el Mágico",
+   "placa_img": "magico_indep"
   },
   {
    "id": "99_cierre",
    "texto": "Seis de noviembre de 1981, en Tegucigalpa. Faltaban ocho minutos.\n\nDe aquel fútbol quedan los dos Mundiales, las tres copas de la Concacaf, un estadio y un gol en Elche. Y quedan los recuerdos de cada casa: el radio prendido, la estampa repetida y el grito del vecino.\n\nSi estás lejos de El Salvador, contanos desde dónde nos ves y quién era tu jugador. Y si faltó tu equipo, tu estadio o tu partido, dejalo en los comentarios.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "g81_hex",
+     "frase": null,
+     "desde": 9,
+     "recorte": [
+      0.145,
+      0.02,
+      0.855,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m70_mex",
+     "frase": "De aquel fútbol",
+     "desde": 120,
+     "recorte": [
+      0.085,
+      0,
+      0.915,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "un gol en Elche",
+     "desde": 118
+    },
+    {
+     "tipo": "E",
+     "img": "g_festejo81",
+     "frase": "Y quedan los recuerdos",
+     "mov": "lento",
+     "prompt": "Año 1981, noche de domingo en El Salvador. La misma sala humilde pero digna de una casa salvadoreña: la familia salta y se abraza de alegría frente al radio de transistores, el papá levanta los brazos, un vecino entra por la puerta abierta gritando de felicidad. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "z": [
+      1.1,
+      1.2
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_hex",
+     "frase": "Si estás lejos",
+     "desde": 19.3,
+     "recorte": [
+      0.145,
+      0.02,
+      0.855,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "Y si faltó",
+     "desde": 140,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    }
+   ]
   }
  ]
 }
