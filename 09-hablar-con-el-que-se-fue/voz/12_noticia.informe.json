@@ -34,28 +34,8 @@
   "diferencias": [
    [
     "replace",
-    "en",
-    "in"
-   ],
-   [
-    "delete",
-    "noventa y cuatro",
-    ""
-   ],
-   [
-    "delete",
-    "cuatrocientos sesenta y cinco",
-    ""
-   ],
-   [
-    "delete",
-    "veinte",
-    ""
-   ],
-   [
-    "delete",
-    "treinta",
-    ""
+    "número doce",
+    "no"
    ]
   ]
  }
