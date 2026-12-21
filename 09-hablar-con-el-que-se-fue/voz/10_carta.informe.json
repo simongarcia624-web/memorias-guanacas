@@ -1,0 +1,167 @@
+{
+ "10_carta_t1": {
+  "segundos": 93.1,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "leer",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "replace",
+    "lárri síms",
+    "larry sims"
+   ],
+   [
+    "replace",
+    "bitúin de láins",
+    "between the lines"
+   ]
+  ]
+ },
+ "10_carta_t2": {
+  "segundos": 90.7,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "sobre",
+    "soble"
+   ],
+   [
+    "replace",
+    "las cartas eran",
+    "la carta serán"
+   ],
+   [
+    "delete",
+    "cincuenta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "replace",
+    "lárri síms",
+    "larry sims"
+   ],
+   [
+    "replace",
+    "bitúin de láins",
+    "between the lines"
+   ],
+   [
+    "delete",
+    "de",
+    ""
+   ]
+  ]
+ },
+ "10_carta_t3": {
+  "segundos": 85.6,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "otro",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "replace",
+    "lárri síms",
+    "larry simms"
+   ],
+   [
+    "replace",
+    "bitúin de láins",
+    "between the lines"
+   ],
+   [
+    "replace",
+    "les",
+    "le"
+   ],
+   [
+    "replace",
+    "guarda",
+    "guarde"
+   ]
+  ]
+ }
+}
