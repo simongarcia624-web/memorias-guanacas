@@ -1,0 +1,77 @@
+{
+ "08_florida_t1": {
+  "segundos": 47.3,
+  "diferencias": [
+   [
+    "replace",
+    "número ocho la",
+    "jianan el"
+   ],
+   [
+    "replace",
+    "yácsonvil",
+    "jacksonville"
+   ],
+   [
+    "replace",
+    "centroamérica",
+    "centro américa"
+   ],
+   [
+    "replace",
+    "gritar acortara",
+    "gritara cortar a"
+   ]
+  ]
+ },
+ "08_florida_t2": {
+  "segundos": 49.0,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "yácsonvil",
+    "jacksonville"
+   ],
+   [
+    "delete",
+    "central",
+    ""
+   ],
+   [
+    "replace",
+    "gritar acortara",
+    "gritara a cortar a"
+   ]
+  ]
+ },
+ "08_florida_t3": {
+  "segundos": 51.7,
+  "diferencias": [
+   [
+    "delete",
+    "número ocho",
+    ""
+   ],
+   [
+    "replace",
+    "yácsonvil",
+    "jacksonville"
+   ],
+   [
+    "delete",
+    "atendían",
+    ""
+   ],
+   [
+    "replace",
+    "gritar acortara",
+    "gritara a cortara"
+   ]
+  ]
+ }
+}
