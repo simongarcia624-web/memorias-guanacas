@@ -3,9 +3,9 @@
   "segundos": 47.3,
   "diferencias": [
    [
-    "replace",
-    "número ocho la",
-    "jianan el"
+    "delete",
+    "ocho",
+    ""
    ],
    [
     "replace",
@@ -14,13 +14,13 @@
    ],
    [
     "replace",
-    "centroamérica",
-    "centro américa"
+    "los dos",
+    "lo do"
    ],
    [
     "replace",
     "gritar acortara",
-    "gritara cortar a"
+    "gritara a cortar a"
    ]
   ]
  },
@@ -54,7 +54,7 @@
   "diferencias": [
    [
     "delete",
-    "número ocho",
+    "ocho",
     ""
    ],
    [
@@ -63,14 +63,9 @@
     "jacksonville"
    ],
    [
-    "delete",
-    "atendían",
-    ""
-   ],
-   [
     "replace",
     "gritar acortara",
-    "gritara a cortara"
+    "gritara a cortar a"
    ]
   ]
  }
