@@ -48,7 +48,7 @@ T["11_intipuca"] = [
     A("intipuca_cartel", "Un documental de la comunidad", 0, rotulo="Documental «Intipucá, 40 años de emigración»"),
     E("g_giro_pueblo", "vecinos de Intipucá", "Año 1987. En el corredor de una casa del oriente salvadoreño, una señora abre un sobre de correo aéreo y saca un papel de giro; su hija mira por encima del hombro.", "push"),
     E("g_casa_nueva", "levantaron casas", "Año 1989. En un pueblo del oriente de El Salvador, una casa nueva de dos pisos, de bloque y con balcón, recién pintada, entre casas viejas de teja de un piso; calle de tierra.", "izq"),
-    H("g_hoy_washington", "Hoy se calcula", "Un salvadoreño de unos 70 años, hoy, en la sala de su casa en los suburbios de Washington, mira una foto vieja en blanco y negro de su pueblo; bandera salvadoreña pequeña en un estante.", "push"),
+    H("g_hoy_washington", "Hoy se calcula", "Un salvadoreño de unos 70 años, hoy, en la sala de su casa en los suburbios de Washington, mira una foto vieja en blanco y negro de su pueblo; estantes con libros y fotos familiares.", "push"),
     A("h70_calle", "Y todo empezó", 3, recorte=R70),
 ]
 T["10_carta"] = [
@@ -66,7 +66,7 @@ T["10_carta"] = [
     H("g_caja_cartas", "Hay gente que todavía", "Hoy: las manos de una señora salvadoreña mayor abren una caja de zapatos llena de cartas viejas de correo aéreo, atadas con un hule, sobre una mesa de cocina en Estados Unidos.", "push"),
 ]
 T["09_telefono"] = [
-    E("g_telefono_negro", None, "Año 1972. Primer plano de un teléfono negro de disco, de baquelita, sobre una mesita con carpeta tejida, en una sala salvadoreña; luz de ventana.", "push"),
+    E("g_telefono_negro", None, "Año 1972. Primer plano de un teléfono negro de disco, de baquelita, sobre una mesita con carpeta tejida, en una sala salvadoreña; luz de ventana. Imagen a sangre completa, sin marco ni borde blanco.", "push"),
     A("v_ss70b", "Según un informe", 0, rotulo="San Salvador, años 70"),
     A("ciudad80", "las líneas eran unas", 4, rotulo="San Salvador, años 80"),
     E("g_ventanilla_antel", "cuando se discutía vender", "Año 1990. Una fila de gente salvadoreña frente a una ventanilla de atención de una oficina pública, una señora llena un formulario apoyada en el mostrador; empleado detrás del vidrio.", "izq"),
@@ -84,7 +84,7 @@ T["08_florida"] = [
     E("g_radio_onda", "las llamadas al exterior salían", "Año 1971. Sala de equipos de radio de una compañía de teléfonos: un técnico salvadoreño con auriculares ajusta perillas de grandes aparatos metálicos con luces y agujas.", "push"),
     A("v_ss70", "Y de ahí seguían", 0, rotulo="San Salvador, años 70"),
     E("g_central_manual", "Las llamadas internacionales se atendían", "Año 1971. Sala de una central telefónica manual en San Salvador: una fila de telefonistas con auriculares y micrófono sentadas frente a un tablero de clavijas y cables, conectando llamadas.", "izq"),
-    E("g_microondas", "Ese mismo año", "Año 1971. Una torre de antenas de microondas, con platos redondos, en la cima de un volcán salvadoreño con vegetación; vista desde abajo, cielo despejado.", "sube"),
+    E("g_torre_micro", "Ese mismo año", "Año 1971. Una torre de antenas de microondas, con platos redondos, en la cima de un volcán salvadoreño con vegetación; vista desde abajo, cielo despejado.", "sube"),
     E("g_grita_tel", "Muchos recuerdan el ruido", "Año 1980. Dentro de una cabina telefónica, un hombre salvadoreño de unos 40 años habla fuerte al auricular, con una mano tapándose la otra oreja, concentrado.", "push"),
     A("v_cara", "Pero era la voz", 5),
 ]
@@ -117,7 +117,7 @@ T["05_linea"] = [
     E("g_madre_hija_tel", "En Santa Ana, California", LA + "año 1986: una madre salvadoreña y su hija joven sentadas junto a un teléfono en la sala, la hija marca otra vez, la madre se tapa la boca.", "der"),
     E("g_consulado", "Al consulado", LA + "año 1986: una oficina llena de gente salvadoreña preocupada; detrás de una mesa, voluntarios escriben nombres a máquina; paredes con paneles de madera.", "izq"),
     E("g_periodico", "Un periódico en español", "Año 1986: un periódico en español abierto sobre una mesa, con columnas de nombres en letra pequeña e ilegible y una foto borrosa de un edificio caído.", "push"),
-    E("g_radioaficionado", "Y por la radio de aficionados", LA + "año 1986: de noche, un hombre salvadoreño de unos 40 años habla por el micrófono de un equipo de radioaficionado lleno de perillas, con cara de angustia.", "push"),
+    E("g_radioaficionado", "Y por la radio de aficionados", LA + "año 1986: de noche, un hombre salvadoreño de unos 40 años habla por el micrófono de un equipo de radioaficionado lleno de perillas, con cara de angustia; paredes lisas sin afiches ni banderines.", "push"),
     F("p05_t86_rescate_ruben_dario", "Así lo contó", rotulo="Rescate en el Rubén Darío, octubre de 1986"),
     A("ops86_e", "Y de este lado", 2, rotulo="San Salvador, octubre de 1986"),
     A("ops86_f", "no poder decirles", 0),
@@ -151,7 +151,7 @@ T["03_vuelo"] = [
     A("taca_cabina", "Ese periodista se fijó", 3, recorte=RTACA),
     E("g_cajas_mostrador", "Los pasajeros llevaban", LA + "año 1989: en el mostrador de una aerolínea, cajas de cartón con un televisor, una licuadora y un equipo de sonido, amarradas con cinta y mecate, junto a la báscula.", "push"),
     E("g_seis_cajas", "Un hombre viajaba solo", LA + "año 1989: un hombre salvadoreño de unos 35 años empuja un carrito con seis cajas grandes y dos maletas en la terminal del aeropuerto.", "der"),
-    E("g_microondas", "A una pasajera", LA + "año 1989: junto a la báscula del mostrador de una aerolínea, una pasajera salvadoreña y un amigo sacan un horno de microondas nuevo de una caja abierta llena de ropa doblada.", "push"),
+    E("g_horno_micro", "A una pasajera", LA + "año 1989: junto a la báscula del mostrador de una aerolínea, una pasajera salvadoreña y un amigo sacan un horno de microondas nuevo de una caja abierta llena de ropa doblada.", "push"),
     A("v_aero2", "Cada caja era", 3, rotulo="Aeropuerto de Ilopango, 1979"),
     E("g_familia_abre", "Y para la familia", "Año 1989. En la sala de una casa salvadoreña, una familia abre una caja de cartón recién llegada: los niños sacan ropa nueva y la abuela sostiene un radio nuevo, todos sonriendo.", "push"),
 ]

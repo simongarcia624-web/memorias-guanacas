@@ -265,7 +265,7 @@
      "img": "g_hoy_washington",
      "frase": "Hoy se calcula",
      "mov": "push",
-     "prompt": "Un salvadoreño de unos 70 años, hoy, en la sala de su casa en los suburbios de Washington, mira una foto vieja en blanco y negro de su pueblo; bandera salvadoreña pequeña en un estante. SIN letras, SIN logos, SIN números, SIN carteles."
+     "prompt": "Un salvadoreño de unos 70 años, hoy, en la sala de su casa en los suburbios de Washington, mira una foto vieja en blanco y negro de su pueblo; estantes con libros y fotos familiares. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
      "tipo": "A",
@@ -389,7 +389,7 @@
      "img": "g_telefono_negro",
      "frase": null,
      "mov": "push",
-     "prompt": "Año 1972. Primer plano de un teléfono negro de disco, de baquelita, sobre una mesita con carpeta tejida, en una sala salvadoreña; luz de ventana. SIN letras, SIN logos, SIN números, SIN carteles."
+     "prompt": "Año 1972. Primer plano de un teléfono negro de disco, de baquelita, sobre una mesita con carpeta tejida, en una sala salvadoreña; luz de ventana. Imagen a sangre completa, sin marco ni borde blanco. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
      "tipo": "A",
@@ -511,7 +511,7 @@
     },
     {
      "tipo": "E",
-     "img": "g_microondas",
+     "img": "g_torre_micro",
      "frase": "Ese mismo año",
      "mov": "sube",
      "prompt": "Año 1971. Una torre de antenas de microondas, con platos redondos, en la cima de un volcán salvadoreño con vegetación; vista desde abajo, cielo despejado. SIN letras, SIN logos, SIN números, SIN carteles."
@@ -735,7 +735,7 @@
      "img": "g_radioaficionado",
      "frase": "Y por la radio de aficionados",
      "mov": "push",
-     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1986: de noche, un hombre salvadoreño de unos 40 años habla por el micrófono de un equipo de radioaficionado lleno de perillas, con cara de angustia. SIN letras, SIN logos, SIN números, SIN carteles."
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1986: de noche, un hombre salvadoreño de unos 40 años habla por el micrófono de un equipo de radioaficionado lleno de perillas, con cara de angustia; paredes lisas sin afiches ni banderines. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
      "tipo": "F",
@@ -963,7 +963,7 @@
     },
     {
      "tipo": "E",
-     "img": "g_microondas",
+     "img": "g_horno_micro",
      "frase": "A una pasajera",
      "mov": "push",
      "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1989: junto a la báscula del mostrador de una aerolínea, una pasajera salvadoreña y un amigo sacan un horno de microondas nuevo de una caja abierta llena de ropa doblada. SIN letras, SIN logos, SIN números, SIN carteles."
