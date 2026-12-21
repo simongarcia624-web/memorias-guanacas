@@ -52,11 +52,13 @@ Al empezar los setenta, en todo el país había unos treinta y ocho mil teléfon
 
 En 1980 las líneas eran unas sesenta y nueve mil. En 1990, casi ciento veinticinco mil. Y en los noventa, cuando se discutía vender ANTEL, se hablaba de más de trescientas mil solicitudes de línea esperando. Algunas, con más de diez años.
 
-[SUENA: h01_antel_1989, voz del comercial de ANTEL]
-
 ANTEL, la Administración Nacional de Telecomunicaciones, se había creado en 1963, y por ley el servicio telefónico público era solo de ANTEL.
 
-En su comercial de 1989, todos hablaban por teléfono desde la comodidad de la casa: la señora en el sillón de la sala, el señor en la oficina, la muchacha que se reía con el teléfono en la oreja. Para la mayoría de las familias, esa escena era de comercial.
+En 1989, ANTEL pasaba en la tele un comercial que hoy da risa: una señora se colgaba del teléfono a contar chismes, y la voz de ANTEL la interrumpía.
+
+[SUENA: antel89, "Señora, por favor, cuelgue ya. Si quiere platicar, hágalo por la noche."]
+
+Para la mayoría de las familias, en cambio, el problema era otro: no tener teléfono.
 
 Muchos recuerdan que en la cuadra había una casa con teléfono, y que ahí llegaban las llamadas de todos. Un salvadoreño que se fue en 1990 lo contó así: su padrino tenía teléfono, mandaba a alguien a llamar a su mamá, y él volvía a llamar media hora después, cuando ella ya estaba ahí.
 
@@ -93,7 +95,7 @@ No solo en la capital. En pueblos como Yayantique, en La Unión, también había
 
 Por eso se hablaba rápido. Se pensaba antes qué decir. Y siempre, siempre, se quedaba algo sin decir.
 
-[SUENA: h01_antel_1989, cierre "ANTEL, símbolo de servicio permanente"]
+[SUENA: antel89, "El teléfono no es para hablar de más. Es para cortar distancias. ANTEL, símbolo de servicio permanente."]
 
 ## Número cinco: cuando se caía la línea
 Número cinco: cuando se caía la línea.

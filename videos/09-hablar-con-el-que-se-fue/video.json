@@ -14,14 +14,180 @@
    "id": "00_intro",
    "titulo": "Intro",
    "texto": "\"Te hablan de Los Ángeles.\" Con esa frase se paraba toda la casa, y la mamá llegaba corriendo, secándose las manos en el delantal.\n\nEn 1980, todo El Salvador tenía unas sesenta y nueve mil líneas de teléfono. Una por cada sesenta y tantos salvadoreños.\n\nY aun así, las familias se las arreglaron para hablar con el que se fue: con cartas, con telegramas, con colas en ANTEL, con viajeros y con giros.\n\nSi vos fuiste el que se fue, o el que se quedó esperando, esta historia también es tuya.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_te_hablan",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1985. Una muchacha salvadoreña en la puerta de una casa de colonia, con un teléfono negro de disco en la mano y el cable estirado, gritando hacia el patio para llamar a alguien; corredor con macetas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "n_casa_sv",
+     "frase": "Con esa frase",
+     "desde": 0,
+     "recorte": [
+      0.12,
+      0,
+      1,
+      1
+     ],
+     "rotulo": "El Salvador, años 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_mama_delantal",
+     "frase": "y la mamá llegaba",
+     "mov": "der",
+     "prompt": "Año 1985. Una señora salvadoreña de unos 45 años, con delantal, cruza apurada el corredor de su casa secándose las manos en el delantal; al fondo la cocina con plancha de leña. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "ciudad80",
+     "frase": "todo El Salvador tenía",
+     "desde": 1,
+     "rotulo": "San Salvador, años 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_telefono_unico",
+     "frase": "Una por cada",
+     "mov": "push",
+     "prompt": "Año 1985. Una sala sencilla de casa salvadoreña: un único teléfono negro de disco sobre una mesita con carpeta tejida, junto a la ventana; nadie en la sala. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_esperan",
+     "frase": "Y aun así",
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_carta_mesa",
+     "frase": "con cartas",
+     "mov": "push",
+     "prompt": "Año 1985. Sobre una mesa de madera con mantel plástico, un sobre de correo aéreo con el borde de rayitas rojas y azules, abierto, y una carta escrita a mano doblada al lado. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "F",
+     "img": "antel78c",
+     "frase": "con colas en ANTEL",
+     "mov": "push",
+     "rotulo": "Cabinas de ANTEL, 1978"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_usa",
+     "frase": "con viajeros",
+     "desde": 0,
+     "rotulo": "El Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_aero2",
+     "frase": "Si vos fuiste",
+     "desde": 0,
+     "rotulo": "Aeropuerto de Ilopango, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_sonrisa",
+     "frase": "esta historia también",
+     "desde": 0
+    }
+   ],
+   "sonidos": []
   },
   {
    "id": "12_noticia",
    "numero": 12,
    "titulo": "cuando irse era noticia",
    "texto": "Número doce: cuando irse era noticia.\n\nHubo un tiempo en que irse para Estados Unidos era raro. En 1970, según el censo de Estados Unidos, allá vivían unos quince mil setecientos salvadoreños de nacimiento. Era poca gente. Los pueblos eran como se ven en esta filmación de los años setenta: la procesión, los músicos, todos conocidos. Cuando alguien se iba, se sabía en todo el pueblo.\n\nEn 1980 ya eran más de noventa y cuatro mil. Y en 1990, más de cuatrocientos sesenta y cinco mil. En veinte años, la cifra se multiplicó casi treinta veces.\n\nDetrás de cada uno de esos números había una casa en El Salvador con una silla vacía. Y una pregunta que se hacía todos los días: ¿cuándo vamos a saber de él?",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "h70_calle",
+     "frase": null,
+     "desde": 0,
+     "recorte": [
+      0,
+      0.07,
+      1,
+      0.9
+     ],
+     "rotulo": "El Salvador, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_gente",
+     "frase": "según el censo",
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "h70_procesion",
+     "frase": "Era poca gente",
+     "desde": 2,
+     "recorte": [
+      0,
+      0.07,
+      1,
+      0.9
+     ],
+     "rotulo": "El Salvador, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "h70_musicos",
+     "frase": "la procesión, los músicos",
+     "desde": 0,
+     "recorte": [
+      0,
+      0.07,
+      1,
+      0.9
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_despedida",
+     "frase": "Cuando alguien se iba",
+     "mov": "izq",
+     "prompt": "Año 1975. En la calle de tierra de un pueblo salvadoreño, una familia despide a un joven con una maleta pequeña que está por subirse a un bus; la mamá le arregla el cuello de la camisa, vecinos mirando desde las puertas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_calle",
+     "frase": "ya eran más de",
+     "desde": 0,
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_caminan",
+     "frase": "la cifra se multiplicó",
+     "desde": 0,
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_silla_vacia",
+     "frase": "Detrás de cada uno",
+     "mov": "push",
+     "prompt": "Año 1982. Familia salvadoreña cenando en la mesa de la cocina con mantel plástico; una silla de madera vacía en la cabecera, con un plato sin servir; luz de foco amarillo. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_80mama",
+     "frase": "Y una pregunta",
+     "desde": 0
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "g_despedida"
   },
   {
    "id": "11_intipuca",
@@ -29,7 +195,92 @@
    "titulo": "Intipucá",
    "texto": "Número once: Intipucá.\n\nSi hay un pueblo que resume esta historia, es Intipucá, en La Unión. A fines de los sesenta, un vecino, Sigfredo Chávez, se fue a Washington. Allá consiguió trabajo lavando platos y limpiando casas.\n\nLas noticias de cómo le iba corrieron de boca en boca, y unos meses después empezaron a irse otros. Detrás de esos, otros más. En el pueblo hasta había quien prestaba trajes para el viaje, porque para subirse a un avión había que ir bien vestido. Un documental de la comunidad de Intipucá lo resume en una frase: en 1967, su gente empezó a emigrar hacia la capital de los Estados Unidos.\n\nEn 1987, vecinos de Intipucá le contaron a un equipo de la UCA que al pueblo llegaban unos cien mil dólares al mes. Con los años, esas remesas levantaron casas, una escuela, un estadio. Al pueblo lo empezaron a llamar \"Intipucá City\".\n\nHoy se calcula que unos cinco mil intipuqueños viven en la zona de Washington. Y todo empezó con un hombre que se fue y mandó a decir que allá había trabajo.",
    "texto_voz": "Número once: Intipucá.\n\nSi hay un pueblo que resume esta historia, es Intipucá, en La Unión. A fines de los sesenta, un vecino, Sigfredo Chávez, se fue a Washington. Allá consiguió trabajo lavando platos y limpiando casas.\n\nLas noticias de cómo le iba corrieron de boca en boca, y unos meses después empezaron a irse otros. Detrás de esos, otros más. En el pueblo hasta había quien prestaba trajes para el viaje, porque para subirse a un avión había que ir bien vestido. Un documental de la comunidad de Intipucá lo resume en una frase: en 1967, su gente empezó a emigrar hacia la capital de los Estados Unidos.\n\nEn 1987, vecinos de Intipucá le contaron a un equipo de la UCA que al pueblo llegaban unos cien mil dólares al mes. Con los años, esas remesas levantaron casas, una escuela, un estadio. Al pueblo lo empezaron a llamar \"Intipucá Síti\".\n\nHoy se calcula que unos cinco mil intipuqueños viven en la zona de Washington. Y todo empezó con un hombre que se fue y mandó a decir que allá había trabajo.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_intipuca_pueblo",
+     "frase": null,
+     "mov": "izq",
+     "prompt": "Año 1968. Calle principal de un pueblo del oriente de El Salvador, tierra seca y calor: casas de adobe repellado y pintado con techos de teja, una iglesia blanca sencilla al fondo, un señor con sombrero y un burro. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_hombre_maleta",
+     "frase": "un vecino",
+     "mov": "push",
+     "prompt": "Año 1968. Un joven salvadoreño delgado, con camisa blanca planchada y una maleta de cartón, parado al amanecer en la orilla de la calle de su pueblo esperando el bus. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_lavaplatos",
+     "frase": "Allá consiguió trabajo",
+     "mov": "der",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Washington, Estados Unidos, año 1969: en la cocina de un restaurante, un joven centroamericano con delantal lava una pila de platos en un lavadero de acero; vapor, azulejos blancos. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_noticias_pueblo",
+     "frase": "Las noticias de cómo",
+     "mov": "push",
+     "prompt": "Año 1970. Frente a una tienda de pueblo en el oriente de El Salvador, tres vecinos conversan animados; uno muestra una carta; mostrador de madera y estantes con botellas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_traje",
+     "frase": "prestaba trajes",
+     "mov": "push",
+     "prompt": "Año 1970. Dentro de una casa humilde pero digna de pueblo salvadoreño, un joven se prueba un saco de traje que le queda un poco grande frente a un espejo; un señor mayor se lo acomoda en los hombros. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_aero",
+     "frase": "para subirse a un avión",
+     "desde": 0,
+     "rotulo": "Aeropuerto de Ilopango, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "intipuca_cartel",
+     "frase": "Un documental de la comunidad",
+     "desde": 0,
+     "rotulo": "Documental «Intipucá, 40 años de emigración»"
+    },
+    {
+     "tipo": "E",
+     "img": "g_giro_pueblo",
+     "frase": "vecinos de Intipucá",
+     "mov": "push",
+     "prompt": "Año 1987. En el corredor de una casa del oriente salvadoreño, una señora abre un sobre de correo aéreo y saca un papel de giro; su hija mira por encima del hombro. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_casa_nueva",
+     "frase": "levantaron casas",
+     "mov": "izq",
+     "prompt": "Año 1989. En un pueblo del oriente de El Salvador, una casa nueva de dos pisos, de bloque y con balcón, recién pintada, entre casas viejas de teja de un piso; calle de tierra. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "H",
+     "img": "g_hoy_washington",
+     "frase": "Hoy se calcula",
+     "mov": "push",
+     "prompt": "Un salvadoreño de unos 70 años, hoy, en la sala de su casa en los suburbios de Washington, mira una foto vieja en blanco y negro de su pueblo; bandera salvadoreña pequeña en un estante. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "h70_calle",
+     "frase": "Y todo empezó",
+     "desde": 3,
+     "recorte": [
+      0,
+      0.07,
+      1,
+      0.9
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "g_intipuca_pueblo"
   },
   {
    "id": "10_carta",
@@ -37,14 +288,190 @@
    "titulo": "la carta por avión",
    "texto": "Número diez: la carta por avión.\n\nDurante años, la carta fue la forma de saber del que se había ido. El sobre de correo aéreo, el sello de Estados Unidos y la letra que uno reconocía de lejos.\n\n\"Las cartas eran el único medio\", le contó una señora de cincuenta y nueve años a un estudio de la UCA y Naciones Unidas. Y si llegaban, tardaban casi un mes.\n\nPara el que no sabía leer, la carta llegaba en la voz de otro. Un señor de ochenta y seis años contó que eran sus hijas las que le leían las cartas que le mandaban.\n\nLas cartas traían de todo. Cómo era el frío. Que ya había conseguido trabajo. Y de este lado, las respuestas también tenían su estilo: que si estás comiendo bien, que cómo te ves de gordo.\n\nA comienzos de los noventa, un poeta de Los Ángeles, Larry Siems, juntó cartas reales de esos años en un libro que tituló \"Between the Lines\": \"Entre líneas\". Ahí se ve cómo eran. Los que estaban allá contaban poco de lo difícil. Y de este lado llegaban los encargos: para las medicinas, para los uniformes de la escuela, hasta para comprar una vaca. En una carta de 1988, una madre, desde Los Ángeles, les pedía a sus hijos en El Salvador que no se olvidaran de llevarle flores a la tumba del niño.\n\nHay gente que todavía guarda esas cartas. Muchos lo cuentan en los comentarios de videos como este.",
    "texto_voz": "Número diez: la carta por avión.\n\nDurante años, la carta fue la forma de saber del que se había ido. El sobre de correo aéreo, el sello de Estados Unidos y la letra que uno reconocía de lejos.\n\n\"Las cartas eran el único medio\", le contó una señora de cincuenta y nueve años a un estudio de la UCA y Naciones Unidas. Y si llegaban, tardaban casi un mes.\n\nPara el que no sabía leer, la carta llegaba en la voz de otro. Un señor de ochenta y seis años contó que eran sus hijas las que le leían las cartas que le mandaban.\n\nLas cartas traían de todo. Cómo era el frío. Que ya había conseguido trabajo. Y de este lado, las respuestas también tenían su estilo: que si estás comiendo bien, que cómo te ves de gordo.\n\nA comienzos de los noventa, un poeta de Los Ángeles, Lárri Síms, juntó cartas reales de esos años en un libro que tituló \"Bitúin de Láins\": \"Entre líneas\". Ahí se ve cómo eran. Los que estaban allá contaban poco de lo difícil. Y de este lado llegaban los encargos: para las medicinas, para los uniformes de la escuela, hasta para comprar una vaca. En una carta de 1988, una madre, desde Los Ángeles, les pedía a sus hijos en El Salvador que no se olvidaran de llevarle flores a la tumba del niño.\n\nHay gente que todavía guarda esas cartas. Muchos lo cuentan en los comentarios de videos como este.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_sobre_aereo",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1983. Primer plano de un sobre de correo aéreo con el borde de rayitas rojas y azules y sellos postales con dibujos, sobre una mesa de madera; letra manuscrita en el frente, borrosa e ilegible. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cartero",
+     "frase": "El sobre de correo",
+     "mov": "der",
+     "prompt": "Año 1983. Un cartero salvadoreño en uniforme, con su bolso de cuero al hombro, entrega una carta en la puerta de una casa de colonia a una señora; calle soleada. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_senora_carta",
+     "frase": "Las cartas eran el único",
+     "mov": "push",
+     "prompt": "Año 1983. Una señora salvadoreña de unos 50 años, sentada en una silla de madera en el corredor de su casa, lee una carta con los anteojos puestos; macetas y hamaca al fondo. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_esquina",
+     "frase": "Y si llegaban",
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_hija_lee",
+     "frase": "Para el que no sabía",
+     "mov": "izq",
+     "prompt": "Año 1983. Una muchacha joven lee en voz alta una carta a su papá, un señor mayor de sombrero sentado en una hamaca del corredor, que escucha con la mirada baja. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_escribe_noche",
+     "frase": "Las cartas traían de todo",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1984: de noche, en la mesa de la cocina de un apartamento pequeño y compartido, un joven salvadoreño escribe una carta a mano bajo una lámpara; ropa colgada al fondo, ventana con luces de la ciudad. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_mama_responde",
+     "frase": "Y de este lado",
+     "mov": "der",
+     "prompt": "Año 1984. En la mesa de la cocina con mantel plástico, una madre salvadoreña escribe una carta con lapicero mientras dos niños se asoman a ver; tacita de café al lado. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_calle",
+     "frase": "un poeta de Los Ángeles",
+     "desde": 6,
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cartas_montón",
+     "frase": "Ahí se ve cómo eran",
+     "mov": "push",
+     "prompt": "Año 1988. Un montón de cartas viejas abiertas, sobres de correo aéreo y fotos pequeñas a color de familia, desparramadas sobre una cama con colcha tejida; letra ilegible. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_pago",
+     "frase": "llegaban los encargos",
+     "desde": 2,
+     "rotulo": "El Salvador, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "g_flores_tumba",
+     "frase": "En una carta de",
+     "mov": "lento",
+     "prompt": "Año 1988. En un cementerio de pueblo salvadoreño, dos niños dejan un ramo de flores de colores en una tumba pequeña pintada de blanco; cruces de hierro, mañana soleada. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "H",
+     "img": "g_caja_cartas",
+     "frase": "Hay gente que todavía",
+     "mov": "push",
+     "prompt": "Hoy: las manos de una señora salvadoreña mayor abren una caja de zapatos llena de cartas viejas de correo aéreo, atadas con un hule, sobre una mesa de cocina en Estados Unidos. SIN letras, SIN logos, SIN números, SIN carteles."
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "g_sobre_aereo"
   },
   {
    "id": "09_telefono",
    "numero": 9,
    "titulo": "el teléfono que no había",
-   "texto": "Número nueve: el teléfono que no había.\n\nAl empezar los setenta, en todo el país había unos treinta y ocho mil teléfonos. Poco más de uno por cada cien personas. Según un informe del Banco Mundial de esa época, la central del centro de San Salvador estaba llena desde 1966: no aceptaba conexiones nuevas, y la lista de espera era larga.\n\nEn 1980 las líneas eran unas sesenta y nueve mil. En 1990, casi ciento veinticinco mil. Y en los noventa, cuando se discutía vender ANTEL, se hablaba de más de trescientas mil solicitudes de línea esperando. Algunas, con más de diez años.\n\nANTEL, la Administración Nacional de Telecomunicaciones, se había creado en 1963, y por ley el servicio telefónico público era solo de ANTEL.\n\nEn su comercial de 1989, todos hablaban por teléfono desde la comodidad de la casa: la señora en el sillón de la sala, el señor en la oficina, la muchacha que se reía con el teléfono en la oreja. Para la mayoría de las familias, esa escena era de comercial.\n\nMuchos recuerdan que en la cuadra había una casa con teléfono, y que ahí llegaban las llamadas de todos. Un salvadoreño que se fue en 1990 lo contó así: su padrino tenía teléfono, mandaba a alguien a llamar a su mamá, y él volvía a llamar media hora después, cuando ella ya estaba ahí.",
-   "tomas": []
+   "texto": "Número nueve: el teléfono que no había.\n\nAl empezar los setenta, en todo el país había unos treinta y ocho mil teléfonos. Poco más de uno por cada cien personas. Según un informe del Banco Mundial de esa época, la central del centro de San Salvador estaba llena desde 1966: no aceptaba conexiones nuevas, y la lista de espera era larga.\n\nEn 1980 las líneas eran unas sesenta y nueve mil. En 1990, casi ciento veinticinco mil. Y en los noventa, cuando se discutía vender ANTEL, se hablaba de más de trescientas mil solicitudes de línea esperando. Algunas, con más de diez años.\n\nANTEL, la Administración Nacional de Telecomunicaciones, se había creado en 1963, y por ley el servicio telefónico público era solo de ANTEL.\n\nEn 1989, ANTEL pasaba en la tele un comercial que hoy da risa: una señora se colgaba del teléfono a contar chismes, y la voz de ANTEL la interrumpía.\n\nPara la mayoría de las familias, en cambio, el problema era otro: no tener teléfono.\n\nMuchos recuerdan que en la cuadra había una casa con teléfono, y que ahí llegaban las llamadas de todos. Un salvadoreño que se fue en 1990 lo contó así: su padrino tenía teléfono, mandaba a alguien a llamar a su mamá, y él volvía a llamar media hora después, cuando ella ya estaba ahí.",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_telefono_negro",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1972. Primer plano de un teléfono negro de disco, de baquelita, sobre una mesita con carpeta tejida, en una sala salvadoreña; luz de ventana. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ss70b",
+     "frase": "Según un informe",
+     "desde": 0,
+     "rotulo": "San Salvador, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "ciudad80",
+     "frase": "las líneas eran unas",
+     "desde": 4,
+     "rotulo": "San Salvador, años 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_ventanilla_antel",
+     "frase": "cuando se discutía vender",
+     "mov": "izq",
+     "prompt": "Año 1990. Una fila de gente salvadoreña frente a una ventanilla de atención de una oficina pública, una señora llena un formulario apoyada en el mostrador; empleado detrás del vidrio. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "antel89",
+     "frase": "ANTEL, la Administración",
+     "desde": 21.5,
+     "rotulo": "ANTEL, 1989"
+    },
+    {
+     "tipo": "A",
+     "clip": "antel89",
+     "frase": "ANTEL pasaba en la tele",
+     "desde": 4.5,
+     "rotulo": "Comercial de ANTEL, 1989"
+    },
+    {
+     "tipo": "E",
+     "img": "g_vecina_telefono",
+     "frase": "Para la mayoría",
+     "mov": "push",
+     "prompt": "Año 1985. En una colonia salvadoreña, una vecina asoma por la puerta de su casa con el teléfono en la mano y llama a alguien a la calle; dos niños corren hacia ella. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_corre_cuadra",
+     "frase": "Muchos recuerdan que en la cuadra",
+     "mov": "der",
+     "prompt": "Año 1985. Una señora salvadoreña con delantal camina rápido por la acera de su colonia, casi corriendo, hacia la casa de la vecina; casas pintadas de colores, mañana. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_albergue",
+     "frase": "Un salvadoreño que se fue",
+     "desde": 0,
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_padrino",
+     "frase": "mandaba a alguien",
+     "mov": "push",
+     "prompt": "Año 1989. En la sala de una casa salvadoreña, un señor con el teléfono negro en la mano le hace señas a un muchacho para que vaya a buscar a alguien; el muchacho sale por la puerta. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_mama_contesta",
+     "frase": "cuando ella ya estaba",
+     "mov": "push",
+     "prompt": "Año 1989. Una señora salvadoreña de unos 55 años sostiene el auricular de un teléfono con las dos manos y sonríe emocionada, con los ojos húmedos, en la sala de la casa de un vecino. SIN letras, SIN logos, SIN números, SIN carteles."
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "la voz de ANTEL la interrumpía",
+     "clip": "antel89",
+     "desde": 10.8,
+     "dur": 5.3,
+     "rotulo": "Comercial de ANTEL, 1989",
+     "que": "Señora, por favor, cuelgue ya. Si quiere platicar, hágalo por la noche."
+    }
+   ],
+   "placa_img": "g_telefono_negro"
   },
   {
    "id": "08_florida",
@@ -52,21 +479,178 @@
    "titulo": "la llamada que pasaba por Florida",
    "texto": "Número ocho: la llamada que pasaba por Florida.\n\nUna llamada de San Salvador a Estados Unidos no iba directo. En 1971, según el mismo informe del Banco Mundial, las llamadas al exterior salían por radio de onda corta desde San Salvador hasta Jacksonville, en la Florida. Y de ahí seguían por la red de Estados Unidos.\n\nLas llamadas internacionales se atendían en una central manual en San Salvador. Ese mismo año empezó a funcionar la red de microondas con el resto de Centroamérica, y con los años el sistema se fue modernizando.\n\nMuchos recuerdan el ruido, el eco, la voz que iba y venía. Y los dos gritando, como si gritar acortara la distancia.\n\nPero era la voz. Y por esa voz, la gente hacía lo que fuera.",
    "texto_voz": "Número ocho: la llamada que pasaba por Florida.\n\nUna llamada de San Salvador a Estados Unidos no iba directo. En 1971, según el mismo informe del Banco Mundial, las llamadas al exterior salían por radio de onda corta desde San Salvador hasta Yácsonvil, en la Florida. Y de ahí seguían por la red de Estados Unidos.\n\nLas llamadas internacionales se atendían en una central manual en San Salvador. Ese mismo año empezó a funcionar la red de microondas con el resto de Centroamérica, y con los años el sistema se fue modernizando.\n\nMuchos recuerdan el ruido, el eco, la voz que iba y venía. Y los dos gritando, como si gritar acortara la distancia.\n\nPero era la voz. Y por esa voz, la gente hacía lo que fuera.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_antena",
+     "frase": null,
+     "mov": "sube",
+     "prompt": "Año 1971. Una torre alta de antenas de radio de metal sobre una loma verde cerca de San Salvador, cielo de la tarde con nubes; casetas de concreto al pie. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_radio_onda",
+     "frase": "las llamadas al exterior salían",
+     "mov": "push",
+     "prompt": "Año 1971. Sala de equipos de radio de una compañía de teléfonos: un técnico salvadoreño con auriculares ajusta perillas de grandes aparatos metálicos con luces y agujas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ss70",
+     "frase": "Y de ahí seguían",
+     "desde": 0,
+     "rotulo": "San Salvador, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "g_central_manual",
+     "frase": "Las llamadas internacionales se atendían",
+     "mov": "izq",
+     "prompt": "Año 1971. Sala de una central telefónica manual en San Salvador: una fila de telefonistas con auriculares y micrófono sentadas frente a un tablero de clavijas y cables, conectando llamadas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_microondas",
+     "frase": "Ese mismo año",
+     "mov": "sube",
+     "prompt": "Año 1971. Una torre de antenas de microondas, con platos redondos, en la cima de un volcán salvadoreño con vegetación; vista desde abajo, cielo despejado. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_grita_tel",
+     "frase": "Muchos recuerdan el ruido",
+     "mov": "push",
+     "prompt": "Año 1980. Dentro de una cabina telefónica, un hombre salvadoreño de unos 40 años habla fuerte al auricular, con una mano tapándose la otra oreja, concentrado. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cara",
+     "frase": "Pero era la voz",
+     "desde": 5
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "g_central_manual"
   },
   {
    "id": "07_telegrama",
    "numero": 7,
    "titulo": "el telegrama con la hora",
    "texto": "Número siete: el telegrama con la hora.\n\nComo casi nadie tenía teléfono, la llamada se organizaba antes. Muchas familias recuerdan que el pariente del norte mandaba una carta o un telegrama con la cita: tal día, a tal hora, estén en ANTEL.\n\nEl telegrama se cobraba por palabra. Dentro del país, en 1971, las primeras cinco palabras costaban veinte centavos de colón.\n\nLa señora del estudio de la UCA lo recordaba así: le mandaban cita o telegramas para hablar, y ella iba a ANTEL \"porque me moría por oírlos\".\n\nEsa cita se cumplía. Se iba temprano, con la ropa de salir, como quien va a una reunión importante. Porque lo era.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_telegrama",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1978. Primer plano de unas manos que sostienen un telegrama de papel con tiras de texto pegadas, ilegible, en la puerta de una casa salvadoreña. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_ventanilla_telegrafo",
+     "frase": "El telegrama se cobraba",
+     "mov": "der",
+     "prompt": "Año 1978. En una oficina de telégrafos con mostrador de madera, un empleado con camisa manga larga cuenta palabras con el lápiz sobre un formulario mientras una señora espera del otro lado. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_senora_sale",
+     "frase": "La señora del estudio",
+     "mov": "izq",
+     "prompt": "Año 1978. Una señora salvadoreña con vestido de salir y cartera sale temprano de su casa de colonia, cerrando la puerta de metal pintada; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_esperan",
+     "frase": "Esa cita se cumplía",
+     "desde": 1,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_familia_vestida",
+     "frase": "Se iba temprano",
+     "mov": "der",
+     "prompt": "Año 1978. Una familia salvadoreña con ropa de domingo, la mamá y tres hijos, camina por una acera del centro de San Salvador tomados de la mano. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_risas",
+     "frase": "Porque lo era",
+     "desde": 0
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "g_telegrama"
   },
   {
    "id": "06_cola",
    "numero": 6,
    "titulo": "la cola en ANTEL",
    "texto": "Número seis: la cola en ANTEL.\n\nEn el centro de San Salvador, sobre la calle Rubén Darío, estaba el edificio del Telégrafo, construido en 1939. Ahí ANTEL tenía cabinas para llamadas nacionales e internacionales. En los setenta y los ochenta, muchas familias iban ahí a llamar a sus parientes en Estados Unidos.\n\nHay una postal de 1978, según quien la compartió, con las cabinas de ANTEL y la gente haciendo fila para llamar. Se esperaba el turno, y cuando te tocaba, entrabas a la cabina.\n\nNo solo en la capital. En pueblos como Yayantique, en La Unión, también había oficina de ANTEL. Un señor de ochenta y seis años de ahí lo resumió en pocas palabras: llamar al extranjero \"costaba y era carísimo, nadie andaba llamando\".\n\nPor eso se hablaba rápido. Se pensaba antes qué decir. Y siempre, siempre, se quedaba algo sin decir.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_telegrafo_edificio",
+     "frase": null,
+     "mov": "sube",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1980, el gran edificio neoclásico de paredes claras del Telégrafo, en una esquina del centro de San Salvador, con columnas y ventanas altas; gente en la acera, buses de la época. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cabinas",
+     "frase": "Ahí ANTEL tenía cabinas",
+     "mov": "izq",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1980, un salón público con una fila de cabinas telefónicas de aluminio y vidrio, gente salvadoreña haciendo cola frente a ellas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "F",
+     "img": "antel78c",
+     "frase": "Hay una postal",
+     "mov": "push",
+     "rotulo": "Cabinas de ANTEL, 1978",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "g_espera_banca",
+     "frase": "Se esperaba el turno",
+     "mov": "der",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1980, una banca larga de madera en una sala de espera pública, señoras y señores salvadoreños sentados esperando, uno mira el reloj de pared. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_antel_pueblo",
+     "frase": "No solo en la capital",
+     "mov": "push",
+     "prompt": "Año 1980. En la calle principal de un pueblo del oriente salvadoreño, una pequeña oficina pública de teléfonos con puerta de metal abierta y tres personas esperando afuera. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_senor_pueblo",
+     "frase": "lo resumió en pocas palabras",
+     "mov": "push",
+     "prompt": "Año 1980. Un señor salvadoreño de unos 60 años con sombrero de palma, sentado en el corredor de su casa de pueblo, mira a lo lejos. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cabina_habla",
+     "frase": "Por eso se hablaba",
+     "mov": "push",
+     "prompt": "Año 1980. Dentro de una cabina telefónica de vidrio, una señora salvadoreña habla al auricular con la mano apoyada en el vidrio, emocionada. SIN letras, SIN logos, SIN números, SIN carteles."
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "se quedaba algo sin decir",
+     "clip": "antel89",
+     "desde": 16.2,
+     "dur": 7.1,
+     "rotulo": "Comercial de ANTEL, 1989",
+     "que": "El teléfono no es para hablar de más. Es para cortar distancias. ANTEL, símbolo de servicio permanente."
+    }
+   ],
+   "placa_img": "g_cabinas"
   },
   {
    "id": "05_linea",
@@ -74,7 +658,118 @@
    "titulo": "cuando se caía la línea",
    "texto": "Número cinco: cuando se caía la línea.\n\nEn los ochenta, la guerra también golpeó las comunicaciones. El cinco de junio de 1983 fue destruido el complejo de microondas y satélite del volcán de San Miguel, y se cortaron la larga distancia, el télex y la televisión.\n\nY el diez de octubre de 1986, poco antes del mediodía, vino el terremoto. Según ANTEL, más de treinta mil líneas telefónicas quedaron totalmente fuera de servicio.\n\nPara los que estaban en el norte, esos días eran los peores. Ese mismo día, la televisión de Estados Unidos ya daba la noticia, con imágenes de San Salvador en el suelo.\n\nY con las líneas caídas, no había cómo saber si la familia estaba bien.\n\nEn Santa Ana, California, una señora y su hija marcaban unas veinte veces por hora. Siempre les contestaba lo mismo: una operadora internacional que decía que las líneas estaban muertas. Su familia estaba en Apopa.\n\nAl consulado salvadoreño de Los Ángeles llegaron cientos de personas. Voluntarios anotaban a máquina los nombres de los familiares que se buscaban. Un periódico en español de Santa Ana anunció que iba a publicar una lista con unos quinientos nombres. Y por la radio de aficionados, un salvadoreño de Los Ángeles pedía a gritos noticias de sus papás y de su hermana, que estaban en San Salvador. Así lo contó esos días el Los Angeles Times.\n\nY de este lado, la misma angustia al revés: saber que allá estaban viendo todo, y no poder decirles \"estamos bien\".",
    "texto_voz": "Número cinco: cuando se caía la línea.\n\nEn los ochenta, la guerra también golpeó las comunicaciones. El cinco de junio de 1983 fue destruido el complejo de microondas y satélite del volcán de San Miguel, y se cortaron la larga distancia, el télex y la televisión.\n\nY el diez de octubre de 1986, poco antes del mediodía, vino el terremoto. Según ANTEL, más de treinta mil líneas telefónicas quedaron totalmente fuera de servicio.\n\nPara los que estaban en el norte, esos días eran los peores. Ese mismo día, la televisión de Estados Unidos ya daba la noticia, con imágenes de San Salvador en el suelo.\n\nY con las líneas caídas, no había cómo saber si la familia estaba bien.\n\nEn Santa Ana, California, una señora y su hija marcaban unas veinte veces por hora. Siempre les contestaba lo mismo: una operadora internacional que decía que las líneas estaban muertas. Su familia estaba en Apopa.\n\nAl consulado salvadoreño de Los Ángeles llegaron cientos de personas. Voluntarios anotaban a máquina los nombres de los familiares que se buscaban. Un periódico en español de Santa Ana anunció que iba a publicar una lista con unos quinientos nombres. Y por la radio de aficionados, un salvadoreño de Los Ángeles pedía a gritos noticias de sus papás y de su hermana, que estaban en San Salvador. Así lo contó esos días el Los Ányeles Táims.\n\nY de este lado, la misma angustia al revés: saber que allá estaban viendo todo, y no poder decirles \"estamos bien\".",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "ops86_a",
+     "frase": null,
+     "desde": 0,
+     "rotulo": "San Salvador, octubre de 1986"
+    },
+    {
+     "tipo": "E",
+     "img": "g_torre_volcan",
+     "frase": "fue destruido el complejo",
+     "mov": "lento",
+     "prompt": "Año 1983. Torres de antenas de microondas en la cima de un volcán salvadoreño al atardecer, vistas de lejos desde un camino; cielo naranja. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "F",
+     "img": "p05_t86_ruben_dario",
+     "frase": "vino el terremoto",
+     "mov": "push",
+     "rotulo": "Edificio Rubén Darío, octubre de 1986"
+    },
+    {
+     "tipo": "A",
+     "clip": "ops86_a",
+     "frase": "Según ANTEL",
+     "desde": 18,
+     "rotulo": "San Salvador, octubre de 1986"
+    },
+    {
+     "tipo": "E",
+     "img": "g_tv_noticias",
+     "frase": "Para los que estaban en el norte",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1986: de noche, una familia salvadoreña sentada en el sofá de un apartamento sencillo mira las noticias en un televisor de los 80 con cara de angustia; la pantalla se ve borrosa. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "cbs86",
+     "frase": "Ese mismo día",
+     "desde": 0,
+     "rotulo": "CBS News, 10 de octubre de 1986"
+    },
+    {
+     "tipo": "E",
+     "img": "g_marca_tel",
+     "frase": "Y con las líneas caídas",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1986: en la cocina de una casa, una mujer salvadoreña marca un teléfono de pared con el auricular en el hombro, preocupada; una libreta con números al lado. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_madre_hija_tel",
+     "frase": "En Santa Ana, California",
+     "mov": "der",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1986: una madre salvadoreña y su hija joven sentadas junto a un teléfono en la sala, la hija marca otra vez, la madre se tapa la boca. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_consulado",
+     "frase": "Al consulado",
+     "mov": "izq",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1986: una oficina llena de gente salvadoreña preocupada; detrás de una mesa, voluntarios escriben nombres a máquina; paredes con paneles de madera. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_periodico",
+     "frase": "Un periódico en español",
+     "mov": "push",
+     "prompt": "Año 1986: un periódico en español abierto sobre una mesa, con columnas de nombres en letra pequeña e ilegible y una foto borrosa de un edificio caído. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_radioaficionado",
+     "frase": "Y por la radio de aficionados",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1986: de noche, un hombre salvadoreño de unos 40 años habla por el micrófono de un equipo de radioaficionado lleno de perillas, con cara de angustia. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "F",
+     "img": "p05_t86_rescate_ruben_dario",
+     "frase": "Así lo contó",
+     "mov": "push",
+     "rotulo": "Rescate en el Rubén Darío, octubre de 1986"
+    },
+    {
+     "tipo": "A",
+     "clip": "ops86_e",
+     "frase": "Y de este lado",
+     "desde": 2,
+     "rotulo": "San Salvador, octubre de 1986"
+    },
+    {
+     "tipo": "A",
+     "clip": "ops86_f",
+     "frase": "no poder decirles",
+     "desde": 0
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "San Salvador en el suelo",
+     "clip": "cbs86",
+     "desde": 3.6,
+     "dur": 5.1,
+     "video": "ops86_c",
+     "video_desde": 0,
+     "rotulo": "CBS News, 10 de octubre de 1986",
+     "que": "An earthquake which toppled buildings in the Salvadoran capital San Salvador has killed many people."
+    }
+   ],
+   "placa_img": "p05_t86_ruben_dario"
   },
   {
    "id": "04_viajero",
@@ -82,14 +777,213 @@
    "titulo": "el viajero",
    "texto": "Número cuatro: el viajero.\n\nEl correo tardaba y a veces se perdía. Por eso muchas familias preferían mandar las cosas con un viajero: una persona que iba y venía entre Estados Unidos y El Salvador, llevando cartas, ropa, juguetes, fotos y dinero, y que cobraba por el envío.\n\nLa señora del estudio de la UCA lo dijo claro: \"salía mejor mandarlas con viajeros por encomienda\".\n\nPor esas mismas manos viajaban otras cosas. En los paquetes también iban casetes, videos, ropa de fiesta y fotos. Y de aquí para allá también se mandaba: otra señora contó que a sus parientes les mandaba crema de Santa Rosa y totopostes de Chinameca. El sabor de la casa, en una caja.\n\nCon los años aparecieron también las agencias de envíos. Gigante Express, según un estudio sobre remesas, empezó en Los Ángeles en 1982 llevando encomiendas de salvadoreños. A fines de los ochenta ya se anunciaba en la televisión salvadoreña.\n\nEn 1988 tenía hasta su propio concurso en Domingo para Todos, por el Canal 2.\n\nDetrás de los concursantes había un sobre gigante de correo aéreo, con el mapa de América dibujado. Y entre los premios se rifaban carros, motos y equipos de sonido. Así de grande se había vuelto el negocio de mandar cosas al norte y del norte.\n\nA fines de los ochenta, solo en Los Ángeles había al menos treinta oficinas de estas agencias, según un estudio de dos universidades de allá. Un domingo de 1989, la gente llegaba bien vestida, escribía rápido una carta en el mostrador y la mandaba junto con el giro. El envío costaba unos diez dólares. Y esas oficinas se volvieron un lugar para encontrarse y pasarse las noticias de la tierra.\n\nPara llegar a las zonas de guerra, una de esas agencias, Pipil Express, anunciaba por las radios locales que había llegado un giro, para que la familia fuera a retirarlo a la oficina de correos de su zona.",
    "texto_voz": "Número cuatro: el viajero.\n\nEl correo tardaba y a veces se perdía. Por eso muchas familias preferían mandar las cosas con un viajero: una persona que iba y venía entre Estados Unidos y El Salvador, llevando cartas, ropa, juguetes, fotos y dinero, y que cobraba por el envío.\n\nLa señora del estudio de la UCA lo dijo claro: \"salía mejor mandarlas con viajeros por encomienda\".\n\nPor esas mismas manos viajaban otras cosas. En los paquetes también iban casetes, videos, ropa de fiesta y fotos. Y de aquí para allá también se mandaba: otra señora contó que a sus parientes les mandaba crema de Santa Rosa y totopostes de Chinameca. El sabor de la casa, en una caja.\n\nCon los años aparecieron también las agencias de envíos. Gigante Exprés, según un estudio sobre remesas, empezó en Los Ángeles en 1982 llevando encomiendas de salvadoreños. A fines de los ochenta ya se anunciaba en la televisión salvadoreña.\n\nEn 1988 tenía hasta su propio concurso en Domingo para Todos, por el Canal 2.\n\nDetrás de los concursantes había un sobre gigante de correo aéreo, con el mapa de América dibujado. Y entre los premios se rifaban carros, motos y equipos de sonido. Así de grande se había vuelto el negocio de mandar cosas al norte y del norte.\n\nA fines de los ochenta, solo en Los Ángeles había al menos treinta oficinas de estas agencias, según un estudio de dos universidades de allá. Un domingo de 1989, la gente llegaba bien vestida, escribía rápido una carta en el mostrador y la mandaba junto con el giro. El envío costaba unos diez dólares. Y esas oficinas se volvieron un lugar para encontrarse y pasarse las noticias de la tierra.\n\nPara llegar a las zonas de guerra, una de esas agencias, Pipil Exprés, anunciaba por las radios locales que había llegado un giro, para que la familia fuera a retirarlo a la oficina de correos de su zona.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_viajero_cajas",
+     "frase": null,
+     "mov": "izq",
+     "prompt": "Año 1985. En la puerta de una casa de pueblo salvadoreño, un hombre recién llegado con maletas y cajas de cartón amarradas con mecate; vecinos y niños se acercan a saludarlo. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_entrega",
+     "frase": "La señora del estudio",
+     "mov": "push",
+     "prompt": "Año 1985. En el corredor de una casa, un viajero entrega a una señora un sobre y una caja pequeña de cartón; ella le da las gracias con la mano en el pecho. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_paquete_abierto",
+     "frase": "Por esas mismas manos",
+     "mov": "push",
+     "prompt": "Año 1985. Una caja de cartón abierta sobre una cama: casetes de música, un vestido de fiesta doblado, fotos a color de familia y un juguete; sin marcas visibles. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_crema_totopostes",
+     "frase": "Y de aquí para allá",
+     "mov": "push",
+     "prompt": "Año 1985. Sobre una mesa de madera, crema envuelta en hoja de huerta, totopostes y quesadilla, listos para meterse en una caja de cartón que está al lado. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_usa",
+     "frase": "Con los años aparecieron",
+     "desde": 0,
+     "rotulo": "El Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "gigante80",
+     "frase": "según un estudio sobre remesas",
+     "desde": 5.5,
+     "rotulo": "Comercial de Gigante Express, años 80"
+    },
+    {
+     "tipo": "A",
+     "clip": "gigante80",
+     "frase": "ya se anunciaba",
+     "desde": 13
+    },
+    {
+     "tipo": "A",
+     "clip": "dpto2_titulo",
+     "frase": "tenía hasta su propio concurso",
+     "desde": 1,
+     "rotulo": "Domingo Para Todos, Canal 2, 1988"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpto2_sobre",
+     "frase": "Detrás de los concursantes",
+     "desde": 0,
+     "rotulo": "Domingo Para Todos, 25 de septiembre de 1988"
+    },
+    {
+     "tipo": "A",
+     "clip": "dpto2_sobre",
+     "frase": "Y entre los premios",
+     "desde": 9
+    },
+    {
+     "tipo": "A",
+     "clip": "dpto2_concurso",
+     "frase": "Así de grande",
+     "desde": 4
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_calle",
+     "frase": "solo en Los Ángeles",
+     "desde": 2,
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_agencia_mostrador",
+     "frase": "Un domingo de",
+     "mov": "izq",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1989: en el mostrador de una agencia de envíos, salvadoreños con ropa de domingo escriben cartas apurados apoyados en el mostrador; un empleado recibe sobres; letreros ilegibles. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_agencia_gente",
+     "frase": "Y esas oficinas",
+     "mov": "der",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1989: dentro de una agencia de envíos, un grupo de salvadoreños conversa animado en la sala de espera mientras hace fila; cajas de cartón apiladas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_radio_locutor",
+     "frase": "Para llegar a las zonas",
+     "mov": "push",
+     "prompt": "Año 1989. En una cabina de radio de pueblo en El Salvador, un locutor con audífonos lee una lista de nombres frente a un micrófono antiguo; consola con perillas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_correo_pueblo",
+     "frase": "para que la familia fuera",
+     "mov": "push",
+     "prompt": "Año 1989. En la ventanilla de una oficina de correos de pueblo salvadoreño, una señora recibe un sobre de manos del empleado; casilleros de madera al fondo. SIN letras, SIN logos, SIN números, SIN carteles."
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "se anunciaba en la televisión salvadoreña",
+     "clip": "gigante80",
+     "desde": 0.0,
+     "dur": 7.0,
+     "rotulo": "Comercial de Gigante Express, años 80",
+     "que": "Que me hacen falta unos papeles que dejé en Los Ángeles. Que se los manden por Gigante Express."
+    },
+    {
+     "despues": "por el Canal",
+     "clip": "dpto2_titulo",
+     "desde": 11.5,
+     "dur": 5.5,
+     "rotulo": "Domingo Para Todos, Canal 2, 1988",
+     "que": "cortina: Gigante Express presenta Buscadestinos"
+    }
+   ],
+   "placa_img": "g_viajero_cajas"
   },
   {
    "id": "03_vuelo",
    "numero": 3,
    "titulo": "el vuelo cargado",
    "texto": "Número tres: el vuelo cargado.\n\nMuchos, de todos modos, preferían lo de siempre: mandar las cosas con alguien que viajaba. \"Cuando alguien viaja, uno aprovecha\", le dijo un salvadoreño a un periodista en el aeropuerto de Los Ángeles, en 1989. Era la forma más barata.\n\nEse periodista se fijó en el vuelo 511 de TACA, que salía de Los Ángeles hacia San Salvador y Guatemala. Los pasajeros llevaban televisores, licuadoras, equipos de sonido. Un hombre viajaba solo con seis cajas grandes y dos maletas, llenas de ropa y aparatos para su familia y la de un amigo. A una pasajera le dijeron que le sobraban veinte libras. Lo que terminó saliendo de la caja fue un microondas nuevo.\n\nCada caja era un pedazo de sueldo de allá. Y para la familia de aquí, era la prueba de que el que se fue no se había olvidado.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "taca_pista",
+     "frase": null,
+     "desde": 0,
+     "recorte": [
+      0.14,
+      0.14,
+      0.86,
+      0.86
+     ],
+     "rotulo": "Avión de TACA"
+    },
+    {
+     "tipo": "E",
+     "img": "g_lax_cajas",
+     "frase": "le dijo un salvadoreño",
+     "mov": "izq",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1989: en la terminal del aeropuerto, pasajeros centroamericanos hacen fila con carritos cargados de cajas de cartón amarradas y maletas grandes. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "taca_cabina",
+     "frase": "Ese periodista se fijó",
+     "desde": 3,
+     "recorte": [
+      0.14,
+      0.14,
+      0.86,
+      0.86
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_cajas_mostrador",
+     "frase": "Los pasajeros llevaban",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1989: en el mostrador de una aerolínea, cajas de cartón con un televisor, una licuadora y un equipo de sonido, amarradas con cinta y mecate, junto a la báscula. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_seis_cajas",
+     "frase": "Un hombre viajaba solo",
+     "mov": "der",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1989: un hombre salvadoreño de unos 35 años empuja un carrito con seis cajas grandes y dos maletas en la terminal del aeropuerto. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_microondas",
+     "frase": "A una pasajera",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1989: junto a la báscula del mostrador de una aerolínea, una pasajera salvadoreña y un amigo sacan un horno de microondas nuevo de una caja abierta llena de ropa doblada. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_aero2",
+     "frase": "Cada caja era",
+     "desde": 3,
+     "rotulo": "Aeropuerto de Ilopango, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_familia_abre",
+     "frase": "Y para la familia",
+     "mov": "push",
+     "prompt": "Año 1989. En la sala de una casa salvadoreña, una familia abre una caja de cartón recién llegada: los niños sacan ropa nueva y la abuela sostiene un radio nuevo, todos sonriendo. SIN letras, SIN logos, SIN números, SIN carteles."
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "g_lax_cajas"
   },
   {
    "id": "02_giro",
@@ -97,20 +991,201 @@
    "titulo": "el giro",
    "texto": "Número dos: el giro.\n\nDetrás de muchas cartas venía lo más esperado: el dinero. Y no llegaba por Western Union, que empezó a mandar dinero fuera de Norteamérica recién en 1989. En los ochenta llegaba como cheques, giros o money orders.\n\nEn 1987, el equipo de Segundo Montes, en la UCA, preguntó a las familias cómo lo recibían. Más de la mitad decía que por correo. Unas dieciséis de cada cien, por banco. Y casi tres de cada diez, con personas, encomiendas o agencias: más seguras, aunque cobraban por el envío.\n\nEl correo tenía sus riesgos. En 1982 y 1983 se perdieron miles de giros y cheques que venían de Estados Unidos, y la Asamblea de entonces tuvo que investigarlo. Muchos cheques se cambiaban en la calle o en agencias.\n\nSegún ese mismo estudio, una familia recibía en promedio unos ciento quince dólares al mes. Para las que lo recibían, era casi la mitad de todo lo que entraba a la casa. A fines de los ochenta, ese dinero se iba sobre todo en comida, ropa, medicinas y escuela.\n\nSegún las cifras oficiales, el país pasó de recibir unos cincuenta o sesenta millones de dólares en 1980 a más de ciento cincuenta millones en 1987. Pero no a todos les llegaba: en esa encuesta, alrededor de tres de cada diez familias con parientes en el norte decían no recibir nada.",
    "texto_voz": "Número dos: el giro.\n\nDetrás de muchas cartas venía lo más esperado: el dinero. Y no llegaba por Güéstern Iúnion, que empezó a mandar dinero fuera de Norteamérica recién en 1989. En los ochenta llegaba como cheques, giros o mónei órders.\n\nEn 1987, el equipo de Segundo Montes, en la UCA, preguntó a las familias cómo lo recibían. Más de la mitad decía que por correo. Unas dieciséis de cada cien, por banco. Y casi tres de cada diez, con personas, encomiendas o agencias: más seguras, aunque cobraban por el envío.\n\nEl correo tenía sus riesgos. En 1982 y 1983 se perdieron miles de giros y cheques que venían de Estados Unidos, y la Asamblea de entonces tuvo que investigarlo. Muchos cheques se cambiaban en la calle o en agencias.\n\nSegún ese mismo estudio, una familia recibía en promedio unos ciento quince dólares al mes. Para las que lo recibían, era casi la mitad de todo lo que entraba a la casa. A fines de los ochenta, ese dinero se iba sobre todo en comida, ropa, medicinas y escuela.\n\nSegún las cifras oficiales, el país pasó de recibir unos cincuenta o sesenta millones de dólares en 1980 a más de ciento cincuenta millones en 1987. Pero no a todos les llegaba: en esa encuesta, alrededor de tres de cada diez familias con parientes en el norte decían no recibir nada.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_cartero_sobre",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1986. Un cartero salvadoreño entrega un sobre de correo aéreo en la puerta de metal de una casa de colonia; la señora lo recibe con ansiedad. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_money_order",
+     "frase": "Y no llegaba por",
+     "mov": "push",
+     "prompt": "Año 1986. Primer plano de unas manos que sacan de un sobre de correo aéreo un papel de giro postal verde claro, con letra pequeña ilegible. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_encuesta",
+     "frase": "el equipo de Segundo Montes",
+     "mov": "der",
+     "prompt": "Año 1987. Un joven encuestador salvadoreño con portapapeles conversa con una señora en la puerta de su casa de colonia, anotando sus respuestas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_pago",
+     "frase": "Más de la mitad",
+     "desde": 8,
+     "rotulo": "El Salvador, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "g_correo_sacos",
+     "frase": "El correo tenía sus riesgos",
+     "mov": "izq",
+     "prompt": "Año 1983. En una oficina de correos salvadoreña, sacos de lona con cartas apilados en el piso y un empleado revisando sobres en una mesa larga. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cambio",
+     "frase": "Muchos cheques se cambiaban",
+     "mov": "push",
+     "prompt": "Año 1986. En una acera del centro de San Salvador, una señora cambia un cheque con un hombre que cuenta billetes de colones. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_mama_cuenta",
+     "frase": "una familia recibía",
+     "mov": "push",
+     "prompt": "Año 1987. En la mesa de la cocina, una señora salvadoreña cuenta billetes de colones y los separa en montoncitos; una libreta y un lápiz al lado. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_uniformes",
+     "frase": "ese dinero se iba",
+     "mov": "lento",
+     "prompt": "Año 1988. Tres niños salvadoreños con uniformes escolares nuevos, camisa blanca y pantalón azul, posan contentos en el patio de su casa con sus mochilas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "ciudad80",
+     "frase": "Según las cifras oficiales",
+     "desde": 6,
+     "rotulo": "San Salvador, años 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_madre_espera",
+     "frase": "Pero no a todos",
+     "mov": "push",
+     "prompt": "Año 1987. Una madre salvadoreña mira la calle desde la puerta de su casa, apoyada en el marco, esperando; luz de la tarde. SIN letras, SIN logos, SIN números, SIN carteles."
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "g_money_order"
   },
   {
    "id": "01_meois",
    "numero": 1,
    "titulo": "¿me oís?",
    "texto": "Número uno: \"¿me oís?\"\n\nTodo lo anterior se resumía en un momento: la llamada. Unos pocos minutos, los que alcanzara el dinero. La voz que se cortaba, el \"¿me oís?, ¿me oís?\" que se repetía hasta que alguien decía \"sí, ahí estás\".\n\nEn muchas casas se hacía fila también adentro. Cada uno tenía su turno: la mamá preguntaba si estaba comiendo, el papá si tenía trabajo, la abuela le echaba la bendición. Y el cipote que no lo conocía se quedaba callado, con el teléfono en la oreja, sin saber qué decirle a esa voz.\n\nLas llamadas más esperadas eran las de diciembre: la del veinticuatro en la noche o la del primero de enero.\n\nY cuando por fin se colgaba, nadie decía nada por un rato. Después alguien repetía lo que había dicho, para los que no habían alcanzado a hablar.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_familia_tel",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1985. Una familia salvadoreña completa apretada alrededor de un teléfono negro en la sala de una casa, todos atentos a la que habla. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cabina_noche",
+     "frase": "La voz que se cortaba",
+     "mov": "push",
+     "prompt": "Año 1985. De noche, dentro de una cabina telefónica iluminada, un joven salvadoreño tapa el auricular para oír mejor; reflejos en el vidrio. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_fila_casa",
+     "frase": "En muchas casas se hacía fila",
+     "mov": "der",
+     "prompt": "Año 1985. En la sala, tres niños y una señora hacen fila junto a la abuela que habla por teléfono, esperando su turno para hablar. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_abuela_tel",
+     "frase": "la abuela le echaba",
+     "mov": "push",
+     "prompt": "Año 1985. Una abuela salvadoreña habla por teléfono y con la mano libre hace la señal de la cruz en el aire, como bendiciendo; rosario en la mano. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_nino_tel",
+     "frase": "Y el cipote que",
+     "mov": "push",
+     "prompt": "Año 1985. Un niño salvadoreño de unos 6 años sostiene con las dos manos un auricular negro grande junto a la oreja, callado y serio. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "E",
+     "img": "g_navidad_tel",
+     "frase": "Las llamadas más esperadas",
+     "mov": "lento",
+     "prompt": "Año 1985, noche del 24 de diciembre. Sala de una casa salvadoreña con luces navideñas de colores y un nacimiento; la familia rodea el teléfono negro esperando que suene. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_80mama",
+     "frase": "Y cuando por fin",
+     "desde": 0
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "g_familia_tel"
   },
   {
    "id": "99_cierre",
    "titulo": "Cierre",
    "texto": "En una de las cartas de aquel libro, la hermana de una familia salvadoreña escribió algo que lo resume todo. Que cada vez que alguien se iba, les quedaba un dolor. Y que ese dolor se quitaba recién cuando llegaba la noticia: \"por fin llegué\".\n\nEn los noventa, a la salida de San Salvador hacia el aeropuerto, se levantó un monumento para los que se fueron. Se le conoce como el monumento al Hermano Lejano.\n\nHoy una llamada a Los Ángeles se hace desde el celular, con video y sin pagar nada. Pero los que vivieron esos años no se olvidan de la cola en ANTEL, ni de la carta que tardaba un mes, ni de esa voz lejos que por fin contestaba.\n\nSi vos fuiste el que se fue, o el que se quedó esperando, contanos: ¿de dónde nos estás viendo? ¿Cuál fue la primera llamada que hiciste o que recibiste? ¿Y te acordás de cuánto costaba llamar desde ANTEL? Escribilo abajo: ese recuerdo no está en ningún libro.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "la80_caminan",
+     "frase": null,
+     "desde": 2,
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_aero",
+     "frase": "Que cada vez que alguien",
+     "desde": 2,
+     "rotulo": "Aeropuerto de Ilopango, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_llegue",
+     "frase": "por fin llegué",
+     "mov": "push",
+     "prompt": "Año 1984. Una señora salvadoreña lee una carta en el corredor y se lleva la mano al pecho, aliviada, sonriendo con lágrimas. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "A",
+     "clip": "ciudad80",
+     "frase": "se levantó un monumento",
+     "desde": 8,
+     "rotulo": "San Salvador, años 80"
+    },
+    {
+     "tipo": "H",
+     "img": "g_videollamada",
+     "frase": "Hoy una llamada",
+     "mov": "push",
+     "prompt": "Hoy: una abuela salvadoreña en la sala de su casa en El Salvador hace una videollamada en un celular con su nieto que vive en Estados Unidos; los dos sonríen. SIN letras, SIN logos, SIN números, SIN carteles."
+    },
+    {
+     "tipo": "F",
+     "img": "antel78c",
+     "frase": "Pero los que vivieron",
+     "mov": "push",
+     "rotulo": "Cabinas de ANTEL, 1978",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_sonrisa",
+     "frase": "Si vos fuiste",
+     "desde": 1
+    },
+    {
+     "tipo": "A",
+     "clip": "v_nina",
+     "frase": "ese recuerdo no está",
+     "desde": 0
+    }
+   ],
+   "sonidos": []
   }
  ]
 }
