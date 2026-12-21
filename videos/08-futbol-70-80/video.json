@@ -13,7 +13,126 @@
   {
    "id": "00_intro",
    "texto": "Seis de noviembre de 1981, en Tegucigalpa. Faltaban ocho minutos y estaban cero a cero.\n\nEse gol dejó a México sin Mundial. Y a El Salvador, a un paso de España.\n\nEn este video están los dos Mundiales de la Selecta, el día que se estrenó el Cuscatlán, los dos clubes que fueron campeones de toda la Concacaf y los salvadoreños que se fueron a jugar a Europa. Todo con datos de los diarios y con imágenes reales de la época.\n\nY si estás lejos, el número uno es para vos: es la historia de un salvadoreño al que todavía le cantan en una ciudad de España.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "g81_mex",
+     "frase": null,
+     "desde": 2,
+     "rotulo": "Tegucigalpa, 6 de noviembre de 1981"
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_hex",
+     "frase": "Ese gol dejó",
+     "desde": 32,
+     "recorte": [
+      0.145,
+      0.02,
+      0.855,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_hex",
+     "frase": "Y a El Salvador",
+     "desde": 19.3,
+     "recorte": [
+      0.145,
+      0.02,
+      0.855,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m70_mex",
+     "frase": "En este video",
+     "desde": 5,
+     "recorte": [
+      0.085,
+      0,
+      0.915,
+      1
+     ],
+     "rotulo": "México, 1970"
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_a",
+     "frase": "el día que se estrenó",
+     "mov": "push",
+     "rotulo": "Estadio Cuscatlán, 1976"
+    },
+    {
+     "tipo": "A",
+     "clip": "fas79_marte",
+     "frase": "los dos clubes",
+     "desde": 22,
+     "marco": true,
+     "rotulo": "FAS campeón, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "los salvadoreños que se fueron",
+     "desde": 126,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ],
+     "rotulo": "Mágico González · Cádiz, años ochenta"
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_arg_a",
+     "frase": "Todo con datos",
+     "desde": 44,
+     "rotulo": "España, 1982"
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "Y si estás lejos",
+     "desde": 2,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "todavía le cantan",
+     "desde": 160,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "al_inicio": true,
+     "clip": "g81_hex",
+     "desde": 6.95,
+     "dur": 7.3,
+     "recorte": [
+      0.145,
+      0.02,
+      0.855,
+      0.98
+     ],
+     "rotulo": "Tegucigalpa, 6 de noviembre de 1981"
+    }
+   ]
   },
   {
    "id": "11_album",
@@ -65,9 +184,133 @@
   {
    "id": "05_tegucigalpa",
    "texto": "Número cinco: Tegucigalpa, 1981.\n\nLa eliminatoria final se jugó toda en el Estadio Nacional de Tegucigalpa, en noviembre de 1981. Eran seis selecciones y clasificaban dos.\n\nEl técnico era Mauricio Rodríguez, el Pipo: el mismo que había hecho el gol del desempate en 1969, ahora en el banco, junto a Chamba Mariona y Chepito Castro.\n\nEl partido grande fue el seis de noviembre. Al frente estaba México.\n\nFaltaban ocho minutos cuando Éver Hernández, un delantero del Santiagueño, hizo el gol. México cero, El Salvador uno.\n\nPero todavía no estaba hecho. A Haití se le ganó uno a cero, con un penal de Norberto Huezo, el Pájaro. Con Cuba se empató cero a cero. Y al final, la clasificación dependía de un partido en el que El Salvador no jugaba: Honduras contra México.\n\nFue el domingo veintidós de noviembre. Si México ganaba, nos quedábamos afuera. Terminó cero a cero.\n\nCon ese empate, Honduras quedó primera y El Salvador, segundo. Los dos iban al Mundial. México, no. En muchas casas salvadoreñas, ese domingo se celebró un empate ajeno como si fuera un gol propio.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "g81_hon",
+     "frase": "La eliminatoria final",
+     "desde": 2,
+     "rotulo": "Estadio Nacional, Tegucigalpa, 1981"
+    },
+    {
+     "tipo": "F",
+     "img": "pipo",
+     "frase": "El técnico era",
+     "mov": "push",
+     "rotulo": "Mauricio \"Pipo\" Rodríguez"
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_mex",
+     "frase": "El partido grande",
+     "desde": 20,
+     "rotulo": "El Salvador vs. México · 6 de noviembre de 1981"
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_hex",
+     "frase": "Faltaban ocho minutos",
+     "desde": 0.5,
+     "recorte": [
+      0.145,
+      0.02,
+      0.855,
+      0.98
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_hex",
+     "frase": "México cero",
+     "desde": 9,
+     "recorte": [
+      0.145,
+      0.02,
+      0.855,
+      0.98
+     ],
+     "precio": [
+      "México 0 – El Salvador 1",
+      "Gol de Éver Hernández · 6/11/1981"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_mex",
+     "frase": "Pero todavía",
+     "desde": 64
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_hon",
+     "frase": "A Haití se le",
+     "desde": 40,
+     "rotulo": "Tegucigalpa, 1981"
+    },
+    {
+     "tipo": "E",
+     "img": "g_radio81",
+     "frase": "Y al final",
+     "mov": "push",
+     "prompt": "Año 1981, noche de domingo en El Salvador. Sala humilde pero digna de una casa salvadoreña: un papá, una mamá y dos hijos adolescentes sentados muy atentos y nerviosos alrededor de un radio de transistores sobre una mesa de madera; luz amarilla de foco, cortinas de tela floreada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_hon",
+     "frase": "Fue el domingo",
+     "desde": 4
+    },
+    {
+     "tipo": "E",
+     "img": "g_festejo81",
+     "frase": "Terminó cero",
+     "mov": "push",
+     "prompt": "Año 1981, noche de domingo en El Salvador. La misma sala humilde pero digna de una casa salvadoreña: la familia salta y se abraza de alegría frente al radio de transistores, el papá levanta los brazos, un vecino entra por la puerta abierta gritando de felicidad. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "precio": [
+      "Honduras 0 – México 0",
+      "22 de noviembre de 1981"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g81_hex",
+     "frase": "Con ese empate",
+     "desde": 21,
+     "recorte": [
+      0.145,
+      0.02,
+      0.855,
+      0.98
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_festejo81",
+     "frase": "En muchas casas",
+     "mov": "lento",
+     "z": [
+      1.15,
+      1.25
+     ]
+    }
+   ],
    "numero": 5,
-   "titulo": "Tegucigalpa, 1981"
+   "titulo": "Tegucigalpa, 1981",
+   "placa_img": "fr_g81_tribuna",
+   "sonidos": [
+    {
+     "despues": "El Salvador uno.",
+     "clip": "g81_hex",
+     "desde": 20.9,
+     "dur": 5.4,
+     "recorte": [
+      0.145,
+      0.02,
+      0.855,
+      0.98
+     ]
+    }
+   ]
   },
   {
    "id": "04_legionarios",

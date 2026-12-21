@@ -1,0 +1,41 @@
+{
+ "00_intro": {
+  "toma": 2
+ },
+ "01_magico": {
+  "toma": 1
+ },
+ "02_espana82": {
+  "toma": 1
+ },
+ "03_viaje": {
+  "toma": 1
+ },
+ "04_legionarios": {
+  "toma": 2
+ },
+ "05_tegucigalpa": {
+  "toma": 1
+ },
+ "06_honduras80": {
+  "toma": 3
+ },
+ "07_mexico70": {
+  "toma": 2
+ },
+ "08_fas": {
+  "toma": 2
+ },
+ "09_aguila": {
+  "toma": 3
+ },
+ "10_cuscatlan": {
+  "toma": 1
+ },
+ "11_album": {
+  "toma": 3
+ },
+ "99_cierre": {
+  "toma": 1
+ }
+}
