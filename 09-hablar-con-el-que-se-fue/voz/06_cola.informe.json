@@ -1,0 +1,87 @@
+{
+ "06_cola_t1": {
+  "segundos": 69.3,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "siempre siempre siempre nutridonumero"
+   ],
+   [
+    "replace",
+    "tenía",
+    "tenia"
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ]
+  ]
+ },
+ "06_cola_t2": {
+  "segundos": 62.9,
+  "diferencias": [
+   [
+    "delete",
+    "número seis",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "yayantique",
+    "iyayantique"
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ]
+  ]
+ },
+ "06_cola_t3": {
+  "segundos": 60.8,
+  "diferencias": [
+   [
+    "replace",
+    "darío",
+    "dario"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ]
+  ]
+ }
+}
