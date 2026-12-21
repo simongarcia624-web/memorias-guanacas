@@ -1,0 +1,147 @@
+{
+ "04_viajero_t1": {
+  "segundos": 134.5,
+  "diferencias": [
+   [
+    "replace",
+    "número cuatro el viajero",
+    "el"
+   ],
+   [
+    "replace",
+    "exprés",
+    "express"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "zonas",
+    "olas"
+   ],
+   [
+    "replace",
+    "exprés",
+    "express"
+   ]
+  ]
+ },
+ "04_viajero_t2": {
+  "segundos": 123.3,
+  "diferencias": [
+   [
+    "replace",
+    "exprés",
+    "express"
+   ],
+   [
+    "replace",
+    "encomiendas",
+    "en comiendas"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "salvadoreña",
+    "salvadoneña"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "exprés",
+    "express"
+   ]
+  ]
+ },
+ "04_viajero_t3": {
+  "segundos": 119.4,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "vero"
+   ],
+   [
+    "insert",
+    "",
+    "milligramas dos años después de la"
+   ],
+   [
+    "insert",
+    "",
+    "ouflá calvado"
+   ],
+   [
+    "replace",
+    "exprés",
+    "express"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "rifaban",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "exprés",
+    "express"
+   ]
+  ]
+ }
+}
