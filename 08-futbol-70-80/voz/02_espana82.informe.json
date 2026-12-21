@@ -1,0 +1,292 @@
+{
+ "02_espana82_t1": {
+  "segundos": 76.5,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "enfrente",
+    "en frente"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "kis",
+    "kiss"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "uno a cero",
+    ""
+   ],
+   [
+    "replace",
+    "de",
+    "del"
+   ],
+   [
+    "replace",
+    "cuk",
+    "kuk"
+   ],
+   [
+    "delete",
+    "dos a cero",
+    ""
+   ],
+   [
+    "delete",
+    "diez a uno",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ },
+ "02_espana82_t2": {
+  "segundos": 70.9,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "enfrente",
+    "en frente"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "laslo kis",
+    "lazlo quis"
+   ],
+   [
+    "replace",
+    "pocos",
+    "poco"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "pipo",
+    "pippo"
+   ],
+   [
+    "delete",
+    "uno a cero",
+    ""
+   ],
+   [
+    "replace",
+    "cuk",
+    "kuk"
+   ],
+   [
+    "delete",
+    "menotti",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ },
+ "02_espana82_t3": {
+  "segundos": 82.9,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "enfrente",
+    "en frente"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "laslo kis",
+    "las lokis"
+   ],
+   [
+    "delete",
+    "cinco a cero",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "uno a cero",
+    ""
+   ],
+   [
+    "replace",
+    "cuk",
+    "kuk"
+   ],
+   [
+    "delete",
+    "dos a cero",
+    ""
+   ],
+   [
+    "replace",
+    "pasarela",
+    "passarella"
+   ],
+   [
+    "delete",
+    "diez a uno",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "gracias por ver el vídeo"
+   ]
+  ]
+ }
+}
