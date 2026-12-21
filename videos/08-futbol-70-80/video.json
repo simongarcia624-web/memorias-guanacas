@@ -399,7 +399,7 @@
      "tipo": "A",
      "clip": "fas79_fotos",
      "frase": "Y había un muchacho",
-     "desde": 104
+     "desde": 40
     },
     {
      "tipo": "A",
@@ -541,25 +541,13 @@
      "tipo": "A",
      "clip": "g80_hon",
      "frase": "después de aquel",
-     "desde": 8,
-     "recorte": [
-      0.12,
-      0.02,
-      0.88,
-      0.98
-     ]
+     "desde": 8
     },
     {
      "tipo": "A",
      "clip": "g80_hon",
      "frase": "Honduras jugó por primera",
      "desde": 40,
-     "recorte": [
-      0.12,
-      0.02,
-      0.88,
-      0.98
-     ],
      "rotulo": "Estadio Cuscatlán, 23 de noviembre de 1980"
     },
     {
@@ -567,12 +555,6 @@
      "clip": "g80_hon",
      "frase": "minutos, el mágico",
      "desde": 20,
-     "recorte": [
-      0.12,
-      0.02,
-      0.88,
-      0.98
-     ],
      "precio": [
       "El Salvador 1 – Honduras 0",
       "Gol de Mágico González"
@@ -582,25 +564,13 @@
      "tipo": "A",
      "clip": "g80_hon",
      "frase": "En el segundo tiempo",
-     "desde": 60,
-     "recorte": [
-      0.12,
-      0.02,
-      0.88,
-      0.98
-     ]
+     "desde": 60
     },
     {
      "tipo": "A",
      "clip": "g80_hon",
      "frase": "Una semana después",
-     "desde": 80,
-     "recorte": [
-      0.12,
-      0.02,
-      0.88,
-      0.98
-     ]
+     "desde": 80
     },
     {
      "tipo": "A",
@@ -613,7 +583,17 @@
    "numero": 6,
    "titulo": "Honduras en el Cuscatlán",
    "texto_voz": "Número seis: noviembre de 1980, Honduras en el Cuscatlán.\n\nOnce años después de aquel desempate, El Salvador y Honduras se volvieron a cruzar en una eliminatoria. Esta vez, rumbo a España 82.\n\nEl veintitrés de noviembre de 1980, Honduras jugó por primera vez en el Cuscatlán. El estadio se llenó: más de cuarenta mil personas.\n\nA los nueve minutos, el Mágico González abrió el marcador. En el segundo tiempo, Gustavo Guerrero hizo el segundo. Honduras descontó al final, pero no alcanzó. Dos a uno.\n\nUna semana después, en Tegucigalpa, Honduras ganó dos a cero, con dos goles de Yimi Béili. Y los dos equipos pasaron a la ronda final.\n\nEsa ronda final se jugó un año después. Y toda en la casa de ellos.",
-   "placa_img": "fr_g81_tribuna"
+   "placa_img": "fr_g81_tribuna",
+   "sonidos": [
+    {
+     "despues": "abrió el marcador.",
+     "clip": "g80_hon",
+     "desde": 29.8,
+     "dur": 7.2,
+     "video_desde": 21,
+     "rotulo": "Estadio Cuscatlán, 23 de noviembre de 1980"
+    }
+   ]
   },
   {
    "id": "05_tegucigalpa",
@@ -822,9 +802,13 @@
     },
     {
      "tipo": "F",
-     "img": "huezo_magico_b",
+     "img": "huezo_magico",
      "frase": "Eran amigos",
-     "mov": "lento"
+     "mov": "lento",
+     "z": [
+      1.25,
+      1.35
+     ]
     }
    ],
    "numero": 4,
@@ -961,8 +945,8 @@
     {
      "despues": "hizo el gol del Salvador.",
      "clip": "m82_gol_zapata",
-     "desde": 8.0,
-     "dur": 5.0,
+     "desde": 6.0,
+     "dur": 6.0,
      "rotulo": "Gol de Luis Ramírez Zapata · Elche, 1982"
     }
    ]
@@ -972,17 +956,18 @@
    "texto": "Número uno: Jorge González, el Mágico.\n\nNació en San Salvador, en 1958, en una familia de futbolistas. Debutó muy joven en Primera, con el equipo de ANTEL. Pasó al Independiente de San Vicente, y en 1977 llegó al FAS.\n\nCon el FAS ganó tres ligas y la Copa de la Concacaf del 79. En El Salvador le decían el Mago.\n\nEn España 82 el equipo perdió los tres partidos. Pero a él lo vieron jugar. Y en España se fijaron.\n\nLo quiso el Atlético de Madrid. Pero el veintiocho de julio de 1982 firmó con el Cádiz. En su primer partido oficial, contra el Murcia, hizo el gol del empate.\n\nEn Cádiz, el Mago pasó a ser el Mágico. Jugaba como nadie y vivía a su manera, y la ciudad lo quiso así. Se quedó casi toda la década de los ochenta. Y más de cuarenta años después, el club todavía lo recuerda como el fichaje que cambió su historia.\n\nVolvió al FAS en los noventa y se retiró en su país.\n\nHoy, el viejo Estadio Nacional de la Flor Blanca lleva su nombre: Estadio Jorge \"Mágico\" González.",
    "tomas": [
     {
-     "tipo": "F",
-     "img": "magico_indep",
+     "tipo": "E",
+     "img": "g_barrio",
      "frase": "Nació en San Salvador",
-     "mov": "lento",
-     "rotulo": "Jorge González con el Independiente de San Vicente"
+     "mov": "push",
+     "prompt": "Año 1966. Calle de tierra de un barrio humilde pero digno de San Salvador, casas de bahareque y lámina pintadas de colores gastados: un grupo de niños descalzos juega fútbol con una pelota de hule; uno de ellos, flaco y de pelo negro, regatea a dos con mucha habilidad mientras los demás lo miran. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
-     "tipo": "A",
-     "clip": "fas79_fotos",
-     "frase": "con el equipo de Antel",
-     "desde": 104
+     "tipo": "F",
+     "img": "magico_indep",
+     "frase": "Pasó al Independiente",
+     "mov": "lento",
+     "rotulo": "Jorge González con el Independiente de San Vicente"
     },
     {
      "tipo": "A",
