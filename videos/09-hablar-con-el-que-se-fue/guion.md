@@ -2,13 +2,13 @@
 Guion v5 (v4 + diarios de EE. UU. de la época: Los Angeles Times 1986-1993) · [SUENA] = suena el audio original del clip (se confirma con el archivo bajado)
 
 ## Intro
-"Te hablan de Los Ángeles." Con esa frase se paraba toda la casa. Alguien salía corriendo a buscar a la mamá, y la mamá llegaba secándose las manos en el delantal.
+"Te hablan de Los Ángeles." Con esa frase se paraba toda la casa, y la mamá llegaba corriendo, secándose las manos en el delantal.
 
-En 1980, en todo El Salvador había unas sesenta y nueve mil líneas de teléfono. Para más de cuatro millones y medio de personas. Una línea por cada sesenta y tantos salvadoreños.
+En 1980, todo El Salvador tenía unas sesenta y nueve mil líneas de teléfono. Una por cada sesenta y tantos salvadoreños.
 
-Y en esos mismos años, cientos de miles se fueron al norte. Las familias se las arreglaron igual: con cartas, con telegramas, con colas en ANTEL, con viajeros y con giros que a veces llegaban y a veces no.
+Y aun así, las familias se las arreglaron para hablar con el que se fue: con cartas, con telegramas, con colas en ANTEL, con viajeros y con giros.
 
-Este video es para los que se quedaron esperando. Y para los que se fueron. Las dos mitades de la misma historia, con datos comprobados e imágenes de la época.
+Si vos fuiste el que se fue, o el que se quedó esperando, esta historia también es tuya.
 
 ## Número doce: cuando irse era noticia
 Número doce: cuando irse era noticia.
