@@ -19,6 +19,7 @@ jobs:
       video: ${{ steps.a.outputs.video }}
       partes: ${{ steps.a.outputs.partes }}
       pedido: ${{ steps.a.outputs.pedido }}
+      carpeta: ${{ steps.a.outputs.carpeta }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,11 +30,12 @@ jobs:
         run: |
           P=$(ls pedidos/render-*.json | head -1)
           VIDEO=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['video'])" "$P")
-          N=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('partes',10))" "$P")
+          N=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('partes',20))" "$P")
+          C=$(python -c "import json,sys;print('prueba' if json.load(open(sys.argv[1])).get('prueba') else 'render')" "$P")
           bash herramientas/ci/medios_bajar.sh "$VIDEO"
-          PARTES=$(python herramientas/armar_video.py "$VIDEO" "$N" | tail -1)
+          PARTES=$(python herramientas/armar_video.py "$VIDEO" "$N" "$C" | tail -1)
           bash herramientas/ci/medios_subir.sh "$VIDEO" "Render: línea de tiempo"
-          echo "video=$VIDEO" >> "$GITHUB_OUTPUT"; echo "partes=$PARTES" >> "$GITHUB_OUTPUT"; echo "pedido=$P" >> "$GITHUB_OUTPUT"
+          echo "video=$VIDEO" >> "$GITHUB_OUTPUT"; echo "partes=$PARTES" >> "$GITHUB_OUTPUT"; echo "pedido=$P" >> "$GITHUB_OUTPUT"; echo "carpeta=$C" >> "$GITHUB_OUTPUT"
           # las partes viajan por un Release temporal (sin el límite de 0,5 GB de Actions); se borra al final
           gh release create "tmp-${{ github.run_id }}" --title "temporal (se borra solo)" --notes "Partes del render en curso." --prerelease
   parte:
@@ -53,7 +55,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy opencv-python-headless pillow requests google-auth
       - run: |
           bash herramientas/ci/medios_bajar.sh "${{ needs.armar.outputs.video }}"
-          python herramientas/render_parte.py "${{ needs.armar.outputs.video }}" ${{ matrix.p.i }} ${{ matrix.p.desde }} ${{ matrix.p.hasta }}
+          python herramientas/render_parte.py "${{ needs.armar.outputs.video }}" ${{ matrix.p.i }} ${{ matrix.p.desde }} ${{ matrix.p.hasta }} ${{ needs.armar.outputs.carpeta }}
           gh release upload "tmp-${{ github.run_id }}" parte_*.mp4 --clobber
   unir:
     needs: [armar, parte]
@@ -67,12 +69,17 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q pillow requests google-auth
       - run: |
           mkdir -p partes && gh release download "tmp-${{ github.run_id }}" -p "parte_*.mp4" -D partes
-          V="${{ needs.armar.outputs.video }}"
-          bash herramientas/ci/medios_bajar.sh "$V" render
-          python herramientas/unir.py "$V" partes
-          bash herramientas/ci/medios_subir.sh "$V" "Render: vista previa y hojas de contacto"
-          TAG="$V-$(date +%Y%m%d-%H%M)"
-          gh release create "$TAG" final.mp4 "medios/$V/render/subtitulos.srt" --title "$V ($(date +%d/%m/%Y))" --notes "Video final en calidad completa y subtítulos exactos del guion." --prerelease
+          V="${{ needs.armar.outputs.video }}"; C="${{ needs.armar.outputs.carpeta }}"
+          bash herramientas/ci/medios_bajar.sh "$V" "$C"
+          python herramientas/unir.py "$V" partes "$C"
+          bash herramientas/ci/medios_subir.sh "$V" "Render ($C): vista previa y hojas de contacto"
+          if [ "$C" = "prueba" ]; then
+            mv final.mp4 prueba.mp4
+            gh release create "$V-prueba-$(date +%Y%m%d-%H%M)" prueba.mp4 --title "$V: prueba de 1 minuto ($(date +%d/%m/%Y))" --notes "Prueba (intro + un punto) para aprobar antes del video entero." --prerelease
+          else
+            TAG="$V-$(date +%Y%m%d-%H%M)"
+            gh release create "$TAG" final.mp4 "medios/$V/render/subtitulos.srt" --title "$V ($(date +%d/%m/%Y))" --notes "Video final en calidad completa y subtítulos exactos del guion." --prerelease
+          fi
           bash herramientas/ci/pedido_hecho.sh "${{ needs.armar.outputs.pedido }}"
       - name: Borrar el Release temporal con las partes
         if: always()

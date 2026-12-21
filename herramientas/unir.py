@@ -1,9 +1,9 @@
 # Une las partes, agrega la voz y deja: final.mp4 (calidad completa), vista_previa.mp4 (480p, para revisar) y hojas de contacto.
-# Uso: python unir.py <video> <carpeta_con_partes>
+# Uso: python unir.py <video> <carpeta_con_partes> [render|prueba]
 import os, sys, glob, subprocess
 from comun import medios
 from PIL import Image
-vid, dirp = sys.argv[1], sys.argv[2]; r = medios(vid, "render")
+vid, dirp = sys.argv[1], sys.argv[2]; r = medios(vid, sys.argv[3] if len(sys.argv) > 3 else "render")
 partes = sorted(glob.glob(os.path.join(dirp, "**", "parte_*.mp4"), recursive=True), key=lambda f: os.path.basename(f))
 open("lista.txt", "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in partes))
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", "lista.txt", "-i", os.path.join(r, "audio.flac"),

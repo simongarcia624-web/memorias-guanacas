@@ -1,12 +1,16 @@
 # Arma la línea de tiempo del video y la guarda: medios/<id>/render/plan.json, audio.wav, palabras.json, subtitulos.srt
-# Uso: python armar_video.py <video> [partes]   -> imprime la lista de partes para el render en paralelo (JSON)
+# Uso: python armar_video.py <video> [partes] [render|prueba]   -> imprime la lista de partes para el render en paralelo (JSON)
+# Con "prueba" arma solo las secciones de video.json["prueba"] (intro + un punto) en medios/<id>/prueba/, sin tocar render/.
 import os, sys, json
 from comun import RAIZ, video, medios
 from motor.armado import armar, guardar_audio
 
 vid = sys.argv[1]; partes = int(sys.argv[2]) if len(sys.argv) > 2 else 10
-v = video(vid); elegida = json.load(open(os.path.join(RAIZ, "videos", vid, "voz_elegida.json"), encoding="utf-8"))
-m = medios(vid); out = medios(vid, "render")
+carpeta = sys.argv[3] if len(sys.argv) > 3 else "render"
+v = video(vid)
+if carpeta == "prueba": v["secciones"] = [x for x in v["secciones"] if x["id"] in v["prueba"]]
+elegida = json.load(open(os.path.join(RAIZ, "videos", vid, "voz_elegida.json"), encoding="utf-8"))
+m = medios(vid); out = medios(vid, carpeta)
 plan, audio, total, pal = armar(v, elegida, m)
 json.dump({"total": total, "plan": plan}, open(os.path.join(out, "plan.json"), "w"), ensure_ascii=False)
 json.dump(pal, open(os.path.join(out, "palabras.json"), "w", encoding="utf-8"), ensure_ascii=False)
