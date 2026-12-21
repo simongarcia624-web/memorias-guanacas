@@ -27,7 +27,7 @@ Opcional `"secciones":[...]`. Lee `texto_voz` (o `texto`) y `video.json → voz.
 ```json
 {"tipo":"revisar","video":"04-television-70-80","secciones":["00_intro_b","11_tele_b","10_mundial","06_teleclase"]}
 ```
-Sin `secciones` revisa todas (una máquina por sección, hasta 16 en paralelo). Whisper `medium`.
+Ojo: el workflow toma solo el primer `pedidos/revisar-*.json`; si quedó otro pendiente vuelve a correr ese. En ese caso, disparalo con `gh workflow run revisar.yml` después de mover el viejo a `hechos/`. Sin `secciones` revisa todas (una máquina por sección, hasta 16 en paralelo). Whisper `medium`.
 
 ```json
 {"tipo":"imagenes","video":"04-television-70-80"}
@@ -53,7 +53,7 @@ Transcribe el audio original de clips de `archivo/` → `<clip>.escucha.json` (`
 (Formato del código `herramientas/animar.py`; todavía no hay pedido real.) Anima con Veo las tomas con `"animar": true` (`prompt_animacion` opcional), 4 en paralelo, límite 100 min.
 
 ```json
-{"tipo":"render","video":"04-television-70-80","partes":10}
+{"tipo":"render","video":"04-television-70-80","partes":20}
 ```
 Jobs: `armar` (baja **toda** la carpeta del video y arma la línea de tiempo) → `parte` ×N en paralelo → `unir` (vista previa, hojas, Release).
 
@@ -151,7 +151,7 @@ Cómo funciona (`motor/armado.py`): busca `tras` (opcional, para ubicarse), desp
 | Imágenes, ~47 | ~8 min (rehacer 1–4: 1–2 min) |
 | Fotos de archivo, ~75 | ~1–2 min |
 | Escuchar 21 clips | 2 a ~35 min |
-| Render 10 partes | ~22–29 min |
+| Render 20 partes (16 min de video) | ~22 min |
 
 Para no tardar 2 horas en la prueba de 1 minuto:
 1. Apenas se aprueba el guion, armá `video.json` con `texto`/`texto_voz` y **lanzá la voz primero** (es lo más lento); mientras corre, escribí las tomas.
