@@ -1,0 +1,62 @@
+{
+ "12_noticia_t1": {
+  "segundos": 55.3,
+  "diferencias": [
+   [
+    "replace",
+    "número doce",
+    "no"
+   ]
+  ]
+ },
+ "12_noticia_t2": {
+  "segundos": 49.3,
+  "diferencias": [
+   [
+    "replace",
+    "número doce",
+    "no"
+   ],
+   [
+    "delete",
+    "sesenta y cinco",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "salvadoreños"
+   ]
+  ]
+ },
+ "12_noticia_t3": {
+  "segundos": 55.5,
+  "diferencias": [
+   [
+    "replace",
+    "en",
+    "in"
+   ],
+   [
+    "delete",
+    "noventa y cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "cuatrocientos sesenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ]
+  ]
+ }
+}
