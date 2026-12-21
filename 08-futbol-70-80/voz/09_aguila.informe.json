@@ -1,0 +1,197 @@
+{
+ "09_aguila_t1": {
+  "segundos": 65.1,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "al diriangén",
+    "aldirianjen"
+   ],
+   [
+    "replace",
+    "róbinjud",
+    "robin hood"
+   ],
+   [
+    "replace",
+    "comienzos",
+    "comienzo"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "uno al",
+    "a la"
+   ]
+  ]
+ },
+ "09_aguila_t2": {
+  "segundos": 73.5,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "replace",
+    "campeones",
+    "campeón"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "setenta",
+    "s"
+   ],
+   [
+    "replace",
+    "al diriangén",
+    "aldirianjen"
+   ],
+   [
+    "replace",
+    "al",
+    "a"
+   ],
+   [
+    "replace",
+    "róbinjud",
+    "robin hood"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "cisco",
+    "sisco"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "uno al",
+    "a la"
+   ]
+  ]
+ },
+ "09_aguila_t3": {
+  "segundos": 70.0,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "diriangén",
+    "dirianjen"
+   ],
+   [
+    "replace",
+    "róbinjud",
+    "robin hood"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "uno al",
+    "a la"
+   ]
+  ]
+ }
+}
