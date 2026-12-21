@@ -1,0 +1,37 @@
+{
+ "99_cierre_t1": {
+  "segundos": 54.0,
+  "diferencias": [
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "en",
+    ""
+   ]
+  ]
+ },
+ "99_cierre_t2": {
+  "segundos": 56.9,
+  "diferencias": [
+   [
+    "delete",
+    "noventa",
+    ""
+   ]
+  ]
+ },
+ "99_cierre_t3": {
+  "segundos": 53.0,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "gracias por ver el vídeo"
+   ]
+  ]
+ }
+}
