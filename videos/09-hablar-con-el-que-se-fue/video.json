@@ -213,11 +213,17 @@
      "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Washington, Estados Unidos, año 1969: en la cocina de un restaurante, un joven centroamericano con delantal lava una pila de platos en un lavadero de acero; vapor, azulejos blancos. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
-     "tipo": "E",
-     "img": "g_noticias_pueblo",
+     "tipo": "A",
+     "clip": "h70_mercado",
      "frase": "Las noticias de cómo",
-     "mov": "push",
-     "prompt": "Año 1970. Frente a una tienda de pueblo en el oriente de El Salvador, tres vecinos conversan animados; uno muestra una carta; mostrador de madera y estantes con botellas. SIN letras, SIN logos, SIN números, SIN carteles."
+     "desde": 0,
+     "recorte": [
+      0,
+      0.07,
+      1,
+      0.9
+     ],
+     "rotulo": "El Salvador, años 70"
     },
     {
      "tipo": "E",
@@ -315,16 +321,16 @@
     {
      "tipo": "E",
      "img": "g_hija_lee",
-     "frase": "Para el que no sabía",
+     "frase": "la carta llegaba en la voz",
      "mov": "izq",
      "prompt": "Año 1983. Una muchacha joven lee en voz alta una carta a su papá, un señor mayor de sombrero sentado en una hamaca del corredor, que escucha con la mirada baja. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
-     "tipo": "E",
-     "img": "g_escribe_noche",
+     "tipo": "A",
+     "clip": "la80_albergue",
      "frase": "Las cartas traían de todo",
-     "mov": "push",
-     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1984: de noche, en la mesa de la cocina de un apartamento pequeño y compartido, un joven salvadoreño escribe una carta a mano bajo una lámpara; ropa colgada al fondo, ventana con luces de la ciudad. SIN letras, SIN logos, SIN números, SIN carteles."
+     "desde": 4,
+     "rotulo": "Los Ángeles, mediados de los 80"
     },
     {
      "tipo": "E",
@@ -421,11 +427,11 @@
      "rotulo": "Comercial de ANTEL, 1989"
     },
     {
-     "tipo": "E",
-     "img": "g_vecina_telefono",
+     "tipo": "A",
+     "clip": "v_cipotes2",
      "frase": "Para la mayoría",
-     "mov": "push",
-     "prompt": "Año 1985. En una colonia salvadoreña, una vecina asoma por la puerta de su casa con el teléfono en la mano y llama a alguien a la calle; dos niños corren hacia ella. SIN letras, SIN logos, SIN números, SIN carteles."
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
     },
     {
      "tipo": "E",
@@ -548,11 +554,11 @@
      "prompt": "Año 1978. En una oficina de telégrafos con mostrador de madera, un empleado con camisa manga larga cuenta palabras con el lápiz sobre un formulario mientras una señora espera del otro lado. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
-     "tipo": "E",
-     "img": "g_senora_sale",
+     "tipo": "A",
+     "clip": "v_calle2",
      "frase": "La señora del estudio",
-     "mov": "izq",
-     "prompt": "Año 1978. Una señora salvadoreña con vestido de salir y cartera sale temprano de su casa de colonia, cerrando la puerta de metal pintada; luz de la mañana. SIN letras, SIN logos, SIN números, SIN carteles."
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
     },
     {
      "tipo": "A",
@@ -607,11 +613,11 @@
      "rotulo": "Cabinas de ANTEL, 1978"
     },
     {
-     "tipo": "E",
-     "img": "g_espera_banca",
+     "tipo": "A",
+     "clip": "v_gente",
      "frase": "Se esperaba el turno",
-     "mov": "der",
-     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1980, una banca larga de madera en una sala de espera pública, señoras y señores salvadoreños sentados esperando, uno mira el reloj de pared. SIN letras, SIN logos, SIN números, SIN carteles."
+     "desde": 3,
+     "rotulo": "San Salvador, 1979"
     },
     {
      "tipo": "E",
@@ -862,11 +868,11 @@
      "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1989: en el mostrador de una agencia de envíos, salvadoreños con ropa de domingo escriben cartas apurados apoyados en el mostrador; un empleado recibe sobres; letreros ilegibles. SIN letras, SIN logos, SIN números, SIN carteles."
     },
     {
-     "tipo": "E",
-     "img": "g_agencia_gente",
+     "tipo": "A",
+     "clip": "la80_caminan",
      "frase": "Y esas oficinas",
-     "mov": "der",
-     "prompt": "ESTA FOTO NO ES EN EL SALVADOR: es en Los Ángeles, California, año 1989: dentro de una agencia de envíos, un grupo de salvadoreños conversa animado en la sala de espera mientras hace fila; cajas de cartón apiladas. SIN letras, SIN logos, SIN números, SIN carteles."
+     "desde": 5,
+     "rotulo": "Los Ángeles, mediados de los 80"
     },
     {
      "tipo": "E",
