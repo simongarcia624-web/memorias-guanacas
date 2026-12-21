@@ -1,0 +1,237 @@
+{
+ "02_giro_t1": {
+  "segundos": 91.9,
+  "diferencias": [
+   [
+    "replace",
+    "güéstern iúnion",
+    "western union"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "mónei órders",
+    "money orders"
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "ciento quince",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "cincuenta o sesenta",
+    "o"
+   ],
+   [
+    "delete",
+    "ciento cincuenta",
+    ""
+   ]
+  ]
+ },
+ "02_giro_t2": {
+  "segundos": 92.8,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "güéstern iúnion",
+    "western union"
+   ],
+   [
+    "replace",
+    "norteamérica",
+    "norte america"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "mónei órders",
+    "money orders"
+   ],
+   [
+    "replace",
+    "unas dieciséis",
+    "una"
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "encomiendas",
+    "en comiendas"
+   ],
+   [
+    "delete",
+    "de",
+    ""
+   ],
+   [
+    "delete",
+    "ese mismo estudio una familia recibía en promedio unos ciento quince",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "delete",
+    "ciento cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "esa encuesta alrededor de tres de cada diez",
+    ""
+   ]
+  ]
+ },
+ "02_giro_t3": {
+  "segundos": 95.1,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "güéstern iúnion",
+    "wester union"
+   ],
+   [
+    "replace",
+    "recién",
+    "recén"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "mónei órders",
+    "money orders"
+   ],
+   [
+    "replace",
+    "unas dieciséis",
+    "una"
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "encomiendas",
+    "en comiendas"
+   ],
+   [
+    "delete",
+    "en",
+    ""
+   ],
+   [
+    "delete",
+    "ciento quince",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "cincuenta o sesenta",
+    "o"
+   ],
+   [
+    "delete",
+    "ciento cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "con parientes",
+    "compañientes"
+   ]
+  ]
+ }
+}
