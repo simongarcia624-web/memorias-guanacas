@@ -36,10 +36,18 @@ for s in v["secciones"]:
 for t in p.get("extra", []): tomas[t["nombre"]] = dict(img=t["nombre"], tipo=t["tipo"], prompt=t["prompt"])
 nombres = p.get("nombres") or list(tomas)
 rehacer = set(p.get("rehacer", []))
-for n in nombres + [x for x in rehacer if x not in nombres]:
+# En paralelo (IMG_PARALELO a la vez); ante el límite por minuto (429) generar() espera y reintenta.
+from concurrent.futures import ThreadPoolExecutor
+
+
+def hacer(n):
     ruta = os.path.join(carpeta, n + ".jpg")
-    if os.path.exists(ruta) and n not in rehacer: continue
+    if os.path.exists(ruta) and n not in rehacer: return
     t = tomas[n]
     datos, m = generar(PREFIJO[t["tipo"]] + "\n\n" + t["prompt"])
-    if not datos: log(vid, "FALLO imagen", n); continue
+    if not datos: log(vid, "FALLO imagen", n); return
     Image.open(io.BytesIO(datos)).convert("RGB").save(ruta, quality=93); log(vid, "imagen", n, m)
+
+
+with ThreadPoolExecutor(max_workers=int(os.environ.get("IMG_PARALELO", "4"))) as ex:
+    for f in [ex.submit(hacer, n) for n in nombres + [x for x in rehacer if x not in nombres]]: f.result()

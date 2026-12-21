@@ -22,7 +22,7 @@ T["00_intro"] = [
     E("g_telefono_unico", "Una por cada", "Año 1985. Una sala sencilla de casa salvadoreña: un único teléfono negro de disco sobre una mesita con carpeta tejida, junto a la ventana; nadie en la sala.", "push"),
     A("v_esperan", "Y aun así", 0, rotulo="San Salvador, 1979"),
     E("g_carta_mesa", "con cartas", "Año 1985. Sobre una mesa de madera con mantel plástico, un sobre de correo aéreo con el borde de rayitas rojas y azules, abierto, y una carta escrita a mano doblada al lado.", "push"),
-    F("antel78c", "con colas en ANTEL", rotulo="Cabinas de ANTEL, 1978"),
+    F("antel78c", "con colas en ANTEL", rotulo="Cabinas de ANTEL, 1978", marco=True),
     A("v_usa", "con viajeros", 0, rotulo="El Salvador, 1979"),
     A("v_aero2", "Si vos fuiste", 0, rotulo="Aeropuerto de Ilopango, 1979"),
     A("v_sonrisa", "esta historia también", 0),

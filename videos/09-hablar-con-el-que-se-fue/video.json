@@ -75,7 +75,8 @@
      "img": "antel78c",
      "frase": "con colas en ANTEL",
      "mov": "push",
-     "rotulo": "Cabinas de ANTEL, 1978"
+     "rotulo": "Cabinas de ANTEL, 1978",
+     "marco": true
     },
     {
      "tipo": "A",

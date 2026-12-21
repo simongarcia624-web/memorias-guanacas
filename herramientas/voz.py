@@ -35,16 +35,23 @@ p = pedido(); vid = p["video"]; v = video(vid); cfg = v["voz"]
 if "estilo" not in cfg: cfg["estilo"] = open(os.path.join(RAIZ, "motor", "voz_estilo.txt"), encoding="utf-8").read().strip()
 quiero = set(p.get("secciones") or [s["id"] for s in v["secciones"]])
 carpeta = medios(vid, "voz")
-for sec in v["secciones"]:
-    if sec["id"] not in quiero: continue
-    for k in range(1, p.get("tomas", 3) + 1):
-        ruta = os.path.join(carpeta, f"{sec['id']}_t{k}.wav")
-        if os.path.exists(ruta): continue
-        for intento in range(3):
-            x = sintetizar(sec.get("texto_voz", sec["texto"]), cfg)
-            if x is not None and not cortada(x): break
-            log(vid, sec["id"], "toma descartada (falló o salió cortada)"); x = None
-        if x is None: continue
-        with wave.open(ruta, "wb") as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
-        log(vid, sec["id"], f"toma {k}: {len(x) / SR:.1f} s")
+# En paralelo (VOZ_PARALELO tomas a la vez); el límite por minuto de Google lo absorben los reintentos de sintetizar().
+from concurrent.futures import ThreadPoolExecutor
+
+
+def hacer(sec, k):
+    ruta = os.path.join(carpeta, f"{sec['id']}_t{k}.wav")
+    for intento in range(3):
+        x = sintetizar(sec.get("texto_voz", sec["texto"]), cfg)
+        if x is not None and not cortada(x): break
+        log(vid, sec["id"], "toma descartada (falló o salió cortada)"); x = None
+    if x is None: return
+    with wave.open(ruta, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
+    log(vid, sec["id"], f"toma {k}: {len(x) / SR:.1f} s")
+
+
+trabajos = [(sec, k) for sec in v["secciones"] if sec["id"] in quiero for k in range(1, p.get("tomas", 3) + 1)
+            if not os.path.exists(os.path.join(carpeta, f"{sec['id']}_t{k}.wav"))]
+with ThreadPoolExecutor(max_workers=int(os.environ.get("VOZ_PARALELO", "6"))) as ex:
+    for f in [ex.submit(hacer, s, k) for s, k in trabajos]: f.result()
