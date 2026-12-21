@@ -123,169 +123,39 @@
   "segundos": 85.6,
   "diferencias": [
    [
-    "delete",
-    "diez",
-    ""
+    "replace",
+    "número diez",
+    "ndes"
    ],
    [
-    "delete",
-    "cincuenta y nueve",
-    ""
-   ],
-   [
-    "delete",
-    "otro",
-    ""
-   ],
-   [
-    "delete",
-    "ochenta y seis",
-    ""
+    "insert",
+    "",
+    "ndes"
    ],
    [
     "replace",
-    "cómo",
-    "como"
+    "y",
+    "ispherey"
    ],
    [
-    "delete",
-    "noventa",
-    ""
-   ],
-   [
-    "replace",
-    "lárri síms",
-    "larry simms"
+    "insert",
+    "",
+    "ndes"
    ],
    [
     "replace",
     "bitúin de láins",
-    "between the lines"
+    "ndes"
+   ],
+   [
+    "insert",
+    "",
+    "mil novecientos ochenta y ocho"
    ],
    [
     "replace",
     "les",
     "le"
-   ],
-   [
-    "replace",
-    "guarda",
-    "guarde"
-   ],
-   [
-    "replace",
-    "este",
-    "éste"
-   ]
-  ]
- },
- "10_carta_t4": {
-  "segundos": 85.9,
-  "diferencias": [
-   [
-    "delete",
-    "número diez",
-    ""
-   ],
-   [
-    "delete",
-    "cincuenta y nueve",
-    ""
-   ],
-   [
-    "delete",
-    "ochenta y seis",
-    ""
-   ],
-   [
-    "replace",
-    "comienzos de los noventa",
-    "comienzo de los"
-   ],
-   [
-    "replace",
-    "lárri síms",
-    "larry sims"
-   ],
-   [
-    "replace",
-    "bitúin de láins",
-    "between the lines"
-   ],
-   [
-    "replace",
-    "guarda esas",
-    "guardes las"
-   ]
-  ]
- },
- "10_carta_t5": {
-  "segundos": 88.7,
-  "diferencias": [
-   [
-    "replace",
-    "número diez",
-    "diox"
-   ],
-   [
-    "replace",
-    "lejos",
-    "legos"
-   ],
-   [
-    "delete",
-    "cincuenta y nueve",
-    ""
-   ],
-   [
-    "delete",
-    "ochenta y seis",
-    ""
-   ],
-   [
-    "replace",
-    "cómo",
-    "como"
-   ],
-   [
-    "replace",
-    "ves de",
-    "vende"
-   ],
-   [
-    "replace",
-    "comienzos de los noventa",
-    "comienzo de los"
-   ],
-   [
-    "replace",
-    "lárri síms",
-    "larry sims"
-   ],
-   [
-    "replace",
-    "bitúin de láins entre líneas",
-    "between the lines"
-   ]
-  ]
- },
- "10_carta_t6": {
-  "segundos": 92.9,
-  "diferencias": [
-   [
-    "delete",
-    "número diez la carta por avión durante años la carta fue la forma de saber del",
-    ""
-   ],
-   [
-    "replace",
-    "bitúin de láins",
-    "between the lines"
-   ],
-   [
-    "replace",
-    "guarda",
-    "guarde"
    ]
   ]
  }
