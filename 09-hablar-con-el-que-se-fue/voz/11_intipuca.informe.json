@@ -1,0 +1,127 @@
+{
+ "11_intipuca_t1": {
+  "segundos": 89.7,
+  "diferencias": [
+   [
+    "delete",
+    "número once",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "sigfredo",
+    "siegfredo"
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "replace",
+    "síti",
+    "city"
+   ],
+   [
+    "delete",
+    "cinco mil",
+    ""
+   ]
+  ]
+ },
+ "11_intipuca_t2": {
+  "segundos": 67.2,
+  "diferencias": [
+   [
+    "replace",
+    "once intipucá",
+    "intípuca"
+   ],
+   [
+    "replace",
+    "intipucá",
+    "intípuca"
+   ],
+   [
+    "replace",
+    "sesenta",
+    "a"
+   ],
+   [
+    "replace",
+    "las noticias",
+    "la noticia"
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "estadio",
+    ""
+   ],
+   [
+    "replace",
+    "intipucá síti",
+    "intipuca city"
+   ],
+   [
+    "delete",
+    "cinco mil",
+    ""
+   ]
+  ]
+ },
+ "11_intipuca_t3": {
+  "segundos": 70.9,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "estadio",
+    ""
+   ],
+   [
+    "replace",
+    "intipucá síti",
+    "intipuca city"
+   ],
+   [
+    "delete",
+    "cinco mil",
+    ""
+   ]
+  ]
+ }
+}
