@@ -18,7 +18,7 @@ Las fuentes con enlace están en `investigacion/01_datos.md`.
 | 10 | "Coloso de Monserrat" | EDH; stadiumdb | A |
 | 9 | Alianza ganó la Copa en 1967 | EDH; RSSSF | A |
 | 9 | Águila 1976: le ganó al Diriangén, y en semis, al León | Wikipedia (1976 Champions' Cup); EDH ?p=92198 | A |
-| 9 | final con el Robinhood a comienzos de 1977; ida 5-1; 8-2 en el global | Wikipedia; EDH ?p=1137460; Concacaf | A |
+| 9 | final con el Robinhood en febrero de 1977; ida 5-1 en el Cuscatlán (13/2/1977) | Wikipedia (1976 Champions' Cup); betexplorer | A (se sacó el global: las fuentes no coinciden en el resultado de la vuelta) |
 | 9 | Cisco Díaz, del cantón El Tecomatal | EDH ?p=1185473 (entrevista a Neto Neto); Wikipedia (Ismael Díaz) | M |
 | 9 | campeón de liga 1975-76: 3-1 al Alianza | Wikipedia | M |
 | 8 | final de 1979 con el Jong Colombia: 1-1 de visita y 7-1 en el Cuscatlán el 29/12/1979; 8-2 en el global | RSSSF; Concacaf; EDH ?p=1190635 | A |

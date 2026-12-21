@@ -49,7 +49,7 @@ La Copa de Campeones de la Concacaf juntaba a los mejores clubes de Norteaméric
 
 En la edición de 1976, el Águila le ganó la serie al Diriangén de Nicaragua, y en la semifinal dejó afuera al León de México. [RÓTULO: Copa de Campeones de la Concacaf 1976]
 
-La final fue contra el Robinhood de Surinam, y se jugó a comienzos de 1977. En la ida, el Águila ganó cinco a uno. En el global, ocho a dos. [RÓTULO: Águila campeón · 8 a 2 en el global · Robinhood (Surinam)]
+La final fue contra el Robinhood de Surinam, y se jugó a comienzos de 1977. En la ida, el Águila ganó cinco a uno. Y la copa se quedó en San Miguel. [RÓTULO: Águila 5 – Robinhood 1 · Estadio Cuscatlán, febrero de 1977]
 
 En ese equipo jugaba Ismael Díaz, el Cisco. Lo habían encontrado en un cantón de Oriente, El Tecomatal, como a tantos jugadores de la época: los técnicos salían a los pueblos a buscar talento.
 
