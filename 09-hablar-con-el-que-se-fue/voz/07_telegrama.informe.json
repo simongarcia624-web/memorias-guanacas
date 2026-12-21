@@ -6,6 +6,11 @@
     "replace",
     "número siete",
     "no"
+   ],
+   [
+    "replace",
+    "tenía",
+    "tenia"
    ]
   ]
  },
@@ -13,9 +18,9 @@
   "segundos": 47.7,
   "diferencias": [
    [
-    "replace",
+    "delete",
     "número siete",
-    "no"
+    ""
    ]
   ]
  },
@@ -23,24 +28,9 @@
   "segundos": 46.0,
   "diferencias": [
    [
-    "delete",
-    "siete",
-    ""
-   ],
-   [
-    "delete",
-    "veinte",
-    ""
-   ],
-   [
     "replace",
-    "a antel",
-    "ante él"
-   ],
-   [
-    "delete",
-    "importante",
-    ""
+    "muchas familias",
+    "mucha familia"
    ]
   ]
  }
