@@ -11,11 +11,6 @@
     "delete",
     "primero",
     ""
-   ],
-   [
-    "delete",
-    "a",
-    ""
    ]
   ]
  },
@@ -23,24 +18,9 @@
   "segundos": 53.9,
   "diferencias": [
    [
-    "replace",
-    "número",
-    "inumero"
-   ],
-   [
-    "replace",
-    "que",
-    "ique"
-   ],
-   [
-    "replace",
-    "en",
-    "tattoen"
-   ],
-   [
-    "replace",
-    "tenía",
-    "tenia"
+    "delete",
+    "número uno",
+    ""
    ],
    [
     "replace",
@@ -48,19 +28,9 @@
     "la llamada"
    ],
    [
-    "replace",
-    "esperadas",
-    "esperada"
-   ],
-   [
-    "delete",
-    "veinticuatro",
-    ""
-   ],
-   [
-    "delete",
-    "primero",
-    ""
+    "insert",
+    "",
+    "suscríbete"
    ]
   ]
  },
@@ -68,29 +38,14 @@
   "segundos": 51.3,
   "diferencias": [
    [
-    "replace",
-    "número",
-    "lumero"
-   ],
-   [
     "insert",
     "",
-    "lol"
+    "chnitto"
    ],
    [
     "replace",
     "las llamadas",
-    "mellaba la llamada"
-   ],
-   [
-    "delete",
-    "veinticuatro",
-    ""
-   ],
-   [
-    "delete",
-    "primero",
-    ""
+    "me llova la llamada"
    ]
   ]
  }
