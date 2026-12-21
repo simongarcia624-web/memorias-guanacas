@@ -154,7 +154,15 @@
      "tipo": "F",
      "img": "panini70_1",
      "frase": "Antes de ver",
-     "mov": "push"
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
     },
     {
      "tipo": "F",
@@ -179,7 +187,15 @@
      "tipo": "F",
      "img": "panini70_2",
      "frase": "Ahí estaban",
-     "mov": "lento"
+     "mov": "lento",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
     },
     {
      "tipo": "F",
@@ -308,7 +324,15 @@
      "img": "cusca76_hem1",
      "frase": "Se estrenó",
      "mov": "lento",
-     "rotulo": "El Diario de Hoy, julio de 1976"
+     "rotulo": "El Diario de Hoy, julio de 1976",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
     },
     {
      "tipo": "F",
@@ -371,7 +395,15 @@
      "img": "cusca76_hem3",
      "frase": "Según el diario",
      "mov": "lento",
-     "rotulo": "El Diario de Hoy, julio de 1976"
+     "rotulo": "El Diario de Hoy, julio de 1976",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
     },
     {
      "tipo": "F",
@@ -579,7 +611,15 @@
      "img": "haiti69",
      "frase": "Para llegar a México",
      "mov": "lento",
-     "rotulo": "El Diario de Hoy, septiembre de 1969"
+     "rotulo": "El Diario de Hoy, septiembre de 1969",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
     },
     {
      "tipo": "F",
@@ -607,6 +647,14 @@
      "z": [
       1.1,
       1.2
+     ],
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
      ]
     },
     {
@@ -785,7 +833,15 @@
      "img": "haiti69",
      "frase": "el mismo que había hecho",
      "mov": "lento",
-     "rotulo": "El Diario de Hoy, septiembre de 1969"
+     "rotulo": "El Diario de Hoy, septiembre de 1969",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
     },
     {
      "tipo": "A",
@@ -965,7 +1021,15 @@
      "img": "huezo_magico",
      "frase": "Cuando terminó",
      "mov": "push",
-     "rotulo": "\"Pájaro\" Huezo y \"Mágico\" González en España"
+     "rotulo": "\"Pájaro\" Huezo y \"Mágico\" González en España",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
     },
     {
      "tipo": "A",
@@ -996,7 +1060,15 @@
      "img": "chelona_leon",
      "frase": "siguió su camino",
      "mov": "push",
-     "rotulo": "\"Chelona\" Rodríguez en el León de México"
+     "rotulo": "\"Chelona\" Rodríguez en el León de México",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
     },
     {
      "tipo": "F",
