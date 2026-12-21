@@ -1,0 +1,47 @@
+{
+ "07_telegrama_t1": {
+  "segundos": 42.7,
+  "diferencias": [
+   [
+    "replace",
+    "número siete",
+    "no"
+   ]
+  ]
+ },
+ "07_telegrama_t2": {
+  "segundos": 47.7,
+  "diferencias": [
+   [
+    "replace",
+    "número siete",
+    "no"
+   ]
+  ]
+ },
+ "07_telegrama_t3": {
+  "segundos": 46.0,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "a antel",
+    "ante él"
+   ],
+   [
+    "delete",
+    "importante",
+    ""
+   ]
+  ]
+ }
+}
