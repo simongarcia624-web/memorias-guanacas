@@ -1,0 +1,427 @@
+{
+ "09_telefono_t1": {
+  "segundos": 88.9,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y nueve mil",
+    ""
+   ],
+   [
+    "delete",
+    "ciento veinticinco mil",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "trescientas mil",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "antel pasaba en la tele un",
+    "su"
+   ],
+   [
+    "replace",
+    "que hoy da risa una",
+    "de todos hablaban por teléfono desde la comodidad de la casa la"
+   ],
+   [
+    "replace",
+    "se colgaba del teléfono a contar chismes y la voz de antel la interrumpía",
+    "en el sillón de la sala el señor en la oficina la muchacha que se reía con el teléfono en la oreja"
+   ],
+   [
+    "replace",
+    "en cambio el problema",
+    "esa escena"
+   ],
+   [
+    "replace",
+    "otro no tener teléfono",
+    "de comercial"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ },
+ "09_telefono_t2": {
+  "segundos": 83.9,
+  "diferencias": [
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "ciento veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "trescientas",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "antel pasaba en la tele un",
+    "su"
+   ],
+   [
+    "replace",
+    "que hoy da risa una",
+    "de todos hablaban por teléfono desde la comodidad de la casa la"
+   ],
+   [
+    "replace",
+    "se colgaba del teléfono a contar chismes y la voz de antel la interrumpía",
+    "en el sillón de la sala el señor en la oficina la muchacha que se reía con el teléfono en la oreja"
+   ],
+   [
+    "replace",
+    "en cambio el problema",
+    "esa escena"
+   ],
+   [
+    "replace",
+    "otro no tener teléfono",
+    "de comercial"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ },
+ "09_telefono_t3": {
+  "segundos": 84.9,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "un",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y nueve mil",
+    ""
+   ],
+   [
+    "delete",
+    "ciento veinticinco mil",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "trescientas mil",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "antel pasaba en la tele un",
+    "su"
+   ],
+   [
+    "replace",
+    "que hoy da risa una",
+    "de todos hablaban por teléfono desde la comodidad de la casa la"
+   ],
+   [
+    "replace",
+    "se colgaba del teléfono a contar chismes y la voz de antel la interrumpía",
+    "en el sillón de la sala el señor en la oficina la muchacha que se reía con el teléfono en la oreja"
+   ],
+   [
+    "replace",
+    "en cambio el problema",
+    "esa escena"
+   ],
+   [
+    "replace",
+    "otro no tener teléfono",
+    "de comercial"
+   ]
+  ]
+ },
+ "09_telefono_t4": {
+  "segundos": 88.9,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y nueve mil",
+    ""
+   ],
+   [
+    "delete",
+    "ciento veinticinco mil",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "trescientas mil",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "interrumpía",
+    "interruntía"
+   ],
+   [
+    "delete",
+    "llegaban",
+    ""
+   ]
+  ]
+ },
+ "09_telefono_t5": {
+  "segundos": 80.7,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y nueve mil",
+    ""
+   ],
+   [
+    "delete",
+    "ciento veinticinco mil",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "trescientas mil",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "antel",
+    "ante"
+   ],
+   [
+    "replace",
+    "había",
+    "vi"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "volvía",
+    "volví"
+   ]
+  ]
+ },
+ "09_telefono_t6": {
+  "segundos": 92.7,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "replace",
+    "setenta",
+    "setentas"
+   ],
+   [
+    "replace",
+    "había",
+    "habían"
+   ],
+   [
+    "delete",
+    "treinta y ocho",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "de",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "ciento veinticinco",
+    ""
+   ],
+   [
+    "replace",
+    "noventa",
+    "noventas"
+   ],
+   [
+    "delete",
+    "trescientas",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ]
+  ]
+ }
+}
