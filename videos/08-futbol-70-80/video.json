@@ -183,6 +183,24 @@
     },
     {
      "tipo": "F",
+     "img": "panini70_2",
+     "frase": "Salvador Mariona",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.32
+     ]
+    },
+    {
+     "tipo": "F",
      "img": "panini82_2",
      "frase": "años después",
      "mov": "push",
@@ -236,7 +254,13 @@
      "clip": "m82_hun_a",
      "frase": "después vino el partido",
      "desde": 14,
-     "rotulo": "Elche, 1982"
+     "rotulo": "Elche, 1982",
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     }
    ],
    "numero": 11,
@@ -255,14 +279,29 @@
      "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA NI EN UNA CALLE: año 1974, vista amplia desde lejos de la construcción de un enorme estadio de fútbol de concreto en una colina de San Salvador: graderías curvas de concreto gris a medio construir, andamios de madera, grúas y obreros pequeños a lo lejos; volcán al fondo, cielo azul con nubes. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
-     "tipo": "E",
-     "img": "g_obra",
+     "tipo": "F",
+     "img": "cusca76_hem1",
      "frase": "Hasta entonces",
      "mov": "lento",
      "z": [
-      1.2,
-      1.3
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.33
      ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g80_hon",
+     "frase": "para los partidos",
+     "desde": 40,
+     "rotulo": "Estadio Cuscatlán, 1980"
     },
     {
      "tipo": "F",
@@ -311,10 +350,46 @@
     },
     {
      "tipo": "F",
+     "img": "cusca76_hem1",
+     "frase": "Ramón",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.2
+     ],
+     "c1": [
+      0.5,
+      0.22
+     ]
+    },
+    {
+     "tipo": "F",
      "img": "cusca76_hem3",
      "frase": "Según el diario",
      "mov": "lento",
      "rotulo": "El Diario de Hoy, julio de 1976"
+    },
+    {
+     "tipo": "F",
+     "img": "cusca76_hem3",
+     "frase": "Aguantó casi",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.7
+     ],
+     "c1": [
+      0.5,
+      0.68
+     ]
     },
     {
      "tipo": "F",
@@ -368,6 +443,24 @@
     {
      "tipo": "F",
      "img": "aguila76",
+     "frase": "semifinal",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.3,
+      0.4
+     ],
+     "c1": [
+      0.32,
+      0.4
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "aguila76",
      "frase": "La final fue",
      "mov": "push",
      "rotulo": "Águila, campeón de la Concacaf · febrero de 1977",
@@ -383,6 +476,13 @@
       0.55,
       0.4
      ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_sanmiguel77",
+     "frase": "Y la copa se quedó",
+     "mov": "push",
+     "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: año 1977, noche en una calle de San Miguel, El Salvador: aficionados salvadoreños celebran un campeonato de fútbol con banderas anaranjadas y negras, bocinas de carro y alegría; un pick-up con gente en la palangana; luz de faroles. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -480,6 +580,24 @@
      "frase": "Para llegar a México",
      "mov": "lento",
      "rotulo": "El Diario de Hoy, septiembre de 1969"
+    },
+    {
+     "tipo": "F",
+     "img": "panini70_1",
+     "frase": "Ganamos",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "c0": [
+      0.5,
+      0.45
+     ],
+     "c1": [
+      0.5,
+      0.47
+     ]
     },
     {
      "tipo": "F",
@@ -813,6 +931,18 @@
     },
     {
      "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "Jugó los tres",
+     "desde": 20,
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
+    },
+    {
+     "tipo": "A",
      "clip": "m82_arg_b",
      "frase": "le tocó marcar",
      "desde": 10,
@@ -822,7 +952,13 @@
      "tipo": "A",
      "clip": "m82_hun_a",
      "frase": "Al lado tenía",
-     "desde": 118
+     "desde": 118,
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     },
     {
      "tipo": "F",
@@ -830,6 +966,18 @@
      "frase": "Cuando terminó",
      "mov": "push",
      "rotulo": "\"Pájaro\" Huezo y \"Mágico\" González en España"
+    },
+    {
+     "tipo": "A",
+     "clip": "magico_cadiz",
+     "frase": "El Mágico, la Chelona",
+     "desde": 60,
+     "recorte": [
+      0.12,
+      0.02,
+      0.88,
+      0.98
+     ]
     },
     {
      "tipo": "A",
@@ -858,11 +1006,25 @@
      "z": [
       1.25,
       1.35
+     ],
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.32
      ]
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_bel",
+     "frase": "Y después del Mundial",
+     "desde": 120
     }
    ],
    "numero": 4,
-   "titulo": "los que se fueron a Europa",
+   "titulo": "la Chelona y el Pájaro",
    "texto_voz": "Número cuatro: la Chelona y el Pájaro.\n\nCuando la Selecta llegó a España, uno de sus jugadores ya vivía en Europa: Jaime Rodríguez, la Chelona. Estaba en el Báyer Uérdinguen, de Alemania.\n\nFue el único salvadoreño que llegó a un Mundial jugando en un club del extranjero. Jugó los tres partidos. Y en el último le tocó marcar a Maradona.\n\nAl lado tenía a Norberto Huezo, el Pájaro. A Huezo lo descubrió Pipo Rodríguez en un partido contra el colegio Don Bosco, y se lo llevó con dieciséis años.\n\nCuando terminó el Mundial, varios se quedaron en España a escuchar ofertas: el Mágico, la Chelona, el Pájaro y Éver Hernández.\n\nEl Cádiz quería a dos: al Mágico y a la Chelona. Pero los alemanes no soltaron a la Chelona, y el Mágico se fue solo. La Chelona siguió su camino en México, en el León y en el Atlas, y hasta en Finlandia. El Pájaro jugó en España, en el Palencia y en el Cartagena.\n\nEran amigos dentro y fuera de la cancha. Y después del Mundial, cada uno se fue a buscar su suerte lejos de casa.",
    "placa_img": "chelona82"
   },
@@ -881,13 +1043,25 @@
      "clip": "m82_hun_a",
      "frase": "Los propios jugadores",
      "desde": 6,
-     "rotulo": "Elche, 15 de junio de 1982"
+     "rotulo": "Elche, 15 de junio de 1982",
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     },
     {
      "tipo": "A",
      "clip": "m82_hun_a",
      "frase": "Y la lista",
-     "desde": 10
+     "desde": 10,
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     },
     {
      "tipo": "F",
@@ -899,7 +1073,13 @@
      "tipo": "A",
      "clip": "m82_hun_a",
      "frase": "Zapata ni siquiera",
-     "desde": 146
+     "desde": 146,
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     },
     {
      "tipo": "F",
@@ -921,19 +1101,37 @@
      "clip": "m82_hun_a",
      "frase": "El debut fue",
      "desde": 2,
-     "rotulo": "Hungría – El Salvador · Elche, 15 de junio de 1982"
+     "rotulo": "Hungría – El Salvador · Elche, 15 de junio de 1982",
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     },
     {
      "tipo": "A",
      "clip": "m82_hun_a",
      "frase": "Ese día cayeron",
-     "desde": 40
+     "desde": 40,
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     },
     {
      "tipo": "A",
      "clip": "m82_hun_a",
      "frase": "Pero cuando el partido",
-     "desde": 90
+     "desde": 90,
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     },
     {
      "tipo": "F",
@@ -1030,7 +1228,13 @@
      "tipo": "A",
      "clip": "m82_hun_a",
      "frase": "En España",
-     "desde": 60
+     "desde": 60,
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     },
     {
      "tipo": "A",
@@ -1085,7 +1289,19 @@
      "tipo": "F",
      "img": "huezo_magico",
      "frase": "Volvió al FAS",
-     "mov": "lento"
+     "mov": "lento",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.32
+     ],
+     "z": [
+      1.1,
+      1.2
+     ]
     },
     {
      "tipo": "F",
@@ -1131,7 +1347,13 @@
      "tipo": "A",
      "clip": "m82_hun_a",
      "frase": "un gol en Elche",
-     "desde": 118
+     "desde": 118,
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ]
     },
     {
      "tipo": "E",
