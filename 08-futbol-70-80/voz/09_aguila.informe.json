@@ -34,18 +34,13 @@
    ],
    [
     "delete",
-    "uno",
+    "uno y la copa se quedó",
     ""
    ],
    [
-    "delete",
-    "ocho",
-    ""
-   ],
-   [
-    "delete",
-    "dos",
-    ""
+    "replace",
+    "san miguel",
+    "el global a"
    ],
    [
     "delete",
@@ -63,9 +58,9 @@
   "segundos": 73.5,
   "diferencias": [
    [
-    "delete",
-    "nueve",
-    ""
+    "replace",
+    "la",
+    "houettela"
    ],
    [
     "replace",
@@ -73,19 +68,9 @@
     "campeón"
    ],
    [
-    "delete",
-    "a",
-    ""
-   ],
-   [
     "replace",
     "setenta",
-    "s"
-   ],
-   [
-    "replace",
-    "al diriangén",
-    "aldirianjen"
+    "setentas"
    ],
    [
     "replace",
@@ -99,37 +84,22 @@
    ],
    [
     "delete",
-    "cinco",
-    ""
-   ],
-   [
-    "delete",
-    "uno",
-    ""
-   ],
-   [
-    "delete",
-    "ocho",
-    ""
-   ],
-   [
-    "delete",
-    "dos",
+    "y la copa se quedó",
     ""
    ],
    [
     "replace",
-    "cisco",
-    "sisco"
+    "san miguel",
+    "el global ocho a dos"
    ],
    [
     "delete",
-    "tres",
+    "oriente",
     ""
    ],
    [
     "replace",
-    "uno al",
+    "al",
     "a la"
    ]
   ]
@@ -169,17 +139,62 @@
    ],
    [
     "delete",
+    "uno y la copa se quedó",
+    ""
+   ],
+   [
+    "replace",
+    "san miguel",
+    "el global a"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "uno al",
+    "a la"
+   ]
+  ]
+ },
+ "09_aguila_t4": {
+  "segundos": 63.6,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "componente"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "en",
+    "componenteen"
+   ],
+   [
+    "replace",
+    "róbinjud",
+    "robin hood"
+   ],
+   [
+    "replace",
+    "comienzos",
+    "comienzo"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
     "uno",
-    ""
-   ],
-   [
-    "delete",
-    "ocho",
-    ""
-   ],
-   [
-    "delete",
-    "dos",
     ""
    ],
    [
@@ -191,6 +206,91 @@
     "replace",
     "uno al",
     "a la"
+   ]
+  ]
+ },
+ "09_aguila_t5": {
+  "segundos": 62.9,
+  "diferencias": [
+   [
+    "replace",
+    "la",
+    "houettela"
+   ],
+   [
+    "replace",
+    "en",
+    "ern"
+   ],
+   [
+    "replace",
+    "la",
+    "houettela"
+   ],
+   [
+    "replace",
+    "róbinjud",
+    "robin hood"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "uno al",
+    "la"
+   ]
+  ]
+ },
+ "09_aguila_t6": {
+  "segundos": 68.1,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "róbinjud",
+    "robin hood"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "uno al",
+    "la"
    ]
   ]
  }
