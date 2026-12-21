@@ -1,0 +1,282 @@
+{
+ "00_intro_t1": {
+  "segundos": 55.9,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "alguien salía corriendo a buscar a la mamá"
+   ],
+   [
+    "delete",
+    "corriendo",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "en"
+   ],
+   [
+    "replace",
+    "tenía",
+    "había"
+   ],
+   [
+    "insert",
+    "",
+    "para más de cuatro millones y medio de personas"
+   ],
+   [
+    "insert",
+    "",
+    "línea"
+   ],
+   [
+    "replace",
+    "tantos",
+    "tanto"
+   ],
+   [
+    "replace",
+    "aun así",
+    "en esos mismos años cientos de miles se fueron al norte"
+   ],
+   [
+    "replace",
+    "para hablar con el que se fue",
+    "igual"
+   ],
+   [
+    "replace",
+    "si vos fuiste el",
+    "que a veces llegaban y a veces no este video es para los"
+   ],
+   [
+    "replace",
+    "fue o el",
+    "quedaron esperando y para los"
+   ],
+   [
+    "replace",
+    "quedó esperando esta",
+    "fueron las dos mitades de la misma"
+   ],
+   [
+    "replace",
+    "también es tuya",
+    "con datos comprobados e imágenes de la época"
+   ]
+  ]
+ },
+ "00_intro_t2": {
+  "segundos": 53.7,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "alguien salía corriendo a buscar a la mamá"
+   ],
+   [
+    "delete",
+    "corriendo",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "en"
+   ],
+   [
+    "replace",
+    "tenía",
+    "había"
+   ],
+   [
+    "insert",
+    "",
+    "para más de cuatro millones y medio de personas"
+   ],
+   [
+    "insert",
+    "",
+    "línea"
+   ],
+   [
+    "replace",
+    "aun así las familias",
+    "en esos mismos años cientos de miles se fueron al norte la familia"
+   ],
+   [
+    "replace",
+    "para hablar con el que se fue",
+    "igual"
+   ],
+   [
+    "replace",
+    "si vos fuiste el",
+    "que a veces llegaban y a veces no este video es para los"
+   ],
+   [
+    "replace",
+    "fue o el",
+    "quedaron esperando y para los"
+   ],
+   [
+    "replace",
+    "quedó esperando esta",
+    "fueron las dos mitades de la misma"
+   ],
+   [
+    "replace",
+    "también es tuya",
+    "con datos comprobados e imágenes de la época"
+   ]
+  ]
+ },
+ "00_intro_t3": {
+  "segundos": 56.7,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "alguien salía corriendo a buscar a la mamá"
+   ],
+   [
+    "delete",
+    "corriendo",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "en"
+   ],
+   [
+    "replace",
+    "tenía",
+    "había"
+   ],
+   [
+    "insert",
+    "",
+    "para más de cuatro millones y medio de personas"
+   ],
+   [
+    "insert",
+    "",
+    "línea"
+   ],
+   [
+    "replace",
+    "tantos",
+    "tanto"
+   ],
+   [
+    "replace",
+    "aun así",
+    "en esos mismos años cientos de miles se fueron al norte"
+   ],
+   [
+    "replace",
+    "para hablar con el que se fue",
+    "igual"
+   ],
+   [
+    "replace",
+    "si vos fuiste el",
+    "que a veces llegaban y a veces no este video es para los"
+   ],
+   [
+    "replace",
+    "fue o el",
+    "quedaron esperando y para los"
+   ],
+   [
+    "replace",
+    "quedó esperando esta",
+    "fueron las dos mitades de la misma"
+   ],
+   [
+    "replace",
+    "también es tuya",
+    "con datos comprobados e imágenes de la época"
+   ]
+  ]
+ },
+ "00_intro_t4": {
+  "segundos": 38.1,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "nda"
+   ],
+   [
+    "insert",
+    "",
+    "nda"
+   ],
+   [
+    "replace",
+    "tenía",
+    "tenia"
+   ],
+   [
+    "replace",
+    "tantos",
+    "tanto"
+   ],
+   [
+    "insert",
+    "",
+    "nda"
+   ]
+  ]
+ },
+ "00_intro_t5": {
+  "segundos": 35.4,
+  "diferencias": [
+   [
+    "replace",
+    "unas",
+    "una"
+   ],
+   [
+    "replace",
+    "aun",
+    "aún"
+   ]
+  ]
+ },
+ "00_intro_t6": {
+  "segundos": 31.9,
+  "diferencias": [
+   [
+    "replace",
+    "se paraba",
+    "separaba"
+   ],
+   [
+    "replace",
+    "sesenta y tantos",
+    "sesentitantos"
+   ],
+   [
+    "replace",
+    "aun",
+    "aún"
+   ],
+   [
+    "replace",
+    "las familias",
+    "la familia"
+   ],
+   [
+    "delete",
+    "quedó",
+    ""
+   ]
+  ]
+ }
+}
