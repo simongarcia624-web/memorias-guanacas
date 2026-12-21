@@ -41,6 +41,11 @@ from concurrent.futures import ThreadPoolExecutor
 
 
 def hacer(n):
+    try: _hacer(n)
+    except Exception as e: log(vid, 'ERROR', repr(e)[:200])
+
+
+def _hacer(n):
     ruta = os.path.join(carpeta, n + ".jpg")
     if os.path.exists(ruta) and n not in rehacer: return
     t = tomas[n]

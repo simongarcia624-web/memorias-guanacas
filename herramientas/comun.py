@@ -17,12 +17,16 @@ def medios(vid, *sub):
     p = os.path.join(RAIZ, "medios", vid, *sub); os.makedirs(p, exist_ok=True); return p
 
 
+import threading
 _cred = [None]
+_cred_lock = threading.Lock()   # voz e imágenes piden en paralelo: un solo hilo crea/renueva la credencial
 def cabeceras():
-    if _cred[0] is None:
-        _cred[0], _ = google.auth.default(scopes=["https://www.googleapis.com/auth/cloud-platform"])
-    if not _cred[0].valid: _cred[0].refresh(Request())
-    return {"Authorization": "Bearer " + _cred[0].token, "x-goog-user-project": PROYECTO, "Content-Type": "application/json"}
+    with _cred_lock:
+        if _cred[0] is None:
+            _cred[0], _ = google.auth.default(scopes=["https://www.googleapis.com/auth/cloud-platform"])
+        if not _cred[0].valid: _cred[0].refresh(Request())
+        token = _cred[0].token
+    return {"Authorization": "Bearer " + token, "x-goog-user-project": PROYECTO, "Content-Type": "application/json"}
 
 
 def log(vid, *a):

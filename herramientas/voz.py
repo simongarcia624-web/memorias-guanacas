@@ -40,6 +40,11 @@ from concurrent.futures import ThreadPoolExecutor
 
 
 def hacer(sec, k):
+    try: _hacer(sec, k)
+    except Exception as e: log(vid, 'ERROR', repr(e)[:200])
+
+
+def _hacer(sec, k):
     ruta = os.path.join(carpeta, f"{sec['id']}_t{k}.wav")
     for intento in range(3):
         x = sintetizar(sec.get("texto_voz", sec["texto"]), cfg)
