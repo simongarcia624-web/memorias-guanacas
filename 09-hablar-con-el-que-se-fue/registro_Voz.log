@@ -1,0 +1,63 @@
+20:01:17 00_intro toma descartada (falló o salió cortada)
+20:01:52 00_intro toma 1: 55.9 s
+20:02:26 00_intro toma 2: 53.7 s
+20:03:00 00_intro toma 3: 56.7 s
+20:03:35 12_noticia toma 1: 55.3 s
+20:04:07 12_noticia toma descartada (falló o salió cortada)
+20:04:39 12_noticia toma 2: 49.3 s
+20:05:13 12_noticia toma descartada (falló o salió cortada)
+20:05:47 12_noticia toma 3: 55.5 s
+20:06:41 11_intipuca toma 1: 89.7 s
+20:07:26 11_intipuca toma descartada (falló o salió cortada)
+20:08:07 11_intipuca toma descartada (falló o salió cortada)
+20:08:48 11_intipuca toma 2: 67.2 s
+20:09:30 11_intipuca toma 3: 70.9 s
+20:10:28 10_carta toma 1: 93.1 s
+20:11:21 10_carta toma 2: 90.7 s
+20:12:12 10_carta toma 3: 85.6 s
+20:13:03 09_telefono toma 1: 88.9 s
+20:13:56 09_telefono toma 2: 83.9 s
+20:14:45 09_telefono toma 3: 84.9 s
+20:15:16 08_florida toma 1: 47.3 s
+20:15:48 08_florida toma descartada (falló o salió cortada)
+20:16:18 08_florida toma 2: 49.0 s
+20:16:50 08_florida toma 3: 51.7 s
+20:17:20 07_telegrama toma descartada (falló o salió cortada)
+20:17:47 07_telegrama toma 1: 42.7 s
+20:18:16 07_telegrama toma 2: 47.7 s
+20:18:45 07_telegrama toma 3: 46.0 s
+20:19:27 06_cola toma 1: 69.3 s
+20:20:07 06_cola toma 2: 62.9 s
+20:20:44 06_cola toma descartada (falló o salió cortada)
+20:21:23 06_cola toma 3: 60.8 s
+20:22:18 05_linea toma descartada (falló o salió cortada)
+20:23:14 05_linea toma 1: 95.3 s
+20:24:12 05_linea toma descartada (falló o salió cortada)
+20:25:12 05_linea toma descartada (falló o salió cortada)
+20:26:09 05_linea toma 2: 90.6 s
+20:27:09 05_linea toma 3: 96.9 s
+20:28:31 04_viajero toma 1: 134.5 s
+20:29:45 04_viajero toma descartada (falló o salió cortada)
+20:30:58 04_viajero toma 2: 123.3 s
+20:32:21 04_viajero toma descartada (falló o salió cortada)
+20:33:35 04_viajero toma 3: 119.4 s
+20:34:07 03_vuelo toma 1: 51.4 s
+20:34:38 03_vuelo toma 2: 50.8 s
+20:35:12 03_vuelo toma 3: 51.7 s
+20:36:07 02_giro toma descartada (falló o salió cortada)
+20:37:05 02_giro toma 1: 91.9 s
+20:38:00 02_giro toma descartada (falló o salió cortada)
+20:38:55 02_giro toma 2: 92.8 s
+20:39:50 02_giro toma descartada (falló o salió cortada)
+20:40:46 02_giro toma descartada (falló o salió cortada)
+20:41:45 02_giro toma 3: 95.1 s
+20:42:18 01_meois toma descartada (falló o salió cortada)
+20:42:52 01_meois toma descartada (falló o salió cortada)
+20:43:26 01_meois toma 1: 53.8 s
+20:43:54 01_meois toma descartada (falló o salió cortada)
+20:44:28 01_meois toma 2: 53.9 s
+20:44:58 01_meois toma descartada (falló o salió cortada)
+20:45:32 01_meois toma 3: 51.3 s
+20:46:04 99_cierre toma 1: 54.0 s
+20:46:38 99_cierre toma 2: 56.9 s
+20:47:12 99_cierre toma 3: 53.0 s
