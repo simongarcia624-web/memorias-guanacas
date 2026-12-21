@@ -1,0 +1,6 @@
+# Estado (21/12/2026): EN PAUSA
+Investigación terminada y verificada, guion v4 (~14 min). Se pausó porque quedó por debajo del estándar del canal:
+el archivo real de época es escaso (comercial de ANTEL 1989, Gigante Express y Buscadestinos 1988, noticiero CBS y OPS del terremoto 1986, Huntley 70s, noticiero de Los Ángeles de mediados de los 80)
+y lo más emotivo (precio de la llamada, trámite en ANTEL, casetes, radios con saludos) no tiene fuente verificable.
+Para retomarlo hace falta: hemeroteca de LPG/EDH (tarifas de ANTEL, anuncios), Memoria de ANTEL, más archivo (ver investigacion/05_archivo.md y 06_ronda3.md, sección 8).
+Clips bajados en la PC de Simon: Archivo\Hablar con el que se fue (h01 a h13).
