@@ -1,0 +1,52 @@
+{
+ "00_intro_b_t5": {
+  "segundos": 34.8,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "tele donde el",
+    "teledón del"
+   ],
+   [
+    "replace",
+    "apagaban mil novecientos cincuenta",
+    "pagaban"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ]
+  ]
+ }
+}
