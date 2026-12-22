@@ -1,0 +1,62 @@
+{
+ "05_telefono_t1": {
+  "segundos": 53.1,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "houettenumero"
+   ],
+   [
+    "insert",
+    "",
+    "suscríbete"
+   ]
+  ]
+ },
+ "05_telefono_t2": {
+  "segundos": 56.0,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "doscientas",
+    ""
+   ],
+   [
+    "replace",
+    "esperaba",
+    "esperada"
+   ]
+  ]
+ },
+ "05_telefono_t3": {
+  "segundos": 53.5,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "doscientas",
+    ""
+   ]
+  ]
+ }
+}
