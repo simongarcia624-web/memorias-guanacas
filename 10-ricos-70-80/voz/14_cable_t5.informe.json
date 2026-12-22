@@ -1,0 +1,17 @@
+{
+ "14_cable_t5": {
+  "segundos": 50.2,
+  "diferencias": [
+   [
+    "replace",
+    "movás",
+    "movas"
+   ],
+   [
+    "replace",
+    "siget",
+    "ciget"
+   ]
+  ]
+ }
+}
