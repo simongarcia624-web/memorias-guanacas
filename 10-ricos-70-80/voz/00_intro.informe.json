@@ -58,5 +58,120 @@
     "cientos"
    ]
   ]
+ },
+ "00_intro_t4": {
+  "segundos": 32.3,
+  "diferencias": [
+   [
+    "replace",
+    "apagaban",
+    "pagaban"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "sí",
+    "se"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ]
+  ]
+ },
+ "00_intro_t5": {
+  "segundos": 32.3,
+  "diferencias": [
+   [
+    "replace",
+    "apagaban mil novecientos cincuenta",
+    "pagaban"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ]
+  ]
+ },
+ "00_intro_t6": {
+  "segundos": 30.5,
+  "diferencias": [
+   [
+    "replace",
+    "apagaban mil novecientos cincuenta",
+    "pagaban"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "sí",
+    "se"
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "vos",
+    "voz"
+   ]
+  ]
  }
 }
