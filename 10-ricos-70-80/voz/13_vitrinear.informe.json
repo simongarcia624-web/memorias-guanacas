@@ -1,0 +1,72 @@
+{
+ "13_vitrinear_t1": {
+  "segundos": 60.4,
+  "diferencias": [
+   [
+    "replace",
+    "número trece ir a",
+    "e"
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwarz"
+   ],
+   [
+    "replace",
+    "las vitrinas",
+    "la vitrina"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "son sonate"
+   ],
+   [
+    "replace",
+    "metrocentro",
+    "metro centro"
+   ]
+  ]
+ },
+ "13_vitrinear_t2": {
+  "segundos": 59.1,
+  "diferencias": [
+   [
+    "replace",
+    "número trece ir a vitrinear para",
+    "epara"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ },
+ "13_vitrinear_t3": {
+  "segundos": 62.2,
+  "diferencias": [
+   [
+    "replace",
+    "número trece",
+    "no"
+   ],
+   [
+    "replace",
+    "lo",
+    "los"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ]
+  ]
+ }
+}
