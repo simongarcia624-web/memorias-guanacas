@@ -1,0 +1,32 @@
+{
+ "14_cable_t3": {
+  "segundos": 48.0,
+  "diferencias": [
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "movás",
+    "movas"
+   ],
+   [
+    "replace",
+    "siget",
+    "ciget"
+   ],
+   [
+    "delete",
+    "empresa",
+    ""
+   ]
+  ]
+ }
+}
