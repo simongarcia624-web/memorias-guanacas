@@ -49,3 +49,13 @@
 01:12:06 99_cierre toma 2: 35.3 s
 01:15:57 05_telefono toma descartada (falló o salió cortada)
 01:16:27 05_telefono toma 1: 53.1 s
+01:19:07 03_miami toma 3: 45.8 s
+01:19:13 04_empleada toma descartada (falló o salió cortada)
+01:19:15 04_empleada toma 1: 63.6 s
+01:19:18 04_empleada toma 3: 70.4 s
+01:19:26 03_miami toma 2: 85.2 s
+01:19:26 03_miami toma 1: 85.5 s
+01:19:48 02_carro toma 1: 75.2 s
+01:19:48 04_empleada toma 2: 65.0 s
+01:19:58 02_carro toma 3: 72.7 s
+01:20:01 02_carro toma 2: 84.3 s
