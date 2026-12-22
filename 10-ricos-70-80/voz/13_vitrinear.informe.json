@@ -71,6 +71,16 @@
     "replace",
     "sirs",
     "sears"
+   ],
+   [
+    "replace",
+    "escogía",
+    "escojía"
+   ],
+   [
+    "delete",
+    "decía",
+    ""
    ]
   ]
  },
@@ -78,19 +88,29 @@
   "segundos": 62.2,
   "diferencias": [
    [
-    "replace",
-    "número trece",
-    "no"
+    "delete",
+    "trece",
+    ""
    ],
    [
     "replace",
-    "lo",
-    "los"
+    "shuarts parís",
+    "schwartz paris"
    ],
    [
     "replace",
     "de el",
     "del"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "son sonate"
+   ],
+   [
+    "replace",
+    "sirs",
+    "sears"
    ]
   ]
  },
@@ -98,14 +118,29 @@
   "segundos": 68.7,
   "diferencias": [
    [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
     "replace",
-    "número trece ir",
-    "eir"
+    "shuarts",
+    "schwartz"
+   ],
+   [
+    "replace",
+    "mirar",
+    "minar"
    ],
    [
     "replace",
     "de el",
     "del"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "son sonate"
    ]
   ]
  },
@@ -131,11 +166,6 @@
     "replace",
     "sonsonate",
     "sonzonate"
-   ],
-   [
-    "replace",
-    "sirs",
-    "circe"
    ]
   ]
  },
@@ -143,14 +173,24 @@
   "segundos": 56.2,
   "diferencias": [
    [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
     "replace",
-    "número",
-    "umbanumero"
+    "shuarts parís",
+    "schwartz paris"
    ],
    [
     "replace",
     "las vitrinas",
     "la vitrina"
+   ],
+   [
+    "replace",
+    "solo",
+    "sola"
    ],
    [
     "replace",
@@ -161,11 +201,6 @@
     "replace",
     "sonsonate",
     "son sonate"
-   ],
-   [
-    "replace",
-    "metrocentro",
-    "metro centro"
    ],
    [
     "replace",
