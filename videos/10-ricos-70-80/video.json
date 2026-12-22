@@ -1436,7 +1436,7 @@
     {
      "tipo": "E",
      "img": "g_agencia",
-     "frase": "Y diez años",
+     "frase": "años después",
      "mov": "pull",
      "prompt": "ESTA FOTO ES EN UNA AGENCIA DE CARROS, NO EN UNA CASA: año 1982, sala de ventas de vidrio completamente vacía, piso brillante, un vendedor salvadoreño solo sentado en un escritorio. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },

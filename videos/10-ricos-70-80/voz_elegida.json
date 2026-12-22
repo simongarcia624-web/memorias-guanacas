@@ -1,7 +1,4 @@
 {
- "00_intro": {
-  "toma": 5
- },
  "13_vitrinear": {
   "toma": 2
  },
@@ -12,7 +9,7 @@
   "toma": 1
  },
  "10_licuadora": {
-  "toma": 3
+  "toma": 4
  },
  "09_barbie": {
   "toma": 1
@@ -33,15 +30,25 @@
   "toma": 3
  },
  "03_miami": {
-  "toma": 5
+  "toma": 10
  },
  "02_carro": {
-  "toma": 2
+  "toma": 5
  },
  "01_tele": {
   "toma": 3
  },
- "99_cierre": {
-  "toma": 3
+ "00_intro_b": {
+  "toma": 2,
+  "recorte": "Ibas a ver la tele"
+ },
+ "15_tarjeta": {
+  "toma": 1
+ },
+ "14_cable": {
+  "toma": 1
+ },
+ "99_cierre_b": {
+  "toma": 4
  }
 }
