@@ -27,7 +27,7 @@ Opcional `"secciones":[...]`. Lee `texto_voz` (o `texto`) y `video.json → voz.
 ```json
 {"tipo":"revisar","video":"04-television-70-80","secciones":["00_intro_b","11_tele_b","10_mundial","06_teleclase"]}
 ```
-Ojo: el workflow toma solo el primer `pedidos/revisar-*.json`; si quedó otro pendiente vuelve a correr ese. En ese caso, disparalo con `gh workflow run revisar.yml` después de mover el viejo a `hechos/`. Sin `secciones` revisa todas (una máquina por sección, hasta 16 en paralelo). Whisper `medium`.
+Para ir rápido, agregá `"tomas":[1,2,3,4,5,6]`: usa **una máquina por toma** (24 tomas en ~4 min, video 10). Cada pedido nuevo corre aparte, sin cola.
 
 ```json
 {"tipo":"imagenes","video":"04-television-70-80"}
@@ -163,3 +163,9 @@ Para no tardar 2 horas en la prueba de 1 minuto:
 3. Cortá los clips mientras corren voz e imágenes; `escuchar` solo para los clips de SUENA.
 4. Lanzá `revisar` en cuanto termina la voz, elegí tomas y validá anclas localmente.
 5. Revisá hojas de contacto y hacé la prueba de 1 minuto **con render local**, no con el workflow. El render completo, una vez.
+
+## 9. Lecciones del video 10
+- **Palabras cortadas**: pasaba porque el motor cortaba con los tiempos de Whisper. Desde el 21/12/2026 `motor/armado.py` corta solo en silencios medidos en el audio (`silencios()`). Para los [SUENA], elegir `desde`/`dur` midiendo la energía cada 50 ms y ponerlos en la pausa, no en el tiempo de Whisper.
+- **Primera frase con mal acento**: la voz arranca en frío. En `texto_voz` va antes una frase de calentamiento y en `voz_elegida.json` se pone `"recorte":"<primera frase real>"`.
+- **Tomas que se saltean texto**: comparar los segundos entre tomas (`informe.json`); una mucho más corta se comió un pedazo.
+- La grabación con OBS puede empezar con un anuncio de YouTube: mirar los primeros segundos de cada clip.
