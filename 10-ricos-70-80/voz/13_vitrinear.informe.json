@@ -3,14 +3,14 @@
   "segundos": 60.4,
   "diferencias": [
    [
-    "replace",
-    "número trece ir a",
-    "e"
+    "delete",
+    "trece",
+    ""
    ],
    [
     "replace",
     "shuarts",
-    "schwarz"
+    "schwartz"
    ],
    [
     "replace",
@@ -19,8 +19,8 @@
    ],
    [
     "replace",
-    "de el",
-    "del"
+    "solo",
+    "sólo"
    ],
    [
     "replace",
@@ -31,6 +31,16 @@
     "replace",
     "metrocentro",
     "metro centro"
+   ],
+   [
+    "replace",
+    "sirs",
+    "sears"
+   ],
+   [
+    "replace",
+    "automercado",
+    "mercado"
    ]
   ]
  },
@@ -38,14 +48,29 @@
   "segundos": 59.1,
   "diferencias": [
    [
-    "replace",
-    "número trece ir a vitrinear para",
-    "epara"
+    "delete",
+    "trece",
+    ""
    ],
    [
-    "delete",
-    "a",
-    ""
+    "replace",
+    "shuarts parís",
+    "schwartz paris"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "replace",
+    "metrocentro",
+    "metro centro"
+   ],
+   [
+    "replace",
+    "sirs",
+    "sears"
    ]
   ]
  },
@@ -66,6 +91,91 @@
     "replace",
     "de el",
     "del"
+   ]
+  ]
+ },
+ "13_vitrinear_t4": {
+  "segundos": 68.7,
+  "diferencias": [
+   [
+    "replace",
+    "número trece ir",
+    "eir"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ]
+  ]
+ },
+ "13_vitrinear_t5": {
+  "segundos": 56.4,
+  "diferencias": [
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwarz"
+   ],
+   [
+    "replace",
+    "facebook de el",
+    "del"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "replace",
+    "sirs",
+    "circe"
+   ]
+  ]
+ },
+ "13_vitrinear_t6": {
+  "segundos": 56.2,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "umbanumero"
+   ],
+   [
+    "replace",
+    "las vitrinas",
+    "la vitrina"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "son sonate"
+   ],
+   [
+    "replace",
+    "metrocentro",
+    "metro centro"
+   ],
+   [
+    "replace",
+    "sirs",
+    "sears"
+   ],
+   [
+    "replace",
+    "juguete",
+    "luguete"
    ]
   ]
  }
