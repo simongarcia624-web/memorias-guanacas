@@ -157,7 +157,7 @@ Número cuatro: la muchacha que ayudaba en la casa.
 
 Hasta aquí hemos hablado de aparatos. Esto era distinto, porque era una persona.
 
-Una encuesta hecha en la capital, entre 1978 y 1979, preguntó en qué casas había empleada. En las familias de más ingresos, en seis de cada diez. En las de menos ingresos, en una de cada cien. [RÓTULO: Hogares con empleada · más ingresos, 61 % · menos ingresos, 1 % · encuesta en San Salvador, 1978–79, tesis UES]
+Una encuesta hecha en la capital, entre 1978 y 1979, preguntó en qué casas había empleada. En las familias más acomodadas, en seis de cada diez. En las más humildes, en una de cada cien. [RÓTULO: Hogares con empleada · más acomodados, 61 % · más humildes, 1 % · encuesta en San Salvador, 1978–79, tesis UES]
 
 Muchas venían de un cantón, muy jóvenes. Dormían en la casa donde trabajaban, y a la suya iban de vez en cuando.
 
@@ -189,7 +189,7 @@ Y a la vuelta, en las maletas, venían los tenis, los perfumes y los chocolates.
 ## Número dos: el carro
 Número dos: el carro.
 
-La misma encuesta de la capital preguntó también por el carro. En las familias de más ingresos lo tenían todas. En las de en medio, cuatro de cada diez. Y en las de menos ingresos, una de cada cien. [RÓTULO: Hogares con carro · 100 % · 41 % · 15 % · 1 % · encuesta en San Salvador, 1978–79, tesis UES]
+La misma encuesta de la capital preguntó también por el carro. En las familias más acomodadas lo tenían todas. En las de clase media, cuatro de cada diez. Y en las más humildes, una de cada cien. [RÓTULO: Hogares con carro · 100 % · 41 % · 15 % · 1 % · encuesta en San Salvador, 1978–79, tesis UES]
 
 Era cuestión de cuentas. En la Navidad de 1972, un Toyota mil se anunciaba en seis mil novecientos colones. Casi siete años de salario mínimo, trabajando de lunes a sábado. [RÓTULO: Toyota 1000, ¢6,900 · diciembre de 1972 · 2,156 días de salario mínimo]
 

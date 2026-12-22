@@ -13,7 +13,67 @@
   {
    "id": "00_intro",
    "texto": "Ibas a ver la tele donde el vecino. Y a veces, cuando llegabas, la apagaban.\n\nMil novecientos cincuenta colones. A principios de los ochenta, con el salario mínimo, eran casi siete meses de trabajo.\n\nHubo casas donde sí había. Estas son trece cosas que en los setenta y los ochenta tenían unos pocos, con precios de los anuncios de la época y con lo que cuentan los que las miraban desde afuera.\n\nY si alguna vez te subiste a un avión con ropa nueva, el número tres es para vos.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_puerta_tele",
+     "frase": null,
+     "mov": "push",
+     "prompt": "Año 1980, de noche. Tres niños salvadoreños de espaldas, parados en la puerta abierta de la casa del vecino, miran hacia adentro la luz azulada de un televisor antiguo encendido en la sala. Calle de colonia en penumbra. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_apaga_tele",
+     "frase": "cuando llegabas",
+     "mov": "lento",
+     "prompt": "Año 1980. Primer plano de la mano de una señora girando la perilla para apagar un televisor antiguo de mueble de madera; la pantalla ya está oscura, sala modesta con cortinas floreadas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "c_tele_precio",
+     "frase": "A principios",
+     "rotulo": "Kismet, principios de los 80"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_bach",
+     "frase": "Hubo casas"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_plan_equipo",
+     "frase": "Estas son trece",
+     "rotulo": "El Plan, 1988"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_plan_barbie88",
+     "frase": "con precios",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.35
+     ],
+     "rotulo": "El Plan, 16 de diciembre de 1988"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_vitrina",
+     "frase": "lo que cuentan"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_hotel_avion",
+     "frase": "Y si alguna vez",
+     "rotulo": "San Salvador, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_taca89",
+     "frase": "el número tres",
+     "rotulo": "TACA, 1989"
+    }
+   ],
    "sonidos": []
   },
   {
@@ -22,7 +82,103 @@
    "titulo": "Ir a vitrinear",
    "texto": "Número trece: ir a vitrinear.\n\nPara ver estas cosas no hacía falta dinero. Bastaba con ir al centro de San Salvador en diciembre.\n\nEstaban Simán, Kismet, Schwartz, París Volcán. Las vitrinas se adornaban para la Navidad, y algunos almacenes ponían nacimientos enormes. La gente iba de noche, con toda la familia, solo a mirar. Eso tenía nombre: vitrinear.\n\nLo recuerdan muchos en los grupos de Facebook de El Salvador de antaño. Uno lo dice así: \"Chivo era ir al centro a admirar todas las vitrinas\". Otros venían desde Sonsonate a comprar los estrenos.\n\nY desde octubre de 1971 hubo otro lugar para caminar y ver: Metrocentro, con Sears, Kismet y el automercado Todos.\n\nEl cipote pegaba la nariz en el vidrio, escogía su juguete, y la mamá decía: \"Otro día venimos\". Los dos sabían que era un paseo.",
    "texto_voz": "Número trece: ir a vitrinear.\n\nPara ver estas cosas no hacía falta dinero. Bastaba con ir al centro de San Salvador en diciembre.\n\nEstaban Simán, Kismet, Shuarts, París Volcán. Las vitrinas se adornaban para la Navidad, y algunos almacenes ponían nacimientos enormes. La gente iba de noche, con toda la familia, solo a mirar. Eso tenía nombre: vitrinear.\n\nLo recuerdan muchos en los grupos de Facebook de El Salvador de antaño. Uno lo dice así: \"Chivo era ir al centro a admirar todas las vitrinas\". Otros venían desde Sonsonate a comprar los estrenos.\n\nY desde octubre de 1971 hubo otro lugar para caminar y ver: Metrocentro, con Sirs, Kismet y el automercado Todos.\n\nEl cipote pegaba la nariz en el vidrio, escogía su juguete, y la mamá decía: \"Otro día venimos\". Los dos sabían que era un paseo.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_vitrina",
+     "frase": "Para ver estas cosas"
+    },
+    {
+     "tipo": "F",
+     "img": "f_centro_navidad",
+     "frase": "Bastaba con ir",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_siman_centro",
+     "frase": "Estaban",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_schwartz85",
+     "frase": "París Volcán",
+     "mov": "push",
+     "rotulo": "Almacenes Schwartz, 1985"
+    },
+    {
+     "tipo": "E",
+     "img": "g_vitrina_navidad",
+     "frase": "Las vitrinas se adornaban",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: diciembre de 1979, de noche, vitrina iluminada de un almacén del centro de San Salvador adornada para la Navidad con guirnaldas, luces de colores, juguetes y maniquíes; gente salvadoreña de espaldas mirando desde la acera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_nacimiento",
+     "frase": "ponían nacimientos",
+     "mov": "der",
+     "prompt": "ESTA FOTO ES DENTRO DE UN ALMACÉN GRANDE: diciembre de 1979, un nacimiento navideño enorme hecho con musgo, aserrín de colores, casitas y figuras de barro pintado de estilo salvadoreño de Ilobasco; familias salvadoreñas alrededor lo miran. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_familia_vitrinea",
+     "frase": "La gente iba de noche",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1980, de noche, una familia salvadoreña, papá, mamá y tres niños, camina despacio por una acera del centro de San Salvador junto a vitrinas iluminadas, luces navideñas colgadas sobre la calle. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "f_centro_navidad",
+     "frase": "Lo recuerdan muchos",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.35
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ss70b",
+     "frase": "Otros venían",
+     "rotulo": "San Salvador, años 70"
+    },
+    {
+     "tipo": "F",
+     "img": "f_metro_bn",
+     "frase": "Y desde octubre",
+     "mov": "push",
+     "rotulo": "Metrocentro, años 70"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sears_metro",
+     "frase": "con Sears",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_todos_metro",
+     "frase": "automercado",
+     "mov": "push",
+     "rotulo": "Automercado Todos, Metrocentro"
+    },
+    {
+     "tipo": "E",
+     "img": "g_nino_vidrio",
+     "frase": "El cipote pegaba",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1980, niño salvadoreño de 7 años con la nariz y las manos pegadas al vidrio de una juguetería, visto desde adentro de la vitrina; adentro un camión de juguete y una pelota; su mamá detrás, con una bolsa de mandado. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_mama_mano",
+     "frase": "Otro día venimos",
+     "mov": "pull",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1980, vista de espaldas, una mamá salvadoreña se lleva de la mano a su niño por la acera de un almacén; el niño voltea la cabeza hacia la vitrina iluminada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
@@ -30,7 +186,85 @@
    "numero": 12,
    "titulo": "Comprar en Simán",
    "texto": "Número doce: comprar en Simán.\n\nUna cosa era la vitrina. Otra era pasar de la puerta.\n\nEn 1970, Simán se convirtió en almacén por departamentos, y en 1974 se amplió. Adentro había aire acondicionado, elevador y gradas eléctricas.\n\nPara el que venía de un pueblo, esas gradas ya eran el paseo. Una columnista de El Diario de Hoy todavía recuerda haberlas visto en la Navidad de 1978. Y de las de Metrocentro, alguien cuenta que a la gente le daba miedo montarse. Había que calcular el paso, agarrarse bien y saltar al final.\n\nSobre quién compraba ahí, los recuerdos no coinciden. Una persona escribió: \"No cualquiera entraba a esos almacenes\". Otra los recuerda llenos de compradores, en todos los niveles.\n\nA lo mejor las dos tienen razón. Muchos entraban. Lo que cambiaba era quién salía con la bolsa.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_siman_centro",
+     "frase": "Una cosa era",
+     "mov": "der"
+    },
+    {
+     "tipo": "E",
+     "img": "g_puerta_almacen",
+     "frase": "Otra era pasar",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1975, puertas de vidrio de un almacén elegante del centro de San Salvador; una señora con cartera y vestido entra, y una mujer sencilla con delantal se queda mirando desde la acera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "f_siman_centro",
+     "frase": "se convirtió",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.38
+     ],
+     "rotulo": "Almacenes Simán, San Salvador"
+    },
+    {
+     "tipo": "E",
+     "img": "g_almacen_dentro",
+     "frase": "Adentro había",
+     "mov": "izq",
+     "prompt": "ESTA FOTO ES DENTRO DE UN ALMACÉN POR DEPARTAMENTOS, NO EN UNA CASA: año 1975, piso amplio y luminoso con mostradores de vidrio, perfumes, ropa en percheros, piso de terrazo brillante, dependientas de uniforme atendiendo a clientas salvadoreñas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_gradas",
+     "frase": "esas gradas",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN ALMACÉN GRANDE, NO EN UNA CASA: diciembre de 1978, gradas eléctricas (escalera mecánica) con baranda de caucho negro y paneles metálicos; suben familias salvadoreñas con niños; guirnaldas navideñas en el techo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "c_metro1",
+     "frase": "Y de las de Metrocentro",
+     "rotulo": "Metrocentro, 1987"
+    },
+    {
+     "tipo": "E",
+     "img": "g_pie_grada",
+     "frase": "Había que calcular",
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES DENTRO DE UN ALMACÉN, NO EN UNA CASA: año 1978, primer plano a ras del piso de los pies de una señora con zapatos sencillos y de un niño de la mano, dudando ante el primer escalón metálico de una escalera mecánica. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_vitrina",
+     "frase": "Sobre quién",
+     "desde": 5
+    },
+    {
+     "tipo": "E",
+     "img": "g_almacen_lleno",
+     "frase": "los recuerda llenos",
+     "mov": "pull",
+     "prompt": "ESTA FOTO ES DENTRO DE UN ALMACÉN GRANDE, NO EN UNA CASA: diciembre de 1980, planta de ventas repleta de compradores salvadoreños en Navidad, mostradores con juguetes y ropa, guirnaldas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "c_metro2",
+     "frase": "A lo mejor",
+     "rotulo": "Metrocentro, 1987"
+    },
+    {
+     "tipo": "E",
+     "img": "g_bolsa",
+     "frase": "Lo que cambiaba",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1980, salida de un almacén, primer plano de la mano de una señora elegante con dos bolsas de papel lisas, y al lado una mamá sencilla con su niño de la mano, sin bolsas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
@@ -38,7 +272,88 @@
    "numero": 11,
    "titulo": "Las uvas y las manzanas",
    "texto": "Número once: las uvas y las manzanas.\n\nHoy se compran cualquier día. Antes eran fruta de diciembre.\n\nEn el centro, por la calle Arce, las ventas se llenaban de uvas, manzanas y adornos. Y el olor avisaba que ya venía la Navidad.\n\nAlguien lo escribió mejor que nadie: eran bien olorosas, y \"se comían súper despacio para saborearlas, pues eran caras\".\n\nOtra persona recuerda que, en los setenta, iba a San Salvador a comprar un disco, y de paso compraba manzanas en el portal Sagrera para llevarlas a Sonsonate. Una manzana era un regalo que se cargaba en el bus.\n\nEn las casas con más dinero llegaba la canasta completa, con cosas importadas. Un salvadoreño que fue niño en los sesenta todavía recuerda la de una abarrotería que se llamaba El Cochinito.\n\nEn las demás, una manzana se partía en pedazos. Y el que la repartía se quedaba con el más pequeño.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_uvas",
+     "frase": "Hoy se compran"
+    },
+    {
+     "tipo": "E",
+     "img": "g_uvas_cerca",
+     "frase": "fruta de diciembre",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA VENTA CALLEJERA, NO EN UNA CASA: diciembre de 1978, primer plano de manzanas rojas envueltas en papel morado y racimos de uvas en un canasto de mimbre, con luces navideñas atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_calle_arce",
+     "frase": "En el centro",
+     "mov": "der",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: diciembre de 1979, al atardecer, calle comercial del centro de San Salvador llena de ventas de uvas, manzanas y adornos de Navidad en canastos y mesas; vendedoras salvadoreñas con delantal, luces de colores colgando. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_uvas",
+     "frase": "Y el olor",
+     "desde": 3
+    },
+    {
+     "tipo": "E",
+     "img": "g_nina_uva",
+     "frase": "Alguien lo escribió",
+     "mov": "push",
+     "prompt": "Año 1979, de noche en Navidad. Niña salvadoreña de 8 años sentada a la mesa, con una sola uva entre los dedos, mirándola y saboreando otra con los ojos entrecerrados; un racimo pequeño en un plato de peltre. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ss70",
+     "frase": "iba a San Salvador",
+     "rotulo": "San Salvador, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "g_portal",
+     "frase": "en el portal",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PORTAL DEL CENTRO, NO EN UNA CASA: año 1975, portal con arcos y columnas en el centro de San Salvador, venta de manzanas rojas en una mesa, un muchacho salvadoreño con un disco de vinilo bajo el brazo paga a la vendedora. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_bus_manzanas",
+     "frase": "se cargaba en el bus",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN BUS, NO EN UNA CASA: año 1975, muchacho salvadoreño sentado junto a la ventana de un bus interurbano, con una bolsa de papel con manzanas rojas sobre las piernas, paisaje verde afuera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_canasta",
+     "frase": "En las casas con más dinero",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CASA ACOMODADA DE SAN SALVADOR, NO EN UNA CASA HUMILDE: diciembre de 1980, canasta navideña grande de mimbre con celofán, con uvas, manzanas, latas y botellas lisas sin etiqueta, sobre una mesa de comedor de madera fina; árbol de Navidad atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "ad_todos_navidad",
+     "frase": "la de una abarrotería",
+     "mov": "push",
+     "rotulo": "Automercado Todos, anuncio de Navidad"
+    },
+    {
+     "tipo": "E",
+     "img": "g_manzana_partida",
+     "frase": "En las demás",
+     "mov": "push",
+     "prompt": "Año 1979. Primer plano de las manos de una mamá salvadoreña que parte una manzana roja en pedazos con un cuchillo sobre una mesa con mantel plástico; cuatro niños alrededor esperan su pedazo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_pedazo",
+     "frase": "Y el que la repartía",
+     "mov": "lento",
+     "prompt": "Año 1979. Una mamá salvadoreña de unos 35 años, con una sonrisa tranquila, come el pedazo más pequeño de una manzana mientras sus hijos comen los suyos en la mesa de la cocina. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
@@ -46,7 +361,86 @@
    "numero": 10,
    "titulo": "La licuadora",
    "texto": "Número diez: la licuadora.\n\nEn diciembre de 1988, Almacenes El Plan la anunciaba en el periódico a doscientos treinta y nueve colones.\n\nCon el salario mínimo de ese año, eran catorce días de trabajo. Dos semanas, por un aparato para hacer frescos.\n\nPor eso, en muchas casas, la licuadora no salió de una tienda de aquí. Vino en avión. En 1989, un periodista de Los Angeles Times miró lo que cargaban los pasajeros de un vuelo de TACA hacia San Salvador: televisores, equipos de sonido y licuadoras.\n\nY cuando por fin llegaba, se cuidaba. En más de una casa tenía su propia funda de tela, y no se prestaba.\n\nMientras tanto, para eso estaban la piedra de moler, y el brazo de la abuela.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "ad_plan_doble88",
+     "frase": "En diciembre",
+     "mov": "lento",
+     "rotulo": "Almacenes El Plan, diciembre de 1988"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_plan_doble88",
+     "frase": "la anunciaba",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "precio": [
+      "239 colones",
+      "Licuadora · El Plan, 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c_plan_licua",
+     "frase": "Con el salario",
+     "rotulo": "El Plan, 1988"
+    },
+    {
+     "tipo": "E",
+     "img": "g_fresco",
+     "frase": "Dos semanas",
+     "mov": "push",
+     "prompt": "Año 1988. Primer plano de una licuadora de vaso de vidrio con base cromada batiendo un fresco rosado de fruta sobre una mesa de cocina salvadoreña con mantel plástico; niños atrás esperan con vasos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "taca_pista",
+     "frase": "Vino en avión",
+     "recorte": [
+      0.13,
+      0.14,
+      0.86,
+      0.86
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_aeropuerto_cajas",
+     "frase": "miró lo que cargaban",
+     "mov": "der",
+     "prompt": "ESTA FOTO ES EN UN AEROPUERTO, NO EN UNA CASA: año 1989, fila de pasajeros salvadoreños con cajas grandes de cartón amarradas con lazo, un televisor en su caja y maletas, frente a un mostrador de aerolínea. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_abre_caja",
+     "frase": "Y cuando por fin",
+     "mov": "push",
+     "prompt": "Año 1989. Familia salvadoreña alrededor de una mesa abre una caja de cartón y saca una licuadora nueva; la abuela sonríe con las manos en la boca. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_funda",
+     "frase": "tenía su propia funda",
+     "mov": "lento",
+     "prompt": "Año 1988. Primer plano de una licuadora cubierta con una funda de tela cosida a mano, floreada y con vuelos, sobre un mueble de cocina de casa salvadoreña, al lado de un florero. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cocinera",
+     "frase": "Mientras tanto"
+    },
+    {
+     "tipo": "E",
+     "img": "g_piedra",
+     "frase": "la piedra de moler",
+     "mov": "push",
+     "prompt": "Año 1978. Primer plano de los brazos de una abuela salvadoreña moliendo maíz en una piedra de moler de tres patas con su mano de piedra, delantal floreado, cocina con pared repellada y pintada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
@@ -55,7 +449,126 @@
    "titulo": "La Barbie legítima",
    "texto": "Número nueve: la Barbie legítima.\n\nEl dieciséis de diciembre de 1988, un anuncio de El Plan traía dos muñecas parecidas. La Barbie legítima, desde cuarenta y cinco colones. Y una muñeca tipo Barbie, a nueve.\n\nLa legítima costaba cinco veces más. Y la niña que abría la caja sabía cuál era.\n\nLos juguetes de marca entraban por almacenes como La Tapachulteca, que importaba Mattel, Lego y Fisher-Price.\n\nPero hay una muñeca que muchas salvadoreñas recuerdan más, y era de aquí. La Roxana se hacía en El Salvador desde 1970.\n\nY tampoco llegaba a todas las casas. Alguien escribió, tantos años después: \"Nunca me compraron una\".\n\nPara los varones, el sueño de esos años tenía una palanca y un botón rojo. En la Navidad de 1987, Supersonido anunciaba el Atari a la par de los televisores Sony.\n\nEl que tenía Atari tenía amigos. Y tenía fila, en la sala, esperando turno.",
    "texto_voz": "Número nueve: la Barbie legítima.\n\nEl dieciséis de diciembre de 1988, un anuncio de El Plan traía dos muñecas parecidas. La Barbie legítima, desde cuarenta y cinco colones. Y una muñeca tipo Barbie, a nueve.\n\nLa legítima costaba cinco veces más. Y la niña que abría la caja sabía cuál era.\n\nLos juguetes de marca entraban por almacenes como La Tapachulteca, que importaba Mattel, Lego y Fisher Prais.\n\nPero hay una muñeca que muchas salvadoreñas recuerdan más, y era de aquí. La Roxana se hacía en El Salvador desde 1970.\n\nY tampoco llegaba a todas las casas. Alguien escribió, tantos años después: \"Nunca me compraron una\".\n\nPara los varones, el sueño de esos años tenía una palanca y un botón rojo. En la Navidad de 1987, Supersonido anunciaba el Atari a la par de los televisores Sony.\n\nEl que tenía Atari tenía amigos. Y tenía fila, en la sala, esperando turno.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "ad_plan_barbie88",
+     "frase": "un anuncio",
+     "mov": "lento",
+     "rotulo": "El Plan, 16 de diciembre de 1988"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_plan_barbie88",
+     "frase": "La Barbie legítima",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.4
+     ],
+     "precio": [
+      "45 colones",
+      "Barbie legítima, desde · 1988"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "ad_plan_barbie88",
+     "frase": "Y una muñeca tipo",
+     "mov": "push",
+     "z": [
+      1.35,
+      1.4
+     ],
+     "precio": [
+      "9 colones",
+      "Muñeca tipo Barbie · 1988"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c_plan_munecas",
+     "frase": "La legítima costaba",
+     "rotulo": "El Plan, 1988"
+    },
+    {
+     "tipo": "E",
+     "img": "g_nina_caja",
+     "frase": "la niña que abría",
+     "mov": "push",
+     "prompt": "Navidad de 1988, de noche. Niña salvadoreña de 8 años abre una caja de regalo en el piso de la sala, con una muñeca rubia de moda genérica asomando; su cara muestra que duda; árbol navideño sencillo atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "f_tapa_fachada",
+     "frase": "Los juguetes de marca",
+     "mov": "push",
+     "rotulo": "La Tapachulteca, San Salvador"
+    },
+    {
+     "tipo": "F",
+     "img": "f_tapa_interior",
+     "frase": "que importaba",
+     "mov": "der"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_plan_transf",
+     "frase": "Lego",
+     "rotulo": "El Plan, 1988"
+    },
+    {
+     "tipo": "E",
+     "img": "g_muneca_grande",
+     "frase": "Pero hay una muñeca",
+     "mov": "push",
+     "prompt": "Año 1978. Niña salvadoreña de 6 años abraza una muñeca grande de plástico genérica, de pelo castaño y vestido de vuelos hecho a mano, sentada en la grada de su casa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "milagrosa",
+     "frase": "Y tampoco llegaba",
+     "rotulo": "La Nueva Milagrosa"
+    },
+    {
+     "tipo": "E",
+     "img": "g_mujer_mira",
+     "frase": "Nunca me compraron",
+     "mov": "sube",
+     "prompt": "ESTA FOTO ES EN UNA JUGUETERÍA, NO EN UNA CASA: año 1978, niña salvadoreña de 7 años con vestido sencillo mira hacia arriba un estante lleno de muñecas en cajas, con las manos atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_palanca",
+     "frase": "Para los varones",
+     "mov": "push",
+     "prompt": "Año 1985. Primer plano de las manos de un niño salvadoreño que sostienen un control negro genérico de videojuego con una palanca y un botón rojo; al fondo, desenfocada, la luz de un televisor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "ad_supersonido87",
+     "frase": "En la Navidad",
+     "mov": "lento",
+     "rotulo": "Supersonido, 2 de diciembre de 1987"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_supersonido87",
+     "frase": "a la par",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_fila_atari",
+     "frase": "tenía amigos",
+     "mov": "push",
+     "prompt": "Año 1985. Sala de casa salvadoreña: un niño juega sentado en el piso frente a un televisor y otros cinco niños esperan su turno sentados en fila en el piso y el sofá, emocionados; la pantalla se ve de atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
@@ -63,7 +576,109 @@
    "numero": 8,
    "titulo": "El equipo de sonido",
    "texto": "Número ocho: el equipo de sonido.\n\nOír música no costaba nada. Radio había en casi todas las casas de la capital. Lo caro era escoger la canción.\n\nA principios de los ochenta, un disco en Kismet andaba por los veinticinco colones. Más de dos días de salario mínimo.\n\nPero antes de comprarlo se podía oír. Había un mostrador con auriculares, parecidos a los del teléfono. Uno le pedía el disco al que atendía, y ahí se quedaba, parado, escuchando. Varios lo recuerdan igual. Y no todos compraban.\n\nDespués estaba el aparato. Primero fue la radiola, ese mueble de madera que ocupaba media pared. Y luego, el equipo de sonido.\n\nEn diciembre de 1987, Supersonido ofrecía uno completo, \"todo por\" cinco mil seiscientos colones.\n\nCon el salario mínimo eran trescientos setenta y tres días. Más de un año de trabajo, para oír a Los Hermanos Flores en estéreo.\n\nY el dueño, claro, lo ponía a todo volumen. Así lo disfrutaba la cuadra entera.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_radio",
+     "frase": "Oír música",
+     "mov": "push",
+     "prompt": "Año 1978. Radio de transistores pequeño encendido sobre la pila de lavar de una casa salvadoreña; una señora lava ropa y canta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "r10_consola",
+     "frase": "escoger la canción",
+     "desde": 40
+    },
+    {
+     "tipo": "A",
+     "clip": "c_discos",
+     "frase": "un disco en Kismet",
+     "precio": [
+      "24.95",
+      "Un disco en Kismet · principios de los 80"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f01",
+     "frase": "Pero antes"
+    },
+    {
+     "tipo": "E",
+     "img": "g_auriculares",
+     "frase": "Había un mostrador",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UNA TIENDA DE DISCOS, NO EN UNA CASA: año 1975, mostrador de madera con auriculares de mano como los de teléfono, con cable; dos jóvenes salvadoreños escuchan un disco con el auricular pegado a la oreja; estantes con discos de vinilo de portadas lisas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_oye_disco",
+     "frase": "ahí se quedaba",
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES DENTRO DE UNA TIENDA DE DISCOS, NO EN UNA CASA: año 1975, primer plano de un muchacho salvadoreño de 18 años con el auricular en la oreja y los ojos cerrados, sonriendo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_radiola",
+     "frase": "Primero fue",
+     "mov": "izq",
+     "prompt": "ESTA FOTO ES EN UNA CASA ACOMODADA DE SAN SALVADOR, NO EN UNA CASA HUMILDE: año 1972, sala con una radiola consola grande de madera barnizada, con la tapa abierta y un disco girando; un florero y retratos familiares encima; piso de mosaico. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "c_plan_equipo",
+     "frase": "Y luego, el equipo",
+     "rotulo": "El Plan, 1988"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_supersonido87",
+     "frase": "En diciembre",
+     "mov": "lento",
+     "rotulo": "Supersonido, 2 de diciembre de 1987"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_supersonido87",
+     "frase": "todo por",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "precio": [
+      "5,600 colones",
+      "Equipo de sonido completo · 1987"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c_plan_equipos2",
+     "frase": "Con el salario",
+     "rotulo": "El Plan, 1988"
+    },
+    {
+     "tipo": "A",
+     "clip": "m04_hnos_flores_tv_a",
+     "frase": "para oír a",
+     "desde": 20,
+     "rotulo": "Hermanos Flores",
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      0.8
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_parlantes",
+     "frase": "Y el dueño",
+     "mov": "push",
+     "prompt": "Año 1987, domingo por la tarde. Calle de colonia de San Salvador: dos parlantes grandes de madera en la puerta abierta de una casa, un señor en camisa de diario orgulloso al lado; vecinos y niños bailan en la acera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
@@ -71,7 +686,78 @@
    "numero": 7,
    "titulo": "La cocina de gas",
    "texto": "Número siete: la cocina de gas.\n\nEsta parece poca cosa. Pero en 1986, setenta y siete de cada cien familias salvadoreñas cocinaban sobre todo con leña. En el campo eran casi noventa.\n\nHabía que comprar la cocina, y después había que llenar el tambo. En 1988, el de veinticinco libras costaba casi veinticuatro colones, como día y medio de trabajo.\n\nLa leña se compraba por poquitos. O se iba a traer.\n\nCon cocina de gas, el café estaba en unos minutos. Con leña, alguien se levantaba a oscuras, soplaba las brasas y pasaba la mañana con humo en los ojos.\n\nEso sí: hay quien tuvo las dos. La de gas, reluciente, para las visitas. Y atrás, el fuego de siempre, porque los frijoles, decían, solo ahí quedaban buenos.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_comal",
+     "frase": "Esta parece"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_comal2",
+     "frase": "cocinaban sobre todo"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cocina_campo",
+     "frase": "En el campo",
+     "mov": "der",
+     "prompt": "Año 1986. Cocina de casa de campo salvadoreña con plancha de leña de ladrillo repellado encendida, ollas de barro y comal, señora con delantal echando tortillas, luz entrando por la ventana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "c_trop_cocina",
+     "frase": "Había que comprar",
+     "rotulo": "Tropigas, 1988"
+    },
+    {
+     "tipo": "E",
+     "img": "g_tambo",
+     "frase": "llenar el tambo",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE DE COLONIA: año 1988, un repartidor salvadoreño baja de un camión un tambo de gas cilíndrico metálico y lo carga al hombro hacia una casa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_lena",
+     "frase": "La leña",
+     "mov": "izq",
+     "prompt": "ESTA FOTO ES EN UN CAMINO RURAL: año 1980, un señor y un niño salvadoreños vuelven a pie por un camino con un tercio de leña al hombro, al amanecer, volcán al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cafe_gas",
+     "frase": "Con cocina de gas",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CASA ACOMODADA DE SAN SALVADOR, NO EN UNA CASA HUMILDE: año 1985, cocina moderna y clara con cocina de gas blanca de cuatro hornillas, una cafetera sobre la llama azul, gabinetes de fórmica. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_sopla",
+     "frase": "Con leña",
+     "mov": "push",
+     "prompt": "Año 1980, de madrugada, casi a oscuras. Señora salvadoreña agachada sopla las brasas de una hornilla de leña, la cara iluminada por el fuego y humo suave alrededor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cocinera",
+     "frase": "y pasaba la mañana"
+    },
+    {
+     "tipo": "E",
+     "img": "g_dos_cocinas",
+     "frase": "Eso sí",
+     "mov": "lento",
+     "prompt": "Año 1985. Cocina de casa salvadoreña con una cocina de gas blanca reluciente con un mantelito bordado y un florero encima, sin usar. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_frijoles",
+     "frase": "Y atrás",
+     "mov": "push",
+     "prompt": "Año 1985. Patio techado de casa salvadoreña, olla de barro con frijoles hirviendo sobre fuego de leña, una abuela los mueve con cuchara de madera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
@@ -80,7 +766,101 @@
    "titulo": "La refrigeradora",
    "texto": "Número seis: la refrigeradora.\n\nEn diciembre de 1988, El Plan las ofrecía con \"22 meses para pagar\". Casi dos años de cuotas, por tener agua helada.\n\nEncima, en 1986 el gobierno anunció un impuesto especial para las que venían de fuera de Centroamérica. En la lista de lo que no era esencial estaban los televisores y las refrigeradoras.\n\nEn la casa donde no había, se compraba para el día. La carne en la mañana, la leche en la mañana, y lo que sobraba se hervía de nuevo en la noche.\n\nY donde sí había, no se desperdiciaba ni un rincón. El cartón vacío de leche Foremost se llenaba de agua, y de ahí salía un bloque de hielo. Hay quien recuerda hasta los calcetines secándose por detrás, con el calorcito del motor.\n\nEn muchas colonias, esa casa terminaba siendo la del hielo. Alguien tocaba la puerta con un guacal en la mano: \"Dice mi mamá que si le vende hielo\". Contanos si en tu cuadra era así.",
    "texto_voz": "Número seis: la refrigeradora.\n\nEn diciembre de 1988, El Plan las ofrecía con \"22 meses para pagar\". Casi dos años de cuotas, por tener agua helada.\n\nEncima, en 1986 el gobierno anunció un impuesto especial para las que venían de fuera de Centroamérica. En la lista de lo que no era esencial estaban los televisores y las refrigeradoras.\n\nEn la casa donde no había, se compraba para el día. La carne en la mañana, la leche en la mañana, y lo que sobraba se hervía de nuevo en la noche.\n\nY donde sí había, no se desperdiciaba ni un rincón. El cartón vacío de leche Fórmost se llenaba de agua, y de ahí salía un bloque de hielo. Hay quien recuerda hasta los calcetines secándose por detrás, con el calorcito del motor.\n\nEn muchas colonias, esa casa terminaba siendo la del hielo. Alguien tocaba la puerta con un guacal en la mano: \"Dice mi mamá que si le vende hielo\". Contanos si en tu cuadra era así.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "ad_plan_doble88",
+     "frase": "En diciembre",
+     "mov": "der",
+     "rotulo": "El Plan, diciembre de 1988"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_plan_doble88",
+     "frase": "meses para pagar",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "precio": [
+      "22 meses",
+      "para pagar una refrigeradora · 1988"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_agua_helada",
+     "frase": "Casi dos años",
+     "mov": "push",
+     "prompt": "Año 1985. Niño salvadoreño frente a una refrigeradora abierta toma un vaso de agua helada, la luz de adentro le ilumina la cara; botellas de vidrio con agua en la puerta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "ad_munguia_refri",
+     "frase": "Encima",
+     "mov": "push",
+     "rotulo": "Munguía, anuncio de los años 80"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_trop_refri",
+     "frase": "En la lista",
+     "rotulo": "Tropigas, años 80"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_merc2",
+     "frase": "En la casa donde"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_leche",
+     "frase": "la leche en la mañana"
+    },
+    {
+     "tipo": "E",
+     "img": "g_hierve",
+     "frase": "se hervía de nuevo",
+     "mov": "push",
+     "prompt": "Año 1980, de noche. Olla de peltre con comida hirviendo de nuevo sobre una cocina sencilla de casa salvadoreña, una señora con delantal la vigila. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_carton",
+     "frase": "El cartón vacío",
+     "mov": "lento",
+     "prompt": "Año 1982. Primer plano de las manos de una señora salvadoreña llenando con agua del chorro un cartón de leche liso, blanco, abierto por arriba. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_bloque_hielo",
+     "frase": "un bloque de hielo",
+     "mov": "push",
+     "prompt": "Año 1982. Primer plano de un bloque rectangular de hielo transparente recién sacado de un cartón rasgado, en un guacal de plástico celeste, sobre una mesa de cocina. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_calcetines",
+     "frase": "los calcetines",
+     "mov": "push",
+     "prompt": "Año 1982. Parte de atrás de una refrigeradora antigua con su rejilla negra, con cuatro calcetines infantiles colgados secándose, en una cocina salvadoreña. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_guacal",
+     "frase": "En muchas colonias",
+     "mov": "push",
+     "prompt": "Año 1982. Niña salvadoreña de 8 años con un guacal de plástico vacío en las manos toca la puerta de metal pintado de una casa de colonia; una vecina le abre sonriendo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_venta_hielo",
+     "frase": "si le vende hielo",
+     "mov": "pull",
+     "prompt": "Año 1982. La vecina pone un bloque de hielo en el guacal de la niña en la puerta de la casa; adentro se ve una refrigeradora blanca antigua. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
@@ -88,15 +868,162 @@
    "numero": 5,
    "titulo": "El teléfono en la casa",
    "texto": "Número cinco: el teléfono en la casa.\n\nEste no era solo de dinero. También había que tener paciencia.\n\nUn informe del Banco Mundial de 1978 lo puso en números. En San Salvador había cinco teléfonos por cada cien personas. En el resto del país, ni siquiera uno. Para juntar uno hacían falta más de doscientas personas.\n\nY el que lo pedía, esperaba. En la capital, hasta tres años.\n\nA menos, cuentan algunos, que se tuviera una buena palanca.\n\nPor eso el teléfono tenía su lugar: una mesita en la sala, y a veces un candadito en el disco, para que nadie llamara sin permiso.\n\nY el número no era de una familia. Era de media cuadra. \"Le hablan, dicen que es urgente\", gritaba el vecino desde la puerta. Y uno llegaba corriendo, a una sala ajena, a contestar delante de todos.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "antel89",
+     "frase": "Este no era solo",
+     "desde": 1,
+     "rotulo": "Comercial de ANTEL, 1989"
+    },
+    {
+     "tipo": "A",
+     "clip": "ciudad80",
+     "frase": "Un informe",
+     "rotulo": "San Salvador, años 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_telefono_mesa",
+     "frase": "cinco teléfonos",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CASA ACOMODADA DE SAN SALVADOR, NO EN UNA CASA HUMILDE: año 1978, teléfono negro de disco sobre una mesita de madera con carpeta tejida en la sala, junto a un sillón y una lámpara encendida. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ninos03",
+     "frase": "En el resto"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_antel78",
+     "frase": "Para juntar uno",
+     "rotulo": "Cabinas de ANTEL, 1978"
+    },
+    {
+     "tipo": "E",
+     "img": "g_espera",
+     "frase": "Y el que lo pedía",
+     "mov": "der",
+     "prompt": "ESTA FOTO ES EN UNA OFICINA PÚBLICA: año 1978, salvadoreños sentados en bancas de madera esperan con papeles en la mano frente a una ventanilla; un ventilador de techo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_candado",
+     "frase": "una mesita en la sala",
+     "mov": "lento",
+     "prompt": "Año 1980. Primer plano de un teléfono de disco con un candado pequeño metálico puesto en el disco, sobre una mesita con carpeta tejida. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "antel89",
+     "frase": "Y el número",
+     "desde": 12
+    },
+    {
+     "tipo": "E",
+     "img": "g_vecino_grita",
+     "frase": "Le hablan",
+     "mov": "push",
+     "prompt": "Año 1980. Un señor salvadoreño asomado a la puerta de su casa llama con la mano a la casa de enfrente, en una calle de colonia, de noche. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_corre",
+     "frase": "Y uno llegaba",
+     "mov": "push",
+     "prompt": "Año 1980, de noche. Una mujer salvadoreña con delantal cruza corriendo la calle de una colonia hacia la puerta iluminada del vecino. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_contesta",
+     "frase": "a contestar delante",
+     "mov": "push",
+     "prompt": "Año 1980. Sala ajena: una mujer salvadoreña con delantal habla por teléfono de disco, emocionada, mientras la familia dueña de la casa la mira sentada en el sofá. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
    "id": "04_empleada",
    "numero": 4,
    "titulo": "La muchacha que ayudaba en la casa",
-   "texto": "Número cuatro: la muchacha que ayudaba en la casa.\n\nHasta aquí hemos hablado de aparatos. Esto era distinto, porque era una persona.\n\nUna encuesta hecha en la capital, entre 1978 y 1979, preguntó en qué casas había empleada. En las familias de más ingresos, en seis de cada diez. En las de menos ingresos, en una de cada cien.\n\nMuchas venían de un cantón, muy jóvenes. Dormían en la casa donde trabajaban, y a la suya iban de vez en cuando.\n\nHay un salvadoreño que lo cuenta desde adentro. Su mamá trabajaba en una casa de la colonia Escalón, y él vivió ahí con ella, de 1977 a 1984.\n\nCreció entre las cosas de esta lista: las veía todos los días, y no eran suyas.\n\nSi tu mamá, tu abuela o vos misma trabajaron así, este punto es para ustedes. Con ese sueldo se compraron cuadernos, zapatos y uniformes. Muchas criaron a los hijos de otros, para poder criar a los propios.",
-   "tomas": [],
+   "texto": "Número cuatro: la muchacha que ayudaba en la casa.\n\nHasta aquí hemos hablado de aparatos. Esto era distinto, porque era una persona.\n\nUna encuesta hecha en la capital, entre 1978 y 1979, preguntó en qué casas había empleada. En las familias más acomodadas, en seis de cada diez. En las más humildes, en una de cada cien.\n\nMuchas venían de un cantón, muy jóvenes. Dormían en la casa donde trabajaban, y a la suya iban de vez en cuando.\n\nHay un salvadoreño que lo cuenta desde adentro. Su mamá trabajaba en una casa de la colonia Escalón, y él vivió ahí con ella, de 1977 a 1984.\n\nCreció entre las cosas de esta lista: las veía todos los días, y no eran suyas.\n\nSi tu mamá, tu abuela o vos misma trabajaron así, este punto es para ustedes. Con ese sueldo se compraron cuadernos, zapatos y uniformes. Muchas criaron a los hijos de otros, para poder criar a los propios.",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_plancha",
+     "frase": "Hasta aquí",
+     "mov": "push",
+     "prompt": "Año 1978. Muchacha salvadoreña de unos 20 años, con delantal, plancha ropa con cuidado junto a una ventana, luz suave de la mañana, expresión serena y digna. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_escalon",
+     "frase": "Una encuesta",
+     "mov": "der",
+     "prompt": "ESTA FOTO ES EN UNA CALLE: año 1978, calle residencial arbolada de San Salvador con casas modernas grandes, muros blancos, jardines con veraneras, un carro de los 70 estacionado y el volcán al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cocina_rica",
+     "frase": "En las familias más",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CASA ACOMODADA DE SAN SALVADOR, NO EN UNA CASA HUMILDE: año 1978, muchacha salvadoreña con delantal blanco sirve la mesa del comedor de madera fina, con vajilla blanca; se ve de lado, con dignidad. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_puerta",
+     "frase": "En las más humildes"
+    },
+    {
+     "tipo": "E",
+     "img": "g_bus_canton",
+     "frase": "Muchas venían",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN CAMINO RURAL: año 1976, muchacha salvadoreña de 19 años con una bolsa de tela espera un bus en un camino de cantón, su mamá la abraza para despedirla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cuarto",
+     "frase": "Dormían en la casa",
+     "mov": "lento",
+     "prompt": "Año 1978. Cuarto pequeño y limpio con cama angosta, colcha tejida, una foto familiar y una estampa religiosa en la pared; una muchacha salvadoreña sentada en la cama escribe una carta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_madre_hijo",
+     "frase": "Su mamá trabajaba",
+     "mov": "push",
+     "prompt": "Año 1979. Cocina clara de una casa grande: una mujer salvadoreña con delantal pica verduras y su hijo de 6 años hace la tarea en la misma mesa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_nino_sala",
+     "frase": "Creció entre",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CASA ACOMODADA DE SAN SALVADOR, NO EN UNA CASA HUMILDE: año 1980, un niño salvadoreño de 7 años, con ropa sencilla, parado en el marco de la puerta de la cocina, mira la sala elegante con televisor, radiola y teléfono. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_80mama",
+     "frase": "Si tu mamá"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cuadernos",
+     "frase": "se compraron cuadernos",
+     "mov": "push",
+     "prompt": "Año 1980. Mujer salvadoreña le entrega a su hija de uniforme escolar blanco y azul unos cuadernos lisos y zapatos negros nuevos, en la puerta de una casa sencilla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_abrazo",
+     "frase": "Muchas criaron",
+     "mov": "pull",
+     "prompt": "Año 1980, domingo. Mujer salvadoreña abraza fuerte a sus dos hijos en el patio de una casa de pueblo, una bolsa de viaje en el piso. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
@@ -105,15 +1032,218 @@
    "titulo": "El viaje a Miami",
    "texto": "Número tres: el viaje a Miami.\n\nEn 1971, un niño salvadoreño salió del aeropuerto de Ilopango, en un avión de TACA, con su mamá. Iban a Nueva York, y la primera parada era Miami.\n\nDe ese día no se le olvidó la ropa: un saco verde a cuadros, comprado para la ocasión en el almacén Schwartz, y zapatos nuevos, de hebilla.\n\nAsí se viajaba. Uno se vestía para el avión como para una boda.\n\nPara muchos, ese vuelo se hacía una sola vez, y era para quedarse. Para otros era un paseo. En 1981, el Washington Post contaba a qué iban a Miami los salvadoreños con dinero: de compras, al médico, de vacaciones. Quedaba a unas dos horas.\n\n¿Y cuánto costaba volar? De Miami no encontramos la tarifa. Pero en junio de 1984, ir en TACA de San Salvador a México o a Panamá, solo la ida, valía seiscientos diecisiete colones con cincuenta. Casi cincuenta días de salario mínimo. Y faltaba la vuelta.\n\nEn 1980 abrió el aeropuerto de Comalapa, mucho más grande que el de Ilopango. Las familias se despedían detrás de los ventanales.\n\nY a la vuelta, en las maletas, venían los tenis, los perfumes y los chocolates. En el colegio, al día siguiente, se notaba quién había viajado.",
    "texto_voz": "Número tres: el viaje a Miami.\n\nEn 1971, un niño salvadoreño salió del aeropuerto de Ilopango, en un avión de TACA, con su mamá. Iban a Nueva York, y la primera parada era Miami.\n\nDe ese día no se le olvidó la ropa: un saco verde a cuadros, comprado para la ocasión en el almacén Shuarts, y zapatos nuevos, de hebilla.\n\nAsí se viajaba. Uno se vestía para el avión como para una boda.\n\nPara muchos, ese vuelo se hacía una sola vez, y era para quedarse. Para otros era un paseo. En 1981, el Washington Post contaba a qué iban a Miami los salvadoreños con dinero: de compras, al médico, de vacaciones. Quedaba a unas dos horas.\n\n¿Y cuánto costaba volar? De Miami no encontramos la tarifa. Pero en junio de 1984, ir en TACA de San Salvador a México o a Panamá, solo la ida, valía seiscientos diecisiete colones con cincuenta. Casi cincuenta días de salario mínimo. Y faltaba la vuelta.\n\nEn 1980 abrió el aeropuerto de Comalapa, mucho más grande que el de Ilopango. Las familias se despedían detrás de los ventanales.\n\nY a la vuelta, en las maletas, venían los tenis, los perfumes y los chocolates. En el colegio, al día siguiente, se notaba quién había viajado.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_aero",
+     "frase": "un niño salvadoreño",
+     "rotulo": "Aeropuerto de Ilopango"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_aero2",
+     "frase": "Iban a Nueva York"
+    },
+    {
+     "tipo": "E",
+     "img": "g_saco",
+     "frase": "De ese día",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN AEROPUERTO, NO EN UNA CASA: año 1971, niño salvadoreño de 11 años con saco verde a cuadros y zapatos color tabaco de hebilla, peinado con raya, de la mano de su mamá bien vestida, frente a un avión en la pista. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "ad_schwartz85",
+     "frase": "en el almacén",
+     "mov": "push",
+     "rotulo": "Almacenes Schwartz, 1985"
+    },
+    {
+     "tipo": "E",
+     "img": "g_zapatos",
+     "frase": "y zapatos nuevos",
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES EN UN AEROPUERTO: año 1971, primer plano de unos zapatos de niño nuevos, color tabaco, con hebilla a un lado, junto a una maleta pequeña de cuero, piso brillante. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "c_taca_arriba",
+     "frase": "Así se viajaba",
+     "rotulo": "Comercial de TACA"
+    },
+    {
+     "tipo": "A",
+     "clip": "taca_cabina",
+     "frase": "Para muchos",
+     "recorte": [
+      0.13,
+      0.14,
+      0.86,
+      0.86
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_miami",
+     "frase": "Para otros era",
+     "mov": "der",
+     "prompt": "ESTA FOTO ES EN MIAMI, FLORIDA, NO EN EL SALVADOR: año 1980, avenida soleada con palmeras y hoteles blancos frente a la playa, carros grandes de los 70. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_compras_miami",
+     "frase": "de compras",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN CENTRO COMERCIAL DE FLORIDA, NO EN EL SALVADOR: año 1980, señora latina elegante con anteojos de sol en la cabeza y dos niños caminan con bolsas de papel lisas por un pasillo amplio con palmeras de interior. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "f_taca_rampa",
+     "frase": "Y cuánto costaba",
+     "mov": "push",
+     "rotulo": "El Diario de Hoy, 1980"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_taca89",
+     "frase": "Pero en junio",
+     "rotulo": "TACA, 1989"
+    },
+    {
+     "tipo": "A",
+     "clip": "taca_pista",
+     "frase": "días de salario",
+     "recorte": [
+      0.13,
+      0.14,
+      0.86,
+      0.86
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_taca_aeromozas",
+     "frase": "abrió el aeropuerto",
+     "mov": "push",
+     "rotulo": "Comalapa, 1980"
+    },
+    {
+     "tipo": "E",
+     "img": "g_ventanal",
+     "frase": "Las familias se despedían",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN AEROPUERTO, NO EN UNA CASA: año 1980, familia salvadoreña de espaldas frente a un ventanal enorme, saludan con la mano a un avión en la pista. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_maleta",
+     "frase": "Y a la vuelta",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CASA ACOMODADA DE SAN SALVADOR, NO EN UNA CASA HUMILDE: año 1983, maleta abierta sobre una cama con tenis blancos, frascos de perfume, chocolates con envoltura lisa y ropa doblada; niños asomados. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_colegio",
+     "frase": "En el colegio",
+     "mov": "baja",
+     "prompt": "ESTA FOTO ES EN EL PATIO DE UN COLEGIO: año 1983, recreo, un grupo de niños salvadoreños de uniforme mira los tenis blancos nuevos de un compañero. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
    "id": "02_carro",
    "numero": 2,
    "titulo": "El carro",
-   "texto": "Número dos: el carro.\n\nLa misma encuesta de la capital preguntó también por el carro. En las familias de más ingresos lo tenían todas. En las de en medio, cuatro de cada diez. Y en las de menos ingresos, una de cada cien.\n\nEra cuestión de cuentas. En la Navidad de 1972, un Toyota mil se anunciaba en seis mil novecientos colones. Casi siete años de salario mínimo, trabajando de lunes a sábado.\n\nY diez años después, ni con dinero era fácil. En agosto de 1982, una agencia de noticias contaba que estaba prohibido importar carros nuevos. Las agencias estaban vacías, y un usado costaba una fortuna.\n\nAsí que para mucha gente quedaba un solo camino: la suerte.\n\nDomingo para Todos y Gigante Express rifaron seis carros Yugo, entre 1988 y 1989. El domingo, frente a la tele, más de uno esperaba oír su nombre.\n\nEl treinta de abril de 1989, el nombre que salió fue el de un cipote de trece años.\n\nUn carro nuevo, para alguien que todavía no podía manejarlo. En esa casa, ese domingo, seguro que nadie durmió.",
-   "tomas": [],
+   "texto": "Número dos: el carro.\n\nLa misma encuesta de la capital preguntó también por el carro. En las familias más acomodadas lo tenían todas. En las de clase media, cuatro de cada diez. Y en las más humildes, una de cada cien.\n\nEra cuestión de cuentas. En la Navidad de 1972, un Toyota mil se anunciaba en seis mil novecientos colones. Casi siete años de salario mínimo, trabajando de lunes a sábado.\n\nY diez años después, ni con dinero era fácil. En agosto de 1982, una agencia de noticias contaba que estaba prohibido importar carros nuevos. Las agencias estaban vacías, y un usado costaba una fortuna.\n\nAsí que para mucha gente quedaba un solo camino: la suerte.\n\nDomingo para Todos y Gigante Express rifaron seis carros Yugo, entre 1988 y 1989. El domingo, frente a la tele, más de uno esperaba oír su nombre.\n\nEl treinta de abril de 1989, el nombre que salió fue el de un cipote de trece años.\n\nUn carro nuevo, para alguien que todavía no podía manejarlo. En esa casa, ese domingo, seguro que nadie durmió.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_trafico2",
+     "frase": "La misma encuesta",
+     "rotulo": "San Salvador, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_carros",
+     "frase": "En las familias"
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_trafico",
+     "frase": "una de cada cien"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_toyota72",
+     "frase": "Era cuestión",
+     "mov": "lento",
+     "rotulo": "Anuncio de diciembre de 1972"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_toyota72",
+     "frase": "se anunciaba",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.38
+     ],
+     "precio": [
+      "6,900 colones",
+      "Toyota 1000 · 1972"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c_77",
+     "frase": "de salario mínimo",
+     "rotulo": "San Salvador, 1977"
+    },
+    {
+     "tipo": "E",
+     "img": "g_agencia",
+     "frase": "Y diez años",
+     "mov": "pull",
+     "prompt": "ESTA FOTO ES EN UNA AGENCIA DE CARROS, NO EN UNA CASA: año 1982, sala de ventas de vidrio completamente vacía, piso brillante, un vendedor salvadoreño solo sentado en un escritorio. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_80carro",
+     "frase": "y un usado"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_yugo8_publico",
+     "frase": "Así que para mucha",
+     "rotulo": "Domingo para Todos, 1989"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_yugo8_general",
+     "frase": "Domingo para Todos",
+     "rotulo": "Domingo para Todos, 13 de agosto de 1989"
+    },
+    {
+     "tipo": "E",
+     "img": "g_familia_domingo",
+     "frase": "El domingo",
+     "mov": "push",
+     "prompt": "Año 1989, domingo. Familia salvadoreña sentada en el sofá y el piso de su sala mira atenta el televisor, que se ve de atrás; el papá cruza los dedos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "c_yugo_felic",
+     "frase": "el nombre que salió",
+     "rotulo": "Domingo para Todos, 30 de abril de 1989"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_yugo_maneja",
+     "frase": "Un carro nuevo",
+     "rotulo": "30 de abril de 1989"
+    }
+   ],
    "sonidos": []
   },
   {
@@ -121,13 +1251,219 @@
    "numero": 1,
    "titulo": "La tele a color, y la del vecino",
    "texto": "Número uno: la tele a color, y la del vecino.\n\nEn 1973, el Canal 6 se pasó a los colores. El problema era que, en muchas salas donde había tele, seguía siendo en blanco y negro.\n\nEn 1985, El Plan vendía las dos a plazos, y anunciaba que era para ver las eliminatorias de México 86. La de blanco y negro, de doce pulgadas, sesenta y cuatro colones al mes. La de color, de veinte pulgadas, doscientos veintinueve.\n\nLa primera se llevaba cinco días de trabajo cada mes. La segunda, más de diecisiete.\n\nEntonces la gente se las ingeniaba. Algunos ponían delante de la pantalla una lámina con franjas de colores: azul arriba, verde abajo. El cielo salía azul, y a veces también la frente del presentador. Donde no llegaba la luz, había quien conectaba la tele a una batería de carro.\n\nY los demás iban donde el vecino.\n\nLos que lo vivieron lo cuentan de muchas maneras. Uno se quedaba viendo la tele donde la señora de las tortillas, y llegaba tarde a su casa. Otro pagaba veinticinco centavos en una tienda, para que lo dejaran entrar.\n\nY otro es el del principio: el que llegaba, y a veces se la apagaban.\n\nPero también hubo de los otros. La señora que ponía la tele mirando hacia la puerta. La que sacaba una banca, y sabía sin contar cuántos cipotes iban a llegar. Esa sala tenía una sola tele, y era de toda la cuadra.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "c6_1973",
+     "frase": "el Canal",
+     "rotulo": "Canal 6, 1973"
+    },
+    {
+     "tipo": "E",
+     "img": "g_tele_bn",
+     "frase": "en muchas salas",
+     "mov": "push",
+     "prompt": "Año 1974. Sala salvadoreña modesta con un televisor pequeño en blanco y negro con antena de conejo encendido sobre una mesa con carpeta tejida; en la pantalla solo formas borrosas grises. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "ad_plan_tv85",
+     "frase": "El Plan vendía",
+     "mov": "lento",
+     "rotulo": "Almacenes El Plan, 1985"
+    },
+    {
+     "tipo": "F",
+     "img": "ad_plan_tv85",
+     "frase": "La de blanco y negro",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "precio": [
+      "64 colones al mes",
+      "Blanco y negro, 12 pulgadas · 1985"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "ad_plan_tv85",
+     "frase": "La de color",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.6
+     ],
+     "c1": [
+      0.5,
+      0.62
+     ],
+     "precio": [
+      "229 colones al mes",
+      "A color, 20 pulgadas · 1985"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c_trop_teles",
+     "frase": "La primera se llevaba",
+     "rotulo": "Tropigas, 1988"
+    },
+    {
+     "tipo": "E",
+     "img": "g_lamina",
+     "frase": "Entonces la gente",
+     "mov": "push",
+     "prompt": "Año 1976. Televisor antiguo en blanco y negro con una lámina de plástico transparente pegada sobre la pantalla con tres franjas de color: azul arriba, anaranjado al centro y verde abajo; en la pantalla, un presentador borroso. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_bateria",
+     "frase": "Donde no llegaba",
+     "mov": "push",
+     "prompt": "Año 1978, de noche. Casa de campo salvadoreña: un televisor pequeño en blanco y negro sobre una mesa conectado con cables a una batería de carro en el piso, una familia lo mira. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_puerta_tele",
+     "frase": "Y los demás",
+     "mov": "der",
+     "prompt": "Año 1980, de noche. Tres niños salvadoreños de espaldas, parados en la puerta abierta de la casa del vecino, miran hacia adentro la luz azulada de un televisor antiguo encendido en la sala. Calle de colonia en penumbra. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_tortillas",
+     "frase": "la señora de las tortillas",
+     "mov": "push",
+     "prompt": "Año 1978, al anochecer. Venta de tortillas en una casa: una señora echa tortillas en el comal y un niño sentado en un banquito mira un televisor pequeño, con una servilleta de tortillas en las piernas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_tienda_tele",
+     "frase": "Otro pagaba",
+     "mov": "push",
+     "prompt": "Año 1978. Tienda de barrio salvadoreña de noche: niños sentados en el piso miran un televisor en un estante alto; en la puerta un muchacho recibe una moneda de otro niño. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_apaga_tele",
+     "frase": "Y otro es",
+     "mov": "push",
+     "prompt": "Año 1980. Primer plano de la mano de una señora girando la perilla para apagar un televisor antiguo de mueble de madera; la pantalla ya está oscura, sala modesta con cortinas floreadas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_senora_tele",
+     "frase": "Pero también",
+     "mov": "push",
+     "prompt": "Año 1980, de noche. Una señora salvadoreña de unos 50 años gira su televisor de mueble de madera hacia la puerta abierta de la casa, sonriendo; afuera hay niños esperando. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_banca",
+     "frase": "La que sacaba",
+     "mov": "push",
+     "prompt": "Año 1980, de noche. Niños y vecinos salvadoreños sentados en una banca larga de madera y en el piso, en la puerta de una casa de colonia, con la cara iluminada por el televisor de adentro. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_sala_llena",
+     "frase": "Esa sala",
+     "mov": "pull",
+     "prompt": "Año 1980, de noche. Vista desde atrás del televisor: sala salvadoreña llena, unas doce personas, niños en el piso, abuela en la silla, vecinos de pie en la puerta, todos riendo con la cara iluminada por la pantalla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   },
   {
    "id": "99_cierre",
    "texto": "Muchas de estas cosas hoy están en casi cualquier casa. La licuadora ya no lleva funda. El teléfono va en la bolsa. Y la tele a color la vende cualquiera.\n\nPero el que comió aquella manzana despacito, todavía se acuerda del sabor.\n\nAhora te toca a vos. De las trece, ¿cuántas había en tu casa? ¿Y cuál fue la primera que compraste con tu propio sueldo, aquí o allá lejos?\n\nY si en tu cuadra hubo una puerta que siempre estuvo abierta, escribí el nombre de esa persona en los comentarios. Quizás alguien de su familia lo lee.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "c_salas",
+     "frase": null,
+     "rotulo": "Kismet, principios de los 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_funda",
+     "frase": "La licuadora ya no",
+     "mov": "push",
+     "prompt": "Año 1988. Primer plano de una licuadora cubierta con una funda de tela cosida a mano, floreada y con vuelos, sobre un mueble de cocina de casa salvadoreña, al lado de un florero. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "antel89",
+     "frase": "El teléfono va",
+     "desde": 5
+    },
+    {
+     "tipo": "A",
+     "clip": "c_tele_willie",
+     "frase": "Y la tele a color"
+    },
+    {
+     "tipo": "E",
+     "img": "g_nina_uva",
+     "frase": "Pero el que comió",
+     "mov": "push",
+     "prompt": "Año 1979, de noche en Navidad. Niña salvadoreña de 8 años sentada a la mesa, con una sola uva entre los dedos, mirándola y saboreando otra con los ojos entrecerrados; un racimo pequeño en un plato de peltre. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_manzana_partida",
+     "frase": "todavía se acuerda",
+     "mov": "lento",
+     "prompt": "Año 1979. Primer plano de las manos de una mamá salvadoreña que parte una manzana roja en pedazos con un cuchillo sobre una mesa con mantel plástico; cuatro niños alrededor esperan su pedazo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_vitrina",
+     "frase": "Ahora te toca"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_kismet_ninos",
+     "frase": "cuántas había",
+     "rotulo": "Kismet, 1987"
+    },
+    {
+     "tipo": "A",
+     "clip": "c_trop_refri",
+     "frase": "la primera que compraste"
+    },
+    {
+     "tipo": "A",
+     "clip": "taca_pista",
+     "frase": "aquí o allá",
+     "recorte": [
+      0.13,
+      0.14,
+      0.86,
+      0.86
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_banca",
+     "frase": "Y si en tu cuadra",
+     "mov": "push",
+     "prompt": "Año 1980, de noche. Niños y vecinos salvadoreños sentados en una banca larga de madera y en el piso, en la puerta de una casa de colonia, con la cara iluminada por el televisor de adentro. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_sala_llena",
+     "frase": "Quizás alguien",
+     "mov": "push",
+     "prompt": "Año 1980, de noche. Vista desde atrás del televisor: sala salvadoreña llena, unas doce personas, niños en el piso, abuela en la silla, vecinos de pie en la puerta, todos riendo con la cara iluminada por la pantalla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
    "sonidos": []
   }
  ]
