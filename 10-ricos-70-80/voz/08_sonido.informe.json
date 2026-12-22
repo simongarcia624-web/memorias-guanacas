@@ -1,0 +1,72 @@
+{
+ "08_sonido_t1": {
+  "segundos": 67.3,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "desatio y edad"
+   ],
+   [
+    "delete",
+    "todo",
+    ""
+   ],
+   [
+    "delete",
+    "cinco mil seiscientos",
+    ""
+   ],
+   [
+    "delete",
+    "trescientos setenta y tres",
+    ""
+   ]
+  ]
+ },
+ "08_sonido_t2": {
+  "segundos": 66.0,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "la capital"
+   ]
+  ]
+ },
+ "08_sonido_t3": {
+  "segundos": 69.6,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "cinco mil seiscientos",
+    ""
+   ],
+   [
+    "delete",
+    "trescientos setenta y tres",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ]
+  ]
+ }
+}
