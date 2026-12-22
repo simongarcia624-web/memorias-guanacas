@@ -1,0 +1,62 @@
+{
+ "00_intro_t1": {
+  "segundos": 35.1,
+  "diferencias": [
+   [
+    "replace",
+    "apagaban",
+    "pagaban"
+   ],
+   [
+    "replace",
+    "casas",
+    "casa"
+   ],
+   [
+    "replace",
+    "sí",
+    "si"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ]
+  ]
+ },
+ "00_intro_t2": {
+  "segundos": 27.3,
+  "diferencias": [
+   [
+    "replace",
+    "ibas",
+    "y ivas"
+   ],
+   [
+    "replace",
+    "mil novecientos cincuenta",
+    "take"
+   ]
+  ]
+ },
+ "00_intro_t3": {
+  "segundos": 35.0,
+  "diferencias": [
+   [
+    "replace",
+    "ibas",
+    "y bas"
+   ],
+   [
+    "replace",
+    "tele donde el",
+    "teledón del"
+   ],
+   [
+    "replace",
+    "mil novecientos",
+    "cientos"
+   ]
+  ]
+ }
+}
