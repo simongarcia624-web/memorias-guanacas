@@ -1,0 +1,32 @@
+{
+ "15_tarjeta_t5": {
+  "segundos": 57.0,
+  "diferencias": [
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "hoy",
+    "poi"
+   ],
+   [
+    "replace",
+    "kismet",
+    "kisnet"
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwarz"
+   ],
+   [
+    "insert",
+    "",
+    "gracias por ver el vídeo"
+   ]
+  ]
+ }
+}
