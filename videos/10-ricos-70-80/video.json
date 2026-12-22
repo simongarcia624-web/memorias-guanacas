@@ -186,7 +186,8 @@
      "dur": 3.3,
      "rotulo": "Kismet, principios de los 80"
     }
-   ]
+   ],
+   "placa_img": "g_tarjeta"
   },
   {
    "id": "14_cable",
@@ -376,7 +377,8 @@
      "dur": 11.4,
      "rotulo": "Metrocentro, 1987"
     }
-   ]
+   ],
+   "placa_img": "p_centro"
   },
   {
    "id": "12_siman",
@@ -549,7 +551,8 @@
      "prompt": "Año 1979. Una mamá salvadoreña de unos 35 años, con una sonrisa tranquila, come el pedazo más pequeño de una manzana mientras sus hijos comen los suyos en la mesa de la cocina. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [],
+   "placa_img": "g_uvas_cerca"
   },
   {
    "id": "10_licuadora",
@@ -983,7 +986,8 @@
      "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
      "cy": 0.65
     }
-   ]
+   ],
+   "placa_img": "g_cocina_campo"
   },
   {
    "id": "06_refri",
@@ -1172,7 +1176,8 @@
      "prompt": "Año 1980. Sala ajena: una mujer salvadoreña con delantal habla por teléfono de disco, emocionada, mientras la familia dueña de la casa la mira sentada en el sofá. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [],
+   "placa_img": "g_telefono_mesa"
   },
   {
    "id": "04_empleada",
@@ -1392,7 +1397,8 @@
      "dur": 8.0,
      "rotulo": "TACA, 1989"
     }
-   ]
+   ],
+   "placa_img": "g_saco"
   },
   {
    "id": "02_carro",
@@ -1523,7 +1529,8 @@
      "dur": 6.6,
      "rotulo": "Domingo para Todos, 30 de abril de 1989"
     }
-   ]
+   ],
+   "placa_img": "p_toyota_precio"
   },
   {
    "id": "01_tele",
@@ -1662,7 +1669,8 @@
      "dur": 8.3,
      "rotulo": "Kismet, principios de los 80"
     }
-   ]
+   ],
+   "placa_img": "g_tele_bn"
   },
   {
    "id": "99_cierre_b",

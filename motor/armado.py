@@ -195,7 +195,7 @@ def armar(video, elegida, medios):
                 if re.search(r'[.!?:]$', p_["w"]) and p_ is not pal[0] and p_ is not pal[1]:
                     fin = max(fin, t + off + p_["b"] + 0.8); break
             tiempos[0] = fin
-            pimg = sec.get("placa_img") or sec["tomas"][0].get("img")
+            pimg = sec.get("placa_img") or next((q["img"] for q in sec["tomas"] if q.get("img")), None)
             ptipo = "F" if os.path.exists(os.path.join(medios, "archivo", f"{pimg}.jpg")) else "C"
             plan_sec.append(dict(img=pimg, tipo=ptipo, t0=t, t1=fin, fade=0.0,
                              placa=[sec["numero"], sec["titulo"]], z=[1.05, 1.12]))
