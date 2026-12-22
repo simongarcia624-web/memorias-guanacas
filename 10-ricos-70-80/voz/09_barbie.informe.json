@@ -1,0 +1,127 @@
+{
+ "09_barbie_t1": {
+  "segundos": 59.9,
+  "diferencias": [
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "cuarenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "prais",
+    "price"
+   ],
+   [
+    "replace",
+    "atari",
+    "tari"
+   ]
+  ]
+ },
+ "09_barbie_t2": {
+  "segundos": 61.2,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "cuarenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "prais",
+    "price"
+   ],
+   [
+    "replace",
+    "salvadoreñas recuerdan",
+    "salvadoreínse acuerdan"
+   ],
+   [
+    "replace",
+    "alguien escribió",
+    "a ella inscribió"
+   ],
+   [
+    "replace",
+    "atari",
+    "tari"
+   ]
+  ]
+ },
+ "09_barbie_t3": {
+  "segundos": 68.7,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "cuarenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "replace",
+    "tapachulteca",
+    "atapachulteca"
+   ],
+   [
+    "replace",
+    "prais",
+    "price"
+   ]
+  ]
+ }
+}
