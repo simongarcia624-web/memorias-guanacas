@@ -13,9 +13,29 @@
     ""
    ],
    [
+    "insert",
+    "",
+    "el domingo frente a"
+   ],
+   [
+    "replace",
+    "gente mandaba",
+    "tele más de uno esperaba oír"
+   ],
+   [
+    "replace",
+    "telegrama y los participantes llegaban al estudio con una llave en la mano había que probarla en un candado",
+    "nombre"
+   ],
+   [
     "delete",
-    "treinta",
+    "que lo abría se llevaba el carro el treinta",
     ""
+   ],
+   [
+    "replace",
+    "candado lo abrió",
+    "nombre que salió fue el de"
    ],
    [
     "delete",
@@ -29,7 +49,47 @@
   "diferencias": [
    [
     "delete",
-    "treinta",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "mil",
+    ""
+   ],
+   [
+    "delete",
+    "seis mil novecientos",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "el domingo frente a"
+   ],
+   [
+    "replace",
+    "gente mandaba",
+    "tele más de uno esperaba oír"
+   ],
+   [
+    "replace",
+    "telegrama y los participantes llegaban al estudio con una llave en la mano había que probarla en un candado",
+    "nombre"
+   ],
+   [
+    "delete",
+    "que lo abría se llevaba el carro el treinta",
+    ""
+   ],
+   [
+    "replace",
+    "candado lo abrió",
+    "nombre que salió fue el de"
+   ],
+   [
+    "delete",
+    "trece",
     ""
    ]
   ]
@@ -39,7 +99,182 @@
   "diferencias": [
    [
     "delete",
-    "la",
+    "mil",
+    ""
+   ],
+   [
+    "delete",
+    "seis mil novecientos",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "el domingo frente a"
+   ],
+   [
+    "replace",
+    "gente mandaba",
+    "tele más de uno esperaba oír"
+   ],
+   [
+    "replace",
+    "telegrama y los participantes llegaban al estudio con una llave en la mano había que probarla en un candado",
+    "nombre"
+   ],
+   [
+    "delete",
+    "que lo abría se llevaba el carro el treinta",
+    ""
+   ],
+   [
+    "replace",
+    "candado lo abrió",
+    "nombre que salió fue el de"
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ]
+  ]
+ },
+ "02_carro_t4": {
+  "segundos": 78.1,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "las familias",
+    "la familia"
+   ],
+   [
+    "replace",
+    "acomodadas",
+    "acomodada"
+   ],
+   [
+    "replace",
+    "las",
+    "la"
+   ],
+   [
+    "delete",
+    "mil",
+    ""
+   ],
+   [
+    "delete",
+    "seis mil novecientos",
+    ""
+   ],
+   [
+    "delete",
+    "lunes",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "candado",
+    "pandado"
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "delete",
+    "domingo",
+    ""
+   ]
+  ]
+ },
+ "02_carro_t5": {
+  "segundos": 81.3,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "mil",
+    ""
+   ],
+   [
+    "delete",
+    "seis mil novecientos",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ]
+  ]
+ },
+ "02_carro_t6": {
+  "segundos": 74.3,
+  "diferencias": [
+   [
+    "delete",
+    "número dos",
+    ""
+   ],
+   [
+    "replace",
+    "humildes",
+    "humildas"
+   ],
+   [
+    "replace",
+    "mil",
+    "armil"
+   ],
+   [
+    "delete",
+    "seis mil novecientos",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "seis",
     ""
    ],
    [
