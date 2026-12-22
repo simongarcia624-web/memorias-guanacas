@@ -86,8 +86,8 @@
     {
      "despues": "la apagaban",
      "clip": "kismet_tele",
-     "desde": 17.45,
-     "dur": 8.25,
+     "desde": 17.62,
+     "dur": 7.85,
      "rotulo": "Kismet, principios de los 80",
      "cy": 1.0
     }
@@ -372,8 +372,8 @@
     {
      "despues": "automercado",
      "clip": "metro87",
-     "desde": 65.8,
-     "dur": 11.1,
+     "desde": 65.5,
+     "dur": 11.4,
      "rotulo": "Metrocentro, 1987"
     }
    ]
@@ -634,8 +634,8 @@
     {
      "despues": "para hacer frescos",
      "clip": "plan88",
-     "desde": 108.6,
-     "dur": 5.2,
+     "desde": 108.84,
+     "dur": 5.03,
      "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
      "cy": 0.65
     }
@@ -765,8 +765,8 @@
     {
      "despues": "sabía cuál era",
      "clip": "plan88",
-     "desde": 134.0,
-     "dur": 8.9,
+     "desde": 133.7,
+     "dur": 9.25,
      "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
      "cy": 0.65
     }
@@ -888,7 +888,7 @@
      "despues": "de salario mínimo",
      "clip": "kismet_discos",
      "desde": 17.6,
-     "dur": 7.4,
+     "dur": 7.5,
      "rotulo": "Kismet, principios de los 80",
      "cy": 1.0
     }
@@ -978,8 +978,8 @@
     {
      "despues": "En el campo eran",
      "clip": "plan88",
-     "desde": 102.15,
-     "dur": 4.85,
+     "desde": 102.08,
+     "dur": 4.99,
      "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
      "cy": 0.65
     }
@@ -1088,7 +1088,7 @@
      "despues": "por tener agua helada",
      "clip": "tropigas_refri",
      "desde": 13.05,
-     "dur": 7.65,
+     "dur": 7.47,
      "rotulo": "Almacenes Tropigas, años 80"
     }
    ]
@@ -1238,6 +1238,13 @@
      "tipo": "A",
      "clip": "v_80mama",
      "frase": "Si tu mamá"
+    },
+    {
+     "tipo": "E",
+     "img": "g_plancha",
+     "frase": "tu abuela",
+     "mov": "pull",
+     "prompt": "Año 1978. Muchacha salvadoreña de unos 20 años, con delantal, plancha ropa con cuidado junto a una ventana, luz suave de la mañana, expresión serena y digna. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -1498,22 +1505,22 @@
      "clip": "yugo_abril",
      "frase": "Un carro nuevo",
      "rotulo": "30 de abril de 1989",
-     "desde": 204
+     "desde": 202.5
     }
    ],
    "sonidos": [
     {
      "despues": "se llevaba el carro",
      "clip": "yugo_abril",
-     "desde": 62.0,
-     "dur": 9.4,
+     "desde": 61.77,
+     "dur": 9.63,
      "rotulo": "Domingo para Todos, 30 de abril de 1989"
     },
     {
      "despues": "el candado lo abrió",
      "clip": "yugo_abril",
      "desde": 178.2,
-     "dur": 6.8,
+     "dur": 6.6,
      "rotulo": "Domingo para Todos, 30 de abril de 1989"
     }
    ]
