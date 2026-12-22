@@ -1,0 +1,107 @@
+{
+ "11_uvas_t1": {
+  "segundos": 53.4,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "abarrotería",
+    "barrotería"
+   ],
+   [
+    "replace",
+    "repartía",
+    "repertea"
+   ]
+  ]
+ },
+ "11_uvas_t2": {
+  "segundos": 61.1,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "eran",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "abarrotería",
+    "barrotería"
+   ]
+  ]
+ },
+ "11_uvas_t3": {
+  "segundos": 65.3,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "replace",
+    "setenta iba a san",
+    "ibas al"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "y el que la repartía se quedaba con el más pequeño"
+   ]
+  ]
+ }
+}
