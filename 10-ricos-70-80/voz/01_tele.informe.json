@@ -1,0 +1,157 @@
+{
+ "01_tele_t1": {
+  "segundos": 93.1,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "números"
+   ],
+   [
+    "delete",
+    "blanco y negro de doce",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "el"
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "replace",
+    "apagaban",
+    "pagaban"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipóteses"
+   ]
+  ]
+ },
+ "01_tele_t2": {
+  "segundos": 96.6,
+  "diferencias": [
+   [
+    "replace",
+    "a plazos",
+    "aplazos"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "doscientos veintinueve",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "replace",
+    "los",
+    "lo"
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "replace",
+    "apagaban",
+    "pagaban"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipóteses"
+   ]
+  ]
+ },
+ "01_tele_t3": {
+  "segundos": 86.9,
+  "diferencias": [
+   [
+    "delete",
+    "número uno",
+    ""
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta y cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "doscientos veintinueve",
+    ""
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "replace",
+    "apagaban",
+    "pagaban"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ }
+}
