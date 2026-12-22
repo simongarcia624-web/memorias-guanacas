@@ -1,0 +1,52 @@
+{
+ "00_intro_b_t6": {
+  "segundos": 36.5,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "ndes"
+   ],
+   [
+    "insert",
+    "",
+    "ndes"
+   ],
+   [
+    "insert",
+    "",
+    "ndes"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "eredithus"
+   ],
+   [
+    "insert",
+    "",
+    "ndes"
+   ],
+   [
+    "insert",
+    "",
+    "ndes"
+   ],
+   [
+    "replace",
+    "las",
+    "ndes"
+   ],
+   [
+    "replace",
+    "tres",
+    "ndes"
+   ]
+  ]
+ }
+}
