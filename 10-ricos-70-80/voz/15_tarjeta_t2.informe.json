@@ -1,0 +1,37 @@
+{
+ "15_tarjeta_t2": {
+  "segundos": 52.9,
+  "diferencias": [
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ],
+   [
+    "replace",
+    "la",
+    "lo"
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwarz"
+   ],
+   [
+    "insert",
+    "",
+    "gracias por ver el vídeo"
+   ]
+  ]
+ }
+}
