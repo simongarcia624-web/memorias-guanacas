@@ -1,0 +1,42 @@
+{
+ "10_licuadora_t4": {
+  "segundos": 50.7,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "delete",
+    "doscientos treinta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "delete",
+    "de",
+    ""
+   ],
+   [
+    "replace",
+    "angeles",
+    "ángeles"
+   ],
+   [
+    "replace",
+    "estaban",
+    "estaba"
+   ],
+   [
+    "replace",
+    "moler",
+    "molar"
+   ]
+  ]
+ }
+}
