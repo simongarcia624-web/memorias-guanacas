@@ -1,0 +1,47 @@
+{
+ "00_intro": {
+  "toma": 1
+ },
+ "13_vitrinear": {
+  "toma": 3
+ },
+ "12_siman": {
+  "toma": 1
+ },
+ "11_uvas": {
+  "toma": 1
+ },
+ "10_licuadora": {
+  "toma": 3
+ },
+ "09_barbie": {
+  "toma": 1
+ },
+ "08_sonido": {
+  "toma": 3
+ },
+ "07_cocina": {
+  "toma": 1
+ },
+ "06_refri": {
+  "toma": 1
+ },
+ "05_telefono": {
+  "toma": 3
+ },
+ "04_empleada": {
+  "toma": 1
+ },
+ "03_miami": {
+  "toma": 1
+ },
+ "02_carro": {
+  "toma": 2
+ },
+ "01_tele": {
+  "toma": 3
+ },
+ "99_cierre": {
+  "toma": 3
+ }
+}
