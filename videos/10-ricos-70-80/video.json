@@ -43,7 +43,7 @@
      "tipo": "A",
      "clip": "hotel70",
      "frase": "Hubo casas",
-     "desde": 8.6,
+     "desde": 9.5,
      "rotulo": "San Salvador, años 70"
     },
     {
@@ -1006,7 +1006,7 @@
     {
      "tipo": "F",
      "img": "p_refri22",
-     "frase": "meses para pagar",
+     "frase": "las ofrecía",
      "mov": "lento",
      "precio": [
       "22 meses",
@@ -1560,34 +1560,46 @@
     },
     {
      "tipo": "F",
-     "img": "p_tv_bn",
+     "img": "p_tv_titulo",
      "frase": "La de blanco y negro",
-     "mov": "lento",
+     "mov": "push",
      "precio": [
       "64 colones al mes",
       "Blanco y negro, 12 pulgadas · 1985"
+     ],
+     "z": [
+      1.12,
+      1.18
+     ],
+     "c0": [
+      0.5,
+      0.6
+     ],
+     "c1": [
+      0.5,
+      0.62
      ]
     },
     {
      "tipo": "F",
-     "img": "p_tv_bn",
-     "frase": "La de color",
-     "mov": "der",
+     "img": "p_tv_titulo",
+     "frase": "La de color de",
+     "mov": "push",
      "precio": [
       "229 colones al mes",
       "A color, 20 pulgadas · 1985"
      ],
      "z": [
-      1.3,
-      1.35
+      1.28,
+      1.34
      ],
      "c0": [
-      0.62,
-      0.5
+      0.6,
+      0.68
      ],
      "c1": [
-      0.64,
-      0.5
+      0.6,
+      0.7
      ]
     },
     {
