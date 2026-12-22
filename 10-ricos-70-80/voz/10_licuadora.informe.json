@@ -1,0 +1,117 @@
+{
+ "10_licuadora_t1": {
+  "segundos": 49.3,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "delete",
+    "doscientos treinta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "replace",
+    "hacer",
+    "ser"
+   ],
+   [
+    "replace",
+    "angeles",
+    "ángeles"
+   ],
+   [
+    "delete",
+    "que",
+    ""
+   ],
+   [
+    "delete",
+    "de",
+    ""
+   ]
+  ]
+ },
+ "10_licuadora_t2": {
+  "segundos": 52.6,
+  "diferencias": [
+   [
+    "replace",
+    "número diez la licuadora",
+    "perpendicuadora"
+   ],
+   [
+    "insert",
+    "",
+    "perpendicuadora"
+   ],
+   [
+    "insert",
+    "",
+    "perpendicuadora"
+   ],
+   [
+    "insert",
+    "",
+    "perpendicuadora"
+   ],
+   [
+    "replace",
+    "angeles",
+    "ángeles"
+   ],
+   [
+    "insert",
+    "",
+    "perpendicuadora"
+   ],
+   [
+    "insert",
+    "",
+    "perpendicuadora"
+   ],
+   [
+    "insert",
+    "",
+    "perpendicuadora"
+   ]
+  ]
+ },
+ "10_licuadora_t3": {
+  "segundos": 45.0,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "delete",
+    "doscientos treinta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "delete",
+    "lo",
+    ""
+   ],
+   [
+    "delete",
+    "de",
+    ""
+   ]
+  ]
+ }
+}
