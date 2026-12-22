@@ -1,0 +1,62 @@
+{
+ "00_intro_b_t1": {
+  "segundos": 34.6,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "tele donde el",
+    "teledón del"
+   ],
+   [
+    "replace",
+    "apagaban mil novecientos cincuenta",
+    "pagaban"
+   ],
+   [
+    "replace",
+    "a principios",
+    "al principio"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ]
+  ]
+ }
+}
