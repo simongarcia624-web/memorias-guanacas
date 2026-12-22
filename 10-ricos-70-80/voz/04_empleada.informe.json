@@ -1,0 +1,112 @@
+{
+ "04_empleada_t1": {
+  "segundos": 63.6,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "una",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "la",
+    ""
+   ]
+  ]
+ },
+ "04_empleada_t2": {
+  "segundos": 65.0,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "una",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "replace",
+    "tu abuela",
+    "poabuela"
+   ],
+   [
+    "delete",
+    "punto",
+    ""
+   ]
+  ]
+ },
+ "04_empleada_t3": {
+  "segundos": 70.4,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "una",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ }
+}
