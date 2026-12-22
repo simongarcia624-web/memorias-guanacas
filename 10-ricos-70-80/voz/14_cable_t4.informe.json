@@ -1,0 +1,22 @@
+{
+ "14_cable_t4": {
+  "segundos": 53.8,
+  "diferencias": [
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "replace",
+    "movás",
+    "movas"
+   ],
+   [
+    "replace",
+    "siget",
+    "sijet"
+   ]
+  ]
+ }
+}
