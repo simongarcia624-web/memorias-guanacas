@@ -1,0 +1,22 @@
+{
+ "14_cable_t6": {
+  "segundos": 51.7,
+  "diferencias": [
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ],
+   [
+    "replace",
+    "movás",
+    "movas"
+   ],
+   [
+    "replace",
+    "siget",
+    "sijet"
+   ]
+  ]
+ }
+}
