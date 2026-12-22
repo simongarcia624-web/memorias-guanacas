@@ -1,0 +1,27 @@
+{
+ "10_licuadora_t5": {
+  "segundos": 49.5,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "delete",
+    "doscientos treinta y nueve",
+    ""
+   ],
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "replace",
+    "moler",
+    "molar"
+   ]
+  ]
+ }
+}
