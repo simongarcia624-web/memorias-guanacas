@@ -1,0 +1,134 @@
+{
+ "id": "10-ricos-70-80",
+ "titulo": "EL SALVADOR: lo que solo tenían los ricos en los 70 y 80",
+ "voz": {
+  "nombre": "Iapetus",
+  "estilo": "Hablá con acento salvadoreño muy marcado, el de un hombre de San Salvador: voseo, la s final aspirada y suave como en el habla salvadoreña de la calle, la j suave, y la entonación cantadita típica de El Salvador, bien notoria. Nada de español neutro, mexicano ni de locutor. Es un señor salvadoreño de unos 50 años que le cuenta a un amigo cómo se vivía en El Salvador en los setenta y los ochenta: cálido, cercano, con una sonrisa en la voz, ritmo ágil y conversado, sin pausas largas. Misma voz, mismo tono y misma energía de principio a fin."
+ },
+ "prueba": [
+  "00_intro",
+  "08_sonido"
+ ],
+ "secciones": [
+  {
+   "id": "00_intro",
+   "texto": "Ibas a ver la tele donde el vecino. Y a veces, cuando llegabas, la apagaban.\n\nMil novecientos cincuenta colones. A principios de los ochenta, con el salario mínimo, eran casi siete meses de trabajo.\n\nHubo casas donde sí había. Estas son trece cosas que en los setenta y los ochenta tenían unos pocos, con precios de los anuncios de la época y con lo que cuentan los que las miraban desde afuera.\n\nY si alguna vez te subiste a un avión con ropa nueva, el número tres es para vos.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "13_vitrinear",
+   "numero": 13,
+   "titulo": "Ir a vitrinear",
+   "texto": "Número trece: ir a vitrinear.\n\nPara ver estas cosas no hacía falta dinero. Bastaba con ir al centro de San Salvador en diciembre.\n\nEstaban Simán, Kismet, Schwartz, París Volcán. Las vitrinas se adornaban para la Navidad, y algunos almacenes ponían nacimientos enormes. La gente iba de noche, con toda la familia, solo a mirar. Eso tenía nombre: vitrinear.\n\nLo recuerdan muchos en los grupos de Facebook de El Salvador de antaño. Uno lo dice así: \"Chivo era ir al centro a admirar todas las vitrinas\". Otros venían desde Sonsonate a comprar los estrenos.\n\nY desde octubre de 1971 hubo otro lugar para caminar y ver: Metrocentro, con Sears, Kismet y el automercado Todos.\n\nEl cipote pegaba la nariz en el vidrio, escogía su juguete, y la mamá decía: \"Otro día venimos\". Los dos sabían que era un paseo.",
+   "texto_voz": "Número trece: ir a vitrinear.\n\nPara ver estas cosas no hacía falta dinero. Bastaba con ir al centro de San Salvador en diciembre.\n\nEstaban Simán, Kismet, Shuarts, París Volcán. Las vitrinas se adornaban para la Navidad, y algunos almacenes ponían nacimientos enormes. La gente iba de noche, con toda la familia, solo a mirar. Eso tenía nombre: vitrinear.\n\nLo recuerdan muchos en los grupos de Facebook de El Salvador de antaño. Uno lo dice así: \"Chivo era ir al centro a admirar todas las vitrinas\". Otros venían desde Sonsonate a comprar los estrenos.\n\nY desde octubre de 1971 hubo otro lugar para caminar y ver: Metrocentro, con Sirs, Kismet y el automercado Todos.\n\nEl cipote pegaba la nariz en el vidrio, escogía su juguete, y la mamá decía: \"Otro día venimos\". Los dos sabían que era un paseo.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "12_siman",
+   "numero": 12,
+   "titulo": "Comprar en Simán",
+   "texto": "Número doce: comprar en Simán.\n\nUna cosa era la vitrina. Otra era pasar de la puerta.\n\nEn 1970, Simán se convirtió en almacén por departamentos, y en 1974 se amplió. Adentro había aire acondicionado, elevador y gradas eléctricas.\n\nPara el que venía de un pueblo, esas gradas ya eran el paseo. Una columnista de El Diario de Hoy todavía recuerda haberlas visto en la Navidad de 1978. Y de las de Metrocentro, alguien cuenta que a la gente le daba miedo montarse. Había que calcular el paso, agarrarse bien y saltar al final.\n\nSobre quién compraba ahí, los recuerdos no coinciden. Una persona escribió: \"No cualquiera entraba a esos almacenes\". Otra los recuerda llenos de compradores, en todos los niveles.\n\nA lo mejor las dos tienen razón. Muchos entraban. Lo que cambiaba era quién salía con la bolsa.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "11_uvas",
+   "numero": 11,
+   "titulo": "Las uvas y las manzanas",
+   "texto": "Número once: las uvas y las manzanas.\n\nHoy se compran cualquier día. Antes eran fruta de diciembre.\n\nEn el centro, por la calle Arce, las ventas se llenaban de uvas, manzanas y adornos. Y el olor avisaba que ya venía la Navidad.\n\nAlguien lo escribió mejor que nadie: eran bien olorosas, y \"se comían súper despacio para saborearlas, pues eran caras\".\n\nOtra persona recuerda que, en los setenta, iba a San Salvador a comprar un disco, y de paso compraba manzanas en el portal Sagrera para llevarlas a Sonsonate. Una manzana era un regalo que se cargaba en el bus.\n\nEn las casas con más dinero llegaba la canasta completa, con cosas importadas. Un salvadoreño que fue niño en los sesenta todavía recuerda la de una abarrotería que se llamaba El Cochinito.\n\nEn las demás, una manzana se partía en pedazos. Y el que la repartía se quedaba con el más pequeño.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "10_licuadora",
+   "numero": 10,
+   "titulo": "La licuadora",
+   "texto": "Número diez: la licuadora.\n\nEn diciembre de 1988, Almacenes El Plan la anunciaba en el periódico a doscientos treinta y nueve colones.\n\nCon el salario mínimo de ese año, eran catorce días de trabajo. Dos semanas, por un aparato para hacer frescos.\n\nPor eso, en muchas casas, la licuadora no salió de una tienda de aquí. Vino en avión. En 1989, un periodista de Los Angeles Times miró lo que cargaban los pasajeros de un vuelo de TACA hacia San Salvador: televisores, equipos de sonido y licuadoras.\n\nY cuando por fin llegaba, se cuidaba. En más de una casa tenía su propia funda de tela, y no se prestaba.\n\nMientras tanto, para eso estaban la piedra de moler, y el brazo de la abuela.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "09_barbie",
+   "numero": 9,
+   "titulo": "La Barbie legítima",
+   "texto": "Número nueve: la Barbie legítima.\n\nEl dieciséis de diciembre de 1988, un anuncio de El Plan traía dos muñecas parecidas. La Barbie legítima, desde cuarenta y cinco colones. Y una muñeca tipo Barbie, a nueve.\n\nLa legítima costaba cinco veces más. Y la niña que abría la caja sabía cuál era.\n\nLos juguetes de marca entraban por almacenes como La Tapachulteca, que importaba Mattel, Lego y Fisher-Price.\n\nPero hay una muñeca que muchas salvadoreñas recuerdan más, y era de aquí. La Roxana se hacía en El Salvador desde 1970.\n\nY tampoco llegaba a todas las casas. Alguien escribió, tantos años después: \"Nunca me compraron una\".\n\nPara los varones, el sueño de esos años tenía una palanca y un botón rojo. En la Navidad de 1987, Supersonido anunciaba el Atari a la par de los televisores Sony.\n\nEl que tenía Atari tenía amigos. Y tenía fila, en la sala, esperando turno.",
+   "texto_voz": "Número nueve: la Barbie legítima.\n\nEl dieciséis de diciembre de 1988, un anuncio de El Plan traía dos muñecas parecidas. La Barbie legítima, desde cuarenta y cinco colones. Y una muñeca tipo Barbie, a nueve.\n\nLa legítima costaba cinco veces más. Y la niña que abría la caja sabía cuál era.\n\nLos juguetes de marca entraban por almacenes como La Tapachulteca, que importaba Mattel, Lego y Fisher Prais.\n\nPero hay una muñeca que muchas salvadoreñas recuerdan más, y era de aquí. La Roxana se hacía en El Salvador desde 1970.\n\nY tampoco llegaba a todas las casas. Alguien escribió, tantos años después: \"Nunca me compraron una\".\n\nPara los varones, el sueño de esos años tenía una palanca y un botón rojo. En la Navidad de 1987, Supersonido anunciaba el Atari a la par de los televisores Sony.\n\nEl que tenía Atari tenía amigos. Y tenía fila, en la sala, esperando turno.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "08_sonido",
+   "numero": 8,
+   "titulo": "El equipo de sonido",
+   "texto": "Número ocho: el equipo de sonido.\n\nOír música no costaba nada. Radio había en casi todas las casas de la capital. Lo caro era escoger la canción.\n\nA principios de los ochenta, un disco en Kismet andaba por los veinticinco colones. Más de dos días de salario mínimo.\n\nPero antes de comprarlo se podía oír. Había un mostrador con auriculares, parecidos a los del teléfono. Uno le pedía el disco al que atendía, y ahí se quedaba, parado, escuchando. Varios lo recuerdan igual. Y no todos compraban.\n\nDespués estaba el aparato. Primero fue la radiola, ese mueble de madera que ocupaba media pared. Y luego, el equipo de sonido.\n\nEn diciembre de 1987, Supersonido ofrecía uno completo, \"todo por\" cinco mil seiscientos colones.\n\nCon el salario mínimo eran trescientos setenta y tres días. Más de un año de trabajo, para oír a Los Hermanos Flores en estéreo.\n\nY el dueño, claro, lo ponía a todo volumen. Así lo disfrutaba la cuadra entera.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "07_cocina",
+   "numero": 7,
+   "titulo": "La cocina de gas",
+   "texto": "Número siete: la cocina de gas.\n\nEsta parece poca cosa. Pero en 1986, setenta y siete de cada cien familias salvadoreñas cocinaban sobre todo con leña. En el campo eran casi noventa.\n\nHabía que comprar la cocina, y después había que llenar el tambo. En 1988, el de veinticinco libras costaba casi veinticuatro colones, como día y medio de trabajo.\n\nLa leña se compraba por poquitos. O se iba a traer.\n\nCon cocina de gas, el café estaba en unos minutos. Con leña, alguien se levantaba a oscuras, soplaba las brasas y pasaba la mañana con humo en los ojos.\n\nEso sí: hay quien tuvo las dos. La de gas, reluciente, para las visitas. Y atrás, el fuego de siempre, porque los frijoles, decían, solo ahí quedaban buenos.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "06_refri",
+   "numero": 6,
+   "titulo": "La refrigeradora",
+   "texto": "Número seis: la refrigeradora.\n\nEn diciembre de 1988, El Plan las ofrecía con \"22 meses para pagar\". Casi dos años de cuotas, por tener agua helada.\n\nEncima, en 1986 el gobierno anunció un impuesto especial para las que venían de fuera de Centroamérica. En la lista de lo que no era esencial estaban los televisores y las refrigeradoras.\n\nEn la casa donde no había, se compraba para el día. La carne en la mañana, la leche en la mañana, y lo que sobraba se hervía de nuevo en la noche.\n\nY donde sí había, no se desperdiciaba ni un rincón. El cartón vacío de leche Foremost se llenaba de agua, y de ahí salía un bloque de hielo. Hay quien recuerda hasta los calcetines secándose por detrás, con el calorcito del motor.\n\nEn muchas colonias, esa casa terminaba siendo la del hielo. Alguien tocaba la puerta con un guacal en la mano: \"Dice mi mamá que si le vende hielo\". Contanos si en tu cuadra era así.",
+   "texto_voz": "Número seis: la refrigeradora.\n\nEn diciembre de 1988, El Plan las ofrecía con \"22 meses para pagar\". Casi dos años de cuotas, por tener agua helada.\n\nEncima, en 1986 el gobierno anunció un impuesto especial para las que venían de fuera de Centroamérica. En la lista de lo que no era esencial estaban los televisores y las refrigeradoras.\n\nEn la casa donde no había, se compraba para el día. La carne en la mañana, la leche en la mañana, y lo que sobraba se hervía de nuevo en la noche.\n\nY donde sí había, no se desperdiciaba ni un rincón. El cartón vacío de leche Fórmost se llenaba de agua, y de ahí salía un bloque de hielo. Hay quien recuerda hasta los calcetines secándose por detrás, con el calorcito del motor.\n\nEn muchas colonias, esa casa terminaba siendo la del hielo. Alguien tocaba la puerta con un guacal en la mano: \"Dice mi mamá que si le vende hielo\". Contanos si en tu cuadra era así.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "05_telefono",
+   "numero": 5,
+   "titulo": "El teléfono en la casa",
+   "texto": "Número cinco: el teléfono en la casa.\n\nEste no era solo de dinero. También había que tener paciencia.\n\nUn informe del Banco Mundial de 1978 lo puso en números. En San Salvador había cinco teléfonos por cada cien personas. En el resto del país, ni siquiera uno. Para juntar uno hacían falta más de doscientas personas.\n\nY el que lo pedía, esperaba. En la capital, hasta tres años.\n\nA menos, cuentan algunos, que se tuviera una buena palanca.\n\nPor eso el teléfono tenía su lugar: una mesita en la sala, y a veces un candadito en el disco, para que nadie llamara sin permiso.\n\nY el número no era de una familia. Era de media cuadra. \"Le hablan, dicen que es urgente\", gritaba el vecino desde la puerta. Y uno llegaba corriendo, a una sala ajena, a contestar delante de todos.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "04_empleada",
+   "numero": 4,
+   "titulo": "La muchacha que ayudaba en la casa",
+   "texto": "Número cuatro: la muchacha que ayudaba en la casa.\n\nHasta aquí hemos hablado de aparatos. Esto era distinto, porque era una persona.\n\nUna encuesta hecha en la capital, entre 1978 y 1979, preguntó en qué casas había empleada. En las familias de más ingresos, en seis de cada diez. En las de menos ingresos, en una de cada cien.\n\nMuchas venían de un cantón, muy jóvenes. Dormían en la casa donde trabajaban, y a la suya iban de vez en cuando.\n\nHay un salvadoreño que lo cuenta desde adentro. Su mamá trabajaba en una casa de la colonia Escalón, y él vivió ahí con ella, de 1977 a 1984.\n\nCreció entre las cosas de esta lista: las veía todos los días, y no eran suyas.\n\nSi tu mamá, tu abuela o vos misma trabajaron así, este punto es para ustedes. Con ese sueldo se compraron cuadernos, zapatos y uniformes. Muchas criaron a los hijos de otros, para poder criar a los propios.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "03_miami",
+   "numero": 3,
+   "titulo": "El viaje a Miami",
+   "texto": "Número tres: el viaje a Miami.\n\nEn 1971, un niño salvadoreño salió del aeropuerto de Ilopango, en un avión de TACA, con su mamá. Iban a Nueva York, y la primera parada era Miami.\n\nDe ese día no se le olvidó la ropa: un saco verde a cuadros, comprado para la ocasión en el almacén Schwartz, y zapatos nuevos, de hebilla.\n\nAsí se viajaba. Uno se vestía para el avión como para una boda.\n\nPara muchos, ese vuelo se hacía una sola vez, y era para quedarse. Para otros era un paseo. En 1981, el Washington Post contaba a qué iban a Miami los salvadoreños con dinero: de compras, al médico, de vacaciones. Quedaba a unas dos horas.\n\n¿Y cuánto costaba volar? De Miami no encontramos la tarifa. Pero en junio de 1984, ir en TACA de San Salvador a México o a Panamá, solo la ida, valía seiscientos diecisiete colones con cincuenta. Casi cincuenta días de salario mínimo. Y faltaba la vuelta.\n\nEn 1980 abrió el aeropuerto de Comalapa, mucho más grande que el de Ilopango. Las familias se despedían detrás de los ventanales.\n\nY a la vuelta, en las maletas, venían los tenis, los perfumes y los chocolates. En el colegio, al día siguiente, se notaba quién había viajado.",
+   "texto_voz": "Número tres: el viaje a Miami.\n\nEn 1971, un niño salvadoreño salió del aeropuerto de Ilopango, en un avión de TACA, con su mamá. Iban a Nueva York, y la primera parada era Miami.\n\nDe ese día no se le olvidó la ropa: un saco verde a cuadros, comprado para la ocasión en el almacén Shuarts, y zapatos nuevos, de hebilla.\n\nAsí se viajaba. Uno se vestía para el avión como para una boda.\n\nPara muchos, ese vuelo se hacía una sola vez, y era para quedarse. Para otros era un paseo. En 1981, el Washington Post contaba a qué iban a Miami los salvadoreños con dinero: de compras, al médico, de vacaciones. Quedaba a unas dos horas.\n\n¿Y cuánto costaba volar? De Miami no encontramos la tarifa. Pero en junio de 1984, ir en TACA de San Salvador a México o a Panamá, solo la ida, valía seiscientos diecisiete colones con cincuenta. Casi cincuenta días de salario mínimo. Y faltaba la vuelta.\n\nEn 1980 abrió el aeropuerto de Comalapa, mucho más grande que el de Ilopango. Las familias se despedían detrás de los ventanales.\n\nY a la vuelta, en las maletas, venían los tenis, los perfumes y los chocolates. En el colegio, al día siguiente, se notaba quién había viajado.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "02_carro",
+   "numero": 2,
+   "titulo": "El carro",
+   "texto": "Número dos: el carro.\n\nLa misma encuesta de la capital preguntó también por el carro. En las familias de más ingresos lo tenían todas. En las de en medio, cuatro de cada diez. Y en las de menos ingresos, una de cada cien.\n\nEra cuestión de cuentas. En la Navidad de 1972, un Toyota mil se anunciaba en seis mil novecientos colones. Casi siete años de salario mínimo, trabajando de lunes a sábado.\n\nY diez años después, ni con dinero era fácil. En agosto de 1982, una agencia de noticias contaba que estaba prohibido importar carros nuevos. Las agencias estaban vacías, y un usado costaba una fortuna.\n\nAsí que para mucha gente quedaba un solo camino: la suerte.\n\nDomingo para Todos y Gigante Express rifaron seis carros Yugo, entre 1988 y 1989. El domingo, frente a la tele, más de uno esperaba oír su nombre.\n\nEl treinta de abril de 1989, el nombre que salió fue el de un cipote de trece años.\n\nUn carro nuevo, para alguien que todavía no podía manejarlo. En esa casa, ese domingo, seguro que nadie durmió.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "01_tele",
+   "numero": 1,
+   "titulo": "La tele a color, y la del vecino",
+   "texto": "Número uno: la tele a color, y la del vecino.\n\nEn 1973, el Canal 6 se pasó a los colores. El problema era que, en muchas salas donde había tele, seguía siendo en blanco y negro.\n\nEn 1985, El Plan vendía las dos a plazos, y anunciaba que era para ver las eliminatorias de México 86. La de blanco y negro, de doce pulgadas, sesenta y cuatro colones al mes. La de color, de veinte pulgadas, doscientos veintinueve.\n\nLa primera se llevaba cinco días de trabajo cada mes. La segunda, más de diecisiete.\n\nEntonces la gente se las ingeniaba. Algunos ponían delante de la pantalla una lámina con franjas de colores: azul arriba, verde abajo. El cielo salía azul, y a veces también la frente del presentador. Donde no llegaba la luz, había quien conectaba la tele a una batería de carro.\n\nY los demás iban donde el vecino.\n\nLos que lo vivieron lo cuentan de muchas maneras. Uno se quedaba viendo la tele donde la señora de las tortillas, y llegaba tarde a su casa. Otro pagaba veinticinco centavos en una tienda, para que lo dejaran entrar.\n\nY otro es el del principio: el que llegaba, y a veces se la apagaban.\n\nPero también hubo de los otros. La señora que ponía la tele mirando hacia la puerta. La que sacaba una banca, y sabía sin contar cuántos cipotes iban a llegar. Esa sala tenía una sola tele, y era de toda la cuadra.",
+   "tomas": [],
+   "sonidos": []
+  },
+  {
+   "id": "99_cierre",
+   "texto": "Muchas de estas cosas hoy están en casi cualquier casa. La licuadora ya no lleva funda. El teléfono va en la bolsa. Y la tele a color la vende cualquiera.\n\nPero el que comió aquella manzana despacito, todavía se acuerda del sabor.\n\nAhora te toca a vos. De las trece, ¿cuántas había en tu casa? ¿Y cuál fue la primera que compraste con tu propio sueldo, aquí o allá lejos?\n\nY si en tu cuadra hubo una puerta que siempre estuvo abierta, escribí el nombre de esa persona en los comentarios. Quizás alguien de su familia lo lee.",
+   "tomas": [],
+   "sonidos": []
+  }
+ ]
+}
