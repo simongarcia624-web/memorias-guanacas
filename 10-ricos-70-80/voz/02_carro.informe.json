@@ -1,0 +1,57 @@
+{
+ "02_carro_t1": {
+  "segundos": 75.2,
+  "diferencias": [
+   [
+    "delete",
+    "mil",
+    ""
+   ],
+   [
+    "delete",
+    "seis mil novecientos",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ]
+  ]
+ },
+ "02_carro_t2": {
+  "segundos": 84.3,
+  "diferencias": [
+   [
+    "delete",
+    "treinta",
+    ""
+   ]
+  ]
+ },
+ "02_carro_t3": {
+  "segundos": 72.7,
+  "diferencias": [
+   [
+    "delete",
+    "la",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ]
+  ]
+ }
+}
