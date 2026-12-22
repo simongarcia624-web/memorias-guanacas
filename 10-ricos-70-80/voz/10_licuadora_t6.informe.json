@@ -1,0 +1,42 @@
+{
+ "10_licuadora_t6": {
+  "segundos": 47.7,
+  "diferencias": [
+   [
+    "delete",
+    "número diez",
+    ""
+   ],
+   [
+    "delete",
+    "doscientos treinta y nueve",
+    ""
+   ],
+   [
+    "replace",
+    "con",
+    "como"
+   ],
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "replace",
+    "taca hacia",
+    "tacas a"
+   ],
+   [
+    "replace",
+    "estaban",
+    "estaba"
+   ],
+   [
+    "replace",
+    "moler",
+    "molar"
+   ]
+  ]
+ }
+}
