@@ -1,0 +1,42 @@
+{
+ "00_intro_b_t3": {
+  "segundos": 40.0,
+  "diferencias": [
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "apagaban mil novecientos cincuenta",
+    "pagaban"
+   ],
+   [
+    "replace",
+    "casas",
+    "casa"
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "setenta",
+    "setentas"
+   ],
+   [
+    "replace",
+    "los ochenta",
+    "ochentas"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ]
+  ]
+ }
+}
