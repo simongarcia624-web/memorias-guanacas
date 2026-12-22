@@ -1,0 +1,22 @@
+{
+ "15_tarjeta_t1": {
+  "segundos": 51.1,
+  "diferencias": [
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "al",
+    "el"
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwarz"
+   ]
+  ]
+ }
+}
