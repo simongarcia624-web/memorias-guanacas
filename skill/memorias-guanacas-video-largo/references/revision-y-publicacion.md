@@ -98,6 +98,11 @@ blanco y negro + amarillo; un canal de Bogotá de 205K usaba una familia frente 
 - Para otro tema, cambiar el objeto de época (generar una base nueva con la pantalla o superficie en gris plano y "SIN letras")
   y medir de nuevo el `quad`.
 
+**Lección del video 10:** Simon rechazó tres miniaturas armadas con cuadros del video + texto ("muy malas"): gente de espaldas,
+recorte de diario, cuadro borroso de un comercial. No reciclar tomas: generar **escenas propias para miniatura** (`extra` en
+`pedidos/imagenes-*.json`) con caras de frente y emoción u objetos grandes, un lado oscuro y liso para el texto y colores
+fuertes. Ejemplo: `videos/10-ricos-70-80/miniaturas.py`.
+
 ## 3. Título, descripción y subtítulos
 
 - **Título:** empieza con **"EL SALVADOR:"** (en el celular se corta). Ej.: *"EL SALVADOR: así era la televisión de los
