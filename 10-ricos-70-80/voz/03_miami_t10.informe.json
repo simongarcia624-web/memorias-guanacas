@@ -1,0 +1,57 @@
+{
+ "03_miami_t10": {
+  "segundos": 88.1,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwartz"
+   ],
+   [
+    "replace",
+    "hebilla",
+    "ebilla"
+   ],
+   [
+    "delete",
+    "se",
+    ""
+   ],
+   [
+    "replace",
+    "vuelo",
+    "bueno"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "seiscientos diecisiete",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "aeropuerto",
+    "aeroparto"
+   ]
+  ]
+ }
+}
