@@ -9,6 +9,11 @@
    ],
    [
     "replace",
+    "principios",
+    "principio"
+   ],
+   [
+    "replace",
     "casas",
     "casa"
    ],
@@ -34,8 +39,13 @@
    ],
    [
     "replace",
-    "mil novecientos cincuenta",
-    "take"
+    "mil",
+    "unemploymil"
+   ],
+   [
+    "insert",
+    "",
+    "unemploymil novecientos cincuenta colones"
    ]
   ]
  },
@@ -49,13 +59,8 @@
    ],
    [
     "replace",
-    "tele donde el",
-    "teledón del"
-   ],
-   [
-    "replace",
     "mil novecientos",
-    "cientos"
+    "icutos"
    ]
   ]
  },
@@ -64,8 +69,13 @@
   "diferencias": [
    [
     "replace",
-    "apagaban",
-    "pagaban"
+    "ibas",
+    "y bas"
+   ],
+   [
+    "insert",
+    "",
+    "componen"
    ],
    [
     "delete",
@@ -76,11 +86,6 @@
     "replace",
     "sí",
     "se"
-   ],
-   [
-    "delete",
-    "tres",
-    ""
    ]
   ]
  },
@@ -129,13 +134,13 @@
   "diferencias": [
    [
     "replace",
-    "apagaban mil novecientos cincuenta",
-    "pagaban"
+    "ibas",
+    "y bas"
    ],
    [
-    "delete",
-    "ochenta",
-    ""
+    "replace",
+    "mil novecientos",
+    "nintendo"
    ],
    [
     "replace",
@@ -144,33 +149,8 @@
    ],
    [
     "delete",
-    "trece",
-    ""
-   ],
-   [
-    "delete",
-    "setenta",
-    ""
-   ],
-   [
-    "delete",
-    "ochenta",
-    ""
-   ],
-   [
-    "delete",
     "a",
     ""
-   ],
-   [
-    "delete",
-    "tres",
-    ""
-   ],
-   [
-    "replace",
-    "vos",
-    "voz"
    ]
   ]
  }
