@@ -31,9 +31,13 @@
     {
      "tipo": "A",
      "clip": "kismet_tele",
-     "frase": "A principios",
-     "rotulo": "Kismet, principios de los 80",
-     "desde": 23.5
+     "frase": "colones",
+     "desde": 23.7,
+     "cy": 1.0,
+     "precio": [
+      "1,950 colones",
+      "Televisor a color · principios de los 80"
+     ]
     },
     {
      "tipo": "A",
@@ -84,7 +88,8 @@
      "clip": "kismet_tele",
      "desde": 19.12,
      "dur": 6.33,
-     "rotulo": "Kismet, principios de los 80"
+     "rotulo": "Kismet, principios de los 80",
+     "cy": 1.0
     }
    ]
   },
@@ -562,7 +567,7 @@
     },
     {
      "tipo": "F",
-     "img": "p_super",
+     "img": "p_super2",
      "frase": "En la Navidad",
      "mov": "lento",
      "rotulo": "Supersonido, 2 de diciembre de 1987"
@@ -607,19 +612,21 @@
     },
     {
      "tipo": "A",
-     "clip": "r10_consola",
+     "clip": "kismet_discos",
      "frase": "escoger la canción",
-     "desde": 5
+     "desde": 13.6,
+     "rotulo": "Kismet, principios de los 80"
     },
     {
      "tipo": "A",
      "clip": "kismet_discos",
      "frase": "un disco en Kismet",
      "precio": [
-      "24.95",
+      "24.95 colones",
       "Un disco en Kismet · principios de los 80"
      ],
-     "desde": 18
+     "desde": 18,
+     "cy": 1.0
     },
     {
      "tipo": "A",
@@ -657,14 +664,14 @@
     },
     {
      "tipo": "F",
-     "img": "p_super",
+     "img": "p_super2",
      "frase": "En diciembre",
      "mov": "lento",
      "rotulo": "Supersonido, 2 de diciembre de 1987"
     },
     {
      "tipo": "F",
-     "img": "p_selectron",
+     "img": "p_selectron2",
      "frase": "todo por",
      "mov": "lento",
      "precio": [
@@ -707,7 +714,8 @@
      "clip": "kismet_discos",
      "desde": 17.6,
      "dur": 7.4,
-     "rotulo": "Kismet, principios de los 80"
+     "rotulo": "Kismet, principios de los 80",
+     "cy": 1.0
     }
    ]
   },
