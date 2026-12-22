@@ -1,0 +1,27 @@
+{
+ "14_cable_t2": {
+  "segundos": 45.1,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "xonúmero catorce la televiiión por cable ndinúmero"
+   ],
+   [
+    "replace",
+    "en",
+    "ndien"
+   ],
+   [
+    "replace",
+    "ahí ahí",
+    "ndiay ay"
+   ],
+   [
+    "replace",
+    "pero",
+    "ndipero"
+   ]
+  ]
+ }
+}
