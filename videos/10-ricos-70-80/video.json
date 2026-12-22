@@ -26,24 +26,29 @@
      "img": "g_apaga_tele",
      "frase": "cuando llegabas",
      "mov": "lento",
-     "prompt": "Año 1980. Primer plano de la mano de una señora girando la perilla para apagar un televisor antiguo de mueble de madera; la pantalla ya está oscura, sala modesta con cortinas floreadas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1980. Primer plano de una sola mano de señora, con su antebrazo entrando desde la derecha, girando la perilla para apagar un televisor antiguo de mueble de madera; pantalla oscura, sala modesta con cortinas floreadas. No se ve la cara ni el cuerpo, ninguna otra mano. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "A",
-     "clip": "c_tele_precio",
+     "clip": "kismet_tele",
      "frase": "A principios",
-     "rotulo": "Kismet, principios de los 80"
+     "rotulo": "Kismet, principios de los 80",
+     "desde": 23.5
     },
     {
      "tipo": "A",
-     "clip": "c_bach",
-     "frase": "Hubo casas"
+     "clip": "hotel70",
+     "frase": "Hubo casas",
+     "desde": 8.6,
+     "rotulo": "San Salvador, años 70"
     },
     {
      "tipo": "A",
-     "clip": "c_plan_equipo",
+     "clip": "plan88",
      "frase": "Estas son trece",
-     "rotulo": "El Plan, 1988"
+     "rotulo": "El Plan, 1988",
+     "desde": 83.6,
+     "cy": 0.65
     },
     {
      "tipo": "F",
@@ -55,19 +60,22 @@
     {
      "tipo": "A",
      "clip": "v_vitrina",
-     "frase": "lo que cuentan"
+     "frase": "lo que cuentan",
+     "desde": 4
     },
     {
      "tipo": "A",
-     "clip": "c_hotel_avion",
+     "clip": "taca89",
      "frase": "Y si alguna vez",
-     "rotulo": "San Salvador, años 70"
+     "rotulo": "TACA, 1989",
+     "desde": 4.5
     },
     {
      "tipo": "A",
-     "clip": "c_taca89",
+     "clip": "taca89",
      "frase": "el número tres",
-     "rotulo": "TACA, 1989"
+     "rotulo": "TACA, 1989",
+     "desde": 13.5
     }
    ],
    "sonidos": []
@@ -82,7 +90,8 @@
     {
      "tipo": "A",
      "clip": "v_vitrina",
-     "frase": "Para ver estas cosas"
+     "frase": "Para ver estas cosas",
+     "desde": 4
     },
     {
      "tipo": "F",
@@ -215,9 +224,10 @@
     },
     {
      "tipo": "A",
-     "clip": "c_metro1",
+     "clip": "metro87",
      "frase": "Y de las de Metrocentro",
-     "rotulo": "Metrocentro, 1987"
+     "rotulo": "Metrocentro, 1987",
+     "desde": 14.6
     },
     {
      "tipo": "E",
@@ -230,7 +240,7 @@
      "tipo": "A",
      "clip": "v_vitrina",
      "frase": "Sobre quién",
-     "desde": 5
+     "desde": 7
     },
     {
      "tipo": "E",
@@ -241,16 +251,17 @@
     },
     {
      "tipo": "A",
-     "clip": "c_metro2",
+     "clip": "metro87",
      "frase": "A lo mejor",
-     "rotulo": "Metrocentro, 1987"
+     "rotulo": "Metrocentro, 1987",
+     "desde": 31.5
     },
     {
      "tipo": "E",
      "img": "g_bolsa",
      "frase": "Lo que cambiaba",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1980, salida de un almacén, primer plano de la mano de una señora elegante con dos bolsas de papel lisas, y al lado una mamá sencilla con su niño de la mano, sin bolsas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN UNA CALLE: año 1980, salida de un almacén del centro de San Salvador, primer plano de la mano de una señora elegante con dos bolsas de papel lisas, y detrás una mamá sencilla con su niño de la mano, sin bolsas. Paredes lisas pintadas, sin rótulos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
    "sonidos": []
@@ -271,7 +282,7 @@
      "img": "g_uvas_cerca",
      "frase": "fruta de diciembre",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UNA VENTA CALLEJERA, NO EN UNA CASA: diciembre de 1978, primer plano de manzanas rojas envueltas en papel morado y racimos de uvas en un canasto de mimbre, con luces navideñas atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Diciembre de 1978, venta callejera del centro de San Salvador. Primer plano de manzanas rojas envueltas en papel morado y racimos de uvas en un canasto de mimbre, luces navideñas atrás. La fotografía llena todo el cuadro hasta los bordes, sin marco ni borde negro. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -291,7 +302,7 @@
      "img": "g_nina_uva",
      "frase": "Alguien lo escribió",
      "mov": "push",
-     "prompt": "Año 1979, de noche en Navidad. Niña salvadoreña de 8 años sentada a la mesa, con una sola uva entre los dedos, mirándola y saboreando otra con los ojos entrecerrados; un racimo pequeño en un plato de peltre. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1979, de noche en Navidad. Niña salvadoreña de 8 años sentada a la mesa, con una sola uva entre los dedos, saboreando con los ojos entrecerrados; un racimo pequeño en un plato de peltre. Pared pintada con una sola estampa religiosa, sin calendario. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "A",
@@ -332,7 +343,7 @@
      "img": "g_manzana_partida",
      "frase": "En las demás",
      "mov": "push",
-     "prompt": "Año 1979. Primer plano de las manos de una mamá salvadoreña que parte una manzana roja en pedazos con un cuchillo sobre una mesa con mantel plástico; cuatro niños alrededor esperan su pedazo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1979. Primer plano de una mesa con mantel plástico floreado: las manos de una mamá salvadoreña parten una manzana roja en gajos con un cuchillo pequeño, sobre un plato de peltre; al fondo, desenfocada, la familia sentada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -369,9 +380,11 @@
     },
     {
      "tipo": "A",
-     "clip": "c_plan_licua",
+     "clip": "plan88",
      "frase": "Con el salario",
-     "rotulo": "El Plan, 1988"
+     "rotulo": "El Plan, 1988",
+     "desde": 96,
+     "cy": 0.65
     },
     {
      "tipo": "E",
@@ -382,14 +395,10 @@
     },
     {
      "tipo": "A",
-     "clip": "taca_pista",
+     "clip": "taca89",
      "frase": "Vino en avión",
-     "recorte": [
-      0.13,
-      0.14,
-      0.86,
-      0.86
-     ]
+     "desde": 0.3,
+     "rotulo": "TACA, 1989"
     },
     {
      "tipo": "E",
@@ -463,9 +472,11 @@
     },
     {
      "tipo": "A",
-     "clip": "c_plan_munecas",
+     "clip": "plan88",
      "frase": "La legítima costaba",
-     "rotulo": "El Plan, 1988"
+     "rotulo": "El Plan, 1988",
+     "desde": 135.5,
+     "cy": 0.65
     },
     {
      "tipo": "E",
@@ -489,29 +500,33 @@
     },
     {
      "tipo": "A",
-     "clip": "c_plan_transf",
+     "clip": "plan88",
      "frase": "Lego",
-     "rotulo": "El Plan, 1988"
+     "rotulo": "El Plan, 1988",
+     "desde": 149,
+     "cy": 0.65
     },
     {
      "tipo": "E",
      "img": "g_muneca_grande",
      "frase": "Pero hay una muñeca",
      "mov": "push",
-     "prompt": "Año 1978. Niña salvadoreña de 6 años abraza una muñeca grande de plástico genérica, de pelo castaño y vestido de vuelos hecho a mano, sentada en la grada de su casa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1978. UNA SOLA fotografía continua, sin divisiones ni marcos: niña salvadoreña de 6 años sentada en la grada de la puerta de su casa de bloque pintado, abrazando una muñeca grande de plástico genérica, de pelo castaño y vestido de vuelos hecho a mano. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "A",
-     "clip": "milagrosa",
+     "clip": "plan88",
      "frase": "Y tampoco llegaba",
-     "rotulo": "La Nueva Milagrosa"
+     "rotulo": "El Plan, 1988",
+     "desde": 140.6,
+     "cy": 0.65
     },
     {
      "tipo": "E",
      "img": "g_mujer_mira",
      "frase": "Nunca me compraron",
      "mov": "sube",
-     "prompt": "ESTA FOTO ES EN UNA JUGUETERÍA, NO EN UNA CASA: año 1978, niña salvadoreña de 7 años con vestido sencillo mira hacia arriba un estante lleno de muñecas en cajas, con las manos atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN UNA JUGUETERÍA: año 1978, niña salvadoreña de 7 años con vestido sencillo, de espaldas tres cuartos, mira hacia arriba un estante de muñecas en cajas lisas de color rosado con ventana transparente, completamente sin texto, con las manos atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -538,7 +553,7 @@
      "img": "g_fila_atari",
      "frase": "tenía amigos",
      "mov": "push",
-     "prompt": "Año 1985. Sala de casa salvadoreña: un niño juega sentado en el piso frente a un televisor y otros cinco niños esperan su turno sentados en fila en el piso y el sofá, emocionados; la pantalla se ve de atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1985. Sala de casa salvadoreña vista desde atrás de un televisor antiguo: un grupo de hermanos y vecinos sentados en el sofá y en el piso, atentos y sonrientes, uno sostiene un control negro con palanca. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
    "sonidos": []
@@ -560,16 +575,17 @@
      "tipo": "A",
      "clip": "r10_consola",
      "frase": "escoger la canción",
-     "desde": 40
+     "desde": 5
     },
     {
      "tipo": "A",
-     "clip": "c_discos",
+     "clip": "kismet_discos",
      "frase": "un disco en Kismet",
      "precio": [
       "24.95",
       "Un disco en Kismet · principios de los 80"
-     ]
+     ],
+     "desde": 18
     },
     {
      "tipo": "A",
@@ -588,7 +604,7 @@
      "img": "g_oye_disco",
      "frase": "ahí se quedaba",
      "mov": "lento",
-     "prompt": "ESTA FOTO ES DENTRO DE UNA TIENDA DE DISCOS, NO EN UNA CASA: año 1975, primer plano de un muchacho salvadoreño de 18 años con el auricular en la oreja y los ojos cerrados, sonriendo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES DENTRO DE UNA TIENDA DE DISCOS: año 1975, primer plano de un muchacho salvadoreño de 18 años, parado ante un mostrador de madera, que sostiene con la mano contra una oreja un auricular negro de teléfono antiguo con cable rizado, ojos cerrados, sonriendo. Sin audífonos de diadema; discos con portadas lisas atrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -599,9 +615,11 @@
     },
     {
      "tipo": "A",
-     "clip": "c_plan_equipo",
+     "clip": "plan88",
      "frase": "Y luego, el equipo",
-     "rotulo": "El Plan, 1988"
+     "rotulo": "El Plan, 1988",
+     "desde": 83.6,
+     "cy": 0.65
     },
     {
      "tipo": "F",
@@ -622,15 +640,17 @@
     },
     {
      "tipo": "A",
-     "clip": "c_plan_equipos2",
+     "clip": "plan88",
      "frase": "Con el salario",
-     "rotulo": "El Plan, 1988"
+     "rotulo": "El Plan, 1988",
+     "desde": 89,
+     "cy": 0.65
     },
     {
      "tipo": "A",
-     "clip": "m04_hnos_flores_tv_a",
+     "clip": "hnos_flores",
      "frase": "para oír a",
-     "desde": 20,
+     "desde": 5,
      "rotulo": "Hermanos Flores",
      "recorte": [
       0.13,
@@ -663,7 +683,8 @@
     {
      "tipo": "A",
      "clip": "v_comal2",
-     "frase": "cocinaban sobre todo"
+     "frase": "cocinaban sobre todo",
+     "desde": 1.5
     },
     {
      "tipo": "E",
@@ -674,16 +695,18 @@
     },
     {
      "tipo": "A",
-     "clip": "c_trop_cocina",
+     "clip": "plan88",
      "frase": "Había que comprar",
-     "rotulo": "Tropigas, 1988"
+     "rotulo": "El Plan, 1988",
+     "desde": 104.6,
+     "cy": 0.65
     },
     {
      "tipo": "E",
      "img": "g_tambo",
      "frase": "llenar el tambo",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UNA CALLE DE COLONIA: año 1988, un repartidor salvadoreño baja de un camión un tambo de gas cilíndrico metálico y lo carga al hombro hacia una casa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN UNA CALLE DE COLONIA: año 1988, un repartidor salvadoreño baja de la cama de un camión de reparto de los años 70, visto de costado, un tambo de gas cilíndrico y lo carga al hombro hacia una casa. No se ve la parte trasera del camión con emblemas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -768,9 +791,10 @@
     },
     {
      "tipo": "A",
-     "clip": "c_trop_refri",
+     "clip": "tropigas_refri",
      "frase": "En la lista",
-     "rotulo": "Tropigas, años 80"
+     "rotulo": "Tropigas, años 80",
+     "desde": 17.3
     },
     {
      "tipo": "A",
@@ -815,14 +839,14 @@
      "img": "g_guacal",
      "frase": "En muchas colonias",
      "mov": "push",
-     "prompt": "Año 1982. Niña salvadoreña de 8 años con un guacal de plástico vacío en las manos toca la puerta de metal pintado de una casa de colonia; una vecina le abre sonriendo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1982. Una vecina salvadoreña abre la puerta de metal pintado de su casa de colonia y le sonríe a una niña vestida con ropa sencilla de diario, que lleva un guacal de plástico celeste vacío; luz de tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
      "img": "g_venta_hielo",
      "frase": "si le vende hielo",
      "mov": "pull",
-     "prompt": "Año 1982. La vecina pone un bloque de hielo en el guacal de la niña en la puerta de la casa; adentro se ve una refrigeradora blanca antigua. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1982. La vecina pone un bloque de hielo en el guacal de la niña en la puerta de su casa; por esa única puerta se ve adentro UNA sola refrigeradora blanca antigua. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
    "sonidos": []
@@ -945,7 +969,7 @@
      "img": "g_bus_canton",
      "frase": "Muchas venían",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UN CAMINO RURAL: año 1976, muchacha salvadoreña de 19 años con una bolsa de tela espera un bus en un camino de cantón, su mamá la abraza para despedirla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN UN CAMINO RURAL: año 1976, una mamá salvadoreña y su hija adulta se despiden con un abrazo a la orilla de un camino de tierra con árboles, una bolsa de tela en el suelo y un bus antiguo que se acerca al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -1013,7 +1037,7 @@
      "img": "g_saco",
      "frase": "De ese día",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UN AEROPUERTO, NO EN UNA CASA: año 1971, niño salvadoreño de 11 años con saco verde a cuadros y zapatos color tabaco de hebilla, peinado con raya, de la mano de su mamá bien vestida, frente a un avión en la pista. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN UN AEROPUERTO, NO EN UNA CASA: año 1971, niño salvadoreño de 11 años con saco verde a cuadros y zapatos color tabaco de hebilla, peinado con raya, de la mano de su mamá bien vestida, en la sala de espera con ventanales; afuera se ve solo la pista vacía y montañas, sin ningún avión. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "F",
@@ -1031,9 +1055,10 @@
     },
     {
      "tipo": "A",
-     "clip": "c_taca_arriba",
+     "clip": "taca89",
      "frase": "Así se viajaba",
-     "rotulo": "Comercial de TACA"
+     "rotulo": "Comercial de TACA, 1989",
+     "desde": 7.5
     },
     {
      "tipo": "A",
@@ -1044,7 +1069,8 @@
       0.14,
       0.86,
       0.86
-     ]
+     ],
+     "desde": 8.5
     },
     {
      "tipo": "E",
@@ -1069,20 +1095,16 @@
     },
     {
      "tipo": "A",
-     "clip": "c_taca89",
+     "clip": "taca89",
      "frase": "Pero en junio",
-     "rotulo": "TACA, 1989"
+     "rotulo": "TACA, 1989",
+     "desde": 13.5
     },
     {
      "tipo": "A",
-     "clip": "taca_pista",
+     "clip": "taca89",
      "frase": "días de salario",
-     "recorte": [
-      0.13,
-      0.14,
-      0.86,
-      0.86
-     ]
+     "desde": 20.3
     },
     {
      "tipo": "F",
@@ -1110,7 +1132,7 @@
      "img": "g_colegio",
      "frase": "En el colegio",
      "mov": "baja",
-     "prompt": "ESTA FOTO ES EN EL PATIO DE UN COLEGIO: año 1983, recreo, un grupo de niños salvadoreños de uniforme mira los tenis blancos nuevos de un compañero. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN EL PATIO DE UN COLEGIO: año 1983, recreo, estudiantes salvadoreños con camisa blanca y pantalón azul conversan en un patio con corredor y arcos; uno muestra orgulloso sus tenis blancos nuevos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
    "sonidos": []
@@ -1156,9 +1178,10 @@
     },
     {
      "tipo": "A",
-     "clip": "c_77",
+     "clip": "ss1977",
      "frase": "de salario mínimo",
-     "rotulo": "San Salvador, 1977"
+     "rotulo": "San Salvador, 1977",
+     "desde": 11
     },
     {
      "tipo": "E",
@@ -1174,15 +1197,17 @@
     },
     {
      "tipo": "A",
-     "clip": "c_yugo8_publico",
+     "clip": "yugo_agosto",
      "frase": "Así que para mucha",
-     "rotulo": "Domingo para Todos, 1989"
+     "rotulo": "Domingo para Todos, 1989",
+     "desde": 28.5
     },
     {
      "tipo": "A",
-     "clip": "c_yugo8_general",
+     "clip": "yugo_agosto",
      "frase": "Domingo para Todos",
-     "rotulo": "Domingo para Todos, 13 de agosto de 1989"
+     "rotulo": "Domingo para Todos, 13 de agosto de 1989",
+     "desde": 57.5
     },
     {
      "tipo": "E",
@@ -1193,15 +1218,17 @@
     },
     {
      "tipo": "A",
-     "clip": "c_yugo_felic",
+     "clip": "yugo_abril",
      "frase": "el nombre que salió",
-     "rotulo": "Domingo para Todos, 30 de abril de 1989"
+     "rotulo": "Domingo para Todos, 30 de abril de 1989",
+     "desde": 77
     },
     {
      "tipo": "A",
-     "clip": "c_yugo_maneja",
+     "clip": "yugo_abril",
      "frase": "Un carro nuevo",
-     "rotulo": "30 de abril de 1989"
+     "rotulo": "30 de abril de 1989",
+     "desde": 204
     }
    ],
    "sonidos": []
@@ -1266,9 +1293,10 @@
     },
     {
      "tipo": "A",
-     "clip": "c_trop_teles",
+     "clip": "tropigas_b",
      "frase": "La primera se llevaba",
-     "rotulo": "Tropigas, 1988"
+     "rotulo": "Tropigas, 1988",
+     "desde": 21.2
     },
     {
      "tipo": "E",
@@ -1310,7 +1338,7 @@
      "img": "g_apaga_tele",
      "frase": "Y otro es",
      "mov": "push",
-     "prompt": "Año 1980. Primer plano de la mano de una señora girando la perilla para apagar un televisor antiguo de mueble de madera; la pantalla ya está oscura, sala modesta con cortinas floreadas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1980. Primer plano de una sola mano de señora, con su antebrazo entrando desde la derecha, girando la perilla para apagar un televisor antiguo de mueble de madera; pantalla oscura, sala modesta con cortinas floreadas. No se ve la cara ni el cuerpo, ninguna otra mano. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
@@ -1342,9 +1370,10 @@
    "tomas": [
     {
      "tipo": "A",
-     "clip": "c_salas",
+     "clip": "kismet_salas",
      "frase": null,
-     "rotulo": "Kismet, principios de los 80"
+     "rotulo": "Kismet, principios de los 80",
+     "desde": 9.5
     },
     {
      "tipo": "E",
@@ -1361,49 +1390,48 @@
     },
     {
      "tipo": "A",
-     "clip": "c_tele_willie",
-     "frase": "Y la tele a color"
+     "clip": "kismet_tele",
+     "frase": "Y la tele a color",
+     "desde": 29.5
     },
     {
      "tipo": "E",
      "img": "g_nina_uva",
      "frase": "Pero el que comió",
      "mov": "push",
-     "prompt": "Año 1979, de noche en Navidad. Niña salvadoreña de 8 años sentada a la mesa, con una sola uva entre los dedos, mirándola y saboreando otra con los ojos entrecerrados; un racimo pequeño en un plato de peltre. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1979, de noche en Navidad. Niña salvadoreña de 8 años sentada a la mesa, con una sola uva entre los dedos, saboreando con los ojos entrecerrados; un racimo pequeño en un plato de peltre. Pared pintada con una sola estampa religiosa, sin calendario. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "E",
      "img": "g_manzana_partida",
      "frase": "todavía se acuerda",
      "mov": "lento",
-     "prompt": "Año 1979. Primer plano de las manos de una mamá salvadoreña que parte una manzana roja en pedazos con un cuchillo sobre una mesa con mantel plástico; cuatro niños alrededor esperan su pedazo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1979. Primer plano de una mesa con mantel plástico floreado: las manos de una mamá salvadoreña parten una manzana roja en gajos con un cuchillo pequeño, sobre un plato de peltre; al fondo, desenfocada, la familia sentada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "A",
      "clip": "v_vitrina",
-     "frase": "Ahora te toca"
+     "frase": "Ahora te toca",
+     "desde": 4
     },
     {
      "tipo": "A",
-     "clip": "c_kismet_ninos",
+     "clip": "kismet87",
      "frase": "cuántas había",
-     "rotulo": "Kismet, 1987"
+     "rotulo": "Kismet, 1987",
+     "desde": 11
     },
     {
      "tipo": "A",
-     "clip": "c_trop_refri",
-     "frase": "la primera que compraste"
+     "clip": "kismet87",
+     "frase": "la primera que compraste",
+     "desde": 57
     },
     {
      "tipo": "A",
-     "clip": "taca_pista",
+     "clip": "taca89",
      "frase": "aquí o allá",
-     "recorte": [
-      0.13,
-      0.14,
-      0.86,
-      0.86
-     ]
+     "desde": 0.3
     },
     {
      "tipo": "E",
