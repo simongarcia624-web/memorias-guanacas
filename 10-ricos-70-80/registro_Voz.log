@@ -73,3 +73,36 @@
 02:01:58 02_carro toma 6: 74.3 s
 02:02:06 02_carro toma 5: 81.3 s
 02:02:07 02_carro toma 4: 78.1 s
+02:22:25 00_intro_b toma descartada (falló o salió cortada)
+02:22:28 00_intro_b toma 5: 34.8 s
+02:22:30 00_intro_b toma descartada (falló o salió cortada)
+02:22:32 00_intro_b toma descartada (falló o salió cortada)
+02:22:33 00_intro_b toma 6: 36.5 s
+02:22:33 00_intro_b toma 2: 37.4 s
+02:22:44 00_intro_b toma descartada (falló o salió cortada)
+02:22:52 00_intro_b toma 4: 36.9 s
+02:22:55 00_intro_b toma descartada (falló o salió cortada)
+02:22:59 15_tarjeta toma 1: 51.1 s
+02:23:02 15_tarjeta toma 2: 52.9 s
+02:23:10 00_intro_b toma descartada (falló o salió cortada)
+02:23:11 15_tarjeta toma 3: 56.5 s
+02:23:22 00_intro_b toma descartada (falló o salió cortada)
+02:23:28 15_tarjeta toma 4: 55.5 s
+02:23:35 15_tarjeta toma descartada (falló o salió cortada)
+02:23:38 14_cable toma 1: 50.8 s
+02:23:39 15_tarjeta toma 5: 57.0 s
+02:23:43 14_cable toma 2: 45.1 s
+02:23:57 14_cable toma 3: 48.0 s
+02:24:06 14_cable toma 4: 53.8 s
+02:24:08 14_cable toma 5: 50.2 s
+02:24:09 14_cable toma 6: 51.7 s
+02:24:11 15_tarjeta toma 6: 51.9 s
+02:24:13 10_licuadora toma 4: 50.7 s
+02:24:24 10_licuadora toma 5: 49.5 s
+02:24:30 99_cierre_b toma 2: 35.3 s
+02:24:31 99_cierre_b toma 3: 32.0 s
+02:24:35 99_cierre_b toma 4: 35.2 s
+02:24:35 99_cierre_b toma 1: 36.4 s
+02:24:36 10_licuadora toma 6: 47.7 s
+02:24:45 99_cierre_b toma 5: 33.4 s
+02:24:48 99_cierre_b toma 6: 31.2 s
