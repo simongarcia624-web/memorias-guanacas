@@ -1,0 +1,22 @@
+{
+ "14_cable_t1": {
+  "segundos": 50.8,
+  "diferencias": [
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "replace",
+    "movás",
+    "movas"
+   ],
+   [
+    "replace",
+    "siget",
+    "ciget"
+   ]
+  ]
+ }
+}
