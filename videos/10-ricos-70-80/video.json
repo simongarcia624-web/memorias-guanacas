@@ -443,7 +443,7 @@
     {
      "tipo": "E",
      "img": "g_almacen_lleno",
-     "frase": "los recuerda llenos",
+     "frase": "llenos de compradores",
      "mov": "pull",
      "prompt": "ESTA FOTO ES DENTRO DE UN ALMACÉN GRANDE, NO EN UNA CASA: diciembre de 1980, planta de ventas repleta de compradores salvadoreños en Navidad, mostradores con juguetes y ropa, guirnaldas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },

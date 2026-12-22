@@ -32,9 +32,9 @@ jobs:
           VIDEO=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['video'])" "$P")
           N=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('partes',20))" "$P")
           C=$(python -c "import json,sys;print('prueba' if json.load(open(sys.argv[1])).get('prueba') else 'render')" "$P")
-          bash herramientas/ci/medios_bajar.sh "$VIDEO"
-          PARTES=$(python herramientas/armar_video.py "$VIDEO" "$N" "$C" | tail -1)
-          bash herramientas/ci/medios_subir.sh "$VIDEO" "Render: línea de tiempo"
+          for i in 1 2 3; do rm -rf medios; timeout 200 bash herramientas/ci/medios_bajar.sh "$VIDEO" && break; echo "reintento $i"; done
+          PARTES=$(timeout 400 python herramientas/armar_video.py "$VIDEO" "$N" "$C" | tail -1)
+          timeout 240 bash herramientas/ci/medios_subir.sh "$VIDEO" "Render: línea de tiempo" || timeout 240 bash herramientas/ci/medios_subir.sh "$VIDEO" "Render: línea de tiempo"
           echo "video=$VIDEO" >> "$GITHUB_OUTPUT"; echo "partes=$PARTES" >> "$GITHUB_OUTPUT"; echo "pedido=$P" >> "$GITHUB_OUTPUT"; echo "carpeta=$C" >> "$GITHUB_OUTPUT"
           # las partes viajan por un Release temporal (sin el límite de 0,5 GB de Actions); se borra al final
           gh release create "tmp-${{ github.run_id }}" --title "temporal (se borra solo)" --notes "Partes del render en curso." --prerelease
