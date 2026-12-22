@@ -5,7 +5,7 @@ on:
     paths: ["pedidos/revisar-*.json"]
   workflow_dispatch:
 concurrency:
-  group: revisar
+  group: revisar-${{ github.run_id }}   # cada pedido corre aparte: no hacen cola ni se cancelan entre sí
   cancel-in-progress: false
 permissions:
   contents: write
@@ -20,13 +20,17 @@ jobs:
       pedido: ${{ steps.p.outputs.pedido }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - id: p
         run: |
-          P=$(ls pedidos/revisar-*.json | head -1)
+          P=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'pedidos/revisar-*.json' 2>/dev/null | head -1)
+          [ -n "$P" ] || P=$(ls pedidos/revisar-*.json | head -1)
           python - "$P" >> "$GITHUB_OUTPUT" <<'PY'
           import json, sys
           p = json.load(open(sys.argv[1])); v = json.load(open(f"videos/{p['video']}/video.json"))
           s = p.get("secciones") or [x["id"] for x in v["secciones"]]
+          if p.get("tomas"): s = [f"{x}:{k}" for x in s for k in p["tomas"]]   # una máquina por toma
           print("video=" + p["video"]); print("secciones=" + json.dumps(s)); print("pedido=" + sys.argv[1])
           PY
   seccion:
@@ -35,7 +39,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 16
+      max-parallel: 20
       matrix:
         seccion: ${{ fromJSON(needs.plan.outputs.secciones) }}
     steps:
