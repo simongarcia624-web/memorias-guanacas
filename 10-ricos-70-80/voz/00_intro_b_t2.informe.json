@@ -1,0 +1,52 @@
+{
+ "00_intro_b_t2": {
+  "segundos": 37.4,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "apagaban mil novecientos cincuenta",
+    "pagaban"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ]
+  ]
+ }
+}
