@@ -1,0 +1,122 @@
+{
+ "03_miami_t1": {
+  "segundos": 85.5,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "ee"
+   ],
+   [
+    "replace",
+    "ilopango",
+    "ilo pango"
+   ],
+   [
+    "replace",
+    "de ese",
+    "connecticut nese"
+   ],
+   [
+    "replace",
+    "hebilla",
+    "villa"
+   ],
+   [
+    "delete",
+    "seiscientos diecisiete",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "ilopango",
+    "ilo pango"
+   ]
+  ]
+ },
+ "03_miami_t2": {
+  "segundos": 85.2,
+  "diferencias": [
+   [
+    "delete",
+    "número tres",
+    ""
+   ],
+   [
+    "replace",
+    "olvidó",
+    "olivó"
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwartz"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "seiscientos diecisiete",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ },
+ "03_miami_t3": {
+  "segundos": 45.8,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "la ocasión",
+    "locación"
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwartz"
+   ],
+   [
+    "replace",
+    "hebilla",
+    "vía"
+   ],
+   [
+    "delete",
+    "paseo en el washington post contaba a qué iban a miami los salvadoreños con dinero de compras al médico de vacaciones quedaba a unas dos horas y cuánto costaba volar de miami no encontramos la tarifa pero en junio de ir en taca de san salvador a méxico o a panamá solo la ida valía seiscientos diecisiete colones con cincuenta casi cincuenta días de salario mínimo y faltaba la vuelta",
+    ""
+   ],
+   [
+    "replace",
+    "de ilopango",
+    "dilopango"
+   ]
+  ]
+ }
+}
