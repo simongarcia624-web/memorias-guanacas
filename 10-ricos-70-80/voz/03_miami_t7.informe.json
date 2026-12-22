@@ -1,0 +1,52 @@
+{
+ "03_miami_t7": {
+  "segundos": 83.1,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "notedero"
+   ],
+   [
+    "replace",
+    "en",
+    "inus"
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwartz"
+   ],
+   [
+    "replace",
+    "hebilla",
+    "villa"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "en taca",
+    ""
+   ],
+   [
+    "delete",
+    "seiscientos diecisiete",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ }
+}
