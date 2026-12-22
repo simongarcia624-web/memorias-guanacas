@@ -1,0 +1,37 @@
+{
+ "03_miami_t8": {
+  "segundos": 91.9,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwartz"
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "delete",
+    "seiscientos diecisiete",
+    ""
+   ],
+   [
+    "replace",
+    "cincuenta",
+    "centavos"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ }
+}
