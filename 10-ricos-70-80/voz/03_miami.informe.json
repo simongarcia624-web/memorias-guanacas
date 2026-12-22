@@ -36,6 +36,11 @@
     "delete",
     "cincuenta",
     ""
+   ],
+   [
+    "delete",
+    "maletas venían los tenis los perfumes y los chocolates",
+    ""
    ]
   ]
  },
@@ -83,23 +88,28 @@
   "segundos": 45.8,
   "diferencias": [
    [
-    "insert",
-    "",
-    "e tré"
-   ],
-   [
-    "insert",
-    "",
-    "awsze"
+    "delete",
+    "tres",
+    ""
    ],
    [
     "replace",
-    "ilopango",
-    "ilo pango"
+    "la ocasión",
+    "locación"
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwartz"
+   ],
+   [
+    "replace",
+    "hebilla",
+    "vía"
    ],
    [
     "delete",
-    "el washington post contaba a qué iban a miami los salvadoreños con dinero de compras al médico de vacaciones quedaba a unas dos horas y cuánto costaba volar de miami no encontramos la tarifa pero en junio de ir en taca de san salvador a méxico o a panamá solo la ida valía seiscientos diecisiete colones con cincuenta casi cincuenta días de salario mínimo y faltaba la vuelta en",
+    "paseo en el washington post contaba a qué iban a miami los salvadoreños con dinero de compras al médico de vacaciones quedaba a unas dos horas y cuánto costaba volar de miami no encontramos la tarifa pero en junio de ir en taca de san salvador a méxico o a panamá solo la ida valía seiscientos diecisiete colones con cincuenta casi cincuenta días de salario mínimo y faltaba la vuelta",
     ""
    ],
    [
@@ -113,19 +123,9 @@
   "segundos": 53.1,
   "diferencias": [
    [
-    "replace",
-    "así",
-    "insi"
-   ],
-   [
     "delete",
     "el washington post contaba a qué iban a miami los salvadoreños con dinero de compras al médico de vacaciones quedaba a unas dos horas y cuánto costaba volar de miami no encontramos la tarifa pero en junio de ir en taca de san salvador a méxico o a panamá solo la ida valía seiscientos diecisiete colones con cincuenta casi cincuenta días de salario mínimo y faltaba la vuelta en",
     ""
-   ],
-   [
-    "replace",
-    "las familias",
-    "la familia"
    ]
   ]
  },
@@ -141,6 +141,11 @@
     "replace",
     "shuarts",
     "schwartz"
+   ],
+   [
+    "delete",
+    "junio",
+    ""
    ],
    [
     "delete",
@@ -161,6 +166,11 @@
     "replace",
     "aeropuerto",
     "alupuerto"
+   ],
+   [
+    "delete",
+    "ventanales y a la vuelta en las maletas venían los tenis los perfumes y los chocolates",
+    ""
    ]
   ]
  },
@@ -184,17 +194,7 @@
    ],
    [
     "delete",
-    "se",
-    ""
-   ],
-   [
-    "delete",
     "en el washington post contaba a qué iban a miami los salvadoreños con dinero de compras al médico de vacaciones quedaba a unas dos horas y cuánto costaba volar de miami no encontramos la tarifa pero en junio de ir en taca de san salvador a méxico o a panamá solo la ida valía seiscientos diecisiete colones con cincuenta casi cincuenta días de salario mínimo y faltaba la vuelta",
-    ""
-   ],
-   [
-    "delete",
-    "chocolates",
     ""
    ]
   ]
