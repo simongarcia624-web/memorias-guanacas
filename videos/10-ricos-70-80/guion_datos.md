@@ -56,3 +56,6 @@ Enlaces en `investigacion/01` a `06`. Salario mínimo diario: Laure/INCAP (M).
 | 1 | cuotas de 1985, México 86; 5 y 17.6 días | anuncio visto; ÷ 13 | C / K |
 | 1 | lámina de colores, batería, tortillas, 25 centavos | comentarios msvqvm-Y878, l2rL22ClsXM, ko8Sl8paw0M | T |
 | 1 | la vecina que abría la puerta | recuerdo general | R |
+| 2 | telegrama, llave y candado; 13 años | se oye en los propios clips (yugo_abril y yugo_agosto) | C |
+| 8 | 5,600 colones | además lo escribe el autor del blog escosadelpasado, que tiene el diario | A |
+| 4, 2 | porcentajes de la tesis UES | leídos dos veces; sí y no suman 100. La tesis habla de clases AB, C, D1 y D2 | M |

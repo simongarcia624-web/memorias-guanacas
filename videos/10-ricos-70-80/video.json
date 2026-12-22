@@ -78,7 +78,15 @@
      "desde": 13.5
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "la apagaban",
+     "clip": "kismet_tele",
+     "desde": 19.12,
+     "dur": 6.33,
+     "rotulo": "Kismet, principios de los 80"
+    }
+   ]
   },
   {
    "id": "13_vitrinear",
@@ -180,7 +188,15 @@
      "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1980, vista de espaldas, una mamá salvadoreña se lleva de la mano a su niño por la acera de un almacén; el niño voltea la cabeza hacia la vitrina iluminada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "automercado",
+     "clip": "metro87",
+     "desde": 66.0,
+     "dur": 8.62,
+     "rotulo": "Metrocentro, 1987"
+    }
+   ]
   },
   {
    "id": "12_siman",
@@ -434,7 +450,16 @@
      "prompt": "Año 1978. Primer plano de los brazos de una abuela salvadoreña moliendo maíz en una piedra de moler de tres patas con su mano de piedra, delantal floreado, cocina con pared repellada y pintada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "para hacer frescos",
+     "clip": "plan88",
+     "desde": 108.8,
+     "dur": 4.7,
+     "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
+     "cy": 0.65
+    }
+   ]
   },
   {
    "id": "09_barbie",
@@ -556,7 +581,16 @@
      "prompt": "Año 1985. Sala de casa salvadoreña vista desde atrás de un televisor antiguo: un grupo de hermanos y vecinos sentados en el sofá y en el piso, atentos y sonrientes, uno sostiene un control negro con palanca. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "sabía cuál era",
+     "clip": "plan88",
+     "desde": 134.1,
+     "dur": 8.4,
+     "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
+     "cy": 0.65
+    }
+   ]
   },
   {
    "id": "08_sonido",
@@ -667,7 +701,15 @@
      "prompt": "Año 1987, domingo por la tarde. Calle de colonia de San Salvador: dos parlantes grandes de madera en la puerta abierta de una casa, un señor en camisa de diario orgulloso al lado; vecinos y niños bailan en la acera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "de salario mínimo",
+     "clip": "kismet_discos",
+     "desde": 17.6,
+     "dur": 7.4,
+     "rotulo": "Kismet, principios de los 80"
+    }
+   ]
   },
   {
    "id": "07_cocina",
@@ -749,7 +791,16 @@
      "prompt": "Año 1985. Patio techado de casa salvadoreña, olla de barro con frijoles hirviendo sobre fuego de leña, una abuela los mueve con cuchara de madera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "En el campo eran",
+     "clip": "plan88",
+     "desde": 102.3,
+     "dur": 4.55,
+     "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
+     "cy": 0.65
+    }
+   ]
   },
   {
    "id": "06_refri",
@@ -849,7 +900,15 @@
      "prompt": "Año 1982. La vecina pone un bloque de hielo en el guacal de la niña en la puerta de su casa; por esa única puerta se ve adentro UNA sola refrigeradora blanca antigua. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "por tener agua helada",
+     "clip": "tropigas_refri",
+     "desde": 13.05,
+     "dur": 7.65,
+     "rotulo": "Almacenes Tropigas, años 80"
+    }
+   ]
   },
   {
    "id": "05_telefono",
@@ -1135,13 +1194,21 @@
      "prompt": "ESTA FOTO ES EN EL PATIO DE UN COLEGIO: año 1983, recreo, estudiantes salvadoreños con camisa blanca y pantalón azul conversan en un patio con corredor y arcos; uno muestra orgulloso sus tenis blancos nuevos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "como para una boda",
+     "clip": "taca89",
+     "desde": 20.5,
+     "dur": 8.0,
+     "rotulo": "TACA, 1989"
+    }
+   ]
   },
   {
    "id": "02_carro",
    "numero": 2,
    "titulo": "El carro",
-   "texto": "Número dos: el carro.\n\nLa misma encuesta de la capital preguntó también por el carro. En las familias más acomodadas lo tenían todas. En las de clase media, cuatro de cada diez. Y en las más humildes, una de cada cien.\n\nEra cuestión de cuentas. En la Navidad de 1972, un Toyota mil se anunciaba en seis mil novecientos colones. Casi siete años de salario mínimo, trabajando de lunes a sábado.\n\nY diez años después, ni con dinero era fácil. En agosto de 1982, una agencia de noticias contaba que estaba prohibido importar carros nuevos. Las agencias estaban vacías, y un usado costaba una fortuna.\n\nAsí que para mucha gente quedaba un solo camino: la suerte.\n\nDomingo para Todos y Gigante Express rifaron seis carros Yugo, entre 1988 y 1989. El domingo, frente a la tele, más de uno esperaba oír su nombre.\n\nEl treinta de abril de 1989, el nombre que salió fue el de un cipote de trece años.\n\nUn carro nuevo, para alguien que todavía no podía manejarlo. En esa casa, ese domingo, seguro que nadie durmió.",
+   "texto": "Número dos: el carro.\n\nLa misma encuesta de la capital preguntó también por el carro. En las familias más acomodadas lo tenían todas. En las de clase media, cuatro de cada diez. Y en las más humildes, una de cada cien.\n\nEra cuestión de cuentas. En la Navidad de 1972, un Toyota mil se anunciaba en seis mil novecientos colones. Casi siete años de salario mínimo, trabajando de lunes a sábado.\n\nY diez años después, ni con dinero era fácil. En agosto de 1982, una agencia de noticias contaba que estaba prohibido importar carros nuevos. Las agencias estaban vacías, y un usado costaba una fortuna.\n\nAsí que para mucha gente quedaba un solo camino: la suerte.\n\nDomingo para Todos y Gigante Express rifaron seis carros Yugo, entre 1988 y 1989. La gente mandaba su telegrama, y los participantes llegaban al estudio con una llave en la mano. Había que probarla en un candado. El que lo abría, se llevaba el carro.\n\nEl treinta de abril de 1989, el candado lo abrió un cipote de trece años.\n\nUn carro nuevo, para alguien que todavía no podía manejarlo. En esa casa, ese domingo, seguro que nadie durmió.",
    "tomas": [
     {
      "tipo": "A",
@@ -1212,14 +1279,34 @@
     {
      "tipo": "E",
      "img": "g_familia_domingo",
-     "frase": "El domingo",
+     "frase": "La gente mandaba",
      "mov": "push",
      "prompt": "Año 1989, domingo. Familia salvadoreña sentada en el sofá y el piso de su sala mira atenta el televisor, que se ve de atrás; el papá cruza los dedos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "A",
+     "clip": "yugo_agosto",
+     "frase": "y los participantes",
+     "desde": 37,
+     "rotulo": "13 de agosto de 1989"
+    },
+    {
+     "tipo": "A",
      "clip": "yugo_abril",
-     "frase": "el nombre que salió",
+     "frase": "Había que probarla",
+     "desde": 33.2,
+     "rotulo": "30 de abril de 1989"
+    },
+    {
+     "tipo": "A",
+     "clip": "yugo_agosto",
+     "frase": "El que lo abría",
+     "desde": 60
+    },
+    {
+     "tipo": "A",
+     "clip": "yugo_abril",
+     "frase": "el candado lo abrió",
      "rotulo": "Domingo para Todos, 30 de abril de 1989",
      "desde": 77
     },
@@ -1231,7 +1318,22 @@
      "desde": 204
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "se llevaba el carro",
+     "clip": "yugo_abril",
+     "desde": 62.2,
+     "dur": 9.1,
+     "rotulo": "Domingo para Todos, 30 de abril de 1989"
+    },
+    {
+     "despues": "el candado lo abrió",
+     "clip": "yugo_abril",
+     "desde": 178.4,
+     "dur": 6.6,
+     "rotulo": "Domingo para Todos, 30 de abril de 1989"
+    }
+   ]
   },
   {
    "id": "01_tele",
@@ -1362,7 +1464,15 @@
      "prompt": "Año 1980, de noche. Vista desde atrás del televisor: sala salvadoreña llena, unas doce personas, niños en el piso, abuela en la silla, vecinos de pie en la puerta, todos riendo con la cara iluminada por la pantalla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
-   "sonidos": []
+   "sonidos": [
+    {
+     "despues": "Y los demás",
+     "clip": "kismet_tele",
+     "desde": 13.8,
+     "dur": 7.95,
+     "rotulo": "Kismet, principios de los 80"
+    }
+   ]
   },
   {
    "id": "99_cierre",

@@ -197,11 +197,13 @@ Y diez años después, ni con dinero era fácil. En agosto de 1982, una agencia 
 
 Así que para mucha gente quedaba un solo camino: la suerte.
 
-[SUENA: 45JTE2VeouA, Domingo para Todos, 30 de abril de 1989, la rifa del carro, 6 s]
+Domingo para Todos y Gigante Express rifaron seis carros Yugo, entre 1988 y 1989. La gente mandaba su telegrama, y los participantes llegaban al estudio con una llave en la mano. Había que probarla en un candado. El que lo abría, se llevaba el carro.
 
-Domingo para Todos y Gigante Express rifaron seis carros Yugo, entre 1988 y 1989. El domingo, frente a la tele, más de uno esperaba oír su nombre.
+[SUENA: yugo_abril, 62,2 s, 9,1 s — "pruebe suerte... ¡ahí está!"]
 
-El treinta de abril de 1989, el nombre que salió fue el de un cipote de trece años. [RÓTULO: Domingo para Todos, Canal 2 · 30 de abril de 1989]
+El treinta de abril de 1989, el candado lo abrió un cipote de trece años. [RÓTULO: Domingo para Todos, Canal 2 · 30 de abril de 1989]
+
+[SUENA: yugo_abril, 178,4 s, 6,6 s — "¿Cuántos años tiene usted?" "Trece."]
 
 Un carro nuevo, para alguien que todavía no podía manejarlo. En esa casa, ese domingo, seguro que nadie durmió.
 
