@@ -3,19 +3,14 @@
   "segundos": 85.5,
   "diferencias": [
    [
-    "insert",
-    "",
-    "ee"
+    "delete",
+    "tres",
+    ""
    ],
    [
     "replace",
-    "ilopango",
-    "ilo pango"
-   ],
-   [
-    "replace",
-    "de ese",
-    "connecticut nese"
+    "shuarts",
+    "schwartz"
    ],
    [
     "replace",
@@ -23,24 +18,24 @@
     "villa"
    ],
    [
-    "delete",
-    "seiscientos diecisiete",
-    ""
-   ],
-   [
-    "delete",
-    "cincuenta",
-    ""
-   ],
-   [
-    "delete",
-    "cincuenta",
-    ""
-   ],
-   [
     "replace",
-    "ilopango",
-    "ilo pango"
+    "a qué",
+    "que"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "seiscientos diecisiete colones con cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
    ]
   ]
  },
@@ -88,6 +83,91 @@
   "segundos": 45.8,
   "diferencias": [
    [
+    "insert",
+    "",
+    "e tré"
+   ],
+   [
+    "insert",
+    "",
+    "awsze"
+   ],
+   [
+    "replace",
+    "ilopango",
+    "ilo pango"
+   ],
+   [
+    "delete",
+    "el washington post contaba a qué iban a miami los salvadoreños con dinero de compras al médico de vacaciones quedaba a unas dos horas y cuánto costaba volar de miami no encontramos la tarifa pero en junio de ir en taca de san salvador a méxico o a panamá solo la ida valía seiscientos diecisiete colones con cincuenta casi cincuenta días de salario mínimo y faltaba la vuelta en",
+    ""
+   ],
+   [
+    "replace",
+    "de ilopango",
+    "dilopango"
+   ]
+  ]
+ },
+ "03_miami_t4": {
+  "segundos": 53.1,
+  "diferencias": [
+   [
+    "replace",
+    "así",
+    "insi"
+   ],
+   [
+    "delete",
+    "el washington post contaba a qué iban a miami los salvadoreños con dinero de compras al médico de vacaciones quedaba a unas dos horas y cuánto costaba volar de miami no encontramos la tarifa pero en junio de ir en taca de san salvador a méxico o a panamá solo la ida valía seiscientos diecisiete colones con cincuenta casi cincuenta días de salario mínimo y faltaba la vuelta en",
+    ""
+   ],
+   [
+    "replace",
+    "las familias",
+    "la familia"
+   ]
+  ]
+ },
+ "03_miami_t5": {
+  "segundos": 88.7,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "shuarts",
+    "schwartz"
+   ],
+   [
+    "delete",
+    "seiscientos diecisiete",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "aeropuerto",
+    "alupuerto"
+   ]
+  ]
+ },
+ "03_miami_t6": {
+  "segundos": 59.5,
+  "diferencias": [
+   [
     "delete",
     "tres",
     ""
@@ -100,22 +180,22 @@
    [
     "replace",
     "shuarts",
-    "schwartz"
-   ],
-   [
-    "replace",
-    "hebilla",
-    "vía"
+    "swartz"
    ],
    [
     "delete",
-    "paseo en el washington post contaba a qué iban a miami los salvadoreños con dinero de compras al médico de vacaciones quedaba a unas dos horas y cuánto costaba volar de miami no encontramos la tarifa pero en junio de ir en taca de san salvador a méxico o a panamá solo la ida valía seiscientos diecisiete colones con cincuenta casi cincuenta días de salario mínimo y faltaba la vuelta",
+    "se",
     ""
    ],
    [
-    "replace",
-    "de ilopango",
-    "dilopango"
+    "delete",
+    "en el washington post contaba a qué iban a miami los salvadoreños con dinero de compras al médico de vacaciones quedaba a unas dos horas y cuánto costaba volar de miami no encontramos la tarifa pero en junio de ir en taca de san salvador a méxico o a panamá solo la ida valía seiscientos diecisiete colones con cincuenta casi cincuenta días de salario mínimo y faltaba la vuelta",
+    ""
+   ],
+   [
+    "delete",
+    "chocolates",
+    ""
    ]
   ]
  }
