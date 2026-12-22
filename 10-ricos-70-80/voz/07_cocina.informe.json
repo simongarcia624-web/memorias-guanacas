@@ -1,0 +1,127 @@
+{
+ "07_cocina_t1": {
+  "segundos": 52.6,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "setenta y siete",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ]
+  ]
+ },
+ "07_cocina_t2": {
+  "segundos": 45.8,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "setenta y siete",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "replace",
+    "brasas",
+    "brazas"
+   ]
+  ]
+ },
+ "07_cocina_t3": {
+  "segundos": 56.8,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "delete",
+    "setenta y siete",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "replace",
+    "las brasas",
+    "labrasas"
+   ],
+   [
+    "replace",
+    "frijoles",
+    "frijoses"
+   ]
+  ]
+ }
+}
