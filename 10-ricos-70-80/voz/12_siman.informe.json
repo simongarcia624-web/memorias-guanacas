@@ -1,0 +1,72 @@
+{
+ "12_siman_t1": {
+  "segundos": 64.1,
+  "diferencias": [
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "metrocentro",
+    "metro centro"
+   ],
+   [
+    "replace",
+    "quién",
+    "quien"
+   ]
+  ]
+ },
+ "12_siman_t2": {
+  "segundos": 60.5,
+  "diferencias": [
+   [
+    "replace",
+    "de el diario",
+    "del"
+   ],
+   [
+    "replace",
+    "metrocentro",
+    "metro centro"
+   ],
+   [
+    "delete",
+    "lo",
+    ""
+   ]
+  ]
+ },
+ "12_siman_t3": {
+  "segundos": 53.3,
+  "diferencias": [
+   [
+    "replace",
+    "número doce",
+    "y quién salía con el piso n"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "metrocentro",
+    "metro centro"
+   ],
+   [
+    "replace",
+    "cualquiera",
+    "cualquier"
+   ]
+  ]
+ }
+}
