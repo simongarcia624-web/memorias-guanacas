@@ -9,9 +9,33 @@ Ibas a ver la tele donde el vecino. Y a veces, cuando llegabas, la apagaban.
 
 Mil novecientos cincuenta colones. A principios de los ochenta, con el salario mínimo, eran casi siete meses de trabajo. [RÓTULO: Televisor a color en Kismet, ¢1,950 · principios de los 80]
 
-Hubo casas donde sí había. Estas son trece cosas que en los setenta y los ochenta tenían unos pocos, con precios de los anuncios de la época y con lo que cuentan los que las miraban desde afuera.
+Hubo casas donde sí había. Estas son quince cosas que en los setenta y los ochenta tenían unos pocos, con precios de los anuncios de la época y con lo que cuentan los que las miraban desde afuera.
 
 Y si alguna vez te subiste a un avión con ropa nueva, el número tres es para vos.
+
+## Número quince: la tarjeta del almacén
+Número quince: la tarjeta del almacén.
+
+Hoy cualquiera anda dos o tres en la cartera. En los ochenta, pocos tenían una.
+
+Kismet tenía la suya. Alguien lo recuerda con orgullo: le dieron una tarjeta de cliente estrella, y con solo enseñarla compraba al crédito.
+
+Schwartz también. Otra persona cuenta que esa fue su primera tarjeta, en 1983, y que ahí vendían ropa francesa.
+
+En diciembre de 1988, El Plan terminaba su anuncio de juguetes con este aviso: "¡Atención! Se aceptan tarjetas de crédito". Si había que avisarlo, era porque no en todas partes se podía.
+
+En las demás casas, el crédito era la libreta de la tienda. La señora apuntaba con lápiz, y se pagaba el día de la quincena. Ahí no pedían tarjeta. Bastaba con que supieran de quién era hijo uno.
+
+## Número catorce: la televisión por cable
+Número catorce: la televisión por cable.
+
+En los ochenta, en casi todas las casas la tele agarraba unos pocos canales. Uno movía la antena en el techo, y otro gritaba desde la sala: "¡Ahí, ahí, no la movás!".
+
+Pero en algunas casas ya había cable. Lo contó años después, en El Diario de Hoy, un gerente de la SIGET: en esa década, el cable se consideraba un lujo. Era caro, y la señal solo llegaba a algunos lugares de San Salvador. La primera empresa, según él, fue Cablevisa.
+
+Así que no bastaba con tener dinero. También había que vivir en la calle correcta.
+
+El que tenía un primo con cable llegaba el lunes a la escuela contando una película que nadie más había visto. Y nadie sabía si era cierta, o si la mitad la había inventado.
 
 ## Número trece: ir a vitrinear
 Número trece: ir a vitrinear.
@@ -233,6 +257,6 @@ Muchas de estas cosas hoy están en casi cualquier casa. La licuadora ya no llev
 
 Pero el que comió aquella manzana despacito, todavía se acuerda del sabor.
 
-Ahora te toca a vos. De las trece, ¿cuántas había en tu casa? ¿Y cuál fue la primera que compraste con tu propio sueldo, aquí o allá lejos?
+Ahora te toca a vos. De las quince, ¿cuántas había en tu casa? ¿Y cuál fue la primera que compraste con tu propio sueldo, aquí o allá lejos?
 
 Y si en tu cuadra hubo una puerta que siempre estuvo abierta, escribí el nombre de esa persona en los comentarios. Quizás alguien de su familia lo lee.

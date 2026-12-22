@@ -6,13 +6,13 @@
   "estilo": "Hablá con acento salvadoreño muy marcado, el de un hombre de San Salvador: voseo, la s final aspirada y suave como en el habla salvadoreña de la calle, la j suave, y la entonación cantadita típica de El Salvador, bien notoria. Nada de español neutro, mexicano ni de locutor. Es un señor salvadoreño de unos 50 años que le cuenta a un amigo cómo se vivía en El Salvador en los setenta y los ochenta: cálido, cercano, con una sonrisa en la voz, ritmo ágil y conversado, sin pausas largas. Misma voz, mismo tono y misma energía de principio a fin."
  },
  "prueba": [
-  "00_intro",
+  "00_intro_b",
   "08_sonido"
  ],
  "secciones": [
   {
-   "id": "00_intro",
-   "texto": "Ibas a ver la tele donde el vecino. Y a veces, cuando llegabas, la apagaban.\n\nMil novecientos cincuenta colones. A principios de los ochenta, con el salario mínimo, eran casi siete meses de trabajo.\n\nHubo casas donde sí había. Estas son trece cosas que en los setenta y los ochenta tenían unos pocos, con precios de los anuncios de la época y con lo que cuentan los que las miraban desde afuera.\n\nY si alguna vez te subiste a un avión con ropa nueva, el número tres es para vos.",
+   "id": "00_intro_b",
+   "texto": "Ibas a ver la tele donde el vecino. Y a veces, cuando llegabas, la apagaban.\n\nMil novecientos cincuenta colones. A principios de los ochenta, con el salario mínimo, eran casi siete meses de trabajo.\n\nHubo casas donde sí había. Estas son quince cosas que en los setenta y los ochenta tenían unos pocos, con precios de los anuncios de la época y con lo que cuentan los que las miraban desde afuera.\n\nY si alguna vez te subiste a un avión con ropa nueva, el número tres es para vos.",
    "tomas": [
     {
      "tipo": "E",
@@ -49,7 +49,7 @@
     {
      "tipo": "A",
      "clip": "plan88",
-     "frase": "Estas son trece",
+     "frase": "Estas son",
      "rotulo": "El Plan, 1988",
      "desde": 83.6,
      "cy": 0.65
@@ -86,12 +86,187 @@
     {
      "despues": "la apagaban",
      "clip": "kismet_tele",
-     "desde": 19.12,
-     "dur": 6.33,
+     "desde": 17.45,
+     "dur": 8.25,
      "rotulo": "Kismet, principios de los 80",
      "cy": 1.0
     }
+   ],
+   "texto_voz": "Mirá, te voy a contar una cosa de aquellos tiempos, de cuando éramos cipotes.\n\nIbas a ver la tele donde el vecino. Y a veces, cuando llegabas, la apagaban.\n\nMil novecientos cincuenta colones. A principios de los ochenta, con el salario mínimo, eran casi siete meses de trabajo.\n\nHubo casas donde sí había. Estas son quince cosas que en los setenta y los ochenta tenían unos pocos, con precios de los anuncios de la época y con lo que cuentan los que las miraban desde afuera.\n\nY si alguna vez te subiste a un avión con ropa nueva, el número tres es para vos."
+  },
+  {
+   "id": "15_tarjeta",
+   "numero": 15,
+   "titulo": "La tarjeta del almacén",
+   "texto": "Número quince: la tarjeta del almacén.\n\nHoy cualquiera anda dos o tres en la cartera. En los ochenta, pocos tenían una.\n\nKismet tenía la suya. Alguien lo recuerda con orgullo: le dieron una tarjeta de cliente estrella, y con solo enseñarla compraba al crédito.\n\nSchwartz también. Otra persona cuenta que esa fue su primera tarjeta, en 1983, y que ahí vendían ropa francesa.\n\nEn diciembre de 1988, El Plan terminaba su anuncio de juguetes con este aviso: \"¡Atención! Se aceptan tarjetas de crédito\". Si había que avisarlo, era porque no en todas partes se podía.\n\nEn las demás casas, el crédito era la libreta de la tienda. La señora apuntaba con lápiz, y se pagaba el día de la quincena. Ahí no pedían tarjeta. Bastaba con que supieran de quién era hijo uno.",
+   "texto_voz": "Número quince: la tarjeta del almacén.\n\nHoy cualquiera anda dos o tres en la cartera. En los ochenta, pocos tenían una.\n\nKismet tenía la suya. Alguien lo recuerda con orgullo: le dieron una tarjeta de cliente estrella, y con solo enseñarla compraba al crédito.\n\nShuarts también. Otra persona cuenta que esa fue su primera tarjeta, en 1983, y que ahí vendían ropa francesa.\n\nEn diciembre de 1988, El Plan terminaba su anuncio de juguetes con este aviso: \"¡Atención! Se aceptan tarjetas de crédito\". Si había que avisarlo, era porque no en todas partes se podía.\n\nEn las demás casas, el crédito era la libreta de la tienda. La señora apuntaba con lápiz, y se pagaba el día de la quincena. Ahí no pedían tarjeta. Bastaba con que supieran de quién era hijo uno.",
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "kismet_salas",
+     "frase": "Hoy cualquiera",
+     "desde": 10,
+     "rotulo": "Kismet, principios de los 80"
+    },
+    {
+     "tipo": "A",
+     "clip": "metro87",
+     "frase": "pocos tenían",
+     "desde": 32,
+     "rotulo": "Metrocentro, 1987"
+    },
+    {
+     "tipo": "A",
+     "clip": "kismet87",
+     "frase": "Kismet tenía",
+     "desde": 11,
+     "rotulo": "Kismet, 1987"
+    },
+    {
+     "tipo": "E",
+     "img": "g_tarjeta",
+     "frase": "le dieron una tarjeta",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN ALMACÉN, NO EN UNA CASA: año 1982, caja de un almacén elegante: una señora salvadoreña entrega a la cajera una tarjeta de plástico lisa, sin nada escrito, y sonríe con orgullo; cajas de regalo en el mostrador. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "p_schwartz",
+     "frase": "también",
+     "mov": "push",
+     "rotulo": "Almacenes Schwartz, 1985"
+    },
+    {
+     "tipo": "E",
+     "img": "g_ropa_francesa",
+     "frase": "que ahí vendían",
+     "mov": "der",
+     "prompt": "ESTA FOTO ES DENTRO DE UN ALMACÉN, NO EN UNA CASA: año 1983, sección de ropa fina de un almacén de San Salvador, vestidos elegantes en percheros, una dependienta le muestra una blusa de seda a una clienta salvadoreña. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "p_plan_titulo",
+     "frase": "El Plan terminaba",
+     "mov": "lento",
+     "rotulo": "El Plan, 16 de diciembre de 1988"
+    },
+    {
+     "tipo": "F",
+     "img": "p_aviso_tarjetas",
+     "frase": "con este aviso",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "g_libreta",
+     "frase": "En las demás casas",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA TIENDA DE BARRIO, NO EN UNA CASA: año 1980, tienda salvadoreña con estantes de madera; la dueña, una señora con delantal, apunta con lápiz en una libreta de papel usada mientras una niña espera con una bolsa de azúcar. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_quincena",
+     "frase": "y se pagaba",
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES EN UNA TIENDA DE BARRIO: año 1980, primer plano de las manos de un trabajador salvadoreño que pone unos billetes doblados y monedas sobre un mostrador de madera junto a una libreta abierta con rayones ilegibles. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_tendera",
+     "frase": "Bastaba con",
+     "mov": "pull",
+     "prompt": "ESTA FOTO ES EN UNA TIENDA DE BARRIO: año 1980, la dueña de la tienda, con una sonrisa, le entrega una bolsa de pan a un niño salvadoreño por encima del mostrador. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "compraba al crédito",
+     "clip": "kismet_tele",
+     "desde": 40.6,
+     "dur": 3.3,
+     "rotulo": "Kismet, principios de los 80"
+    }
    ]
+  },
+  {
+   "id": "14_cable",
+   "numero": 14,
+   "titulo": "La televisión por cable",
+   "texto": "Número catorce: la televisión por cable.\n\nEn los ochenta, en casi todas las casas la tele agarraba unos pocos canales. Uno movía la antena en el techo, y otro gritaba desde la sala: \"¡Ahí, ahí, no la movás!\".\n\nPero en algunas casas ya había cable. Lo contó años después, en El Diario de Hoy, un gerente de la SIGET: en esa década, el cable se consideraba un lujo. Era caro, y la señal solo llegaba a algunos lugares de San Salvador. La primera empresa, según él, fue Cablevisa.\n\nAsí que no bastaba con tener dinero. También había que vivir en la calle correcta.\n\nEl que tenía un primo con cable llegaba el lunes a la escuela contando una película que nadie más había visto. Y nadie sabía si era cierta, o si la mitad la había inventado.",
+   "texto_voz": "Número catorce: la televisión por cable.\n\nEn los ochenta, en casi todas las casas la tele agarraba unos pocos canales. Uno movía la antena en el techo, y otro gritaba desde la sala: \"¡Ahí, ahí, no la movás!\".\n\nPero en algunas casas ya había cable. Lo contó años después, en El Diario de Hoy, un gerente de la Siget: en esa década, el cable se consideraba un lujo. Era caro, y la señal solo llegaba a algunos lugares de San Salvador. La primera empresa, según él, fue Cablevisa.\n\nAsí que no bastaba con tener dinero. También había que vivir en la calle correcta.\n\nEl que tenía un primo con cable llegaba el lunes a la escuela contando una película que nadie más había visto. Y nadie sabía si era cierta, o si la mitad la había inventado.",
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_antena_sala",
+     "frase": "En los ochenta",
+     "mov": "push",
+     "prompt": "Año 1984. Sala salvadoreña: un televisor antiguo con antena de conejo muestra solo puntos grises borrosos, y tres niños lo miran con impaciencia. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_antena_techo",
+     "frase": "Uno movía",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN EL TECHO DE UNA CASA: año 1984, un señor salvadoreño subido en un techo de lámina mueve una antena de televisión de aluminio en un tubo; colonia de San Salvador y volcán al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_grita_ventana",
+     "frase": "y otro gritaba",
+     "mov": "push",
+     "prompt": "Año 1984. Un muchacho salvadoreño asomado por la ventana de la sala grita hacia el techo con la mano junto a la boca; adentro se ve la luz de un televisor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "ciudad80",
+     "frase": "Pero en algunas",
+     "desde": 0,
+     "rotulo": "San Salvador, años 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cable_sala",
+     "frase": "el cable se consideraba",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CASA ACOMODADA DE SAN SALVADOR, NO EN UNA CASA HUMILDE: año 1986, sala elegante con un televisor grande de mueble de madera y una cajita negra encima; una familia salvadoreña bien vestida lo mira desde un sofá. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_escalon",
+     "frase": "y la señal solo",
+     "mov": "der",
+     "prompt": "ESTA FOTO ES EN UNA CALLE: año 1978, calle residencial arbolada de San Salvador con casas modernas grandes, muros blancos, jardines con veraneras, un carro de los 70 estacionado y el volcán al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_poste",
+     "frase": "La primera empresa",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1985, un técnico salvadoreño con cinturón de herramientas, en una escalera, conecta un cable negro en un poste de una colonia arbolada de casas grandes. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "tropigas_b",
+     "frase": "Así que no bastaba",
+     "desde": 21.2,
+     "rotulo": "Tropigas, 1988"
+    },
+    {
+     "tipo": "E",
+     "img": "g_recreo_cuenta",
+     "frase": "El que tenía un primo",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN EL PATIO DE UNA ESCUELA: año 1986, recreo, un estudiante salvadoreño con camisa blanca y pantalón azul cuenta algo con los brazos abiertos y seis compañeros lo escuchan fascinados. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_recreo_duda",
+     "frase": "Y nadie sabía",
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES EN EL PATIO DE UNA ESCUELA: año 1986, dos estudiantes salvadoreños con camisa blanca se miran de reojo con una sonrisa de duda mientras un compañero sigue contando una historia. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "sonidos": []
   },
   {
    "id": "13_vitrinear",
@@ -197,8 +372,8 @@
     {
      "despues": "automercado",
      "clip": "metro87",
-     "desde": 66.0,
-     "dur": 8.62,
+     "desde": 65.8,
+     "dur": 11.1,
      "rotulo": "Metrocentro, 1987"
     }
    ]
@@ -459,8 +634,8 @@
     {
      "despues": "para hacer frescos",
      "clip": "plan88",
-     "desde": 108.8,
-     "dur": 4.7,
+     "desde": 108.6,
+     "dur": 5.2,
      "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
      "cy": 0.65
     }
@@ -590,8 +765,8 @@
     {
      "despues": "sabía cuál era",
      "clip": "plan88",
-     "desde": 134.1,
-     "dur": 8.4,
+     "desde": 134.0,
+     "dur": 8.9,
      "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
      "cy": 0.65
     }
@@ -803,8 +978,8 @@
     {
      "despues": "En el campo eran",
      "clip": "plan88",
-     "desde": 102.3,
-     "dur": 4.55,
+     "desde": 102.15,
+     "dur": 4.85,
      "rotulo": "Almacenes El Plan, 9 de diciembre de 1988",
      "cy": 0.65
     }
@@ -1330,15 +1505,15 @@
     {
      "despues": "se llevaba el carro",
      "clip": "yugo_abril",
-     "desde": 62.2,
-     "dur": 9.1,
+     "desde": 62.0,
+     "dur": 9.4,
      "rotulo": "Domingo para Todos, 30 de abril de 1989"
     },
     {
      "despues": "el candado lo abrió",
      "clip": "yugo_abril",
-     "desde": 178.4,
-     "dur": 6.6,
+     "desde": 178.2,
+     "dur": 6.8,
      "rotulo": "Domingo para Todos, 30 de abril de 1989"
     }
    ]
@@ -1476,15 +1651,15 @@
     {
      "despues": "Y los demás",
      "clip": "kismet_tele",
-     "desde": 13.8,
-     "dur": 7.95,
+     "desde": 13.6,
+     "dur": 8.3,
      "rotulo": "Kismet, principios de los 80"
     }
    ]
   },
   {
-   "id": "99_cierre",
-   "texto": "Muchas de estas cosas hoy están en casi cualquier casa. La licuadora ya no lleva funda. El teléfono va en la bolsa. Y la tele a color la vende cualquiera.\n\nPero el que comió aquella manzana despacito, todavía se acuerda del sabor.\n\nAhora te toca a vos. De las trece, ¿cuántas había en tu casa? ¿Y cuál fue la primera que compraste con tu propio sueldo, aquí o allá lejos?\n\nY si en tu cuadra hubo una puerta que siempre estuvo abierta, escribí el nombre de esa persona en los comentarios. Quizás alguien de su familia lo lee.",
+   "id": "99_cierre_b",
+   "texto": "Muchas de estas cosas hoy están en casi cualquier casa. La licuadora ya no lleva funda. El teléfono va en la bolsa. Y la tele a color la vende cualquiera.\n\nPero el que comió aquella manzana despacito, todavía se acuerda del sabor.\n\nAhora te toca a vos. De las quince, ¿cuántas había en tu casa? ¿Y cuál fue la primera que compraste con tu propio sueldo, aquí o allá lejos?\n\nY si en tu cuadra hubo una puerta que siempre estuvo abierta, escribí el nombre de esa persona en los comentarios. Quizás alguien de su familia lo lee.",
    "tomas": [
     {
      "tipo": "A",

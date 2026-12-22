@@ -51,7 +51,7 @@ def audio_clip(ruta, desde, dur):
     """Audio original de un clip (mono 48 kHz) con fundidos cortos."""
     tmp = "/tmp/_sonido.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{desde:.3f}", "-t", f"{dur:.3f}", "-i", ruta, "-vn", "-ac", "1",
-                    "-ar", str(SR), "-af", "afade=t=in:d=0.12,areverse,afade=t=in:d=0.25,areverse", tmp], check=True)
+                    "-ar", str(SR), "-af", "afade=t=in:d=0.05,areverse,afade=t=in:d=0.12,areverse", tmp], check=True)
     return leer_wav(tmp)
 
 
@@ -63,18 +63,47 @@ def leer_wav(ruta):
     return np.interp(np.arange(0, len(x), sr / SR), np.arange(len(x)), x).astype(np.float32)
 
 
+def silencios(x, minimo=0.10):
+    """Tramos (inicio, fin) en segundos donde de verdad no hay voz, medidos en el audio (no con los tiempos de Whisper)."""
+    n = int(0.01 * SR); m = len(x) // n
+    if m < 3: return []
+    e = np.sqrt(np.mean(x[:m * n].reshape(m, n) ** 2, axis=1)); e = np.convolve(e, np.ones(3) / 3, "same")
+    umbral = max(0.0015, 0.045 * float(np.percentile(e, 90)))
+    res, ini = [], None
+    for i, q in enumerate(list(e < umbral) + [False]):
+        if q and ini is None: ini = i
+        elif not q and ini is not None:
+            if (i - ini) * 0.01 >= minimo: res.append((ini * 0.01, i * 0.01))
+            ini = None
+    return res
+
+
 def comprimir_pausas(x, pal, pmax=PAUSA_MAX):
-    cortes = [(a["b"] + pmax / 2, b["a"] - pmax / 2) for a, b in zip(pal[:-1], pal[1:]) if b["a"] - a["b"] > pmax]
-    trozos, pos = [], 0.0
-    for c0, c1 in cortes: trozos.append(x[int(pos * SR):int(c0 * SR)]); pos = c1
-    trozos.append(x[int(pos * SR):])
+    """Acorta las pausas largas cortando solo dentro del silencio real, con un empalme de 10 ms: nunca muerde una palabra."""
+    m = pmax / 2; k = int(0.01 * SR)
+    cortes = [(a + m, b - m) for a, b in silencios(x) if b - a > pmax + 0.04 and a > 0.05 and b < len(x) / SR - 0.05]
+    y, pos = [], 0
+    for c0, c1 in cortes: y.append(x[pos:int(c0 * SR)]); pos = int(c1 * SR)
+    y.append(x[pos:]); sal = y[0].copy()
+    for z in y[1:]:
+        z = z.copy(); r = np.linspace(0, 1, k, dtype=np.float32)
+        if len(sal) > k and len(z) > k: sal[-k:] *= 1 - r; z[:k] *= r
+        sal = np.concatenate([sal, z])
     def mapa(t):
         q = 0.0
         for c0, c1 in cortes:
             if t >= c1: q += c1 - c0
             elif t > c0: return c0 - q
         return t - q
-    return np.concatenate(trozos), [{"w": p["w"], "a": mapa(p["a"]), "b": mapa(p["b"])} for p in pal]
+    return sal, [{"w": p["w"], "a": mapa(p["a"]), "b": mapa(p["b"])} for p in pal]
+
+
+def corte_en_silencio(x, fin, sig):
+    """Punto para cortar la voz después de una oración: el medio del silencio real más cercano entre `fin` y la palabra siguiente."""
+    c = [(a, b) for a, b in silencios(x, 0.08) if b > fin - 0.35 and a < max(sig, fin) + 0.45]
+    if not c: return fin + 0.12
+    a, b = max(c, key=lambda s: min(s[1] - s[0], 0.6) - 0.5 * abs((s[0] + s[1]) / 2 - (fin + max(sig, fin)) / 2))
+    return a + min(0.3, (b - a) / 2)
 
 
 def voz_seccion(medios, sec, eleccion, tempo=TEMPO, pmax=PAUSA_MAX):
@@ -91,7 +120,14 @@ def voz_seccion(medios, sec, eleccion, tempo=TEMPO, pmax=PAUSA_MAX):
         _, i = anclar(pal, eleccion["recorte"]); pal = pal[i:]
     x, pal = comprimir_pausas(x, pal, pmax)
     ini = max(0.0, pal[0]["a"] - 0.15)
-    x = x[int(ini * SR):int((pal[-1]["b"] + 0.4) * SR)]
+    if eleccion.get("recorte"):              # empezar en el silencio que hay antes de la frase
+        s = [q for q in silencios(x, 0.08) if q[0] < pal[0]["a"] + 0.1 and q[1] > pal[0]["a"] - 0.5]
+        if s: ini = max(s[-1][0], s[-1][1] - 0.12)
+    fin = pal[-1]["b"] + 0.4
+    for a, b in silencios(x, 0.08):          # si la última palabra sigue sonando, esperar al silencio
+        if b > pal[-1]["b"] and a > pal[-1]["b"] - 0.3: fin = max(a + 0.3, pal[-1]["b"]); break
+    x = x[int(ini * SR):int(fin * SR)].copy()
+    x[-int(0.03 * SR):] *= np.linspace(1, 0, int(0.03 * SR), dtype=np.float32)
     return x, [{"w": p["w"], "a": p["a"] - ini, "b": p["b"] - ini} for p in pal]
 
 
@@ -128,9 +164,10 @@ def armar(video, elegida, medios):
             else:
                 if so.get("tras"): _, j = anclar(pal, so["tras"], j)
                 fin, j = fin_frase(pal, so["despues"], j)
-            corte = max(0.0, min(fin + 0.12, len(voz) / SR)); hueco = PAD_SON * 2 + so["dur"]
+            sig = pal[j + 1]["a"] if not so.get("al_inicio") and j + 1 < len(pal) else fin + 0.3
+            corte = 0.0 if so.get("al_inicio") else max(0.0, min(corte_en_silencio(voz, fin, sig), len(voz) / SR)); hueco = PAD_SON * 2 + so["dur"]
             voz = np.concatenate([voz[:int(corte * SR)], np.zeros(int(hueco * SR), np.float32), voz[int(corte * SR):]])
-            pal = [dict(p, a=p["a"] + hueco, b=p["b"] + hueco) if p["a"] > fin else p for p in pal]
+            pal = [dict(p, a=p["a"] + hueco, b=p["b"] + hueco) if (p["a"] + p["b"]) / 2 > corte else p for p in pal]
             sonidos = [dict(s, c=s["c"] + hueco if s["c"] > corte else s["c"]) for s in sonidos]
             sonidos.append(dict(so, c=corte, h=hueco)); j += 1
         total = off + len(voz) / SR + COLA

@@ -59,3 +59,6 @@ Enlaces en `investigacion/01` a `06`. Salario mínimo diario: Laure/INCAP (M).
 | 2 | telegrama, llave y candado; 13 años | se oye en los propios clips (yugo_abril y yugo_agosto) | C |
 | 8 | 5,600 colones | además lo escribe el autor del blog escosadelpasado, que tiene el diario | A |
 | 4, 2 | porcentajes de la tesis UES | leídos dos veces; sí y no suman 100. La tesis habla de clases AB, C, D1 y D2 | M |
+| 15 | tarjeta de Kismet; tarjeta de Schwartz en 1983 y ropa francesa | Facebook NESDEA 10155872035989346; comentario QBIuQq-Aspc | T |
+| 15 | El Plan: "se aceptan tarjetas de crédito" | anuncio visto, ?p=1184366 | C |
+| 14 | cable: lujo, caro, algunos lugares de San Salvador, Cablevisa la primera | El Diario de Hoy, 6/8/2006, Saúl Vásquez (SIGET); texto del buscador, la página no abre | M |
