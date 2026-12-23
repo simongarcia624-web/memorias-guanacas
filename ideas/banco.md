@@ -65,6 +65,12 @@ Datos de YouTube del 23/12/2026. El colón (video 06) llegó a 56.300 vistas en 
 2. **Lo que costaba una casa en los 70, y lo que vale hoy**, por colonia. Demanda: "Cuánto vale una casa en El Salvador" 61 K (RaisU2JWXG4). Pista: programa IVU/BID 1965, casi 27 M de colones / 4.415 viviendas (Barahona, Realidad 150) = ~6.100 por vivienda, menos que el Toyota de 1972 (6.900); es promedio de inversión, no precio de venta. Riesgo: todavía no hay precios por colonia; hacen falta anuncios de diarios.
 3. **¿De quién era lo que comprabas?** Pilsener, ADOC, Simán, TACA. Demanda: familias ricas 123 K (8x3CrjcSibs) y 106 K (PScAWruu7bs). Fuente fuerte: 21 grupos familiares (redalyc 574572193007). Mucho archivo (comerciales). Riesgo: el competidor hizo "familias más ricas" hace 9 días (5,7 K); entrar por la marca, no por la familia.
 
+## Nuevas: mostradas el 23/12/2026 (segunda tanda), esperando que Simon elija
+Datos de YouTube del 23/12/2026. Televisión (04): 104.671 vistas en 9 días; música y radio (05): 33.333 en 5 días.
+1. **¿Qué fue de los de la tele?** (recomendada): qué pasó después con las caras de la televisión salvadoreña de los 70 y 80. Demanda: entrevista a Cocolito 330 K en 2 meses (BhEaawgq-uc); "ayer y hoy" de la tele de los 70 y 80, 380 K (5tsxFskMNfs). En SV no apareció ningún video largo que los junte. Riesgo: son personas reales, muchas vivas; solo lo publicado y confirmado (muertes, salud y familia con doble fuente). Falta: ver de cuántos hay final documentado.
+2. **¿Por qué tu pueblo se llama así?** Significado náhuat y lenca de los nombres, con fotos viejas de cada pueblo. Demanda: "12 pueblos con los nombres más raros" 107 K en 4 días (O5bR9BFTjAY, canal Duong Bui). Riesgo: recién salió ese; ir por los pueblos grandes, no los raros. Hay etimologías discutidas. Falta: archivo por pueblo.
+3. **Lo que nos enseñaron de El Salvador y no era cierto**: frases que todos repetimos, revisadas una por una. Demanda: en SV casi nadie lo hizo (178 vistas, 5ixlxHqmKY8), en general hay grandes pero viejos (10,5 M, Dx7NvhszJ-4) y los nuevos rinden poco. Falta: archivo y verificar cada frase.
+
 ## Creativas, sin comprobar (23/12/2026)
 Simon pidió ideas pensadas de cero, sin partir de lo que ya anduvo en YouTube. Falta ver demanda, archivo y datos.
 - Volvés a 1975 con 20 dólares: un día entero, qué te alcanza (favorita de Claude; reutiliza los precios del video 06)
