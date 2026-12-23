@@ -5,8 +5,9 @@ Este archivo manda sobre cualquier otra guía de temas. Se actualiza cada vez qu
 - "ideas de videos que tengan potencial real (REAL) y que nuestros competidores no lo hayan hecho, pero hay que ser creativos" (15/12/2026)
 - "hay que pensar out of the box, no podemos hacer videos de los típicos que ya están muy hechos, 'así era El Salvador en los 80', 'estas son las comidas de los 70', que no están mal pero caen un poco en lo repetitivo […] eventualmente los vamos a hacer" (21/12/2026)
 - "siempre que inicio un chat me da las mismas ideas genéricas" (22/12/2026)
-
 - "no es que no quiero hacerla, sino que otra me pareció mejor, además no quiero descartar ideas, simplemente en esta etapa inicial tan cerca de monetizar quiero hacer buenos videos" (23/12/2026)
+
+- Sobre tres ideas que habían pasado la prueba (hoy sería un escándalo, lo que tu mamá juraba que te mataba, el día que todos salimos a mirar): "no me gusta ninguna", "siguen siendo genéricas" (23/12/2026)
 
 ## La etapa actual: llegar a monetizar
 Falta poco para monetizar, así que cada video tiene que ser **el mejor posible ahora**. La pregunta no es "¿esta idea sirve o no?", sino
@@ -22,7 +23,7 @@ Una **pregunta, un objeto o una situación concreta** ordena todo el video y toc
 | La vida en los 70 | Lo que **solo tenían los ricos** | Obliga a compararse: "¿en tu casa había?" |
 
 **Prueba de 5 preguntas, para ordenar cuál va primero.** La que cumple más va antes; la que falla en alguna queda pendiente hasta encontrarle la vuelta, no se tira:
-1. ¿Se puede decir en una frase con algo concreto adentro (objeto, situación, pregunta), sin que sea "así era X" ni "los X de los 70 y 80"?
+1. ¿Se puede decir en una frase con algo concreto adentro (objeto, situación, pregunta), sin que sea "así era X" ni "los X de los 70 y 80"? **Y si cambiás "El Salvador" por "México", ¿deja de funcionar?** Si queda igual, es una lista de recuerdos de cualquier país: genérica, aunque tenga millones de vistas afuera. (Hipótesis de Claude del 23/12, Simon todavía no la confirmó.)
 2. ¿Hace decir a la vez "eso lo viví yo" y "eso nunca lo vi contado"?
 3. ¿El espectador se compara, opina o se acuerda de alguien? (de ahí salen los comentarios)
 4. ¿Se buscó en YouTube y nadie lo hizo sobre El Salvador, sobre todo "El Salvador de Ayer"?
@@ -52,18 +53,20 @@ diciendo que ya se habían mostrado y qué cambió (más archivo, un ángulo mej
 - Con ángulo: cómo vivíamos sin celular · cuánto costaban los aparatos (parte ya se usó en el video de los ricos).
 - Con investigación empezada: escuela (07), oficios.
 
+## Mostradas y no le gustaron así (23/12/2026)
+No volver a mostrarlas con este enfoque; solo con un ángulo claramente distinto:
+hoy sería un escándalo (A2) · lo que tu mamá juraba que te mataba (A4) · el día que TODOS salimos a mirar (C1).
+**Las demás del banco salieron de la misma investigación: no darlas por buenas sin volver a pasarlas por la pregunta 1.**
+
 ## Descartadas de verdad
 Solo las que Simon diga expresamente que no quiere hacer, con sus palabras. Hoy: ninguna.
 
 ## Banco: investigadas el 21/12/2026, sin hacer
 Detalle, referencias y puntos en `investigacion-2026-12-21/` (A = otros países, B = nichos lejanos, C = materia salvadoreña). Volver a comprobar que nadie las hizo antes de proponerlas. Son propuestas de Claude: Simon no las aprobó.
-1. Lo que hacíamos de chiquitos y hoy sería un escándalo (A2): la demanda más fuerte, videos de más de 1 millón en otros países.
-2. Lo que tu mamá juraba que te iba a matar, ¿tenía razón? (A4)
 3. El día que nos cambiaron la hora (C3): gran gancho, falta archivo.
 4. En vacaciones se iba a trabajar: las cortas de café y algodón (C2)
 5. Las reglas de la casa que ningún cipote se atrevía a romper (A3), con "cuando llegaba visita" (A10)
 6. Cómo hacía tu mamá para que alcanzara el pisto (A5)
 7. ¿Cuánto te acordás? 40 preguntas para los que vivieron los 60, 70 y 80 (B1): cambia el formato de lista.
-8. El día que TODOS salimos a mirar: el jet, Pelé, Miss Universo, el Papa (C1): el que más archivo tiene.
 9. El día que se hizo de noche a la una de la tarde: eclipse de 1991 (B7)
 10. Los gritos de la calle que ya no se escuchan (B3)
