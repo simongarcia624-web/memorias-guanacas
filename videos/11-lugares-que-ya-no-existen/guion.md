@@ -1,5 +1,5 @@
 # EL SALVADOR: lugares que ya no existen
-Guion v2 (23/12/2026) · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato y año en pantalla · [PLACA] = nombre del lugar, sin número
+Guion v3 (23/12/2026) · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato y año en pantalla · [PLACA] = nombre del lugar, sin número
 Los segundos exactos de cada [SUENA] se fijan cuando los clips estén grabados.
 
 ## Intro
@@ -102,7 +102,7 @@ El que no tenía para la entrada la veía por el canal cuatro, narrada por Migue
 
 Y el que no tenía televisor pagaba por verla en la tienda, o donde un vecino. Unos se acuerdan de dos centavos. Otros, de cinco. Y a uno le cobraban veinticinco, y los pagaba.
 
-Después la lucha decayó, el promotor lo dejó, y un día quitaron la carpa. No encontramos el año exacto, ni qué hay ahora ahí. Si viviste por la Concepción, contanos.
+El final empezó con un pleito que no estaba en el programa. A finales de los sesenta, los luchadores se pelearon con la promotora, se unieron en un sindicato y quisieron llevar la arena ellos solos. No les alcanzó, y un día quitaron la carpa. El año exacto no quedó escrito en ningún lado que hayamos encontrado. Si viviste por la Concepción, contanos cuándo fue, y qué hay ahora ahí.
 
 [PLACA: El cine Darío]
 

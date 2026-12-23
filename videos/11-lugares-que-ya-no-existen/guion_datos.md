@@ -1,4 +1,4 @@
-# Video 11: respaldo del guion v2 (23/12/2026)
+# Video 11: respaldo del guion v3 (23/12/2026)
 A = dos fuentes independientes · M = una fuente seria · C = se ve o se oye en material de época · R = recuerdo general o testimonio
 Enlaces en `investigacion/`. "Releído" = página vuelta a leer hoy con WebFetch (da un resumen, no el texto literal). EDH = elsalvador.com y eldiariodehoy.com, cuentan como una.
 
@@ -17,6 +17,7 @@ Enlaces en `investigacion/`. "Releído" = página vuelta a leer hoy con WebFetch
 | 4 | Kismet: 1950, 10.000 colones, bar musical, 6 + Guatemala, cierre lunes 27/6/2005 | EDH 481692 releído | M |
 | 4 | Discoalmacén: nov. 1975, Thunderbird 1964 rojo como caja, Puerto Rico, taller, lema, grúa, llanto | Diario El Salvador releído; EDH; El Mundo | A |
 | 5 | Arena: barrio Concepción, carpa, hasta mil personas, luchadores, El Santo y Tony Jackson en tres caídas, M. Álvarez | EDH 777413 y 1239046 releídos; blog L3 | M |
+| 5 | cierre: pleito con la promotora a fines de los 60, sindicato que no pudo sostenerla, carpa retirada | EDH 1239046 y 777413 (la segunda pone el declive entre fines de los 60 y principios de los 70) | M |
 | 5 | rumor de Pedro Infante | EDH 1239046 releído | M (dicho como rumor) |
 | 5 | Esquina de la Muerte, apodo por los choques | nota de prensa de los 40 y fotos en los grupos de Facebook (10) | M |
 | 5 | canal 4, sábados, despedida de M. Álvarez; pagar 2, 5 y 25 centavos por verla | comentarios de Facebook (10); la despedida, un solo testimonio | R |
@@ -46,3 +47,5 @@ Enlaces en `investigacion/`. "Releído" = página vuelta a leer hoy con WebFetch
 Entrada de 7 y 4 colones · fecha de cierre de Plaza Alegre · número de sucursales de La Tapachulteca · cifra de muertos de 1986 · causas del cierre de Discoalmacén · pasajeros del tren en 1979 (no se pudo releer) · el ferry.
 ## Ojo
 El video 05 dice que Discoalmacén abrió en 1976; aquí va 1975 (dos fuentes). Rubén Darío: usar solo fotos sin víctimas.
+
+Arena: un resumen de IA de Google (lo pasó Simon) dice que hoy hay locales y bodegas. Sin fuente propia que lo muestre: no va en el guion.
