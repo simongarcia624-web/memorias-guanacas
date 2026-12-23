@@ -19,6 +19,9 @@ cuando se acaben las mejores, cuando haya datos de que ese tipo de video rinde o
 Falta poco para monetizar, así que cada video tiene que ser **el mejor posible ahora**. La pregunta no es "¿esta idea sirve o no?", sino
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
+## EN PRODUCCIÓN
+**Video 11: lugares que ya no existen** (`videos/11-lugares-que-ya-no-existen/`). Simon, 23/12/2026: "hagamos lugares que ya no existen".
+
 ## Al empezar un chat nuevo
 **No hay ningún video decidido** salvo que acá diga "EN PRODUCCIÓN". Si Simon abre la skill sin pedir un video concreto, mostrarle ideas directamente:
 nuevas, más alguna de las que esperan si es fuerte. No anunciar un tema como el que toca ni ofrecer investigarlo. Un video pasa a
