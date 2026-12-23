@@ -22,15 +22,16 @@ Del nicho: lo más visto era música del recuerdo, Mágico González, buses, tel
 Objetivo: **no depender de él, sino ser mejores** en precisión, narración e imagen, en temas que YouTube asocie con los suyos.
 
 ## Paso 3. Criterios para elegir el tema
-Proponer 3 candidatos con pros y contras; elige Simon. Criterios:
-1. **Amplitud:** que le hable a cualquiera que vivió la época (las décadas rindieron más que Navidad o comidas).
-2. **Demanda probada** en la búsqueda por vistas.
-3. **Público real:** más de 55 años; los 60, 70 y 80 sí; "los 2000" se descartó con los datos de edad.
-4. **Archivo real disponible** (paso 4).
-5. **Datos verificables:** fechas, canales, nombres con fuente.
-6. **Diferencia** con lo que ya hizo el competidor.
+**Primero leé `ideas/banco.md` del repo: manda sobre esta guía.** Los datos de Studio y del competidor sirven para medir una idea, no para inventarla: partir de lo más visto del nicho lleva siempre a los mismos temas (décadas, buses, paseos, cines), que Simon ya vio y no eligió.
 
-Ejemplo: A "Ser cipote en los 70 y 80" (parecido al competidor, poco archivo), **B "La televisión salvadoreña de los 70 y 80"** (demanda probada, casi todo archivo real, datos verificables) y C "Lugares de San Salvador que ya no existen" (el más riesgoso en precisión). Se eligió B.
+Orden:
+1. **Ángulo concreto:** pasa la prueba de 5 preguntas del banco. Es el filtro que elimina.
+2. **Que nadie lo haya hecho** sobre El Salvador (buscarlo en YouTube).
+3. **Demanda probada del ángulo**, aunque sea en otro país o nicho: vistas altas para el tamaño del canal.
+4. **Que le toque a cualquiera** que vivió los 60, 70 y 80. El ángulo es angosto; la gente a la que le llega, amplia.
+5. **Archivo real** (paso 4) y **datos verificables**. Si faltan, se dice como riesgo; no se cambia por un tema genérico.
+
+Mostrar máximo 3 con pros y contras, una recomendada; elige Simon.
 
 ## Paso 4. Validar el archivo real antes de escribir
 Antes del guion, investigar en paralelo por frentes (historia, programas, comerciales, archivo, memoria del público), cada dato con fuente y confianza. Abrir cada video encontrado (fecha que dice el propio video) y revisar los bajados con hojas de contacto. Meta: **40 % o más de material real**, de cualquier sitio, con o sin marca de agua.

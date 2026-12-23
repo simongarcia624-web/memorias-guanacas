@@ -1,0 +1,57 @@
+# Qué ideas quiere Simon (leer ANTES de proponer un tema)
+Este archivo manda sobre cualquier otra guía de temas. Se actualiza cada vez que Simon elige, descarta o comenta una idea.
+
+## Lo que pide, con sus palabras
+- "ideas de videos que tengan potencial real (REAL) y que nuestros competidores no lo hayan hecho, pero hay que ser creativos" (15/12/2026)
+- "hay que pensar out of the box, no podemos hacer videos de los típicos que ya están muy hechos, 'así era El Salvador en los 80', 'estas son las comidas de los 70', que no están mal pero caen un poco en lo repetitivo […] eventualmente los vamos a hacer" (21/12/2026)
+- "siempre que inicio un chat me da las mismas ideas genéricas" (22/12/2026)
+
+## Cómo es una idea suya
+Una **pregunta, un objeto o una situación concreta** ordena todo el video y toca la vida del que mira. No es un tema: es un ángulo.
+
+| Tema (no) | Ángulo (sí) | Qué lo hace funcionar |
+|---|---|---|
+| Los precios de antes | Lo que comprabas con **un colón** | Un objeto que todos tuvieron en la mano |
+| La emigración | Cómo se hablaba con **el que se fue** | Una situación que dolió y nadie contó |
+| La vida en los 70 | Lo que **solo tenían los ricos** | Obliga a compararse: "¿en tu casa había?" |
+
+**Prueba de 5 preguntas. Si falla una, no se propone:**
+1. ¿Se puede decir en una frase con algo concreto adentro (objeto, situación, pregunta), sin que sea "así era X" ni "los X de los 70 y 80"?
+2. ¿Hace decir a la vez "eso lo viví yo" y "eso nunca lo vi contado"?
+3. ¿El espectador se compara, opina o se acuerda de alguien? (de ahí salen los comentarios)
+4. ¿Se buscó en YouTube y nadie lo hizo sobre El Salvador, sobre todo "El Salvador de Ayer"?
+5. ¿Hay prueba de demanda (un video con muchas vistas para el tamaño de su canal, en otro país o nicho), datos verificables y camino a un 40 % de archivo real?
+
+## Cómo proponer
+- **Ya no hace falta preguntarle qué estilo de ideas quiere:** está acá.
+- Buscar primero **fuera del nicho** (nostalgia de otros países, documentales de un objeto, formatos de otros temas) y después traer el ángulo a El Salvador con detalles propios. Mirar solo al competidor da ideas genéricas.
+- Pensar al menos 10, descartar con la prueba y mostrar **como máximo 3**, una recomendada. Cada una: título, por qué engancha, prueba de demanda con número y enlace, y el riesgo principal. Nada de listas largas.
+- **Sostener la recomendación.** Le molesta que Claude tire muchas ideas y cambie de opinión según lo que él dice. Se cambia solo con un dato nuevo, y se dice cuál.
+- No repetir ideas ya mostradas como si fueran nuevas. Si se retoma una del banco, decirlo.
+- Al terminar la elección, actualizar este archivo (elegida, no elegidas y por qué si lo dijo) y subirlo a `main`.
+
+## Lo que dicen los números (Studio, 21/12/2026)
+- El colón: 33.800 vistas en 48 h y 10:29 de duración media, la mejor retención del canal hasta esa fecha.
+- La televisión: 97.000 en 8 días. Un tema grande también rinde si está lleno de archivo real.
+- Navidad 18.000 y comidas 10.000. "El Salvador de los 80", el más típico, tuvo ~64.000: lo típico no está prohibido, queda **para más adelante**.
+- El competidor repite "25 recuerdos que no volverán" y sus últimos cuatro hicieron entre 3.000 y 6.000.
+
+## Ya hechos (no proponer)
+El Salvador de los 80 · 12 comidas · Navidad · televisión · música y radio · un colón · fútbol · hablar con el que se fue · lo que solo tenían los ricos.
+Investigados y frenados: escuela (07), oficios.
+
+## Ya propuestos y no elegidos (no volver a ofrecerlos tal cual)
+El Salvador de los 70 · así se vivía en los 60 · paseos (Teleférico, Zoológico, Puerta del Diablo) · buses, centro de San Salvador y viajar en los 70 y 80 · cines · comerciales y marcas · lugares que ya no existen · ser cipote en los 70 y 80 · cómo vivíamos sin celular · cuánto costaban los aparatos (ya quedó dentro del video de los ricos).
+
+## Banco: investigadas el 21/12/2026, sin hacer
+Detalle, referencias y puntos en `investigacion-2026-12-21/` (A = otros países, B = nichos lejanos, C = materia salvadoreña). Volver a comprobar que nadie las hizo antes de proponerlas. Son propuestas de Claude: Simon no las aprobó.
+1. Lo que hacíamos de chiquitos y hoy sería un escándalo (A2): la demanda más fuerte, videos de más de 1 millón en otros países.
+2. Lo que tu mamá juraba que te iba a matar, ¿tenía razón? (A4)
+3. El día que nos cambiaron la hora (C3): gran gancho, falta archivo.
+4. En vacaciones se iba a trabajar: las cortas de café y algodón (C2)
+5. Las reglas de la casa que ningún cipote se atrevía a romper (A3), con "cuando llegaba visita" (A10)
+6. Cómo hacía tu mamá para que alcanzara el pisto (A5)
+7. ¿Cuánto te acordás? 40 preguntas para los que vivieron los 60, 70 y 80 (B1): cambia el formato de lista.
+8. El día que TODOS salimos a mirar: el jet, Pelé, Miss Universo, el Papa (C1): el que más archivo tiene.
+9. El día que se hizo de noche a la una de la tarde: eclipse de 1991 (B7)
+10. Los gritos de la calle que ya no se escuchan (B3)

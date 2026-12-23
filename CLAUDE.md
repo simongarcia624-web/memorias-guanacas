@@ -43,6 +43,11 @@ Más del 70 % del valor de un video depende de que lo que decimos sea exacto. El
 - Cámara: solo movimientos rígidos. Sin paralaje, sin desenfoque agregado, zoom máximo 1.4, sin temblor (forzado en el motor).
 - Costo: solo el crédito de prueba de Google Cloud. Nunca pidas claves en el chat.
 
+## Ideas de video
+Antes de proponer un tema, leé `ideas/banco.md`: qué ideas le gustan a Simon, qué ya se hizo o se propuso y el banco sin usar. Nada genérico
+("así era X en los 80"): ángulos concretos como "un colón" o "lo que solo tenían los ricos". Máximo 3 ideas, una recomendada, y sostenerla.
+Cada elección o descarte se anota ahí y se sube a `main`. Si la skill cargada dice otra cosa sobre temas, vale esto.
+
 ## 3. Cómo se produce (todo corre en GitHub, en paralelo)
 Cada paso es un archivo en `pedidos/` que se sube a `main`; el proceso corre solo y al terminar lo mueve a `pedidos/hechos/`.
 Los resultados quedan en la rama `medios`, carpeta `<id>/` (nunca clonar la rama entera: `git clone --depth 1
