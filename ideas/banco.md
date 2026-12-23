@@ -90,7 +90,7 @@ Datos de YouTube del 23/12/2026. Televisión (04): 104.671 vistas en 9 días; m�
 2. **¿Por qué tu pueblo se llama así?** Significado náhuat y lenca de los nombres, con fotos viejas de cada pueblo. Demanda: "12 pueblos con los nombres más raros" 107 K en 4 días (O5bR9BFTjAY, canal Duong Bui). Riesgo: recién salió ese; ir por los pueblos grandes, no los raros. Hay etimologías discutidas. Falta: archivo por pueblo.
 3. **Lo que nos enseñaron de El Salvador y no era cierto**: frases que todos repetimos, revisadas una por una. Demanda: en SV casi nadie lo hizo (178 vistas, 5ixlxHqmKY8), en general hay grandes pero viejos (10,5 M, Dx7NvhszJ-4) y los nuevos rinden poco. Falta: archivo y verificar cada frase.
 
-## Nuevas: mostradas el 23/12/2026 (tercera tanda, con el criterio de EE. UU.), esperando que Simon elija
+## Nuevas: mostradas el 23/12/2026 (tercera tanda, con el criterio de EE. UU.). Simon: "no me convencen"; quedan en la cola
 Datos de YouTube del 23/12/2026.
 1. **El Salvador filmado a color en 1945** (recomendada, por delante de los colones): recorrer las películas viejas y contar qué era cada lugar, qué se hacía y qué hay hoy. Demanda, toda de El Salvador: 452 K la de 1945 en 9 min (9i5IcJy74UA), 266 K Huntley 1970s (g1pTdqNjt6Q), 239 K San Salvador 1947 (byU4cpz5wrs), 157 K años 60 (uBVkwidVv-o), 300 K San Salvador de antaño (Bp4rx8jA10k). Casi todo archivo real. Riesgo: contenido reutilizado en la revisión de monetización; tiene que mandar la narración propia y conviene publicarla ya aprobados. Falta: identificar lugares, fecha y derechos de cada película.
 2. **De San Salvador al pueblo en bus, parada por parada** (vuelta nueva al tema pendiente de los buses): un solo viaje de principio a fin. Demanda: 411 K (RvWX-PzosMQ), 192 K en 11 meses (KYX3pzWSauA, sale en "Qué mira tu público" de Studio). Falta: ruta, horarios y precios con fuente.
@@ -99,6 +99,12 @@ Datos de YouTube del 23/12/2026.
 También vista, sin mostrar: palabras que decían los abuelos y ya casi nadie usa (185 K GdoWBeaxq4Q, 90 K nt5bArpfuyU).
 
 ## Creativas, sin comprobar (23/12/2026)
+Cuarta tanda, mostrada el 23/12/2026, sin comprobar demanda, archivo ni datos:
+- Lo que ganaba tu papá, y para qué alcanzaba: sueldos por oficio en los 70 y 80 (recomendada). El video 06 ya usó un punto de salario.
+- Cuando todo se compraba fiado: la libreta de la tienda, el abonero, la casa de empeño
+- De eso no se hablaba: los secretos que toda familia tenía y todos sabían
+
+Tandas anteriores:
 Simon pidió ideas pensadas de cero, sin partir de lo que ya anduvo en YouTube. Falta ver demanda, archivo y datos.
 - Volvés a 1975 con 20 dólares: un día entero, qué te alcanza (favorita de Claude; reutiliza los precios del video 06)
 - La última vez: el último tren, la última función del cine, el último día del colón
