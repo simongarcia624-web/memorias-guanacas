@@ -1,5 +1,5 @@
 # EL SALVADOR: lugares que ya no existen
-Guion v1 (23/12/2026) · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato y año en pantalla · [PLACA] = nombre del lugar, sin número
+Guion v2 (23/12/2026) · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato y año en pantalla · [PLACA] = nombre del lugar, sin número
 Los segundos exactos de cada [SUENA] se fijan cuando los clips estén grabados.
 
 ## Intro
@@ -92,13 +92,15 @@ En octubre de 2020 cerró. Al Thunderbird se lo llevaron en una grúa, por las m
 ## 5. La noche del sábado
 [PLACA: La Arena Metropolitana]
 
-En los sesenta, el sábado en la noche, el ruido estaba en el barrio Concepción.
+En los sesenta, el sábado en la noche, el ruido estaba en el barrio Concepción, cerca de la Esquina de la Muerte. Le decían así por los choques. [RÓTULO: La Esquina de la Muerte, años 60]
 
 Era una carpa grande, con un ring en el medio y hasta mil personas gritando. Ahí peleaban El Olímpico, La Sombra, El Apache, el Águila Migueleña. Y una vez llegó El Santo, el de las películas, e hizo pareja con Tony Jackson contra Gory Casanova y El Bucanero. Ganaron en tres caídas.
 
 En esos años corría el rumor de que debajo de aquella máscara estaba Pedro Infante. Y siempre había un tío que lo sabía de buena fuente.
 
-El que no tenía para la entrada la veía por televisión, narrada por Miguelito Álvarez. Y el que no tenía televisión se paraba en la acera, frente a la vitrina de un almacén. [RÓTULO: Arena Metropolitana · barrio Concepción]
+El que no tenía para la entrada la veía por el canal cuatro, narrada por Miguelito Álvarez. Hay quien todavía se acuerda de cómo se despedía: "Nos vemos el otro sábado, si Dios nos lo permite". [RÓTULO: Arena Metropolitana · barrio Concepción]
+
+Y el que no tenía televisor pagaba por verla en la tienda, o donde un vecino. Unos se acuerdan de dos centavos. Otros, de cinco. Y a uno le cobraban veinticinco, y los pagaba.
 
 Después la lucha decayó, el promotor lo dejó, y un día quitaron la carpa. No encontramos el año exacto, ni qué hay ahora ahí. Si viviste por la Concepción, contanos.
 
@@ -106,7 +108,7 @@ Después la lucha decayó, el promotor lo dejó, y un día quitaron la carpa. No
 
 El que prefería una película se iba para la calle Rubén Darío. En el cine Darío las paredes eran color crema, y tenían escritos versos del poeta. Uno los leía mientras se apagaba la luz.
 
-En el América, en San Esteban, se pagaba según el asiento: butaca o balcón. Y en muchos cines estaba la galera, la parte más barata, con bancas de madera. De ahí venían los chiflidos cuando se cortaba la cinta.
+En el América, en San Esteban, se pagaba según el asiento: butaca o balcón. Y en muchos cines estaba la galera, la parte más barata, con bancas de madera. De ahí venían los chiflidos cuando se cortaba la cinta. En el Popular, alguien pegaba un grito, "¡Invasión!", y toda la galera se bajaba en desbandada a los asientos buenos.
 
 El Darío está cerrado. En el lugar del América hay un edificio de apartamentos.
 
@@ -217,7 +219,7 @@ A finales de los ochenta, entre la guerra y los daños del terremoto, las góndo
 
 Esta familia lo grabó en agosto de 1999. No sabían que quedaba tan poco. En 2001 vinieron los dos terremotos, y el Reino del Pájaro y la Nube cerró para siempre. Después lo embargaron por deudas.
 
-Hoy se puede subir a pie, o en carro. Quedan los quioscos de techo de punta, con el monte metido adentro. El gusanito, entre las hojas. Los carros chocones, donde los dejaron. [RÓTULO: Exteleférico de San Jacinto, después del cierre]
+Hoy se puede subir a pie, o en carro. Quedan los quioscos de techo de punta, con el monte metido adentro. El gusanito, entre las hojas. Los carros chocones, donde los dejaron. En San Salvador están construyendo otro teleférico, pero ese es para ir a trabajar. [RÓTULO: Exteleférico de San Jacinto, después del cierre]
 
 Pero uno se para en la orilla, y la vista es la misma. Para un lado, el centro y la Catedral. Para el otro, el lago. Falta la carpa de la Concepción, falta el tobogán, falta la Milagrosa con las luces encendidas. Y el que estuvo ahí los puede señalar con el dedo, uno por uno.
 

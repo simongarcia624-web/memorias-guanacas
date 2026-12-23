@@ -1,4 +1,4 @@
-# Video 11: respaldo del guion v1 (23/12/2026)
+# Video 11: respaldo del guion v2 (23/12/2026)
 A = dos fuentes independientes · M = una fuente seria · C = se ve o se oye en material de época · R = recuerdo general o testimonio
 Enlaces en `investigacion/`. "Releído" = página vuelta a leer hoy con WebFetch (da un resumen, no el texto literal). EDH = elsalvador.com y eldiariodehoy.com, cuentan como una.
 
@@ -18,7 +18,10 @@ Enlaces en `investigacion/`. "Releído" = página vuelta a leer hoy con WebFetch
 | 4 | Discoalmacén: nov. 1975, Thunderbird 1964 rojo como caja, Puerto Rico, taller, lema, grúa, llanto | Diario El Salvador releído; EDH; El Mundo | A |
 | 5 | Arena: barrio Concepción, carpa, hasta mil personas, luchadores, El Santo y Tony Jackson en tres caídas, M. Álvarez | EDH 777413 y 1239046 releídos; blog L3 | M |
 | 5 | rumor de Pedro Infante | EDH 1239046 releído | M (dicho como rumor) |
-| 5 | mirar la lucha en la vitrina | Diario Co Latino (L5) | R |
+| 5 | Esquina de la Muerte, apodo por los choques | nota de prensa de los 40 y fotos en los grupos de Facebook (10) | M |
+| 5 | canal 4, sábados, despedida de M. Álvarez; pagar 2, 5 y 25 centavos por verla | comentarios de Facebook (10); la despedida, un solo testimonio | R |
+| 5 | "¡Invasión!" en el cine Popular | un comentario de Facebook (10) | R |
+| 10 | otro teleférico en construcción (transporte, 60 % en julio de 2026) | Infobae 22/7/2026 | M |
 | 5 | Darío: paredes crema con versos, cerrado | columna EDH releída; El Mundo | A (estado) / R (paredes) |
 | 5 | América: butaca o balcón; hoy apartamentos. Galera de madera | El Mundo releído; EDH 120307 | M |
 | 6 | sismo 10/10/1986, unos 10 s, 11:49-11:50; Rubén Darío: 5 pisos, negocios, El Caminante, daño de 1965; hoy un piso | Diario Co Latino releído; EDH; El Mundo | A (caída y 1965) / M |
