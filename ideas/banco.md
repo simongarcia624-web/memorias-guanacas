@@ -19,33 +19,17 @@ cuando se acaben las mejores, cuando haya datos de que ese tipo de video rinde o
 Falta poco para monetizar, así que cada video tiene que ser **el mejor posible ahora**. La pregunta no es "¿esta idea sirve o no?", sino
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
-## Cómo es una idea suya
-Una **pregunta, un objeto o una situación concreta** ordena todo el video y toca la vida del que mira. No es un tema: es un ángulo.
+## Cómo buscar ideas: proceso abierto
+Simon quiere **buenas ideas, de las que uno dice "interesante idea para un video"**. Eso es todo. No hay formato, tema ni origen obligatorio:
+puede ser una lista o no, una historia, un objeto, una pregunta, algo típico con una vuelta, algo que ya existe o algo que nadie hizo.
+Se puede imaginar de cero, mirar YouTube, otros países, otros nichos, diarios o comentarios: todo vale y se puede mezclar.
 
-| Tema (no) | Ángulo (sí) | Qué lo hace funcionar |
-|---|---|---|
-| Los precios de antes | Lo que comprabas con **un colón** | Un objeto que todos tuvieron en la mano |
-| La emigración | Cómo se hablaba con **el que se fue** | Una situación que dolió y nadie contó |
-| La vida en los 70 | Lo que **solo tenían los ricos** | Obliga a compararse: "¿en tu casa había?" |
+- **No convertir un comentario suyo en una regla.** Si le gusta o no le gusta una idea, eso habla de esa idea y de ese momento. Anotar lo que dijo, sin sacar prohibiciones ni teorías ("no quiere listas", "no quiere X"). Ya pasó tres veces el 23/12/2026 y lo enojó con razón.
+- Mostrar pocas y buenas, con una recomendada, y sostenerla: le molesta recibir muchas y que Claude cambie de opinión según lo que él dice.
+- Decir con honestidad qué se sabe de cada una (demanda, datos, archivo) y qué falta comprobar. Es información para que él decida, no un motivo para esconder la idea.
+- Cuando elige, anotarlo acá y subirlo a `main`.
 
-**Prueba de 5 preguntas, para ordenar cuál va primero.** La que cumple más va antes; la que falla en alguna queda pendiente hasta encontrarle la vuelta, no se tira:
-1. ¿Se puede decir en una frase con algo concreto adentro (objeto, situación, pregunta), sin que sea "así era X" ni "los X de los 70 y 80"? **Y si cambiás "El Salvador" por "México", ¿deja de funcionar?** Si queda igual, es más genérica y va más atrás en la cola. (Hipótesis de Claude del 23/12, Simon todavía no la confirmó.)
-2. ¿Hace decir a la vez "eso lo viví yo" y "eso nunca lo vi contado"?
-3. ¿El espectador se compara, opina o se acuerda de alguien? (de ahí salen los comentarios)
-4. ¿Se buscó en YouTube y nadie lo hizo sobre El Salvador, sobre todo "El Salvador de Ayer"?
-5. ¿Hay prueba de demanda (un video con muchas vistas para el tamaño de su canal, en otro país o nicho), datos verificables y camino a un 40 % de archivo real?
-
-## Cómo proponer
-- **Ya no hace falta preguntarle qué estilo de ideas quiere:** está acá.
-- **Primero imaginar, después comprobar** (aprendido el 23/12/2026). Partir de lo que ya anduvo en YouTube dio ideas que a Simon le sonaron genéricas; las pensadas de cero le gustaron más y de ahí salió la elegida. Orden:
-  1. Pensar sin buscar nada: ¿qué vivió esta gente que daría para una buena historia? Personas, un problema, un juego, algo que avanza y tiene final. No una lista de cosas sueltas.
-  2. Filtro: ¿alguien diría "interesante idea para un video" con solo leer el título?
-  3. Recién ahí mirar YouTube, datos y archivo. Sirve para ordenar y avisar riesgos con honestidad, no para inventar ni para matar una buena idea porque nadie la hizo.
-  - Ejemplos que le interesaron: así se enamoraba antes (elegida), los 20 dólares en 1975, cuánto valen los colones que guardaste.
-- Pensar al menos 10 (nuevas y pendientes), ordenarlas con la prueba y mostrar **como máximo 3**, una recomendada. Cada una: título, por qué engancha, prueba de demanda con número y enlace, y el riesgo principal. Nada de listas largas.
-- **Sostener la recomendación.** Le molesta que Claude tire muchas ideas y cambie de opinión según lo que él dice. Se cambia solo con un dato nuevo, y se dice cuál.
-- No repetir ideas ya mostradas como si fueran nuevas. Si se retoma una del banco, decirlo.
-- Al terminar la elección, actualizar este archivo (la elegida pasa a hechas; las otras, a pendientes) y subirlo a `main`.
+Ideas que le gustaron, como referencia y no como molde: un colón · hablar con el que se fue · lo que solo tenían los ricos · así se enamoraba antes · cuánto valen los colones que guardaste, lo que costaba una casa y de quién era lo que comprabas ("están interesantes").
 
 ## Lo que dicen los números (Studio, 21/12/2026)
 - El colón: 33.800 vistas en 48 h y 10:29 de duración media, la mejor retención del canal hasta esa fecha.
@@ -59,15 +43,14 @@ El Salvador de los 80 · 12 comidas · Navidad · televisión · música y radio
 ## Pendientes: ya se mostraron y siguen en pie
 Simon prefirió otra en ese momento. Van más atrás en la cola: primero ofrecer ideas que no vio, y volver a estas cuando toque,
 diciendo que ya se habían mostrado y qué cambió (más archivo, un ángulo mejor, una fecha que ayuda).
-- Temas amplios, a los que conviene buscarles un ángulo concreto: El Salvador de los 70 · así se vivía en los 60 · paseos (Teleférico, Zoológico, Puerta del Diablo) · buses y viajar en los 70 y 80 · cines · comerciales y marcas · lugares que ya no existen · ser cipote en los 70 y 80.
-- Con ángulo: cómo vivíamos sin celular · cuánto costaban los aparatos (parte ya se usó en el video de los ricos).
+- El Salvador de los 70 · así se vivía en los 60 · paseos (Teleférico, Zoológico, Puerta del Diablo) · buses y viajar en los 70 y 80 · cines · comerciales y marcas · lugares que ya no existen · ser cipote en los 70 y 80.
+- cómo vivíamos sin celular · cuánto costaban los aparatos (parte ya se usó en el video de los ricos).
 - Con investigación empezada: escuela (07), oficios.
 
 - Mostradas el 23/12/2026, quiso ver otras: lo que hacíamos de chiquitos y hoy sería un escándalo (A2, la de más demanda: 1,8 millones en un canal de 28.500 suscriptores) · lo que tu mamá juraba que te iba a matar (A4) · el día que TODOS salimos a mirar (C1, la de más archivo).
 
 ## La próxima: elegida por Simon el 23/12/2026 ("mi favorita es la 2")
 **Así se enamoraba antes**: un noviazgo de principio a fin (la mirada, la carta, la dedicatoria, la serenata, el chaperón, el permiso del papá).
-Le gustó más que las que partían de lo que ya anduvo en YouTube: es una historia con personajes, humana y divertida, no una lista de cosas.
 Base de datos: elsalvador.com ?p=1123065 (parejas en los 80). Dedicatorias de radio: sin programa con nombre confirmado (video 05).
 
 ## Nuevas: mostradas el 23/12/2026, esperando que Simon elija

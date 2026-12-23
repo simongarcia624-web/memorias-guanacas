@@ -39,8 +39,8 @@ Marcá cada etapa en la lista de tareas. Entre corchetes, el archivo con el deta
 
 1. **Análisis previo y elección del tema** [`ideas/banco.md` del repo, después `references/estrategia.md`].
    - **Antes de proponer cualquier tema, leé `ideas/banco.md` del repo**: qué ideas le gustan a Simon con sus palabras, lo ya hecho, las ideas pendientes y el banco sin usar. Si no podés abrir el repo, decíselo; no improvises temas.
-   - Simon quiere **ángulos concretos, nunca temas genéricos** ("así era X en los 80", "las comidas de los 70" quedan para más adelante). Modelos: lo que comprabas con *un colón*, cómo se hablaba con *el que se fue*, lo que *solo tenían los ricos*.
-   - Buscá fuera del nicho, pasá cada idea por la prueba de 5 preguntas del banco y mostrá **máximo 3, una recomendada**. Sostené la recomendación salvo que aparezca un dato nuevo. Simon decide.
+   - Simon quiere ideas que hagan decir "interesante idea para un video". **Proceso abierto:** cualquier formato, tema u origen vale. No conviertas sus comentarios en reglas ni prohibiciones.
+   - Mostrá pocas y buenas, una recomendada, con lo que se sabe y lo que falta comprobar. Simon decide.
    - **Que elija una no descarta las otras:** todas se van a hacer en algún momento (el objetivo es dinero: visitas y horas vistas). Un "no me gusta" significa "ahora no, mostrame otra": baja en la cola, nunca se prohíbe. En esta etapa, cerca de monetizar, la pregunta es cuál es la más fuerte para el próximo video.
    - Cuando elija, actualizá `ideas/banco.md` y subilo a `main`.
 2. **Investigación verificada** [`references/investigacion-y-guion.md`]. Carpeta `videos/<id>/investigacion/` por áreas, dato → fuente → confianza. Agentes: como dice "Agentes en paralelo" (máximo 2). Listá también **lo que más nombra la gente** (comentarios, grupos, notas de diarios).
