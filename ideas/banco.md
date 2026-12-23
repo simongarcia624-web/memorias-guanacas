@@ -19,6 +19,11 @@ cuando se acaben las mejores, cuando haya datos de que ese tipo de video rinde o
 Falta poco para monetizar, así que cada video tiene que ser **el mejor posible ahora**. La pregunta no es "¿esta idea sirve o no?", sino
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
+## Al empezar un chat nuevo
+**No hay ningún video decidido** salvo que acá diga "EN PRODUCCIÓN". Si Simon abre la skill sin pedir un video concreto, mostrarle ideas directamente:
+nuevas, más alguna de las que esperan si es fuerte. No anunciar un tema como el que toca ni ofrecer investigarlo. Un video pasa a
+"EN PRODUCCIÓN" solo cuando él dice que se haga ("hagamos ese", "dale con ese").
+
 ## Cómo buscar ideas: proceso abierto
 Simon quiere **buenas ideas, de las que uno dice "interesante idea para un video"**. Eso es todo. No hay formato, tema ni origen obligatorio:
 puede ser una lista o no, una historia, un objeto, una pregunta, algo típico con una vuelta, algo que ya existe o algo que nadie hizo.
@@ -27,7 +32,7 @@ Se puede imaginar de cero, mirar YouTube, otros países, otros nichos, diarios o
 - **No convertir un comentario suyo en una regla.** Si le gusta o no le gusta una idea, eso habla de esa idea y de ese momento. Anotar lo que dijo, sin sacar prohibiciones ni teorías ("no quiere listas", "no quiere X"). Ya pasó tres veces el 23/12/2026 y lo enojó con razón.
 - Mostrar pocas y buenas, con una recomendada, y sostenerla: le molesta recibir muchas y que Claude cambie de opinión según lo que él dice.
 - Decir con honestidad qué se sabe de cada una (demanda, datos, archivo) y qué falta comprobar. Es información para que él decida, no un motivo para esconder la idea.
-- Cuando elige, anotarlo acá y subirlo a `main`.
+- Cuando dice que se haga una, anotarla acá como EN PRODUCCIÓN y subirlo a `main`.
 
 Ideas que le gustaron, como referencia y no como molde: un colón · hablar con el que se fue · lo que solo tenían los ricos · así se enamoraba antes · cuánto valen los colones que guardaste, lo que costaba una casa y de quién era lo que comprabas ("están interesantes").
 
@@ -49,8 +54,9 @@ diciendo que ya se habían mostrado y qué cambió (más archivo, un ángulo mej
 
 - Mostradas el 23/12/2026, quiso ver otras: lo que hacíamos de chiquitos y hoy sería un escándalo (A2, la de más demanda: 1,8 millones en un canal de 28.500 suscriptores) · lo que tu mamá juraba que te iba a matar (A4) · el día que TODOS salimos a mirar (C1, la de más archivo).
 
-## La próxima: elegida por Simon el 23/12/2026 ("mi favorita es la 2")
+## Favorita hasta ahora (no es una decisión)
 **Así se enamoraba antes**: un noviazgo de principio a fin (la mirada, la carta, la dedicatoria, la serenata, el chaperón, el permiso del papá).
+Simon dijo "mi favorita es la 2" entre cinco ideas el 23/12/2026. **No dijo que sea el próximo video.** Va como una opción más, junto a otras.
 Base de datos: elsalvador.com ?p=1123065 (parejas en los 80). Dedicatorias de radio: sin programa con nombre confirmado (video 05).
 
 ## Nuevas: mostradas el 23/12/2026, esperando que Simon elija

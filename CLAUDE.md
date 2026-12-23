@@ -44,7 +44,7 @@ Más del 70 % del valor de un video depende de que lo que decimos sea exacto. El
 - Costo: solo el crédito de prueba de Google Cloud. Nunca pidas claves en el chat.
 
 ## Ideas de video
-Antes de proponer un tema, leé `ideas/banco.md`: lo que pide Simon, lo hecho, la próxima elegida y las que esperan. Busca ideas que hagan decir
+Antes de proponer un tema, leé `ideas/banco.md`: lo que pide Simon, lo hecho y las que esperan. **Ningún video está decidido hasta que él diga que se haga:** si abre un chat sin pedir uno concreto, mostrale ideas. Busca ideas que hagan decir
 "interesante idea para un video"; el proceso es abierto, sin formato ni origen obligatorio. No conviertas sus comentarios en prohibiciones.
 Ninguna idea se descarta. Mostrá pocas y buenas, una recomendada. Si la skill cargada dice otra cosa sobre temas, vale esto.
 
