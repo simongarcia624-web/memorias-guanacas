@@ -99,7 +99,12 @@ Datos de YouTube del 23/12/2026.
 También vista, sin mostrar: palabras que decían los abuelos y ya casi nadie usa (185 K GdoWBeaxq4Q, 90 K nt5bArpfuyU).
 
 ## Creativas, sin comprobar (23/12/2026)
-Cuarta tanda, mostrada el 23/12/2026, sin comprobar demanda, archivo ni datos:
+**Mostrada sola el 23/12/2026: Eran un lujo y hoy están en ruinas. ¿Qué pasó?** Lugares que siguen en pie, abandonados o que lo estuvieron: cómo eran llenos y por qué se apagaron.
+Demanda: 9 lugares abandonados 240 K en 7 meses (2DxgKfnRRGM), 11 mansiones 71 K en 4 meses (yZOXYikyPpk), Teleférico 126 K (H5Hm5MDKycE), 40 K (_smn0C0RGnY).
+Casos: Hotel de Montaña Cerro Verde (elsalvador.com ?p=1244247; reabierto; la fecha de inauguración varía 1957/1958), Teleférico de San Jacinto (4/11/1977; el cierre definitivo varía 1996/2001), Hotel Alameda, Casa Guirola, un cine en ruinas en venta (diario.elmundo.sv, 100 salas de cine).
+Diferencia: los otros van por el misterio o el fantasma; nosotros por el lugar vivo, con archivo al lado de la ruina. Otro canal contó el hotel hace 2 días (YhVETTZ8mYQ, 952 vistas).
+
+Tanda mostrada el 23/12/2026, sin comprobar demanda, archivo ni datos: Simon: "muy malos", las dos primeras "son practicamente lo mismo que el del colon".
 - Lo que ganaba tu papá, y para qué alcanzaba: sueldos por oficio en los 70 y 80 (recomendada). El video 06 ya usó un punto de salario.
 - Cuando todo se compraba fiado: la libreta de la tienda, el abonero, la casa de empeño
 - De eso no se hablaba: los secretos que toda familia tenía y todos sabían
