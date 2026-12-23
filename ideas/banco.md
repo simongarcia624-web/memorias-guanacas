@@ -8,6 +8,12 @@ Este archivo manda sobre cualquier otra guía de temas. Se actualiza cada vez qu
 - "no es que no quiero hacerla, sino que otra me pareció mejor, además no quiero descartar ideas, simplemente en esta etapa inicial tan cerca de monetizar quiero hacer buenos videos" (23/12/2026)
 
 - Sobre tres ideas que habían pasado la prueba (hoy sería un escándalo, lo que tu mamá juraba que te mataba, el día que todos salimos a mirar): "no me gusta ninguna", "siguen siendo genéricas" (23/12/2026)
+- "en algún momento las ideas se agotan y lo que yo busco es dinero […] quiero en algún punto hacer todas las ideas posibles, simplemente prefiero hacer otra cosa que no sea las que me diste" (23/12/2026)
+
+## Regla principal: ninguna idea se descarta
+El objetivo es **dinero: visitas y horas vistas**. Todas las ideas se van a hacer en algún momento; esto es una **cola**, no un filtro.
+Que Simon diga "esa no" o "no me gusta" significa **"ahora no, mostrame otra"**: la idea baja en la cola y se le ofrecen distintas. Vuelve a subir
+cuando se acaben las mejores, cuando haya datos de que ese tipo de video rinde o cuando él la pida. Nunca anotar una idea como prohibida.
 
 ## La etapa actual: llegar a monetizar
 Falta poco para monetizar, así que cada video tiene que ser **el mejor posible ahora**. La pregunta no es "¿esta idea sirve o no?", sino
@@ -23,7 +29,7 @@ Una **pregunta, un objeto o una situación concreta** ordena todo el video y toc
 | La vida en los 70 | Lo que **solo tenían los ricos** | Obliga a compararse: "¿en tu casa había?" |
 
 **Prueba de 5 preguntas, para ordenar cuál va primero.** La que cumple más va antes; la que falla en alguna queda pendiente hasta encontrarle la vuelta, no se tira:
-1. ¿Se puede decir en una frase con algo concreto adentro (objeto, situación, pregunta), sin que sea "así era X" ni "los X de los 70 y 80"? **Y si cambiás "El Salvador" por "México", ¿deja de funcionar?** Si queda igual, es una lista de recuerdos de cualquier país: genérica, aunque tenga millones de vistas afuera. (Hipótesis de Claude del 23/12, Simon todavía no la confirmó.)
+1. ¿Se puede decir en una frase con algo concreto adentro (objeto, situación, pregunta), sin que sea "así era X" ni "los X de los 70 y 80"? **Y si cambiás "El Salvador" por "México", ¿deja de funcionar?** Si queda igual, es más genérica y va más atrás en la cola. (Hipótesis de Claude del 23/12, Simon todavía no la confirmó.)
 2. ¿Hace decir a la vez "eso lo viví yo" y "eso nunca lo vi contado"?
 3. ¿El espectador se compara, opina o se acuerda de alguien? (de ahí salen los comentarios)
 4. ¿Se buscó en YouTube y nadie lo hizo sobre El Salvador, sobre todo "El Salvador de Ayer"?
@@ -47,19 +53,13 @@ Una **pregunta, un objeto o una situación concreta** ordena todo el video y toc
 El Salvador de los 80 · 12 comidas · Navidad · televisión · música y radio · un colón · fútbol · hablar con el que se fue · lo que solo tenían los ricos.
 
 ## Pendientes: ya se mostraron y siguen en pie
-**No están descartadas.** Simon eligió otra porque le pareció mejor en ese momento. Se pueden volver a proponer cuando sean la mejor opción,
+Simon prefirió otra en ese momento. Van más atrás en la cola: primero ofrecer ideas que no vio, y volver a estas cuando toque,
 diciendo que ya se habían mostrado y qué cambió (más archivo, un ángulo mejor, una fecha que ayuda).
 - Temas amplios, a los que conviene buscarles un ángulo concreto: El Salvador de los 70 · así se vivía en los 60 · paseos (Teleférico, Zoológico, Puerta del Diablo) · buses y viajar en los 70 y 80 · cines · comerciales y marcas · lugares que ya no existen · ser cipote en los 70 y 80.
 - Con ángulo: cómo vivíamos sin celular · cuánto costaban los aparatos (parte ya se usó en el video de los ricos).
 - Con investigación empezada: escuela (07), oficios.
 
-## Mostradas y no le gustaron así (23/12/2026)
-No volver a mostrarlas con este enfoque; solo con un ángulo claramente distinto:
-hoy sería un escándalo (A2) · lo que tu mamá juraba que te mataba (A4) · el día que TODOS salimos a mirar (C1).
-**Las demás del banco salieron de la misma investigación: no darlas por buenas sin volver a pasarlas por la pregunta 1.**
-
-## Descartadas de verdad
-Solo las que Simon diga expresamente que no quiere hacer, con sus palabras. Hoy: ninguna.
+- Mostradas el 23/12/2026, quiso ver otras: lo que hacíamos de chiquitos y hoy sería un escándalo (A2, la de más demanda: 1,8 millones en un canal de 28.500 suscriptores) · lo que tu mamá juraba que te iba a matar (A4) · el día que TODOS salimos a mirar (C1, la de más archivo).
 
 ## Banco: investigadas el 21/12/2026, sin hacer
 Detalle, referencias y puntos en `investigacion-2026-12-21/` (A = otros países, B = nichos lejanos, C = materia salvadoreña). Volver a comprobar que nadie las hizo antes de proponerlas. Son propuestas de Claude: Simon no las aprobó.
