@@ -61,6 +61,11 @@ diciendo que ya se habían mostrado y qué cambió (más archivo, un ángulo mej
 
 - Mostradas el 23/12/2026, quiso ver otras: lo que hacíamos de chiquitos y hoy sería un escándalo (A2, la de más demanda: 1,8 millones en un canal de 28.500 suscriptores) · lo que tu mamá juraba que te iba a matar (A4) · el día que TODOS salimos a mirar (C1, la de más archivo).
 
+## La próxima: elegida por Simon el 23/12/2026 ("mi favorita es la 2")
+**Así se enamoraba antes**: un noviazgo de principio a fin (la mirada, la carta, la dedicatoria, la serenata, el chaperón, el permiso del papá).
+Le gustó más que las que partían de lo que ya anduvo en YouTube: es una historia con personajes, humana y divertida, no una lista de cosas.
+Base de datos: elsalvador.com ?p=1123065 (parejas en los 80). Dedicatorias de radio: sin programa con nombre confirmado (video 05).
+
 ## Nuevas: mostradas el 23/12/2026, esperando que Simon elija
 Datos de YouTube del 23/12/2026. El colón (video 06) llegó a 56.300 vistas en 3 días.
 1. **¿Guardaste colones? Esto valen hoy** (recomendada). Demanda: monedas mexicanas valiosas, 3,9 M (iG9VRs0j9pE); en SV solo videos cortos (50 K ItM1s2hRDbw; 8 K 3ALT_oRyB3Q). Fuentes: Numista, subastas Katz, BCR. Riesgo: usar precios de VENTA real, no los pedidos en eBay; aclarar que la mayoría vale poco.
@@ -70,7 +75,6 @@ Datos de YouTube del 23/12/2026. El colón (video 06) llegó a 56.300 vistas en 
 ## Creativas, sin comprobar (23/12/2026)
 Simon pidió ideas pensadas de cero, sin partir de lo que ya anduvo en YouTube. Falta ver demanda, archivo y datos.
 - Volvés a 1975 con 20 dólares: un día entero, qué te alcanza (favorita de Claude; reutiliza los precios del video 06)
-- Cómo se enamoraba antes: la carta, la serenata, el permiso del papá, el chaperón
 - La última vez: el último tren, la última función del cine, el último día del colón
 - La pared de la sala: todo lo que colgaba ahí y por qué
 - Volver después de 20 años: lo que ya no encontró el que se había ido
