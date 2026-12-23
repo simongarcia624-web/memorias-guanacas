@@ -1,9 +1,11 @@
-# Video 11: respaldo del guion v3 (23/12/2026)
+# Video 11: respaldo del guion v4 (23/12/2026)
 A = dos fuentes independientes · M = una fuente seria · C = se ve o se oye en material de época · R = recuerdo general o testimonio
 Enlaces en `investigacion/`. "Releído" = página vuelta a leer hoy con WebFetch (da un resumen, no el texto literal). EDH = elsalvador.com y eldiariodehoy.com, cuentan como una.
 
 | Sección | Lo que dice | Respaldo | Conf. |
 |---|---|---|---|
+| Intro y 6 | más de 20 personas en las góndolas el 10/10/1986, más de 5 horas, ilesas; testigo que vio caer casas y edificios y la nube de polvo; Norma Bonilla, helicóptero, planta de emergencia, senador de Nuevo México | recorte de El Diario de Hoy, oct. 1986, leído en pantalla en youtu.be/z76BKVTov1c (4:24-4:32) | C / M |
+| 2 | hipopótamo de 6.000 libras en la escuela República de Brasil | recorte de El Diario de Hoy, ídem (4:47) | C / M |
 | Intro y 1 | góndolas paradas y meciéndose sin luz, en la guerra | comentarios de YouTube (00) | R |
 | Intro y 10 | se ven el centro, la Catedral y el lago de Ilopango | EDH 1299762, releído | M |
 | 1 | abre 4/11/1977, Antonio Bonilla, nombre por poema de Espino | EDH releído; ContraPunto (1977 y Bonilla) | A |

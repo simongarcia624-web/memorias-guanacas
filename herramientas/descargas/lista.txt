@@ -1,5 +1,26 @@
-# Lista de clips para BAJAR_CLIPS.bat (la escribe Claude para cada video)
-# Primera linea: la carpeta donde se guardan. Despues: nombre | enlace | desde | hasta
-# (desde y hasta en minutos:segundos; si se dejan vacios, baja el video entero)
-carpeta=C:\Users\NoxiePC\Descargas\Memorias Guanacas\Archivo\prueba
-prueba_canal2 | https://www.youtube.com/watch?v=FnzGhXF9QIc | 0:10 | 0:20
+# Video 11 - nombre | enlace | desde | hasta   (m:ss) - todos de YouTube: usar GRABAR_CLIPS.bat (OBS abierto)
+# La linea de abajo junta las fotos de Facebook que estan en Descargas:
+#fotos=mg11_*.jpg
+carpeta=C:\Users\NoxiePC\Descargas\Memorias Guanacas\Archivo\Lugares que ya no existen
+n1_diario_teleferico_1986 | https://www.youtube.com/watch?v=z76BKVTov1c | 4:20 | 4:36
+n2_diario_hipopotamo_1986 | https://www.youtube.com/watch?v=z76BKVTov1c | 4:43 | 4:53
+n3_ruben_dario_1986 | https://www.youtube.com/watch?v=z76BKVTov1c | 1:07 | 1:17
+n4_ruben_dario_1986_b | https://www.youtube.com/watch?v=z76BKVTov1c | 2:03 | 2:12
+c1_calle_1979 | https://www.youtube.com/watch?v=mTgb-nYU04I | 26:52 | 33:20
+c2_san_salvador_gondolas | https://www.youtube.com/watch?v=tYlIMJ2UgVQ | 0:00 | 1:28
+t1_tel99_entrada | https://www.youtube.com/watch?v=H5Hm5MDKycE | 1:02 | 1:45
+t2_tel99_gondola_sube | https://www.youtube.com/watch?v=H5Hm5MDKycE | 3:10 | 4:30
+t3_tel99_gondola_voces | https://www.youtube.com/watch?v=H5Hm5MDKycE | 5:45 | 8:40
+t4_tel99_gondola_vista | https://www.youtube.com/watch?v=H5Hm5MDKycE | 8:55 | 10:30
+t5_tel99_plaza | https://www.youtube.com/watch?v=H5Hm5MDKycE | 12:45 | 14:20
+t6_tel99_chocones_juegos | https://www.youtube.com/watch?v=H5Hm5MDKycE | 16:25 | 18:15
+t7_tel99_trencito | https://www.youtube.com/watch?v=H5Hm5MDKycE | 19:25 | 20:15
+t8_tel99_juegos | https://www.youtube.com/watch?v=H5Hm5MDKycE | 21:10 | 23:10
+t9_tel99_gusanito_tazas | https://www.youtube.com/watch?v=H5Hm5MDKycE | 24:20 | 27:50
+t10_tel99_letrero_gondolas | https://www.youtube.com/watch?v=H5Hm5MDKycE | 30:45 | 32:10
+t11_tel99_familia | https://www.youtube.com/watch?v=H5Hm5MDKycE | 32:50 | 33:35
+t12_tel96_gondola | https://www.youtube.com/watch?v=8vADE6SefEk | 0:00 | 1:30
+s1_milagrosa_santa | https://www.youtube.com/watch?v=OZZdP7alZVE | 0:00 | 0:42
+s2_milagrosa_juguetelandia | https://www.youtube.com/watch?v=7Se9ljWirLQ | 0:01 | 0:23
+m1_manyula | https://www.youtube.com/watch?v=amyByVe6m7o | 0:09 | 2:05
+f1_mundo_feliz_2016 | https://www.youtube.com/watch?v=3-MEyTqNx7E | 0:12 | 1:26

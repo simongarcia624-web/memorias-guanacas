@@ -1,15 +1,17 @@
 # EL SALVADOR: lugares que ya no existen
-Guion v3 (23/12/2026) · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato y año en pantalla · [PLACA] = nombre del lugar, sin número
+Guion v4 (23/12/2026) · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato y año en pantalla · [PLACA] = nombre del lugar, sin número
 Los segundos exactos de cada [SUENA] se fijan cuando los clips estén grabados.
 
 ## Intro
-La góndola se paraba a medio camino. Se había ido la luz. Y ahí quedaba uno, meciéndose en el aire, arriba del cerro de San Jacinto.
+Había más de veinte personas colgadas en el aire cuando la ciudad se cayó.
 
-[SUENA: H5Hm5MDKycE, voces adentro de la góndola, 4 s — RÓTULO: Teleférico de San Jacinto, 1999]
+Iban en las góndolas del Teleférico de San Jacinto. Se cortó la luz, y todo se detuvo. Uno de ellos contó que desde ahí arriba vieron desplomarse casas y edificios, y levantarse una nube de polvo sobre San Salvador. [RÓTULO: "Rescatan 20 personas atrapadas en Teleférico" · El Diario de Hoy, octubre de 1986]
 
-Para un lado se veía el centro, con la Catedral. Para el otro, el lago de Ilopango. Y ahí abajo estaban los lugares donde uno pasó los domingos, las navidades y el primer beso.
+Pasaron ahí más de cinco horas, mirando.
 
-Casi ninguno sigue ahí. Vamos a bajar a buscarlos: quién los hizo, qué pasaba adentro y qué hay ahora en esa misma esquina. Y al final volvemos a subir, a ver qué quedó de la góndola.
+Lo que se veía desde esas góndolas era la ciudad donde uno pasó los domingos, las navidades y el primer beso. El centro, la Catedral, y para el otro lado, el lago de Ilopango.
+
+Casi ninguno de esos lugares sigue ahí. Vamos a bajar a buscarlos: quién los hizo, qué pasaba adentro y qué hay ahora en esa misma esquina. Y también cómo bajaron los de la góndola.
 
 ## 1. La subida
 [PLACA: Teleférico de San Jacinto]
@@ -24,7 +26,9 @@ Arriba lo recibía a uno el ratón Chito Pérez, con un conejo y con Ala Perica.
 
 Alguien lo resumió así en un comentario: "Era nuestro Disneyland".
 
-Y cuando se iba la luz, en los años de la guerra, las góndolas quedaban colgadas, con la gente adentro, hasta que volvía. Desde ahí se veía todo lo que viene ahora.
+En los años de la guerra, cuando se iba la luz, las góndolas se quedaban ahí, meciéndose, con la gente adentro, hasta que volvía. Y uno miraba para abajo.
+
+[SUENA: H5Hm5MDKycE, voces adentro de la góndola, 4 s — RÓTULO: Teleférico de San Jacinto, 1999]
 
 ## 2. Al pie del cerro
 [PLACA: El Zoológico Nacional]
@@ -35,7 +39,9 @@ Manyula llegó en 1955, en un viaje que pasó por Alemania. Venía de la India, 
 
 El zoológico estaba en la antigua Finca Modelo desde 1953. La mamá que llevaba a sus hijos la había visto de niña, con su propia mamá. Era la misma elefanta, echándose tierra en el lomo.
 
-Murió el veintiuno de septiembre de 2010. Esa noche la gente llegó al portón con velas y con carteles, y el país estuvo de luto por ella. La enterraron ahí mismo, en su recinto.
+Y no era la única con historia. El día del terremoto del 86 se escapó un hipopótamo de seis mil libras. Lo encontraron en la escuela de al lado, paseando por las aulas. No opuso resistencia, dice el periódico. [RÓTULO: "Hipopótamo escapa del zoo durante el sismo" · El Diario de Hoy, octubre de 1986]
+
+Manyula murió el veintiuno de septiembre de 2010. Esa noche la gente llegó al portón con velas y con carteles, y el país estuvo de luto por ella. La enterraron ahí mismo, en su recinto.
 
 En mayo de 2022 anunciaron el cierre definitivo, y a los animales se los llevaron a otros lugares. Manyula se quedó.
 
@@ -123,7 +129,13 @@ Detrás de la Catedral estaba el Gran Hotel San Salvador, abierto en 1964. Abajo
 
 El diez de octubre de 1986 era viernes. Faltaban unos minutos para el mediodía. La tierra se movió unos diez segundos.
 
+Esto es lo que estaban viendo los de las góndolas.
+
 El Rubén Darío, que ya venía dañado desde el terremoto de 1965, se cayó con la gente adentro. El Gran Hotel quedó destruido.
+
+Allá en el cerro, la encargada, la señora Norma Bonilla, no quiso mover las góndolas a ciegas. Pidió ayuda a la Fuerza Aérea, y un helicóptero fue revisando los cables. Cuando estuvieron seguros de que nada se había roto, encendieron la planta de emergencia. Entre los que bajaron venía un senador de Nuevo México con su señora. Bajaron todos, y sin un rasguño.
+
+Pero la ciudad de la que habían subido ya no era la misma.
 
 En los días que siguieron, la gente sacó piedras con las manos. Muchos no volvieron a la casa. Si perdiste a alguien ese viernes, aquí también se le recuerda. [RÓTULO: 10 de octubre de 1986]
 

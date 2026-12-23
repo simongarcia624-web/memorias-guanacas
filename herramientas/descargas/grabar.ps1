@@ -11,6 +11,32 @@ $carga = 6      # segundos que se le dan al video para cargar antes de grabar
 function Seg($t) { if (-not $t) { return $null }; $s = 0; foreach ($x in $t.Split(':')) { $s = $s * 60 + [double]$x }; return $s }
 function IdVideo($u) { if ($u -match '(?:v=|youtu\.be/|shorts/|embed/)([A-Za-z0-9_-]{11})') { return $Matches[1] }; return $null }
 
+# --- fotos bajadas con el navegador: linea "#fotos=mg11_*.jpg" en lista.txt -> se mueven a <carpeta>\fotos ---
+if (Test-Path $lista) {
+  $patron = $null; $carpFotos = $null
+  foreach ($linea in Get-Content $lista -Encoding UTF8) {
+    $l = $linea.Trim()
+    if ($l.ToLower().StartsWith('#fotos=')) { $patron = $l.Substring(7).Trim() }
+    if (-not $carpFotos -and $l.ToLower().StartsWith('carpeta=')) { $carpFotos = Join-Path $l.Substring(8).Trim() 'fotos' }
+  }
+  if ($patron -and $carpFotos) {
+    New-Item -ItemType Directory -Force -Path $carpFotos | Out-Null
+    $origenes = @((Join-Path $env:USERPROFILE 'Descargas'), (Join-Path $env:USERPROFILE 'Downloads'))
+    try { $origenes += [Environment]::ExpandEnvironmentVariables((Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders').'{374DE290-123F-4565-9164-39C4925E467B}') } catch { }
+    foreach ($o in ($origenes | Where-Object { $_ } | Select-Object -Unique)) {
+      if (-not (Test-Path $o)) { continue }
+      foreach ($f in @(Get-ChildItem -Path $o -Filter $patron -File)) {
+        $destino = Join-Path $carpFotos ($f.Name -replace ' \(\d+\)', '')
+        if (Test-Path $destino) {
+          $rep = Join-Path $carpFotos '_repetidas'; New-Item -ItemType Directory -Force -Path $rep | Out-Null
+          Move-Item -Force -LiteralPath $f.FullName -Destination (Join-Path $rep $f.Name)
+        } else { Move-Item -LiteralPath $f.FullName -Destination $destino }
+      }
+    }
+    Write-Host "Fotos en la carpeta: $(@(Get-ChildItem -Path $carpFotos -File).Count)"
+  }
+}
+
 # --- conexion con OBS ---
 $ws = New-Object System.Net.WebSockets.ClientWebSocket
 try { $ws.ConnectAsync([Uri]'ws://127.0.0.1:4455', [Threading.CancellationToken]::None).Wait() }
