@@ -6,6 +6,12 @@ Este archivo manda sobre cualquier otra guía de temas. Se actualiza cada vez qu
 - "hay que pensar out of the box, no podemos hacer videos de los típicos que ya están muy hechos, 'así era El Salvador en los 80', 'estas son las comidas de los 70', que no están mal pero caen un poco en lo repetitivo […] eventualmente los vamos a hacer" (21/12/2026)
 - "siempre que inicio un chat me da las mismas ideas genéricas" (22/12/2026)
 
+- "no es que no quiero hacerla, sino que otra me pareció mejor, además no quiero descartar ideas, simplemente en esta etapa inicial tan cerca de monetizar quiero hacer buenos videos" (23/12/2026)
+
+## La etapa actual: llegar a monetizar
+Falta poco para monetizar, así que cada video tiene que ser **el mejor posible ahora**. La pregunta no es "¿esta idea sirve o no?", sino
+**"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
+
 ## Cómo es una idea suya
 Una **pregunta, un objeto o una situación concreta** ordena todo el video y toca la vida del que mira. No es un tema: es un ángulo.
 
@@ -15,7 +21,7 @@ Una **pregunta, un objeto o una situación concreta** ordena todo el video y toc
 | La emigración | Cómo se hablaba con **el que se fue** | Una situación que dolió y nadie contó |
 | La vida en los 70 | Lo que **solo tenían los ricos** | Obliga a compararse: "¿en tu casa había?" |
 
-**Prueba de 5 preguntas. Si falla una, no se propone:**
+**Prueba de 5 preguntas, para ordenar cuál va primero.** La que cumple más va antes; la que falla en alguna queda pendiente hasta encontrarle la vuelta, no se tira:
 1. ¿Se puede decir en una frase con algo concreto adentro (objeto, situación, pregunta), sin que sea "así era X" ni "los X de los 70 y 80"?
 2. ¿Hace decir a la vez "eso lo viví yo" y "eso nunca lo vi contado"?
 3. ¿El espectador se compara, opina o se acuerda de alguien? (de ahí salen los comentarios)
@@ -25,10 +31,10 @@ Una **pregunta, un objeto o una situación concreta** ordena todo el video y toc
 ## Cómo proponer
 - **Ya no hace falta preguntarle qué estilo de ideas quiere:** está acá.
 - Buscar primero **fuera del nicho** (nostalgia de otros países, documentales de un objeto, formatos de otros temas) y después traer el ángulo a El Salvador con detalles propios. Mirar solo al competidor da ideas genéricas.
-- Pensar al menos 10, descartar con la prueba y mostrar **como máximo 3**, una recomendada. Cada una: título, por qué engancha, prueba de demanda con número y enlace, y el riesgo principal. Nada de listas largas.
+- Pensar al menos 10 (nuevas y pendientes), ordenarlas con la prueba y mostrar **como máximo 3**, una recomendada. Cada una: título, por qué engancha, prueba de demanda con número y enlace, y el riesgo principal. Nada de listas largas.
 - **Sostener la recomendación.** Le molesta que Claude tire muchas ideas y cambie de opinión según lo que él dice. Se cambia solo con un dato nuevo, y se dice cuál.
 - No repetir ideas ya mostradas como si fueran nuevas. Si se retoma una del banco, decirlo.
-- Al terminar la elección, actualizar este archivo (elegida, no elegidas y por qué si lo dijo) y subirlo a `main`.
+- Al terminar la elección, actualizar este archivo (la elegida pasa a hechas; las otras, a pendientes) y subirlo a `main`.
 
 ## Lo que dicen los números (Studio, 21/12/2026)
 - El colón: 33.800 vistas en 48 h y 10:29 de duración media, la mejor retención del canal hasta esa fecha.
@@ -38,10 +44,16 @@ Una **pregunta, un objeto o una situación concreta** ordena todo el video y toc
 
 ## Ya hechos (no proponer)
 El Salvador de los 80 · 12 comidas · Navidad · televisión · música y radio · un colón · fútbol · hablar con el que se fue · lo que solo tenían los ricos.
-Investigados y frenados: escuela (07), oficios.
 
-## Ya propuestos y no elegidos (no volver a ofrecerlos tal cual)
-El Salvador de los 70 · así se vivía en los 60 · paseos (Teleférico, Zoológico, Puerta del Diablo) · buses, centro de San Salvador y viajar en los 70 y 80 · cines · comerciales y marcas · lugares que ya no existen · ser cipote en los 70 y 80 · cómo vivíamos sin celular · cuánto costaban los aparatos (ya quedó dentro del video de los ricos).
+## Pendientes: ya se mostraron y siguen en pie
+**No están descartadas.** Simon eligió otra porque le pareció mejor en ese momento. Se pueden volver a proponer cuando sean la mejor opción,
+diciendo que ya se habían mostrado y qué cambió (más archivo, un ángulo mejor, una fecha que ayuda).
+- Temas amplios, a los que conviene buscarles un ángulo concreto: El Salvador de los 70 · así se vivía en los 60 · paseos (Teleférico, Zoológico, Puerta del Diablo) · buses y viajar en los 70 y 80 · cines · comerciales y marcas · lugares que ya no existen · ser cipote en los 70 y 80.
+- Con ángulo: cómo vivíamos sin celular · cuánto costaban los aparatos (parte ya se usó en el video de los ricos).
+- Con investigación empezada: escuela (07), oficios.
+
+## Descartadas de verdad
+Solo las que Simon diga expresamente que no quiere hacer, con sus palabras. Hoy: ninguna.
 
 ## Banco: investigadas el 21/12/2026, sin hacer
 Detalle, referencias y puntos en `investigacion-2026-12-21/` (A = otros países, B = nichos lejanos, C = materia salvadoreña). Volver a comprobar que nadie las hizo antes de proponerlas. Son propuestas de Claude: Simon no las aprobó.

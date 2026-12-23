@@ -22,10 +22,10 @@ Del nicho: lo más visto era música del recuerdo, Mágico González, buses, tel
 Objetivo: **no depender de él, sino ser mejores** en precisión, narración e imagen, en temas que YouTube asocie con los suyos.
 
 ## Paso 3. Criterios para elegir el tema
-**Primero leé `ideas/banco.md` del repo: manda sobre esta guía.** Los datos de Studio y del competidor sirven para medir una idea, no para inventarla: partir de lo más visto del nicho lleva siempre a los mismos temas (décadas, buses, paseos, cines), que Simon ya vio y no eligió.
+**Primero leé `ideas/banco.md` del repo: manda sobre esta guía.** Los datos de Studio y del competidor sirven para medir una idea, no para inventarla: partir de lo más visto del nicho lleva siempre a los mismos temas (décadas, buses, paseos, cines), que siguen pendientes pero necesitan un ángulo.
 
 Orden:
-1. **Ángulo concreto:** pasa la prueba de 5 preguntas del banco. Es el filtro que elimina.
+1. **Ángulo concreto:** pasa la prueba de 5 preguntas del banco. Es lo que más pesa para decidir cuál va primero; no elimina ideas, las ordena.
 2. **Que nadie lo haya hecho** sobre El Salvador (buscarlo en YouTube).
 3. **Demanda probada del ángulo**, aunque sea en otro país o nicho: vistas altas para el tamaño del canal.
 4. **Que le toque a cualquiera** que vivió los 60, 70 y 80. El ángulo es angosto; la gente a la que le llega, amplia.
