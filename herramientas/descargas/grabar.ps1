@@ -8,6 +8,9 @@ $antes = 4      # segundos de margen antes del tramo
 $despues = 4    # segundos de margen despues del tramo
 $carga = 6      # segundos que se le dan al video para cargar antes de grabar
 
+# La carpeta "Memorias Guanacas" puede estar en otra PC o en otra ruta: se usa la que contiene a este script (Sistema\descargas\..\..)
+$raiz = Split-Path -Parent (Split-Path -Parent $aqui)
+function Ubicar($r) { if ($r -match '[\\/]Memorias Guanacas[\\/](.+)$') { return (Join-Path $raiz $Matches[1]) }; return $r }
 function Seg($t) { if (-not $t) { return $null }; $s = 0; foreach ($x in $t.Split(':')) { $s = $s * 60 + [double]$x }; return $s }
 function IdVideo($u) { if ($u -match '(?:v=|youtu\.be/|shorts/|embed/)([A-Za-z0-9_-]{11})') { return $Matches[1] }; return $null }
 
@@ -17,7 +20,7 @@ if (Test-Path $lista) {
   foreach ($linea in Get-Content $lista -Encoding UTF8) {
     $l = $linea.Trim()
     if ($l.ToLower().StartsWith('#fotos=')) { $patron = $l.Substring(7).Trim() }
-    if (-not $carpFotos -and $l.ToLower().StartsWith('carpeta=')) { $carpFotos = Join-Path $l.Substring(8).Trim() 'fotos' }
+    if (-not $carpFotos -and $l.ToLower().StartsWith('carpeta=')) { $carpFotos = Join-Path (Ubicar $l.Substring(8).Trim()) 'fotos' }
   }
   if ($patron -and $carpFotos) {
     New-Item -ItemType Directory -Force -Path $carpFotos | Out-Null
@@ -88,7 +91,7 @@ if (-not (Test-Path $lista)) { Write-Host "No encuentro lista.txt"; exit 1 }
 $carpeta = $null; $items = @()
 foreach ($linea in Get-Content $lista -Encoding UTF8) {
   $l = $linea.Trim(); if ($l -eq '' -or $l.StartsWith('#')) { continue }
-  if ($l.ToLower().StartsWith('carpeta=')) { $carpeta = $l.Substring(8).Trim(); New-Item -ItemType Directory -Force -Path $carpeta | Out-Null; continue }
+  if ($l.ToLower().StartsWith('carpeta=')) { $carpeta = Ubicar $l.Substring(8).Trim(); New-Item -ItemType Directory -Force -Path $carpeta | Out-Null; continue }
   $p = $l.Split('|') | ForEach-Object { $_.Trim() }; $items += ,@($carpeta, $p)
 }
 $yt = @($items | Where-Object { IdVideo $_[1][1] })
