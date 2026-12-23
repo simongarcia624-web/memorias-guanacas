@@ -1,19 +1,27 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Reproductor</title>
-<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#p,iframe{position:fixed;inset:0;width:100%!important;height:100%!important;border:0}</style></head>
-<body><div id="p"></div>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#p,iframe{position:fixed;inset:0;width:100%!important;height:100%!important;border:0}
+/* Tapa magenta: es la señal para grabar.ps1. Tapada = todavía no empezó el video (carga o anuncio) o ya terminó. */
+#tapa{position:fixed;inset:0;background:#f0f;z-index:10}</style></head>
+<body><div id="p"></div><div id="tapa"></div>
 <script>
 const q=new URLSearchParams(location.search),v=(q.get('v')||'').replace(/[^A-Za-z0-9_-]/g,'');
 const s=parseInt(q.get('start')||'0',10)||0,e=parseInt(q.get('end')||'0',10)||0;
+const tapa=document.getElementById('tapa');let listo=false,fin=false;
 function sinSubs(p){try{p.unloadModule('captions');p.unloadModule('cc');p.setOption('captions','track',{});}catch(_){}}
 function onYouTubeIframeAPIReady(){
   const vars={autoplay:1,start:s,controls:0,rel:0,iv_load_policy:3,playsinline:1,cc_load_policy:0,cc_lang_pref:'xx',hl:'es',disablekb:1,fs:0,origin:location.origin};
   if(e)vars.end=e;
-  new YT.Player('p',{videoId:v,playerVars:vars,events:{
+  const P=new YT.Player('p',{videoId:v,playerVars:vars,events:{
     onReady:ev=>{sinSubs(ev.target);ev.target.playVideo();},
-    onStateChange:ev=>{if(ev.data===1){sinSubs(ev.target);document.body.style.visibility='visible';}if(ev.data===0||ev.data===2)document.body.style.visibility='hidden';},
+    onStateChange:ev=>{if(ev.data===1)sinSubs(ev.target);if(ev.data===0&&listo){fin=true;tapa.style.display='block';}},
     onApiChange:ev=>sinSubs(ev.target)}});
+  // Durante un anuncio el estado es -1. El video real está en estado 1 y en su segundo de inicio o después.
+  setInterval(()=>{let st=-9,t=-1;try{st=P.getPlayerState();t=P.getCurrentTime();}catch(_){}
+    if(e&&listo&&t>=e-0.2)fin=true;
+    const real=st===1&&t>=s-1.5&&!fin;if(real)listo=true;
+    tapa.style.display=(real||(listo&&!fin&&st===3))?'none':'block';},100);
 }
 if(v){const t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.head.appendChild(t);}
 </script></body></html>

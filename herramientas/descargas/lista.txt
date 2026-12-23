@@ -1,6 +1,4 @@
 # Video 11 - nombre | enlace | desde | hasta   (m:ss) - todos de YouTube: usar GRABAR_CLIPS.bat (OBS abierto)
-# La linea de abajo junta las fotos de Facebook que estan en Descargas:
-#fotos=mg11_*.jpg
 carpeta=C:\Users\NoxiePC\Descargas\Memorias Guanacas\Archivo\Lugares que ya no existen
 n1_diario_teleferico_1986 | https://www.youtube.com/watch?v=z76BKVTov1c | 4:20 | 4:36
 n2_diario_hipopotamo_1986 | https://www.youtube.com/watch?v=z76BKVTov1c | 4:43 | 4:53
