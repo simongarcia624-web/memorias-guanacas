@@ -61,6 +61,12 @@ diciendo que ya se habían mostrado y qué cambió (más archivo, un ángulo mej
 
 - Mostradas el 23/12/2026, quiso ver otras: lo que hacíamos de chiquitos y hoy sería un escándalo (A2, la de más demanda: 1,8 millones en un canal de 28.500 suscriptores) · lo que tu mamá juraba que te iba a matar (A4) · el día que TODOS salimos a mirar (C1, la de más archivo).
 
+## Nuevas: mostradas el 23/12/2026, esperando que Simon elija
+Datos de YouTube del 23/12/2026. El colón (video 06) llegó a 56.300 vistas en 3 días.
+1. **¿Guardaste colones? Esto valen hoy** (recomendada). Demanda: monedas mexicanas valiosas, 3,9 M (iG9VRs0j9pE); en SV solo videos cortos (50 K ItM1s2hRDbw; 8 K 3ALT_oRyB3Q). Fuentes: Numista, subastas Katz, BCR. Riesgo: usar precios de VENTA real, no los pedidos en eBay; aclarar que la mayoría vale poco.
+2. **Lo que costaba una casa en los 70, y lo que vale hoy**, por colonia. Demanda: "Cuánto vale una casa en El Salvador" 61 K (RaisU2JWXG4). Pista: programa IVU/BID 1965, casi 27 M de colones / 4.415 viviendas (Barahona, Realidad 150) = ~6.100 por vivienda, menos que el Toyota de 1972 (6.900); es promedio de inversión, no precio de venta. Riesgo: todavía no hay precios por colonia; hacen falta anuncios de diarios.
+3. **¿De quién era lo que comprabas?** Pilsener, ADOC, Simán, TACA. Demanda: familias ricas 123 K (8x3CrjcSibs) y 106 K (PScAWruu7bs). Fuente fuerte: 21 grupos familiares (redalyc 574572193007). Mucho archivo (comerciales). Riesgo: el competidor hizo "familias más ricas" hace 9 días (5,7 K); entrar por la marca, no por la familia.
+
 ## Banco: investigadas el 21/12/2026, sin hacer
 Detalle, referencias y puntos en `investigacion-2026-12-21/` (A = otros países, B = nichos lejanos, C = materia salvadoreña). Volver a comprobar que nadie las hizo antes de proponerlas. Son propuestas de Claude: Simon no las aprobó.
 3. El día que nos cambiaron la hora (C3): gran gancho, falta archivo.
