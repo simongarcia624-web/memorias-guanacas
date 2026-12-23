@@ -67,6 +67,14 @@ Datos de YouTube del 23/12/2026. El colón (video 06) llegó a 56.300 vistas en 
 2. **Lo que costaba una casa en los 70, y lo que vale hoy**, por colonia. Demanda: "Cuánto vale una casa en El Salvador" 61 K (RaisU2JWXG4). Pista: programa IVU/BID 1965, casi 27 M de colones / 4.415 viviendas (Barahona, Realidad 150) = ~6.100 por vivienda, menos que el Toyota de 1972 (6.900); es promedio de inversión, no precio de venta. Riesgo: todavía no hay precios por colonia; hacen falta anuncios de diarios.
 3. **¿De quién era lo que comprabas?** Pilsener, ADOC, Simán, TACA. Demanda: familias ricas 123 K (8x3CrjcSibs) y 106 K (PScAWruu7bs). Fuente fuerte: 21 grupos familiares (redalyc 574572193007). Mucho archivo (comerciales). Riesgo: el competidor hizo "familias más ricas" hace 9 días (5,7 K); entrar por la marca, no por la familia.
 
+## Creativas, sin comprobar (23/12/2026)
+Simon pidió ideas pensadas de cero, sin partir de lo que ya anduvo en YouTube. Falta ver demanda, archivo y datos.
+- Volvés a 1975 con 20 dólares: un día entero, qué te alcanza (favorita de Claude; reutiliza los precios del video 06)
+- Cómo se enamoraba antes: la carta, la serenata, el permiso del papá, el chaperón
+- La última vez: el último tren, la última función del cine, el último día del colón
+- La pared de la sala: todo lo que colgaba ahí y por qué
+- Volver después de 20 años: lo que ya no encontró el que se había ido
+
 ## Banco: investigadas el 21/12/2026, sin hacer
 Detalle, referencias y puntos en `investigacion-2026-12-21/` (A = otros países, B = nichos lejanos, C = materia salvadoreña). Volver a comprobar que nadie las hizo antes de proponerlas. Son propuestas de Claude: Simon no las aprobó.
 3. El día que nos cambiaron la hora (C3): gran gancho, falta archivo.
