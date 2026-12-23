@@ -37,7 +37,11 @@ Una **pregunta, un objeto o una situación concreta** ordena todo el video y toc
 
 ## Cómo proponer
 - **Ya no hace falta preguntarle qué estilo de ideas quiere:** está acá.
-- Buscar primero **fuera del nicho** (nostalgia de otros países, documentales de un objeto, formatos de otros temas) y después traer el ángulo a El Salvador con detalles propios. Mirar solo al competidor da ideas genéricas.
+- **Primero imaginar, después comprobar** (aprendido el 23/12/2026). Partir de lo que ya anduvo en YouTube dio ideas que a Simon le sonaron genéricas; las pensadas de cero le gustaron más y de ahí salió la elegida. Orden:
+  1. Pensar sin buscar nada: ¿qué vivió esta gente que daría para una buena historia? Personas, un problema, un juego, algo que avanza y tiene final. No una lista de cosas sueltas.
+  2. Filtro: ¿alguien diría "interesante idea para un video" con solo leer el título?
+  3. Recién ahí mirar YouTube, datos y archivo. Sirve para ordenar y avisar riesgos con honestidad, no para inventar ni para matar una buena idea porque nadie la hizo.
+  - Ejemplos que le interesaron: así se enamoraba antes (elegida), los 20 dólares en 1975, cuánto valen los colones que guardaste.
 - Pensar al menos 10 (nuevas y pendientes), ordenarlas con la prueba y mostrar **como máximo 3**, una recomendada. Cada una: título, por qué engancha, prueba de demanda con número y enlace, y el riesgo principal. Nada de listas largas.
 - **Sostener la recomendación.** Le molesta que Claude tire muchas ideas y cambie de opinión según lo que él dice. Se cambia solo con un dato nuevo, y se dice cuál.
 - No repetir ideas ya mostradas como si fueran nuevas. Si se retoma una del banco, decirlo.
