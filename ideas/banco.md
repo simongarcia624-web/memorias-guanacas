@@ -42,6 +42,25 @@ Ideas que le gustaron, como referencia y no como molde: un colón · hablar con 
 - Navidad 18.000 y comidas 10.000. "El Salvador de los 80", el más típico, tuvo ~64.000: lo típico no está prohibido, queda **para más adelante**.
 - El competidor repite "25 recuerdos que no volverán" y sus últimos cuatro hicieron entre 3.000 y 6.000.
 
+## Apuntar a los salvadoreños en Estados Unidos (sin empeorar las ideas)
+Simon, 23/12/2026: las ideas tienen "que apuntar lo más posible a salvadoreños en eeuu, a veces noto que cuando haces eso bajas la calidad de las ideas por alguna razon".
+El motivo es el dinero: una vista de EE. UU. paga varias veces más que una de El Salvador.
+**El error de Claude era convertir al público en el tema** (migración, remesas, "el que se fue"). El orden es: primero una idea buena para cualquiera,
+después elegir la que más le toca al que se fue y sumarle un punto o un detalle para él.
+
+Vistas desde EE. UU. (Studio, 23/12/2026, desde la publicación):
+| Video | % EE. UU. | Vistas de EE. UU. aprox. |
+|---|---|---|
+| Un colón | 58,0 | 35.000 en 4 días |
+| Navidad | 54,6 | 12.600 |
+| Música y radio | 53,7 | 18.000 |
+| Comidas | 53,4 | 5.900 |
+| El Salvador de los 80 | 46,8 | 34.600 |
+| Televisión | 43,4 | 45.500 en 10 días |
+
+Ninguno trata sobre la migración. Importa el total de vistas de EE. UU., no solo el porcentaje: la televisión tiene el más bajo y es la que más trajo.
+Son seis videos: es una pista, no una regla.
+
 ## Ya hechos (no proponer)
 El Salvador de los 80 · 12 comidas · Navidad · televisión · música y radio · un colón · fútbol · hablar con el que se fue · lo que solo tenían los ricos.
 
