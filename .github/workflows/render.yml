@@ -52,9 +52,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy opencv-python-headless pillow requests google-auth
+      - timeout-minutes: 8
+        run: |   # si la descarga se cuelga, se corta y se reintenta
+          for i in 1 2 3 4; do timeout -k 5 90 bash -c "command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)" && break; sudo pkill apt-get || true; sleep 3; done
+          for i in 1 2 3; do timeout -k 5 90 pip install -q numpy opencv-python-headless pillow requests google-auth && break; done
       - run: |
-          bash herramientas/ci/medios_bajar.sh "${{ needs.armar.outputs.video }}"
+          for i in 1 2 3 4; do rm -rf medios; timeout -k 5 150 bash herramientas/ci/medios_bajar.sh "${{ needs.armar.outputs.video }}" && break; done
           python herramientas/render_parte.py "${{ needs.armar.outputs.video }}" ${{ matrix.p.i }} ${{ matrix.p.desde }} ${{ matrix.p.hasta }} ${{ needs.armar.outputs.carpeta }}
           gh release upload "tmp-${{ github.run_id }}" parte_*.mp4 --clobber
   unir:

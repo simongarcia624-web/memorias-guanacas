@@ -87,7 +87,7 @@
      "tipo": "A",
      "clip": "ilopango70",
      "frase": "y para el otro lado",
-     "desde": 19.2
+     "desde": 18.6
     },
     {
      "tipo": "F",
@@ -217,16 +217,18 @@
      "desde": 6
     },
     {
-     "tipo": "A",
-     "clip": "t99_vista",
+     "tipo": "E",
+     "img": "g_binoculares",
      "frase": "y unos binoculares",
-     "desde": 52
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE, EN UN MIRADOR EN UN CERRO, NO EN UNA CASA: año 1980, un niño salvadoreño de unos 8 años, subido en una grada, mira por unos binoculares metálicos de mirador montados en un poste; abajo, a lo lejos, la ciudad de San Salvador y el volcán. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
-     "tipo": "A",
-     "clip": "t99_plaza",
+     "tipo": "E",
+     "img": "g_orquesta",
      "frase": "Tocaba Espíritu",
-     "desde": 28
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE, EN UN PARQUE DE DIVERSIONES EN UN CERRO: año 1981, una orquesta tropical salvadoreña con trompetas, congas y teclado, vestida con camisas iguales, toca sobre una tarima sencilla; parejas y familias bailan en la plaza, de tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "F",
@@ -236,11 +238,11 @@
      "rotulo": "Teleférico, 1980"
     },
     {
-     "tipo": "A",
-     "clip": "tel96",
+     "tipo": "E",
+     "img": "g_gondola_noche",
      "frase": "En los años de la guerra",
-     "desde": 6,
-     "cy": 1.0
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE: año 1983, al anochecer, una góndola roja pequeña de teleférico, detenida y colgada de su cable sobre los árboles de un cerro, con la silueta de una familia adentro; abajo la ciudad de San Salvador a oscuras, sin luces. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "A",
@@ -252,7 +254,7 @@
      "tipo": "A",
      "clip": "t99_vista",
      "frase": "Y uno miraba",
-     "desde": 40
+     "desde": 52
     }
    ],
    "placa_img": "mg11_tel_1985",
@@ -1702,7 +1704,7 @@
      "tipo": "A",
      "clip": "ilopango70",
      "frase": "Para el otro",
-     "desde": 19.2
+     "desde": 18.6
     },
     {
      "tipo": "F",
