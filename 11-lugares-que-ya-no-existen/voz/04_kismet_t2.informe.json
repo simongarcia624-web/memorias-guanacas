@@ -1,0 +1,37 @@
+{
+ "04_kismet_t2": {
+  "segundos": 46.3,
+  "diferencias": [
+   [
+    "delete",
+    "diez mil",
+    ""
+   ],
+   [
+    "replace",
+    "pol",
+    "paul"
+   ],
+   [
+    "replace",
+    "oía",
+    "había"
+   ],
+   [
+    "replace",
+    "llegó",
+    "llevó"
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta y cinco",
+    ""
+   ]
+  ]
+ }
+}
