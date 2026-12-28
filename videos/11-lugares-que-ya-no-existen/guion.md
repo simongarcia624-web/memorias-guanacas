@@ -1,5 +1,5 @@
 # EL SALVADOR: lugares que ya no existen
-Guion v4 (23/12/2026) · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato y año en pantalla · [PLACA] = nombre del lugar, sin número
+Guion v4 (23/12/2026) · APROBADO por Simon el 28/12/2026 · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato y año en pantalla · [PLACA] = nombre del lugar, sin número
 Los segundos exactos de cada [SUENA] se fijan cuando los clips estén grabados.
 
 ## Intro
