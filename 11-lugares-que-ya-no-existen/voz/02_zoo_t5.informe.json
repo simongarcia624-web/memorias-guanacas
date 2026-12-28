@@ -1,0 +1,27 @@
+{
+ "02_zoo_t5": {
+  "segundos": 72.1,
+  "diferencias": [
+   [
+    "delete",
+    "ahí abajo",
+    ""
+   ],
+   [
+    "replace",
+    "manyula",
+    "manjula"
+   ],
+   [
+    "replace",
+    "manyula",
+    "manjula"
+   ],
+   [
+    "replace",
+    "manyula",
+    "manjula"
+   ]
+  ]
+ }
+}
