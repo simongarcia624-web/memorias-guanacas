@@ -212,8 +212,11 @@ def placa(L, numero, titulo, fondo, t, dur):
     fn = fuente("PlayfairDisplay[wght].ttf", int(230 * esc), 700)
     ft = fuente("PlayfairDisplay-Italic[wght].ttf", int(96 * esc), 500)
     dy = int(14 * (1 - a_in)); y0 = L.H * 0.28
-    txt = "#" + str(numero)
-    bw = dr.textbbox((0, 0), txt, font=fn)[2]; dr.text(((L.W - bw) / 2, y0 + dy), txt, font=fn, fill=(245, 222, 179, 255))
+    if str(numero):                     # numero "" = placa solo con el nombre (videos sin cuenta regresiva)
+        txt = "#" + str(numero)
+        bw = dr.textbbox((0, 0), txt, font=fn)[2]; dr.text(((L.W - bw) / 2, y0 + dy), txt, font=fn, fill=(245, 222, 179, 255))
+    else:
+        ft = fuente("PlayfairDisplay-Italic[wght].ttf", int(136 * esc), 600); y0 = L.H * 0.41 - 290 * esc
     bw = dr.textbbox((0, 0), titulo, font=ft)[2]; dr.text(((L.W - bw) / 2, y0 + 290 * esc + dy), titulo, font=ft, fill=(250, 244, 232, 255))
     ln = int(260 * esc * suave((t - 0.2) / 0.8)); yl = y0 + 435 * esc + dy
     dr.line([(L.W / 2 - ln, yl), (L.W / 2 + ln, yl)], fill=(245, 222, 179, 200), width=2)

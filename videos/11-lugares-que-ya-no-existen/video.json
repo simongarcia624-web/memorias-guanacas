@@ -1,0 +1,156 @@
+{
+ "id": "11-lugares-que-ya-no-existen",
+ "titulo": "EL SALVADOR: lugares que ya no existen",
+ "voz": {
+  "nombre": "Iapetus",
+  "estilo": "Hablá con acento salvadoreño muy marcado, el de un hombre de San Salvador: voseo, la s final aspirada y suave como en el habla salvadoreña de la calle, la j suave, y la entonación cantadita típica de El Salvador, bien notoria. Nada de español neutro, mexicano ni de locutor. Es un señor salvadoreño de unos 50 años que le cuenta a un amigo cómo eran los lugares de San Salvador donde pasó su niñez y su juventud: cálido, cercano, con una sonrisa en la voz, ritmo ágil y conversado, sin pausas largas. Misma voz, mismo tono y misma energía de principio a fin."
+ },
+ "prueba": [
+  "00_intro",
+  "01_teleferico"
+ ],
+ "secciones": [
+  {
+   "id": "00_intro",
+   "texto": "Había más de veinte personas colgadas en el aire cuando la ciudad se cayó.\n\nIban en las góndolas del Teleférico de San Jacinto. Se cortó la luz, y todo se detuvo. Uno de ellos contó que desde ahí arriba vieron desplomarse casas y edificios, y levantarse una nube de polvo sobre San Salvador.\n\nPasaron ahí más de cinco horas, mirando.\n\nLo que se veía desde esas góndolas era la ciudad donde uno pasó los domingos, las navidades y el primer beso. El centro, la Catedral, y para el otro lado, el lago de Ilopango.\n\nCasi ninguno de esos lugares sigue ahí. Vamos a bajar a buscarlos: quién los hizo, qué pasaba adentro y qué hay ahora en esa misma esquina. Y también cómo bajaron los de la góndola.",
+   "texto_voz": "Mirá, te voy a contar una cosa de aquellos tiempos, de cuando éramos cipotes.\n\nHabía más de veinte personas colgadas en el aire cuando la ciudad se cayó.\n\nIban en las góndolas del Teleférico de San Jacinto. Se cortó la luz, y todo se detuvo. Uno de ellos contó que desde ahí arriba vieron desplomarse casas y edificios, y levantarse una nube de polvo sobre San Salvador.\n\nPasaron ahí más de cinco horas, mirando.\n\nLo que se veía desde esas góndolas era la ciudad donde uno pasó los domingos, las navidades y el primer beso. El centro, la Catedral, y para el otro lado, el lago de Ilopango.\n\nCasi ninguno de esos lugares sigue ahí. Vamos a bajar a buscarlos: quién los hizo, qué pasaba adentro y qué hay ahora en esa misma esquina. Y también cómo bajaron los de la góndola.",
+   "tomas": []
+  },
+  {
+   "id": "01_teleferico",
+   "numero": "",
+   "titulo": "Teleférico de San Jacinto",
+   "texto": "El viaje empezaba mucho antes de llegar. La gente cuenta que el fin de semana los buses de la ruta nueve subían llenísimos, por la colonia Credisa.\n\nLo abrió Antonio Bonilla el cuatro de noviembre de 1977, y le puso un nombre que nadie olvidó: el Reino del Pájaro y la Nube. Lo sacó de un poema de Alfredo Espino, el mismo de \"Jícaras tristes\".\n\nPrimero venía la góndola, por encima de los árboles. Los papás decían \"no te movás\", y siempre había un hermano que se movía.\n\nArriba lo recibía a uno el ratón Chito Pérez, con un conejo y con Ala Perica. Estaban los carros chocones, el pulpo, el gusanito, el trencito, y unos binoculares que funcionaban con una moneda. Tocaba Espíritu Libre. Tocaba Marito Rivera.\n\nAlguien lo resumió así en un comentario: \"Era nuestro Disneyland\".\n\nEn los años de la guerra, cuando se iba la luz, las góndolas se quedaban ahí, meciéndose, con la gente adentro, hasta que volvía. Y uno miraba para abajo.",
+   "texto_voz": "El viaje empezaba mucho antes de llegar. La gente cuenta que el fin de semana los buses de la ruta nueve subían llenísimos, por la colonia Credisa.\n\nLo abrió Antonio Bonilla el cuatro de noviembre de 1977, y le puso un nombre que nadie olvidó: el Reino del Pájaro y la Nube. Lo sacó de un poema de Alfredo Espino, el mismo de \"Jícaras tristes\".\n\nPrimero venía la góndola, por encima de los árboles. Los papás decían \"no te movás\", y siempre había un hermano que se movía.\n\nArriba lo recibía a uno el ratón Chito Pérez, con un conejo y con Ala Perica. Estaban los carros chocones, el pulpo, el gusanito, el trencito, y unos binoculares que funcionaban con una moneda. Tocaba Espíritu Libre. Tocaba Marito Rivera.\n\nAlguien lo resumió así en un comentario: \"Era nuestro Disneilán\".\n\nEn los años de la guerra, cuando se iba la luz, las góndolas se quedaban ahí, meciéndose, con la gente adentro, hasta que volvía. Y uno miraba para abajo.",
+   "tomas": []
+  },
+  {
+   "id": "02_zoo",
+   "numero": "",
+   "titulo": "El Zoológico Nacional",
+   "texto": "Ahí abajo, en el mismo San Jacinto, vivía una vecina que todo el país conocía por su nombre.\n\nManyula llegó en 1955, en un viaje que pasó por Alemania. Venía de la India, y era muy joven. Fue la única elefanta que tuvo El Salvador.\n\nEl zoológico estaba en la antigua Finca Modelo desde 1953. La mamá que llevaba a sus hijos la había visto de niña, con su propia mamá. Era la misma elefanta, echándose tierra en el lomo.\n\nY no era la única con historia. El día del terremoto del 86 se escapó un hipopótamo de seis mil libras. Lo encontraron en la escuela de al lado, paseando por las aulas. No opuso resistencia, dice el periódico.\n\nManyula murió el veintiuno de septiembre de 2010. Esa noche la gente llegó al portón con velas y con carteles, y el país estuvo de luto por ella. La enterraron ahí mismo, en su recinto.\n\nEn mayo de 2022 anunciaron el cierre definitivo, y a los animales se los llevaron a otros lugares. Manyula se quedó.",
+   "tomas": []
+  },
+  {
+   "id": "03_quinta",
+   "texto": "Del zoológico, el bus lo llevaba a uno al centro. Y en la Quinta Avenida Sur había dos nombres que se decían en todas las casas.",
+   "tomas": []
+  },
+  {
+   "id": "03_tapa",
+   "numero": "",
+   "titulo": "La Tapachulteca",
+   "texto": "Al primero le decían \"La Tapa\". Sergio Torres abrió La Tapachulteca el doce de marzo de 1962, en los bajos de una pensión.\n\nPor el nombre parecía mexicana, pero era salvadoreña. El nombre era un agradecimiento: una comerciante de Tapachula, que vendía trastes de peltre, les había confiado mercadería al crédito. Con ese fiado empezó todo, y la tienda se llamó como ella.\n\nDe ahí pasó a ser una cadena de supermercados. Y según El Diario de Hoy, durante años fue la importadora de juguetes más grande de Centroamérica. Llegó a tener dos tiendas en California.\n\nA finales de los noventa tuvo problemas de dinero, y la familia vendió las tiendas. Varias pasaron a ser Súper Selectos.",
+   "tomas": []
+  },
+  {
+   "id": "03_milagrosa",
+   "numero": "",
+   "titulo": "La Nueva Milagrosa",
+   "texto": "En esa misma avenida estaba el otro nombre.\n\nCuando salía ese anuncio, uno ya sabía que era tiempo de portarse bien.\n\nLa Nueva Milagrosa tenía cinco pisos, y una sección que se llamaba Juguetelandia. Ahí estaban las muñecas Roxana, que se hacían en El Salvador. Venía gente de todos los departamentos, y se regresaba en el bus con la bolsa escondida, para que los cipotes no la vieran.\n\nLa dueña era doña Evangelina Durán. Cuando ella murió, sus hijos decidieron no seguir, y cerró alrededor de 2006.",
+   "tomas": []
+  },
+  {
+   "id": "04_kismet",
+   "numero": "",
+   "titulo": "Kismet",
+   "texto": "Cerca de ahí, en 1950, una pareja abrió una tienda en una casa de esquina, con diez mil colones prestados. Ella era salvadoreña, María Rodríguez. Él, un técnico estadounidense, Paul Boet.\n\nLa llamaron Kismet.\n\nAntes de vender ropa y televisores, Kismet vendía discos. Y tenía lo que llamaban un bar musical: uno llegaba, escuchaba ahí mismo la canción nueva, y después decidía. Más de uno oía cinco, y no se llevaba ninguno.\n\nLlegó a tener seis tiendas aquí y una en Guatemala. Cerró un lunes, el veintisiete de junio de 2005, a los cincuenta y cinco años.",
+   "texto_voz": "Cerca de ahí, en 1950, una pareja abrió una tienda en una casa de esquina, con diez mil colones prestados. Ella era salvadoreña, María Rodríguez. Él, un técnico estadounidense, Pol Boet.\n\nLa llamaron Kismet.\n\nAntes de vender ropa y televisores, Kismet vendía discos. Y tenía lo que llamaban un bar musical: uno llegaba, escuchaba ahí mismo la canción nueva, y después decidía. Más de uno oía cinco, y no se llevaba ninguno.\n\nLlegó a tener seis tiendas aquí y una en Guatemala. Cerró un lunes, el veintisiete de junio de 2005, a los cincuenta y cinco años.",
+   "tomas": []
+  },
+  {
+   "id": "04_disco",
+   "numero": "",
+   "titulo": "Discoalmacén",
+   "texto": "Y para el lado de la Cuarta Avenida Norte había una tienda con un carro adentro.\n\nEra un Ford Thunderbird rojo, de 1964. Don Ciro González había visto la idea en un almacén de Puerto Rico. Volvió, encontró el carro abandonado en un taller, lo arregló y lo metió a su negocio. Los discos se pagaban ahí, en el carro. Era la caja.\n\nSe llamaba Discoalmacén, abrió en 1975, y se puso un apodo que le quedó: \"La esquina más alegre de San Salvador\". Pasaba uno en el bus, y desde la ventana ya venía cantando.\n\nEn octubre de 2020 cerró. Al Thunderbird se lo llevaron en una grúa, por las mismas calles donde había sonado tanta música. Don Ciro lo miró irse, llorando.",
+   "texto_voz": "Y para el lado de la Cuarta Avenida Norte había una tienda con un carro adentro.\n\nEra un Ford Tánderberd rojo, de 1964. Don Ciro González había visto la idea en un almacén de Puerto Rico. Volvió, encontró el carro abandonado en un taller, lo arregló y lo metió a su negocio. Los discos se pagaban ahí, en el carro. Era la caja.\n\nSe llamaba Discoalmacén, abrió en 1975, y se puso un apodo que le quedó: \"La esquina más alegre de San Salvador\". Pasaba uno en el bus, y desde la ventana ya venía cantando.\n\nEn octubre de 2020 cerró. Al Tánderberd se lo llevaron en una grúa, por las mismas calles donde había sonado tanta música. Don Ciro lo miró irse, llorando.",
+   "tomas": []
+  },
+  {
+   "id": "05_arena",
+   "numero": "",
+   "titulo": "La Arena Metropolitana",
+   "texto": "En los sesenta, el sábado en la noche, el ruido estaba en el barrio Concepción, cerca de la Esquina de la Muerte. Le decían así por los choques.\n\nEra una carpa grande, con un ring en el medio y hasta mil personas gritando. Ahí peleaban El Olímpico, La Sombra, El Apache, el Águila Migueleña. Y una vez llegó El Santo, el de las películas, e hizo pareja con Tony Jackson contra Gory Casanova y El Bucanero. Ganaron en tres caídas.\n\nEn esos años corría el rumor de que debajo de aquella máscara estaba Pedro Infante. Y siempre había un tío que lo sabía de buena fuente.\n\nEl que no tenía para la entrada la veía por el canal cuatro, narrada por Miguelito Álvarez. Hay quien todavía se acuerda de cómo se despedía: \"Nos vemos el otro sábado, si Dios nos lo permite\".\n\nY el que no tenía televisor pagaba por verla en la tienda, o donde un vecino. Unos se acuerdan de dos centavos. Otros, de cinco. Y a uno le cobraban veinticinco, y los pagaba.\n\nEl final empezó con un pleito que no estaba en el programa. A finales de los sesenta, los luchadores se pelearon con la promotora, se unieron en un sindicato y quisieron llevar la arena ellos solos. No les alcanzó, y un día quitaron la carpa. El año exacto no quedó escrito en ningún lado que hayamos encontrado. Si viviste por la Concepción, contanos cuándo fue, y qué hay ahora ahí.",
+   "texto_voz": "En los sesenta, el sábado en la noche, el ruido estaba en el barrio Concepción, cerca de la Esquina de la Muerte. Le decían así por los choques.\n\nEra una carpa grande, con un ring en el medio y hasta mil personas gritando. Ahí peleaban El Olímpico, La Sombra, El Apache, el Águila Migueleña. Y una vez llegó El Santo, el de las películas, e hizo pareja con Toni Yákson contra Gory Casanova y El Bucanero. Ganaron en tres caídas.\n\nEn esos años corría el rumor de que debajo de aquella máscara estaba Pedro Infante. Y siempre había un tío que lo sabía de buena fuente.\n\nEl que no tenía para la entrada la veía por el canal cuatro, narrada por Miguelito Álvarez. Hay quien todavía se acuerda de cómo se despedía: \"Nos vemos el otro sábado, si Dios nos lo permite\".\n\nY el que no tenía televisor pagaba por verla en la tienda, o donde un vecino. Unos se acuerdan de dos centavos. Otros, de cinco. Y a uno le cobraban veinticinco, y los pagaba.\n\nEl final empezó con un pleito que no estaba en el programa. A finales de los sesenta, los luchadores se pelearon con la promotora, se unieron en un sindicato y quisieron llevar la arena ellos solos. No les alcanzó, y un día quitaron la carpa. El año exacto no quedó escrito en ningún lado que hayamos encontrado. Si viviste por la Concepción, contanos cuándo fue, y qué hay ahora ahí.",
+   "tomas": []
+  },
+  {
+   "id": "05_dario",
+   "numero": "",
+   "titulo": "El cine Darío",
+   "texto": "El que prefería una película se iba para la calle Rubén Darío. En el cine Darío las paredes eran color crema, y tenían escritos versos del poeta. Uno los leía mientras se apagaba la luz.\n\nEn el América, en San Esteban, se pagaba según el asiento: butaca o balcón. Y en muchos cines estaba la galera, la parte más barata, con bancas de madera. De ahí venían los chiflidos cuando se cortaba la cinta. En el Popular, alguien pegaba un grito, \"¡Invasión!\", y toda la galera se bajaba en desbandada a los asientos buenos.\n\nEl Darío está cerrado. En el lugar del América hay un edificio de apartamentos.",
+   "tomas": []
+  },
+  {
+   "id": "06_ruben",
+   "numero": "",
+   "titulo": "El edificio Rubén Darío",
+   "texto": "Todo eso quedaba en unas pocas cuadras. Y en esas mismas cuadras había un edificio de cinco pisos donde uno entraba por una cosa y salía con tres.\n\nEn el Rubén Darío había una joyería, una venta de cosméticos y una clínica dental. En la azotea, una cafetería que se llamaba El Caminante.\n\nDetrás de la Catedral estaba el Gran Hotel San Salvador, abierto en 1964. Abajo tenía el café Skandia, donde la gente se citaba a tomar el té, y al lado el Don Quijote.\n\nEl diez de octubre de 1986 era viernes. Faltaban unos minutos para el mediodía. La tierra se movió unos diez segundos.\n\nEsto es lo que estaban viendo los de las góndolas.\n\nEl Rubén Darío, que ya venía dañado desde el terremoto de 1965, se cayó con la gente adentro. El Gran Hotel quedó destruido.\n\nAllá en el cerro, la encargada, la señora Norma Bonilla, no quiso mover las góndolas a ciegas. Pidió ayuda a la Fuerza Aérea, y un helicóptero fue revisando los cables. Cuando estuvieron seguros de que nada se había roto, encendieron la planta de emergencia. Entre los que bajaron venía un senador de Nuevo México con su señora. Bajaron todos, y sin un rasguño.\n\nPero la ciudad de la que habían subido ya no era la misma.\n\nEn los días que siguieron, la gente sacó piedras con las manos. Muchos no volvieron a la casa. Si perdiste a alguien ese viernes, aquí también se le recuerda.\n\nDonde estaba el hotel, hoy está la Plaza España. Donde estaba el Rubén Darío quedó un centro comercial de un solo piso.",
+   "texto_voz": "Todo eso quedaba en unas pocas cuadras. Y en esas mismas cuadras había un edificio de cinco pisos donde uno entraba por una cosa y salía con tres.\n\nEn el Rubén Darío había una joyería, una venta de cosméticos y una clínica dental. En la azotea, una cafetería que se llamaba El Caminante.\n\nDetrás de la Catedral estaba el Gran Hotel San Salvador, abierto en 1964. Abajo tenía el café Escandia, donde la gente se citaba a tomar el té, y al lado el Don Quijote.\n\nEl diez de octubre de 1986 era viernes. Faltaban unos minutos para el mediodía. La tierra se movió unos diez segundos.\n\nEsto es lo que estaban viendo los de las góndolas.\n\nEl Rubén Darío, que ya venía dañado desde el terremoto de 1965, se cayó con la gente adentro. El Gran Hotel quedó destruido.\n\nAllá en el cerro, la encargada, la señora Norma Bonilla, no quiso mover las góndolas a ciegas. Pidió ayuda a la Fuerza Aérea, y un helicóptero fue revisando los cables. Cuando estuvieron seguros de que nada se había roto, encendieron la planta de emergencia. Entre los que bajaron venía un senador de Nuevo México con su señora. Bajaron todos, y sin un rasguño.\n\nPero la ciudad de la que habían subido ya no era la misma.\n\nEn los días que siguieron, la gente sacó piedras con las manos. Muchos no volvieron a la casa. Si perdiste a alguien ese viernes, aquí también se le recuerda.\n\nDonde estaba el hotel, hoy está la Plaza España. Donde estaba el Rubén Darío quedó un centro comercial de un solo piso.",
+   "tomas": []
+  },
+  {
+   "id": "07_autopista",
+   "numero": "",
+   "titulo": "La Autopista",
+   "texto": "La ciudad, mientras tanto, ya venía creciendo para otro lado, para el bulevar de Los Héroes.\n\nAhí, desde 1967, un cipote de siete años podía manejar. Se llamaba la Autopista Infantil, la puso Ernesto Saca con su papá y sus hermanos, y tenía una pista de carritos y motos eléctricas. Se echaba una moneda de veinticinco centavos, y uno manejaba en serio hasta que el carrito se paraba solo.\n\nEn 1988 le cambiaron el nombre a El Mundo Feliz, y ahí celebraron el cumpleaños los hijos de aquellos primeros choferes. El último día fue un domingo, el diecisiete de enero de 2016.",
+   "tomas": []
+  },
+  {
+   "id": "07_sears",
+   "numero": "",
+   "titulo": "El Sears de Metrocentro",
+   "texto": "En el mismo bulevar, en noviembre de 1975, el parqueo de Metrocentro se llenó de gente mirando para arriba.\n\nVenía un helicóptero. Y adentro venía Santa Claus.\n\nFue una idea del almacén Sears. Santa bajaba, repartía dulces y saludaba a los que alcanzaba. En los brazos del papá había niños que gritaban de alegría, y otros que gritaban de miedo.\n\nLa costumbre siguió, y otros centros comerciales la copiaron. Aquel Sears de Metrocentro es el que ya no está.",
+   "texto_voz": "En el mismo bulevar, en noviembre de 1975, el parqueo de Metrocentro se llenó de gente mirando para arriba.\n\nVenía un helicóptero. Y adentro venía Santa Claus.\n\nFue una idea del almacén Sirs. Santa bajaba, repartía dulces y saludaba a los que alcanzaba. En los brazos del papá había niños que gritaban de alegría, y otros que gritaban de miedo.\n\nLa costumbre siguió, y otros centros comerciales la copiaron. Aquel Sirs de Metrocentro es el que ya no está.",
+   "tomas": []
+  },
+  {
+   "id": "07_rancho",
+   "numero": "",
+   "titulo": "Rancho Alegre",
+   "texto": "Y al cruzar, en Metrosur, estaba el ranchón. El rótulo decía Rancho Alegre, y al principio las mesas y las bancas eran de troncos. Las muchachas del colegio llegaban a hacer tareas. O eso decían en la casa. Más de un matrimonio empezó en esas mesas.\n\nEn 2003 lo hicieron más pequeño, y en octubre de 2008 lo botaron.",
+   "tomas": []
+  },
+  {
+   "id": "08_caribe",
+   "numero": "",
+   "titulo": "El cine Caribe",
+   "texto": "Siguiendo para arriba, frente al Salvador del Mundo, estaba el cine elegante. El Caribe abrió en abril de 1957, con \"Anastasia\". Tenía aire acondicionado, y tenía algo que hoy suena a mentira.\n\nSi a uno lo llamaban por teléfono a la casa y era urgente, la familia podía llamar al cine. Y en plena película, en una esquina de la pantalla, salía su nombre.\n\nImaginate la sala entera leyendo quién era, y viendo quién se paraba.\n\nUna persona cuenta que ahí cumplió ocho años, en 1977, y que su regalo fue ver La guerra de las galaxias.\n\nCerró a finales de los ochenta, volvió con cinco salas pequeñas, y después lo demolieron. En ese lugar ahora venden hamburguesas.",
+   "tomas": []
+  },
+  {
+   "id": "08_plaza",
+   "numero": "",
+   "titulo": "Plaza Alegre",
+   "texto": "Y más arriba, en el Paseo Escalón, estaba el tobogán.\n\nEn otro video la pusimos en el lugar equivocado, y ustedes nos corrigieron. Tenían razón. Plaza Alegre estaba en el Paseo General Escalón, donde hoy está el centro comercial El Paseo.\n\nSe subía por unas gradas larguísimas, con un saco en la mano. Arriba había que escoger carril, y todos sabían el secreto: el que más brillaba era el más rápido. Uno se sentaba en el saco, y el de atrás lo empujaba antes de que estuviera listo.\n\nEran unos segundos. Y a hacer la fila otra vez, con los codos raspados.\n\nEn enero de 1976, su anuncio en el periódico decía: \"Donde todo es diversión\". En la Semana Santa de 1999, una mamá todavía les tomaba fotos a sus hijos bajando por ahí. Cuatro años después, en ese terreno abrió El Paseo.",
+   "tomas": []
+  },
+  {
+   "id": "09_tren",
+   "numero": "",
+   "titulo": "El tren",
+   "texto": "Al final del domingo, el que venía de afuera se regresaba. Y durante muchos años se regresó en tren.\n\nDesde los años cuarenta corrían unos carros con motor, plateados, a unos sesenta kilómetros por hora. Les decían las balas de plata. O \"La Bala\", nada más.\n\nAlguien de San Vicente recuerda la estación: pan de maíz, café caliente, y las gallinas viajando con los pasajeros. Cuando sonaba el pito, todo el pueblo corría. Unos a subirse, y otros solo a ver quién llegaba.\n\nEl servicio de pasajeros terminó en octubre de 2002. Volvió en 2007, solo entre San Salvador y Apopa. De ciento cuarenta y una estaciones, un estudio de 2015 encontró dieciocho en pie.",
+   "tomas": []
+  },
+  {
+   "id": "09_ilopango",
+   "numero": "",
+   "titulo": "El aeropuerto de Ilopango",
+   "texto": "Pero hubo otra despedida, y esa era más larga.\n\nEl veintiocho de abril de 1964 bajó en Ilopango el primer jet comercial, un Boeing 707 de Pan American. Más de cinco mil personas fueron a verlo. Casi todos llegaron solo a ver el avión.\n\nUna columnista recuerda que había un restaurante redondo, desde donde se miraban los despegues.\n\nDespués, a ese mismo aeropuerto llegaba la familia completa en un pick-up, para despedir a uno solo. Con la ropa nueva. Con la maleta amarrada.\n\nEn un comentario, alguien dejó escrita la fecha exacta: el veinticuatro de agosto de 1974, dos hermanos, de catorce y trece años, se subieron a un avión de TACA rumbo a Chicago. Han pasado más de cincuenta años, y todavía se acuerda del día.\n\nEn enero de 1980 abrió el aeropuerto de Comalapa, y los vuelos internacionales se fueron para allá. La pista de Ilopango sigue ahí. Los que ya no están son los que se quedaban viendo el avión hasta que era un puntito.\n\nSi ese puntito eras vos, escribí tu fecha abajo. Aunque sea solo el año.",
+   "texto_voz": "Pero hubo otra despedida, y esa era más larga.\n\nEl veintiocho de abril de 1964 bajó en Ilopango el primer jet comercial, un Bóing setecientos siete de Pan Américan. Más de cinco mil personas fueron a verlo. Casi todos llegaron solo a ver el avión.\n\nUna columnista recuerda que había un restaurante redondo, desde donde se miraban los despegues.\n\nDespués, a ese mismo aeropuerto llegaba la familia completa en un picap, para despedir a uno solo. Con la ropa nueva. Con la maleta amarrada.\n\nEn un comentario, alguien dejó escrita la fecha exacta: el veinticuatro de agosto de 1974, dos hermanos, de catorce y trece años, se subieron a un avión de TACA rumbo a Chicago. Han pasado más de cincuenta años, y todavía se acuerda del día.\n\nEn enero de 1980 abrió el aeropuerto de Comalapa, y los vuelos internacionales se fueron para allá. La pista de Ilopango sigue ahí. Los que ya no están son los que se quedaban viendo el avión hasta que era un puntito.\n\nSi ese puntito eras vos, escribí tu fecha abajo. Aunque sea solo el año.",
+   "tomas": []
+  },
+  {
+   "id": "10_subida",
+   "numero": "",
+   "titulo": "Teleférico de San Jacinto",
+   "texto": "Y ahora sí, volvamos al cerro.\n\nA finales de los ochenta, entre la guerra y los daños del terremoto, las góndolas dejaron de subir. En 1996 volvieron, y por unos años los que habían ido de niños llevaron a los suyos.\n\nEsta familia lo grabó en agosto de 1999. No sabían que quedaba tan poco. En 2001 vinieron los dos terremotos, y el Reino del Pájaro y la Nube cerró para siempre. Después lo embargaron por deudas.\n\nHoy se puede subir a pie, o en carro. Quedan los quioscos de techo de punta, con el monte metido adentro. El gusanito, entre las hojas. Los carros chocones, donde los dejaron. En San Salvador están construyendo otro teleférico, pero ese es para ir a trabajar.\n\nPero uno se para en la orilla, y la vista es la misma. Para un lado, el centro y la Catedral. Para el otro, el lago. Falta la carpa de la Concepción, falta el tobogán, falta la Milagrosa con las luces encendidas. Y el que estuvo ahí los puede señalar con el dedo, uno por uno.",
+   "tomas": []
+  },
+  {
+   "id": "11_cierre",
+   "texto": "Los edificios se cayeron, los vendieron o los botaron. Lo que se hacía adentro todavía lo sabés vos. Contáselo a alguien esta semana.\n\n¿A cuál volverías una tarde, si se pudiera? Escribilo aquí abajo, con el nombre del que iría con vos.\n\nY cuando volvía la luz, la góndola arrancaba otra vez.",
+   "tomas": []
+  }
+ ]
+}
