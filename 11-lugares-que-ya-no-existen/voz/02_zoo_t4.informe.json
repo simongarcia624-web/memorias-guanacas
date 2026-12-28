@@ -1,0 +1,32 @@
+{
+ "02_zoo_t4": {
+  "segundos": 66.7,
+  "diferencias": [
+   [
+    "delete",
+    "ahí abajo",
+    ""
+   ],
+   [
+    "replace",
+    "manyula",
+    "roportionsanyula"
+   ],
+   [
+    "insert",
+    "",
+    "roportionsanyula"
+   ],
+   [
+    "replace",
+    "manyula",
+    "mandula"
+   ],
+   [
+    "replace",
+    "manyula",
+    "mandula"
+   ]
+  ]
+ }
+}
