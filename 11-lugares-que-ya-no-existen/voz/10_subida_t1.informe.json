@@ -1,0 +1,22 @@
+{
+ "10_subida_t1": {
+  "segundos": 68.6,
+  "diferencias": [
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "y"
+   ],
+   [
+    "replace",
+    "quioscos",
+    "kioscos"
+   ]
+  ]
+ }
+}
