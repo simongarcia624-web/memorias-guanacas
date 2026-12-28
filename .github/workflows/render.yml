@@ -83,7 +83,7 @@ jobs:
             TAG="$V-$(date +%Y%m%d-%H%M)"
             gh release create "$TAG" final.mp4 "medios/$V/render/subtitulos.srt" --title "$V ($(date +%d/%m/%Y))" --notes "Video final en calidad completa y subtítulos exactos del guion." --prerelease
           fi
-          mv copia.mp4 final.mp4   # ya está publicado: ahora la vista previa y las hojas, sin hacer esperar al video
+          [ -f final.mp4 ] || mv copia.mp4 final.mp4   # ya está publicado: ahora la vista previa y las hojas, sin hacer esperar al video
           python herramientas/unir.py "$V" partes "$C" revision
           bash herramientas/ci/medios_subir.sh "$V" "Render ($C): vista previa y hojas de contacto"
           bash herramientas/ci/pedido_hecho.sh "${{ needs.armar.outputs.pedido }}"

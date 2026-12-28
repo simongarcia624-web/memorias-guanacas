@@ -20,7 +20,7 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
 ## EN PRODUCCIÓN
-**Video 11: lugares que ya no existen** (`videos/11-lugares-que-ya-no-existen/`). Simon, 23/12/2026: "hagamos lugares que ya no existen".
+Ninguno. (Video 11, lugares que ya no existen: terminado el 28/12/2026, Release `11-lugares-que-ya-no-existen-20261228-2249`.)
 
 ## Al empezar un chat nuevo
 **No hay ningún video decidido** salvo que acá diga "EN PRODUCCIÓN". Si Simon abre la skill sin pedir un video concreto, mostrarle ideas directamente:

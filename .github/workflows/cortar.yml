@@ -39,7 +39,6 @@ jobs:
           for i in 1 2 3 4; do timeout -k 5 90 bash -c "sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg" && break; sudo pkill apt-get || true; done
           timeout 120 pip install -q numpy opencv-python-headless
           python herramientas/rapido/cortar.py "${{ needs.plan.outputs.pedido }}" ${{ matrix.i }}
-          bash herramientas/ci/medios_subir.sh "${{ needs.plan.outputs.video }}" "Corte ${{ matrix.i }}"
   cerrar:
     needs: [plan, corte]
     if: always()
