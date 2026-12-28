@@ -1,0 +1,57 @@
+{
+ "02_zoo_t6": {
+  "segundos": 67.6,
+  "diferencias": [
+   [
+    "delete",
+    "ahí abajo",
+    ""
+   ],
+   [
+    "replace",
+    "manyula",
+    "ispheremanyula"
+   ],
+   [
+    "replace",
+    "fue",
+    "ispherefue"
+   ],
+   [
+    "replace",
+    "el",
+    "isphereel"
+   ],
+   [
+    "insert",
+    "",
+    "la familia de la mamá fatty"
+   ],
+   [
+    "replace",
+    "manyula",
+    "mayula"
+   ],
+   [
+    "delete",
+    "veintiuno",
+    ""
+   ],
+   [
+    "replace",
+    "la",
+    "le"
+   ],
+   [
+    "replace",
+    "los",
+    "lo"
+   ],
+   [
+    "replace",
+    "manyula",
+    "mayula"
+   ]
+  ]
+ }
+}
