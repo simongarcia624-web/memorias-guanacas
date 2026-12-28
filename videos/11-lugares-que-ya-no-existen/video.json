@@ -14,7 +14,118 @@
    "id": "00_intro",
    "texto": "Había más de veinte personas colgadas en el aire cuando la ciudad se cayó.\n\nIban en las góndolas del Teleférico de San Jacinto. Se cortó la luz, y todo se detuvo. Uno de ellos contó que desde ahí arriba vieron desplomarse casas y edificios, y levantarse una nube de polvo sobre San Salvador.\n\nPasaron ahí más de cinco horas, mirando.\n\nLo que se veía desde esas góndolas era la ciudad donde uno pasó los domingos, las navidades y el primer beso. El centro, la Catedral, y para el otro lado, el lago de Ilopango.\n\nCasi ninguno de esos lugares sigue ahí. Vamos a bajar a buscarlos: quién los hizo, qué pasaba adentro y qué hay ahora en esa misma esquina. Y también cómo bajaron los de la góndola.",
    "texto_voz": "Mirá, te voy a contar una cosa de aquellos tiempos, de cuando éramos cipotes.\n\nHabía más de veinte personas colgadas en el aire cuando la ciudad se cayó.\n\nIban en las góndolas del Teleférico de San Jacinto. Se cortó la luz, y todo se detuvo. Uno de ellos contó que desde ahí arriba vieron desplomarse casas y edificios, y levantarse una nube de polvo sobre San Salvador.\n\nPasaron ahí más de cinco horas, mirando.\n\nLo que se veía desde esas góndolas era la ciudad donde uno pasó los domingos, las navidades y el primer beso. El centro, la Catedral, y para el otro lado, el lago de Ilopango.\n\nCasi ninguno de esos lugares sigue ahí. Vamos a bajar a buscarlos: quién los hizo, qué pasaba adentro y qué hay ahora en esa misma esquina. Y también cómo bajaron los de la góndola.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": null,
+     "desde": 50.5
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Iban en las",
+     "desde": 37
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Se cortó la luz",
+     "desde": 67
+    },
+    {
+     "tipo": "A",
+     "clip": "diario_tel",
+     "frase": "Uno de ellos contó",
+     "desde": 0.2,
+     "rotulo": "El Diario de Hoy, octubre de 1986"
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_vista",
+     "frase": "desde ahí arriba",
+     "desde": 37
+    },
+    {
+     "tipo": "A",
+     "clip": "rd86a",
+     "frase": "desplomarse",
+     "desde": 3.2
+    },
+    {
+     "tipo": "F",
+     "img": "rd_1986",
+     "frase": "y levantarse una nube",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Pasaron ahí",
+     "desde": 56
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Lo que se veía",
+     "desde": 41
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "donde uno pasó",
+     "desde": 90,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_navidad_siman70",
+     "frase": "las navidades",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "centro95",
+     "frase": "El centro",
+     "desde": 1
+    },
+    {
+     "tipo": "A",
+     "clip": "ilopango70",
+     "frase": "y para el otro lado",
+     "desde": 18.2
+    },
+    {
+     "tipo": "F",
+     "img": "tel_ruina_quioscos",
+     "frase": "Casi ninguno",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "plaza_tobogan2",
+     "frase": "quién los hizo",
+     "mov": "baja"
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_arena_vuelo_color",
+     "frase": "qué pasaba adentro",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "tel_ruina_tren",
+     "frase": "y qué hay ahora",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Y también cómo",
+     "desde": 60.5
+    }
+   ]
   },
   {
    "id": "01_teleferico",
@@ -22,33 +133,446 @@
    "titulo": "Teleférico de San Jacinto",
    "texto": "El viaje empezaba mucho antes de llegar. La gente cuenta que el fin de semana los buses de la ruta nueve subían llenísimos, por la colonia Credisa.\n\nLo abrió Antonio Bonilla el cuatro de noviembre de 1977, y le puso un nombre que nadie olvidó: el Reino del Pájaro y la Nube. Lo sacó de un poema de Alfredo Espino, el mismo de \"Jícaras tristes\".\n\nPrimero venía la góndola, por encima de los árboles. Los papás decían \"no te movás\", y siempre había un hermano que se movía.\n\nArriba lo recibía a uno el ratón Chito Pérez, con un conejo y con Ala Perica. Estaban los carros chocones, el pulpo, el gusanito, el trencito, y unos binoculares que funcionaban con una moneda. Tocaba Espíritu Libre. Tocaba Marito Rivera.\n\nAlguien lo resumió así en un comentario: \"Era nuestro Disneyland\".\n\nEn los años de la guerra, cuando se iba la luz, las góndolas se quedaban ahí, meciéndose, con la gente adentro, hasta que volvía. Y uno miraba para abajo.",
    "texto_voz": "El viaje empezaba mucho antes de llegar. La gente cuenta que el fin de semana los buses de la ruta nueve subían llenísimos, por la colonia Credisa.\n\nLo abrió Antonio Bonilla el cuatro de noviembre de 1977, y le puso un nombre que nadie olvidó: el Reino del Pájaro y la Nube. Lo sacó de un poema de Alfredo Espino, el mismo de \"Jícaras tristes\".\n\nPrimero venía la góndola, por encima de los árboles. Los papás decían \"no te movás\", y siempre había un hermano que se movía.\n\nArriba lo recibía a uno el ratón Chito Pérez, con un conejo y con Ala Perica. Estaban los carros chocones, el pulpo, el gusanito, el trencito, y unos binoculares que funcionaban con una moneda. Tocaba Espíritu Libre. Tocaba Marito Rivera.\n\nAlguien lo resumió así en un comentario: \"Era nuestro Disneilán\".\n\nEn los años de la guerra, cuando se iba la luz, las góndolas se quedaban ahí, meciéndose, con la gente adentro, hasta que volvía. Y uno miraba para abajo.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "La gente cuenta",
+     "desde": 196,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "subían llenísimos",
+     "desde": 256
+    },
+    {
+     "tipo": "F",
+     "img": "tel_inaug77",
+     "frase": "Lo abrió Antonio",
+     "mov": "push",
+     "rotulo": "La inauguración, 1977"
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_letrero",
+     "frase": "el Reino del",
+     "desde": 5
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_tel_1977_quioscos",
+     "frase": "Lo sacó de",
+     "mov": "lento",
+     "rotulo": "Teleférico de San Jacinto, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Primero venía",
+     "desde": 36.3
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_voces",
+     "frase": "Los papás decían",
+     "desde": 84
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_vista",
+     "frase": "y siempre había",
+     "desde": 66.5
+    },
+    {
+     "tipo": "F",
+     "img": "tel_mascotas",
+     "frase": "Arriba lo recibía",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "tel_cachiporras",
+     "frase": "con un conejo",
+     "mov": "lento",
+     "rotulo": "Teleférico, 1980"
+    },
+    {
+     "tipo": "F",
+     "img": "tel_perica",
+     "frase": "y con Ala",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_chocones",
+     "frase": "Estaban los carros",
+     "desde": 28
+    },
+    {
+     "tipo": "F",
+     "img": "tel_pulpo1980",
+     "frase": "el pulpo",
+     "mov": "lento",
+     "rotulo": "El pulpo, 1980"
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_chocones",
+     "frase": "el gusanito",
+     "desde": 93.5
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_trencito",
+     "frase": "el trencito",
+     "desde": 4
+    },
+    {
+     "tipo": "E",
+     "img": "g_binoculares",
+     "frase": "y unos binoculares",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE, EN UN MIRADOR EN UN CERRO, NO EN UNA CASA: año 1980, un niño salvadoreño de unos 8 años, subido en una grada, mira por unos binoculares metálicos de mirador montados en un poste; abajo, a lo lejos, la ciudad de San Salvador y el volcán. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_orquesta",
+     "frase": "Tocaba Espíritu",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE, EN UN PARQUE DE DIVERSIONES EN UN CERRO: año 1981, una orquesta tropical salvadoreña con trompetas, congas y teclado, vestida con camisas iguales, toca sobre una tarima sencilla; parejas y familias bailan en la plaza, de tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_plaza",
+     "frase": "Alguien lo resumió",
+     "desde": 25
+    },
+    {
+     "tipo": "E",
+     "img": "g_gondola_noche",
+     "frase": "En los años de la guerra",
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE: año 1983, al anochecer, una góndola roja pequeña de teleférico, detenida y colgada de su cable sobre los árboles de un cerro, con la silueta de una familia adentro; abajo la ciudad de San Salvador a oscuras, sin luces. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_letrero",
+     "frase": "con la gente adentro",
+     "desde": 70
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_vista",
+     "frase": "Y uno miraba",
+     "desde": 48
+    }
+   ],
+   "placa_img": "mg11_tel_1985",
+   "sonidos": [
+    {
+     "despues": "Y uno miraba para abajo",
+     "clip": "t99_voces",
+     "desde": 0,
+     "dur": 4,
+     "rotulo": "Teleférico de San Jacinto, 1999"
+    }
+   ]
   },
   {
    "id": "02_zoo",
    "numero": "",
    "titulo": "El Zoológico Nacional",
    "texto": "Ahí abajo, en el mismo San Jacinto, vivía una vecina que todo el país conocía por su nombre.\n\nManyula llegó en 1955, en un viaje que pasó por Alemania. Venía de la India, y era muy joven. Fue la única elefanta que tuvo El Salvador.\n\nEl zoológico estaba en la antigua Finca Modelo desde 1953. La mamá que llevaba a sus hijos la había visto de niña, con su propia mamá. Era la misma elefanta, echándose tierra en el lomo.\n\nY no era la única con historia. El día del terremoto del 86 se escapó un hipopótamo de seis mil libras. Lo encontraron en la escuela de al lado, paseando por las aulas. No opuso resistencia, dice el periódico.\n\nManyula murió el veintiuno de septiembre de 2010. Esa noche la gente llegó al portón con velas y con carteles, y el país estuvo de luto por ella. La enterraron ahí mismo, en su recinto.\n\nEn mayo de 2022 anunciaron el cierre definitivo, y a los animales se los llevaron a otros lugares. Manyula se quedó.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "manyula",
+     "frase": "que todo el país",
+     "desde": 61
+    },
+    {
+     "tipo": "A",
+     "clip": "v_man1955",
+     "frase": "Manyula llegó",
+     "desde": 0,
+     "rotulo": "Manyula, 1955",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "man_joven",
+     "frase": "Venía de la India",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "manyula",
+     "frase": "Fue la única",
+     "desde": 4
+    },
+    {
+     "tipo": "A",
+     "clip": "zoo_porton",
+     "frase": "El zoológico estaba",
+     "desde": 0
+    },
+    {
+     "tipo": "E",
+     "img": "g_mama_zoo",
+     "frase": "La mamá que",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN ZOOLÓGICO AL AIRE LIBRE: año 1982, una mamá salvadoreña con dos niños pequeños de la mano, vistos de espaldas, apoyados en una baranda baja, miran a una elefanta asiática que está del otro lado de una zanja, junto a un muro. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "manyula",
+     "frase": "Era la misma",
+     "desde": 28
+    },
+    {
+     "tipo": "F",
+     "img": "man_polvo",
+     "frase": "echándose tierra",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "hipo86",
+     "frase": "El día del terremoto",
+     "desde": 0.3,
+     "rotulo": "El Diario de Hoy, octubre de 1986"
+    },
+    {
+     "tipo": "E",
+     "img": "g_hipo",
+     "frase": "Lo encontraron",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UNA ESCUELA PÚBLICA, NO EN UNA CASA: año 1986, un hipopótamo adulto enorme camina tranquilo por el corredor de una escuela salvadoreña vacía, junto a la puerta abierta de un aula con pupitres de madera desordenados; paredes celestes, piso de ladrillo, luz de día. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "manyula",
+     "frase": "Manyula murió",
+     "desde": 87
+    },
+    {
+     "tipo": "E",
+     "img": "g_velas",
+     "frase": "Esa noche la gente",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE, DE NOCHE: primer plano de varias manos de adultos y niños salvadoreños sosteniendo velas encendidas junto a un portón de hierro; flores en el suelo, luz cálida, ambiente de duelo sereno. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "manyula",
+     "frase": "La enterraron",
+     "desde": 105
+    },
+    {
+     "tipo": "A",
+     "clip": "zoo_porton",
+     "frase": "anunciaron el cierre",
+     "desde": 0
+    },
+    {
+     "tipo": "A",
+     "clip": "manyula",
+     "frase": "Manyula se quedó",
+     "desde": 84.2
+    }
+   ],
+   "placa_img": "man_adulta"
   },
   {
    "id": "03_quinta",
    "texto": "Del zoológico, el bus lo llevaba a uno al centro. Y en la Quinta Avenida Sur había dos nombres que se decían en todas las casas.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": null,
+     "desde": 225,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "Y en la Quinta",
+     "desde": 91
+    }
+   ],
+   "sonidos": [
+    {
+     "al_inicio": true,
+     "clip": "calle79",
+     "desde": 240,
+     "dur": 4,
+     "rotulo": "San Salvador, 1979"
+    }
+   ]
   },
   {
    "id": "03_tapa",
    "numero": "",
    "titulo": "La Tapachulteca",
    "texto": "Al primero le decían \"La Tapa\". Sergio Torres abrió La Tapachulteca el doce de marzo de 1962, en los bajos de una pensión.\n\nPor el nombre parecía mexicana, pero era salvadoreña. El nombre era un agradecimiento: una comerciante de Tapachula, que vendía trastes de peltre, les había confiado mercadería al crédito. Con ese fiado empezó todo, y la tienda se llamó como ella.\n\nDe ahí pasó a ser una cadena de supermercados. Y según El Diario de Hoy, durante años fue la importadora de juguetes más grande de Centroamérica. Llegó a tener dos tiendas en California.\n\nA finales de los noventa tuvo problemas de dinero, y la familia vendió las tiendas. Varias pasaron a ser Súper Selectos.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "tapa_esquina",
+     "frase": "Sergio Torres",
+     "mov": "push",
+     "rotulo": "La Tapachulteca, en el centro"
+    },
+    {
+     "tipo": "F",
+     "img": "tapa_fachada",
+     "frase": "en los bajos",
+     "mov": "baja"
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "Por el nombre",
+     "desde": 76
+    },
+    {
+     "tipo": "E",
+     "img": "g_peltre",
+     "frase": "una comerciante",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PUESTO DE MERCADO: año 1960, una señora mestiza de unos 55 años, con delantal, entre pilas de trastes de peltre blancos, azules y rojos: ollas, tazas y platos; entrega una olla a un comerciante joven. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_fiado",
+     "frase": "les había confiado",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN EL MOSTRADOR DE UNA TIENDA PEQUEÑA: año 1960, primer plano de dos manos que se estrechan sobre un mostrador de madera, con trastes de peltre apilados y una libreta cerrada al lado. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_tapa_anuncio",
+     "frase": "Con ese fiado",
+     "desde": 0,
+     "rotulo": "Anuncio de La Tapachulteca",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "tapa_pasillo",
+     "frase": "De ahí pasó",
+     "mov": "der"
+    },
+    {
+     "tipo": "E",
+     "img": "g_juguetes",
+     "frase": "durante años fue",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN ALMACÉN GRANDE, NO EN UNA CASA: año 1978, pasillo de juguetes con estantes altos llenos de muñecas, carritos de lata, pelotas y triciclos; un niño y una niña salvadoreños miran hacia arriba con la boca abierta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_california",
+     "frase": "Llegó a tener",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE DE LOS ÁNGELES, CALIFORNIA, NO EN EL SALVADOR: año 1985, esquina soleada con palmeras altas, un supermercado latino pequeño con frutas afuera y una familia salvadoreña que sale con bolsas de papel; carros estadounidenses de los 80. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "centro95",
+     "frase": "A finales de los",
+     "desde": 12,
+     "rotulo": "San Salvador, 1995"
+    },
+    {
+     "tipo": "A",
+     "clip": "centro95",
+     "frase": "Varias pasaron",
+     "desde": 24
+    }
+   ],
+   "placa_img": "tapa_fachada"
   },
   {
    "id": "03_milagrosa",
    "numero": "",
    "titulo": "La Nueva Milagrosa",
    "texto": "En esa misma avenida estaba el otro nombre.\n\nCuando salía ese anuncio, uno ya sabía que era tiempo de portarse bien.\n\nLa Nueva Milagrosa tenía cinco pisos, y una sección que se llamaba Juguetelandia. Ahí estaban las muñecas Roxana, que se hacían en El Salvador. Venía gente de todos los departamentos, y se regresaba en el bus con la bolsa escondida, para que los cipotes no la vieran.\n\nLa dueña era doña Evangelina Durán. Cuando ella murió, sus hijos decidieron no seguir, y cerró alrededor de 2006.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "milagrosa_santa",
+     "frase": "Cuando salía ese",
+     "desde": 11.6
+    },
+    {
+     "tipo": "F",
+     "img": "milagrosa_rotulo",
+     "frase": "La Nueva Milagrosa tenía",
+     "mov": "sube",
+     "rotulo": "La Nueva Milagrosa"
+    },
+    {
+     "tipo": "A",
+     "clip": "milagrosa_santa",
+     "frase": "que se llamaba",
+     "desde": 19.2
+    },
+    {
+     "tipo": "A",
+     "clip": "milagrosa_santa",
+     "frase": "Ahí estaban",
+     "desde": 21
+    },
+    {
+     "tipo": "A",
+     "clip": "v_mil_jug",
+     "frase": "que se hacían",
+     "desde": 0,
+     "rotulo": "Anuncio de La Nueva Milagrosa",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "Venía gente",
+     "desde": 265,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "E",
+     "img": "g_bolsa_bus",
+     "frase": "con la bolsa",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN BUS, NO EN UNA CASA: diciembre de 1982, una mamá salvadoreña sentada en un bus de pasajeros sostiene en el regazo una bolsa grande tapada con su suéter; a la par, su hijo pequeño la mira con curiosidad. Luz de tarde por la ventana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_mil_bn",
+     "frase": "La dueña era",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "milagrosa_edificio",
+     "frase": "sus hijos decidieron",
+     "mov": "pull"
+    }
+   ],
+   "placa_img": "milagrosa_edificio",
+   "sonidos": [
+    {
+     "despues": "estaba el otro nombre",
+     "clip": "milagrosa_santa",
+     "desde": 11,
+     "dur": 6,
+     "rotulo": "Comercial de La Nueva Milagrosa"
+    }
+   ]
   },
   {
    "id": "04_kismet",
@@ -56,7 +580,85 @@
    "titulo": "Kismet",
    "texto": "Cerca de ahí, en 1950, una pareja abrió una tienda en una casa de esquina, con diez mil colones prestados. Ella era salvadoreña, María Rodríguez. Él, un técnico estadounidense, Paul Boet.\n\nLa llamaron Kismet.\n\nAntes de vender ropa y televisores, Kismet vendía discos. Y tenía lo que llamaban un bar musical: uno llegaba, escuchaba ahí mismo la canción nueva, y después decidía. Más de uno oía cinco, y no se llevaba ninguno.\n\nLlegó a tener seis tiendas aquí y una en Guatemala. Cerró un lunes, el veintisiete de junio de 2005, a los cincuenta y cinco años.",
    "texto_voz": "Cerca de ahí, en 1950, una pareja abrió una tienda en una casa de esquina, con diez mil colones prestados. Ella era salvadoreña, María Rodríguez. Él, un técnico estadounidense, Pol Boet.\n\nLa llamaron Kismet.\n\nAntes de vender ropa y televisores, Kismet vendía discos. Y tenía lo que llamaban un bar musical: uno llegaba, escuchaba ahí mismo la canción nueva, y después decidía. Más de uno oía cinco, y no se llevaba ninguno.\n\nLlegó a tener seis tiendas aquí y una en Guatemala. Cerró un lunes, el veintisiete de junio de 2005, a los cincuenta y cinco años.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "g_esquina50",
+     "frase": "una pareja abrió",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1950, en blanco y negro, casa de esquina del centro de San Salvador, de paredes repelladas, con dos puertas altas de madera abiertas donde funciona una tienda pequeña de discos y radios; un hombre con sombrero pasa por la acera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_kismet_maria_boet",
+     "frase": "Ella era",
+     "mov": "push",
+     "rotulo": "María Rodríguez de Boet"
+    },
+    {
+     "tipo": "E",
+     "img": "g_radio50",
+     "frase": "un técnico",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN TALLER: año 1950, en blanco y negro, primer plano de unas manos de hombre que reparan con un desarmador un radio antiguo de tubos sobre una mesa de trabajo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_kismet_discos",
+     "frase": "La llamaron Kismet",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "kismet_wm",
+     "frase": "Antes de vender",
+     "desde": 28.3
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_kismet_1967",
+     "frase": "Y tenía lo que",
+     "mov": "push",
+     "rotulo": "Kismet, 1967"
+    },
+    {
+     "tipo": "E",
+     "img": "g_audifonos",
+     "frase": "escuchaba ahí mismo",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UNA TIENDA DE DISCOS, NO EN UNA CASA: año 1968, una muchacha y un muchacho salvadoreños de pie en una barra de madera, cada uno con un auricular en la oreja, escuchan un disco que gira en un tocadiscos; atrás, estantes con discos de vinilo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "kismet_wm",
+     "frase": "Más de uno oía",
+     "desde": 17
+    },
+    {
+     "tipo": "F",
+     "img": "kismet_metro_anuncio",
+     "frase": "Llegó a tener",
+     "mov": "lento",
+     "rotulo": "Anuncio de Metrokismet, años 70"
+    },
+    {
+     "tipo": "F",
+     "img": "kismet_cierre",
+     "frase": "Cerró un lunes",
+     "mov": "push",
+     "rotulo": "Kismet, 2005"
+    }
+   ],
+   "placa_img": "mg11_kismet_discos",
+   "sonidos": [
+    {
+     "despues": "La llamaron Kismet",
+     "clip": "kismet_wm",
+     "desde": 13,
+     "dur": 6,
+     "rotulo": "Kismet, principios de los 80"
+    }
+   ]
   },
   {
    "id": "04_disco",
@@ -64,7 +666,82 @@
    "titulo": "Discoalmacén",
    "texto": "Y para el lado de la Cuarta Avenida Norte había una tienda con un carro adentro.\n\nEra un Ford Thunderbird rojo, de 1964. Don Ciro González había visto la idea en un almacén de Puerto Rico. Volvió, encontró el carro abandonado en un taller, lo arregló y lo metió a su negocio. Los discos se pagaban ahí, en el carro. Era la caja.\n\nSe llamaba Discoalmacén, abrió en 1975, y se puso un apodo que le quedó: \"La esquina más alegre de San Salvador\". Pasaba uno en el bus, y desde la ventana ya venía cantando.\n\nEn octubre de 2020 cerró. Al Thunderbird se lo llevaron en una grúa, por las mismas calles donde había sonado tanta música. Don Ciro lo miró irse, llorando.",
    "texto_voz": "Y para el lado de la Cuarta Avenida Norte había una tienda con un carro adentro.\n\nEra un Ford Tánderberd rojo, de 1964. Don Ciro González había visto la idea en un almacén de Puerto Rico. Volvió, encontró el carro abandonado en un taller, lo arregló y lo metió a su negocio. Los discos se pagaban ahí, en el carro. Era la caja.\n\nSe llamaba Discoalmacén, abrió en 1975, y se puso un apodo que le quedó: \"La esquina más alegre de San Salvador\". Pasaba uno en el bus, y desde la ventana ya venía cantando.\n\nEn octubre de 2020 cerró. Al Tánderberd se lo llevaron en una grúa, por las mismas calles donde había sonado tanta música. Don Ciro lo miró irse, llorando.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "disco_carro1",
+     "frase": "una tienda con",
+     "mov": "der"
+    },
+    {
+     "tipo": "F",
+     "img": "disco_carro1",
+     "frase": "Era un Ford",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.6
+     ],
+     "c1": [
+      0.65,
+      0.65
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "disco_caja",
+     "frase": "Don Ciro",
+     "mov": "push",
+     "rotulo": "Don Ciro González"
+    },
+    {
+     "tipo": "E",
+     "img": "g_taller",
+     "frase": "encontró el carro",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN TALLER MECÁNICO: año 1975, un carro convertible estadounidense rojo de los años 60, empolvado y sin una llanta, abandonado al fondo de un taller de San Salvador entre repuestos; un señor de camisa blanca lo mira con las manos en la cintura. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "disco_carro2",
+     "frase": "Los discos se pagaban",
+     "mov": "lento",
+     "rotulo": "Discoalmacén"
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "Se llamaba Disco",
+     "desde": 46,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "Pasaba uno",
+     "desde": 271
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "ya venía cantando",
+     "desde": 281
+    },
+    {
+     "tipo": "F",
+     "img": "disco_carro1",
+     "frase": "cerró",
+     "mov": "pull"
+    },
+    {
+     "tipo": "F",
+     "img": "disco_grua",
+     "frase": "se lo llevaron",
+     "mov": "der",
+     "rotulo": "San Salvador, octubre de 2020"
+    }
+   ],
+   "placa_img": "disco_caja"
   },
   {
    "id": "05_arena",
@@ -72,14 +749,211 @@
    "titulo": "La Arena Metropolitana",
    "texto": "En los sesenta, el sábado en la noche, el ruido estaba en el barrio Concepción, cerca de la Esquina de la Muerte. Le decían así por los choques.\n\nEra una carpa grande, con un ring en el medio y hasta mil personas gritando. Ahí peleaban El Olímpico, La Sombra, El Apache, el Águila Migueleña. Y una vez llegó El Santo, el de las películas, e hizo pareja con Tony Jackson contra Gory Casanova y El Bucanero. Ganaron en tres caídas.\n\nEn esos años corría el rumor de que debajo de aquella máscara estaba Pedro Infante. Y siempre había un tío que lo sabía de buena fuente.\n\nEl que no tenía para la entrada la veía por el canal cuatro, narrada por Miguelito Álvarez. Hay quien todavía se acuerda de cómo se despedía: \"Nos vemos el otro sábado, si Dios nos lo permite\".\n\nY el que no tenía televisor pagaba por verla en la tienda, o donde un vecino. Unos se acuerdan de dos centavos. Otros, de cinco. Y a uno le cobraban veinticinco, y los pagaba.\n\nEl final empezó con un pleito que no estaba en el programa. A finales de los sesenta, los luchadores se pelearon con la promotora, se unieron en un sindicato y quisieron llevar la arena ellos solos. No les alcanzó, y un día quitaron la carpa. El año exacto no quedó escrito en ningún lado que hayamos encontrado. Si viviste por la Concepción, contanos cuándo fue, y qué hay ahora ahí.",
    "texto_voz": "En los sesenta, el sábado en la noche, el ruido estaba en el barrio Concepción, cerca de la Esquina de la Muerte. Le decían así por los choques.\n\nEra una carpa grande, con un ring en el medio y hasta mil personas gritando. Ahí peleaban El Olímpico, La Sombra, El Apache, el Águila Migueleña. Y una vez llegó El Santo, el de las películas, e hizo pareja con Toni Yákson contra Gory Casanova y El Bucanero. Ganaron en tres caídas.\n\nEn esos años corría el rumor de que debajo de aquella máscara estaba Pedro Infante. Y siempre había un tío que lo sabía de buena fuente.\n\nEl que no tenía para la entrada la veía por el canal cuatro, narrada por Miguelito Álvarez. Hay quien todavía se acuerda de cómo se despedía: \"Nos vemos el otro sábado, si Dios nos lo permite\".\n\nY el que no tenía televisor pagaba por verla en la tienda, o donde un vecino. Unos se acuerdan de dos centavos. Otros, de cinco. Y a uno le cobraban veinticinco, y los pagaba.\n\nEl final empezó con un pleito que no estaba en el programa. A finales de los sesenta, los luchadores se pelearon con la promotora, se unieron en un sindicato y quisieron llevar la arena ellos solos. No les alcanzó, y un día quitaron la carpa. El año exacto no quedó escrito en ningún lado que hayamos encontrado. Si viviste por la Concepción, contanos cuándo fue, y qué hay ahora ahí.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "mg11_arena_vuelo_color",
+     "frase": "el ruido estaba",
+     "mov": "push",
+     "rotulo": "Arena Metropolitana, San Salvador"
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_esquina_muerte",
+     "frase": "cerca de la Esquina",
+     "mov": "lento",
+     "rotulo": "La Esquina de la Muerte, años 60"
+    },
+    {
+     "tipo": "E",
+     "img": "g_carpa",
+     "frase": "Era una carpa",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1964, de noche, una carpa grande de lona iluminada desde adentro, en un predio de barrio de San Salvador; mucha gente hace fila en la entrada, vendedoras con canastos y un farol en la calle. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_arena_vuelo_bn",
+     "frase": "con un ring",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_arena_afiche",
+     "frase": "Ahí peleaban",
+     "desde": 0,
+     "rotulo": "Cartel de la Arena Metropolitana",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_arena_recortes_3",
+     "frase": "el Águila",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_arena_santo",
+     "frase": "Y una vez llegó",
+     "desde": 0,
+     "rotulo": "El Santo, con Aniceto",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "arena_lucha1",
+     "frase": "contra Gory",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_arena_rec1",
+     "frase": "Ganaron en tres",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "g_rumor",
+     "frase": "En esos años corría",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA TIENDA DE BARRIO: año 1965, tres hombres salvadoreños conversan de noche recostados en el mostrador de una tienda; uno se inclina y habla en voz baja con la mano junto a la boca, los otros dos lo escuchan atentos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_tio",
+     "frase": "Y siempre había un tío",
+     "mov": "push",
+     "prompt": "Año 1965. Un tío salvadoreño de unos 45 años, de bigote, sentado a la mesa, levanta un dedo con aire de saber un secreto; tres sobrinos lo miran con los ojos muy abiertos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_lucha_tv",
+     "frase": "El que no tenía",
+     "mov": "push",
+     "prompt": "Año 1966, de noche. Una familia salvadoreña amontonada en una sala modesta mira un televisor antiguo en blanco y negro que muestra dos siluetas borrosas de luchadores en un ring; un niño de pie levanta los brazos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_arena_mic",
+     "frase": "narrada por",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "g_tele_tienda",
+     "frase": "Y el que no tenía televisor",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA TIENDA DE BARRIO, DE NOCHE: año 1966, seis niños salvadoreños sentados en el suelo y en una banca miran un televisor antiguo en blanco y negro puesto sobre un estante alto; la dueña, detrás del mostrador, los cuida. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_centavos",
+     "frase": "Unos se acuerdan",
+     "mov": "push",
+     "prompt": "Año 1966. Primer plano de la mano abierta de un niño salvadoreño con unas moneditas gastadas sin inscripciones, ofreciéndolas a la mano de una señora; al fondo, desenfocada, la luz azul de un televisor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_arena_l2",
+     "frase": "El final empezó",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "g_sindicato",
+     "frase": "se unieron en",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN GIMNASIO MODESTO: año 1968, seis luchadores salvadoreños fornidos, con ropa de calle, sentados en sillas alrededor de una mesa, discuten serios; al fondo, un costal de boxeo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_predio",
+     "frase": "quitaron la carpa",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1969, por la mañana, un predio vacío en un barrio de San Salvador, con una marca redonda en la tierra, unas estacas y un rollo de lona; un niño lo mira desde la acera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_esquina_muerte",
+     "frase": "Si viviste",
+     "mov": "push"
+    }
+   ],
+   "placa_img": "mg11_arena_vuelo_bn"
   },
   {
    "id": "05_dario",
    "numero": "",
    "titulo": "El cine Darío",
    "texto": "El que prefería una película se iba para la calle Rubén Darío. En el cine Darío las paredes eran color crema, y tenían escritos versos del poeta. Uno los leía mientras se apagaba la luz.\n\nEn el América, en San Esteban, se pagaba según el asiento: butaca o balcón. Y en muchos cines estaba la galera, la parte más barata, con bancas de madera. De ahí venían los chiflidos cuando se cortaba la cinta. En el Popular, alguien pegaba un grito, \"¡Invasión!\", y toda la galera se bajaba en desbandada a los asientos buenos.\n\nEl Darío está cerrado. En el lugar del América hay un edificio de apartamentos.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "mg11_ruben_dario_80s",
+     "frase": "se iba para la",
+     "mov": "push",
+     "rotulo": "Calle Rubén Darío, años 80"
+    },
+    {
+     "tipo": "E",
+     "img": "g_cine_pared",
+     "frase": "las paredes eran",
+     "mov": "der",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE ANTIGUO, NO EN UNA CASA: año 1970, sala de cine elegante con paredes altas color crema con molduras, butacas de madera, lámparas de pared encendidas; unas pocas personas se sientan. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cine_luz",
+     "frase": "Uno los leía",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE ANTIGUO: año 1970, una pareja joven salvadoreña sentada en butacas mira hacia la pared lateral mientras las luces de la sala bajan; ambiente en penumbra. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cartelera",
+     "frase": "En el América",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "g_balcon",
+     "frase": "butaca o balcón",
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE ANTIGUO: año 1972, vista desde el balcón lleno de gente hacia las butacas de abajo y la pantalla iluminada en blanco. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_galera",
+     "frase": "Y en muchos cines",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE POPULAR ANTIGUO: año 1972, muchachos salvadoreños apretados en bancas largas de madera, en la parte más barata de la sala, se ríen y chiflan con los dedos en la boca. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_invasion",
+     "frase": "alguien pegaba un",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE POPULAR ANTIGUO, EN PENUMBRA: año 1972, un montón de muchachos salvadoreños, riéndose, saltan una baranda baja de madera y corren hacia las butacas de adelante. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "centro95",
+     "frase": "El Darío está cerrado",
+     "desde": 28,
+     "rotulo": "San Salvador, 1995"
+    },
+    {
+     "tipo": "A",
+     "clip": "centro95",
+     "frase": "En el lugar del",
+     "desde": 44
+    }
+   ],
+   "placa_img": "mg11_ruben_dario_80s"
   },
   {
    "id": "06_ruben",
@@ -87,14 +961,223 @@
    "titulo": "El edificio Rubén Darío",
    "texto": "Todo eso quedaba en unas pocas cuadras. Y en esas mismas cuadras había un edificio de cinco pisos donde uno entraba por una cosa y salía con tres.\n\nEn el Rubén Darío había una joyería, una venta de cosméticos y una clínica dental. En la azotea, una cafetería que se llamaba El Caminante.\n\nDetrás de la Catedral estaba el Gran Hotel San Salvador, abierto en 1964. Abajo tenía el café Skandia, donde la gente se citaba a tomar el té, y al lado el Don Quijote.\n\nEl diez de octubre de 1986 era viernes. Faltaban unos minutos para el mediodía. La tierra se movió unos diez segundos.\n\nEsto es lo que estaban viendo los de las góndolas.\n\nEl Rubén Darío, que ya venía dañado desde el terremoto de 1965, se cayó con la gente adentro. El Gran Hotel quedó destruido.\n\nAllá en el cerro, la encargada, la señora Norma Bonilla, no quiso mover las góndolas a ciegas. Pidió ayuda a la Fuerza Aérea, y un helicóptero fue revisando los cables. Cuando estuvieron seguros de que nada se había roto, encendieron la planta de emergencia. Entre los que bajaron venía un senador de Nuevo México con su señora. Bajaron todos, y sin un rasguño.\n\nPero la ciudad de la que habían subido ya no era la misma.\n\nEn los días que siguieron, la gente sacó piedras con las manos. Muchos no volvieron a la casa. Si perdiste a alguien ese viernes, aquí también se le recuerda.\n\nDonde estaba el hotel, hoy está la Plaza España. Donde estaba el Rubén Darío quedó un centro comercial de un solo piso.",
    "texto_voz": "Todo eso quedaba en unas pocas cuadras. Y en esas mismas cuadras había un edificio de cinco pisos donde uno entraba por una cosa y salía con tres.\n\nEn el Rubén Darío había una joyería, una venta de cosméticos y una clínica dental. En la azotea, una cafetería que se llamaba El Caminante.\n\nDetrás de la Catedral estaba el Gran Hotel San Salvador, abierto en 1964. Abajo tenía el café Escandia, donde la gente se citaba a tomar el té, y al lado el Don Quijote.\n\nEl diez de octubre de 1986 era viernes. Faltaban unos minutos para el mediodía. La tierra se movió unos diez segundos.\n\nEsto es lo que estaban viendo los de las góndolas.\n\nEl Rubén Darío, que ya venía dañado desde el terremoto de 1965, se cayó con la gente adentro. El Gran Hotel quedó destruido.\n\nAllá en el cerro, la encargada, la señora Norma Bonilla, no quiso mover las góndolas a ciegas. Pidió ayuda a la Fuerza Aérea, y un helicóptero fue revisando los cables. Cuando estuvieron seguros de que nada se había roto, encendieron la planta de emergencia. Entre los que bajaron venía un senador de Nuevo México con su señora. Bajaron todos, y sin un rasguño.\n\nPero la ciudad de la que habían subido ya no era la misma.\n\nEn los días que siguieron, la gente sacó piedras con las manos. Muchos no volvieron a la casa. Si perdiste a alguien ese viernes, aquí también se le recuerda.\n\nDonde estaba el hotel, hoy está la Plaza España. Donde estaba el Rubén Darío quedó un centro comercial de un solo piso.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "rd_antes",
+     "frase": "Y en esas mismas",
+     "mov": "push",
+     "rotulo": "Edificio Rubén Darío"
+    },
+    {
+     "tipo": "E",
+     "img": "g_joyeria",
+     "frase": "una joyería",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN LOCAL COMERCIAL: año 1984, una vendedora salvadoreña muestra un anillo a una señora sobre una vitrina de joyería iluminada; detrás, frascos de perfume y cosméticos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_azotea",
+     "frase": "En la azotea",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA AZOTEA: año 1984, cafetería sencilla en la terraza de un edificio de cinco pisos del centro de San Salvador, mesas pequeñas con tazas de café, gente salvadoreña que conversa; al fondo, techos y el volcán. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ghpostal",
+     "frase": "Detrás de la",
+     "desde": 0,
+     "rotulo": "Gran Hotel San Salvador",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "gh_skandia",
+     "frase": "Abajo tenía",
+     "mov": "lento",
+     "rotulo": "Café Skandia"
+    },
+    {
+     "tipo": "E",
+     "img": "g_viernes",
+     "frase": "era viernes",
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: octubre de 1986, mediodía soleado, calle comercial del centro de San Salvador llena de gente salvadoreña que camina, oficinistas, estudiantes de uniforme y vendedoras; ambiente normal y tranquilo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "diario_calle",
+     "frase": "La tierra se movió",
+     "desde": 0.2,
+     "rotulo": "El Diario de Hoy, octubre de 1986"
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Esto es lo que",
+     "desde": 83
+    },
+    {
+     "tipo": "A",
+     "clip": "rd86a",
+     "frase": "El Rubén Darío, que",
+     "desde": 0.2,
+     "rotulo": "Edificio Rubén Darío, octubre de 1986"
+    },
+    {
+     "tipo": "F",
+     "img": "rd_1986",
+     "frase": "se cayó con",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_gh86",
+     "frase": "El Gran Hotel quedó",
+     "desde": 0,
+     "rotulo": "Gran Hotel San Salvador, octubre de 1986",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "tel96",
+     "frase": "Allá en el",
+     "desde": 6
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_letrero",
+     "frase": "no quiso mover",
+     "desde": 34
+    },
+    {
+     "tipo": "E",
+     "img": "g_helicoptero",
+     "frase": "Pidió ayuda",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE: octubre de 1986, un helicóptero vuela despacio junto a los cables y a una torre blanca de teleférico en la ladera verde de un cerro; góndolas rojas pequeñas detenidas en el cable. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "encendieron la planta",
+     "desde": 52
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_letrero",
+     "frase": "Entre los que",
+     "desde": 19
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_letrero",
+     "frase": "Bajaron todos",
+     "desde": 27
+    },
+    {
+     "tipo": "A",
+     "clip": "rd86b",
+     "frase": "Pero la ciudad de",
+     "desde": 0
+    },
+    {
+     "tipo": "F",
+     "img": "rd_1986",
+     "frase": "la gente sacó",
+     "mov": "der"
+    },
+    {
+     "tipo": "E",
+     "img": "g_vela_flor",
+     "frase": "Muchos no volvieron",
+     "mov": "lento",
+     "prompt": "Primer plano de una vela blanca encendida y unas flores blancas sencillas sobre una acera de cemento, al anochecer; fondo oscuro desenfocado, tono sereno y respetuoso. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "centro95",
+     "frase": "Donde estaba el hotel",
+     "desde": 14,
+     "rotulo": "San Salvador, 1995"
+    },
+    {
+     "tipo": "A",
+     "clip": "centro95",
+     "frase": "Donde estaba el Rubén",
+     "desde": 20
+    }
+   ],
+   "placa_img": "rd_antes"
   },
   {
    "id": "07_autopista",
    "numero": "",
    "titulo": "La Autopista",
    "texto": "La ciudad, mientras tanto, ya venía creciendo para otro lado, para el bulevar de Los Héroes.\n\nAhí, desde 1967, un cipote de siete años podía manejar. Se llamaba la Autopista Infantil, la puso Ernesto Saca con su papá y sus hermanos, y tenía una pista de carritos y motos eléctricas. Se echaba una moneda de veinticinco centavos, y uno manejaba en serio hasta que el carrito se paraba solo.\n\nEn 1988 le cambiaron el nombre a El Mundo Feliz, y ahí celebraron el cumpleaños los hijos de aquellos primeros choferes. El último día fue un domingo, el diecisiete de enero de 2016.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "mg11_bulevar_90s",
+     "frase": "para el bulevar",
+     "mov": "push",
+     "rotulo": "Bulevar de Los Héroes, años 90"
+    },
+    {
+     "tipo": "E",
+     "img": "g_carritos67",
+     "frase": "un cipote de siete",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA PISTA INFANTIL AL AIRE LIBRE: año 1968, un niño salvadoreño de unos 7 años maneja muy serio un carrito eléctrico rojo en una pista pequeña de cemento con curvas; otros niños esperan detrás de una baranda. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "mf_foto",
+     "frase": "Se llamaba la",
+     "desde": 0
+    },
+    {
+     "tipo": "F",
+     "img": "mf_carritos",
+     "frase": "y tenía una pista",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "mf_token",
+     "frase": "Se echaba una",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "g_carrito_cerca",
+     "frase": "y uno manejaba",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA PISTA INFANTIL AL AIRE LIBRE: año 1970, primer plano de una niña salvadoreña de unos 7 años con las dos manos en el timón de un carrito eléctrico, riéndose, con el pelo al viento. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_mundo_feliz_noche",
+     "frase": "le cambiaron el",
+     "mov": "push",
+     "rotulo": "El Mundo Feliz"
+    },
+    {
+     "tipo": "F",
+     "img": "mf_avioncitos",
+     "frase": "celebraron el",
+     "mov": "der"
+    },
+    {
+     "tipo": "A",
+     "clip": "mundofeliz16",
+     "frase": "El último día",
+     "desde": 10,
+     "rotulo": "El Mundo Feliz, enero de 2016"
+    }
+   ],
+   "placa_img": "mf_rotulo_noche"
   },
   {
    "id": "07_sears",
@@ -102,35 +1185,339 @@
    "titulo": "El Sears de Metrocentro",
    "texto": "En el mismo bulevar, en noviembre de 1975, el parqueo de Metrocentro se llenó de gente mirando para arriba.\n\nVenía un helicóptero. Y adentro venía Santa Claus.\n\nFue una idea del almacén Sears. Santa bajaba, repartía dulces y saludaba a los que alcanzaba. En los brazos del papá había niños que gritaban de alegría, y otros que gritaban de miedo.\n\nLa costumbre siguió, y otros centros comerciales la copiaron. Aquel Sears de Metrocentro es el que ya no está.",
    "texto_voz": "En el mismo bulevar, en noviembre de 1975, el parqueo de Metrocentro se llenó de gente mirando para arriba.\n\nVenía un helicóptero. Y adentro venía Santa Claus.\n\nFue una idea del almacén Sirs. Santa bajaba, repartía dulces y saludaba a los que alcanzaba. En los brazos del papá había niños que gritaban de alegría, y otros que gritaban de miedo.\n\nLa costumbre siguió, y otros centros comerciales la copiaron. Aquel Sirs de Metrocentro es el que ya no está.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "metro_fachada70",
+     "frase": "el parqueo de",
+     "mov": "push",
+     "rotulo": "Metrocentro, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "g_miran",
+     "frase": "mirando para arriba",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PARQUEO AL AIRE LIBRE: noviembre de 1975, mucha gente salvadoreña, papás con niños en hombros, mira hacia el cielo tapándose el sol con la mano y sonríe. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "sears_helicoptero",
+     "frase": "Venía un helicóptero",
+     "mov": "push",
+     "rotulo": "Metrocentro, San Salvador"
+    },
+    {
+     "tipo": "E",
+     "img": "g_santa_heli",
+     "frase": "Y adentro venía",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE: año 1975, un hombre disfrazado de Santa Claus, con barba blanca, saluda desde la puerta abierta de un helicóptero pequeño que baja sobre un parqueo; cielo celeste. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "sears_inaug",
+     "frase": "Fue una idea",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_santa_afiche",
+     "frase": "Santa bajaba",
+     "desde": 0,
+     "rotulo": "Anuncio de la llegada de Santa",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "g_nino_santa",
+     "frase": "En los brazos",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PARQUEO AL AIRE LIBRE: diciembre de 1976, un papá salvadoreño sostiene en brazos a un niño pequeño que llora asustado frente a un Santa Claus que le ofrece un dulce; al lado, una niña se ríe feliz. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_bulevar_90s",
+     "frase": "La costumbre siguió",
+     "mov": "der"
+    },
+    {
+     "tipo": "F",
+     "img": "sears_dibujo",
+     "frase": "Aquel Sears",
+     "mov": "lento"
+    }
+   ],
+   "placa_img": "sears_dibujo"
   },
   {
    "id": "07_rancho",
    "numero": "",
    "titulo": "Rancho Alegre",
    "texto": "Y al cruzar, en Metrosur, estaba el ranchón. El rótulo decía Rancho Alegre, y al principio las mesas y las bancas eran de troncos. Las muchachas del colegio llegaban a hacer tareas. O eso decían en la casa. Más de un matrimonio empezó en esas mesas.\n\nEn 2003 lo hicieron más pequeño, y en octubre de 2008 lo botaron.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "rancho_rotulo",
+     "frase": "El rótulo decía",
+     "mov": "lento",
+     "rotulo": "Rancho Alegre"
+    },
+    {
+     "tipo": "E",
+     "img": "g_troncos",
+     "frase": "las mesas y",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN RANCHÓN ABIERTO DE COMIDA, NO EN UNA CASA: año 1975, ranchón grande de techo alto con vigas de madera, mesas y bancas hechas de troncos gruesos, familias salvadoreñas comiendo pupusas y tomando gaseosa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_colegialas",
+     "frase": "Las muchachas del",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN RANCHÓN ABIERTO DE COMIDA: año 1980, tres estudiantes salvadoreñas de unos 17 años, con uniforme de colegio de falda larga azul, sentadas con cuadernos en una mesa de madera, se ríen de algo que cuenta una de ellas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_pareja_rancho",
+     "frase": "Más de un matrimonio",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN RANCHÓN ABIERTO DE COMIDA: año 1980, una pareja salvadoreña de unos 25 años conversa y se sonríe, sentada frente a frente en una mesa de madera con dos vasos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "rancho_interior",
+     "frase": "lo hicieron más",
+     "mov": "der",
+     "rotulo": "Rancho Alegre"
+    }
+   ],
+   "placa_img": "rancho_rotulo"
   },
   {
    "id": "08_caribe",
    "numero": "",
    "titulo": "El cine Caribe",
    "texto": "Siguiendo para arriba, frente al Salvador del Mundo, estaba el cine elegante. El Caribe abrió en abril de 1957, con \"Anastasia\". Tenía aire acondicionado, y tenía algo que hoy suena a mentira.\n\nSi a uno lo llamaban por teléfono a la casa y era urgente, la familia podía llamar al cine. Y en plena película, en una esquina de la pantalla, salía su nombre.\n\nImaginate la sala entera leyendo quién era, y viendo quién se paraba.\n\nUna persona cuenta que ahí cumplió ocho años, en 1977, y que su regalo fue ver La guerra de las galaxias.\n\nCerró a finales de los ochenta, volvió con cinco salas pequeñas, y después lo demolieron. En ese lugar ahora venden hamburguesas.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "mg11_caribe_1957",
+     "frase": "estaba el cine",
+     "mov": "push",
+     "rotulo": "Cine Caribe, 1957"
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_caribe_1966",
+     "frase": "Tenía aire",
+     "mov": "der",
+     "rotulo": "Cine Caribe, 1966"
+    },
+    {
+     "tipo": "E",
+     "img": "g_telefono",
+     "frase": "Si a uno lo",
+     "mov": "push",
+     "prompt": "Año 1968. Una señora salvadoreña preocupada habla por un teléfono negro de disco en la sala de su casa, con la mano en el pecho. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_pantalla",
+     "frase": "Y en plena película",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE ELEGANTE, VISTA DESDE ATRÁS: año 1968, siluetas del público en las butacas frente a una pantalla grande con la escena de un paisaje; en la esquina de abajo de la pantalla, un recuadro luminoso blanco vacío. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_se_para",
+     "frase": "Imaginate la sala",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE ELEGANTE, EN PENUMBRA: año 1968, un hombre salvadoreño de saco se levanta apenado de su butaca en medio de la fila; todos los demás espectadores se vuelven a verlo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_cumple_cine",
+     "frase": "Una persona cuenta",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE: año 1977, un niño salvadoreño de 8 años sentado en una butaca, con la cara iluminada por la pantalla y los ojos muy abiertos, sostiene una bolsa de palomitas; a la par, su papá sonríe. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_caribe_1966",
+     "frase": "Cerró a finales",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.4
+     ],
+     "c1": [
+      0.7,
+      0.4
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "centro95",
+     "frase": "En ese lugar",
+     "desde": 50
+    }
+   ],
+   "placa_img": "mg11_caribe_1966"
   },
   {
    "id": "08_plaza",
    "numero": "",
    "titulo": "Plaza Alegre",
    "texto": "Y más arriba, en el Paseo Escalón, estaba el tobogán.\n\nEn otro video la pusimos en el lugar equivocado, y ustedes nos corrigieron. Tenían razón. Plaza Alegre estaba en el Paseo General Escalón, donde hoy está el centro comercial El Paseo.\n\nSe subía por unas gradas larguísimas, con un saco en la mano. Arriba había que escoger carril, y todos sabían el secreto: el que más brillaba era el más rápido. Uno se sentaba en el saco, y el de atrás lo empujaba antes de que estuviera listo.\n\nEran unos segundos. Y a hacer la fila otra vez, con los codos raspados.\n\nEn enero de 1976, su anuncio en el periódico decía: \"Donde todo es diversión\". En la Semana Santa de 1999, una mamá todavía les tomaba fotos a sus hijos bajando por ahí. Cuatro años después, en ese terreno abrió El Paseo.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "plaza_tobogan2",
+     "frase": "estaba el tobogán",
+     "mov": "baja",
+     "rotulo": "Plaza Alegre"
+    },
+    {
+     "tipo": "F",
+     "img": "plaza_entrada",
+     "frase": "En otro video",
+     "mov": "der",
+     "rotulo": "La entrada de Plaza Alegre"
+    },
+    {
+     "tipo": "F",
+     "img": "plaza_tobogan1",
+     "frase": "Plaza Alegre estaba",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "g_gradas",
+     "frase": "Se subía por",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PARQUE DE DIVERSIONES AL AIRE LIBRE: año 1980, niños salvadoreños suben por unas gradas larguísimas de cemento en la ladera de un cerro, cada uno con un saco de yute en la mano; a la par, un tobogán ancho de carriles. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "plaza_tobogan2",
+     "frase": "Arriba había que",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "g_empujon",
+     "frase": "Uno se sentaba",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN LO ALTO DE UN TOBOGÁN GIGANTE AL AIRE LIBRE: año 1980, un niño salvadoreño sentado sobre un saco de yute al borde del tobogán, con cara de susto y risa, mientras otro niño lo empuja por la espalda. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "plaza_tobogan1",
+     "frase": "Eran unos segundos",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "g_fila",
+     "frase": "Y a hacer",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PARQUE DE DIVERSIONES AL AIRE LIBRE: año 1980, fila de niños salvadoreños con sacos de yute al hombro, sudados y riéndose; uno se mira el codo raspado. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_periodico",
+     "frase": "su anuncio en",
+     "mov": "push",
+     "prompt": "Año 1976, domingo por la mañana. Un papá salvadoreño lee el periódico abierto en la mesa del desayuno, visto desde atrás del periódico, y su hijo se asoma emocionado sobre su hombro. Las páginas del periódico salen borrosas e ilegibles. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "plaza_tobogan1",
+     "frase": "una mamá todavía",
+     "mov": "sube"
+    },
+    {
+     "tipo": "F",
+     "img": "plaza_entrada",
+     "frase": "en ese terreno",
+     "mov": "push",
+     "rotulo": "Antes de la demolición"
+    }
+   ],
+   "placa_img": "plaza_tobogan2"
   },
   {
    "id": "09_tren",
    "numero": "",
    "titulo": "El tren",
    "texto": "Al final del domingo, el que venía de afuera se regresaba. Y durante muchos años se regresó en tren.\n\nDesde los años cuarenta corrían unos carros con motor, plateados, a unos sesenta kilómetros por hora. Les decían las balas de plata. O \"La Bala\", nada más.\n\nAlguien de San Vicente recuerda la estación: pan de maíz, café caliente, y las gallinas viajando con los pasajeros. Cuando sonaba el pito, todo el pueblo corría. Unos a subirse, y otros solo a ver quién llegaba.\n\nEl servicio de pasajeros terminó en octubre de 2002. Volvió en 2007, solo entre San Salvador y Apopa. De ciento cuarenta y una estaciones, un estudio de 2015 encontró dieciocho en pie.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "se regresaba",
+     "desde": 256
+    },
+    {
+     "tipo": "F",
+     "img": "tren_color",
+     "frase": "Y durante muchos",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "tren_bala",
+     "frase": "Desde los años",
+     "mov": "der",
+     "rotulo": "La Bala"
+    },
+    {
+     "tipo": "F",
+     "img": "tren_estacion",
+     "frase": "Alguien de San Vicente",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "g_estacion",
+     "frase": "pan de maíz",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN EL ANDÉN DE UNA ESTACIÓN DE TREN DE PUEBLO: año 1965, vendedoras salvadoreñas con canastos de pan y jarros de café atienden a pasajeros junto a un vagón; una señora lleva una gallina viva bajo el brazo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_corre",
+     "frase": "Cuando sonaba el pito",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PUEBLO JUNTO A LA LÍNEA DEL TREN: año 1965, niños y adultos salvadoreños corren alegres por una calle hacia la estación mientras un tren pequeño se acerca echando humo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "F",
+     "img": "tren_puente",
+     "frase": "El servicio de",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "tren_apopa",
+     "frase": "Volvió en",
+     "desde": 41
+    },
+    {
+     "tipo": "A",
+     "clip": "tren_apopa",
+     "frase": "San Salvador y Apopa",
+     "desde": 7
+    },
+    {
+     "tipo": "F",
+     "img": "tren_lagartos",
+     "frase": "un estudio de",
+     "mov": "push"
+    }
+   ],
+   "placa_img": "tren_estacion"
   },
   {
    "id": "09_ilopango",
@@ -138,19 +1525,289 @@
    "titulo": "El aeropuerto de Ilopango",
    "texto": "Pero hubo otra despedida, y esa era más larga.\n\nEl veintiocho de abril de 1964 bajó en Ilopango el primer jet comercial, un Boeing 707 de Pan American. Más de cinco mil personas fueron a verlo. Casi todos llegaron solo a ver el avión.\n\nUna columnista recuerda que había un restaurante redondo, desde donde se miraban los despegues.\n\nDespués, a ese mismo aeropuerto llegaba la familia completa en un pick-up, para despedir a uno solo. Con la ropa nueva. Con la maleta amarrada.\n\nEn un comentario, alguien dejó escrita la fecha exacta: el veinticuatro de agosto de 1974, dos hermanos, de catorce y trece años, se subieron a un avión de TACA rumbo a Chicago. Han pasado más de cincuenta años, y todavía se acuerda del día.\n\nEn enero de 1980 abrió el aeropuerto de Comalapa, y los vuelos internacionales se fueron para allá. La pista de Ilopango sigue ahí. Los que ya no están son los que se quedaban viendo el avión hasta que era un puntito.\n\nSi ese puntito eras vos, escribí tu fecha abajo. Aunque sea solo el año.",
    "texto_voz": "Pero hubo otra despedida, y esa era más larga.\n\nEl veintiocho de abril de 1964 bajó en Ilopango el primer jet comercial, un Bóing setecientos siete de Pan Américan. Más de cinco mil personas fueron a verlo. Casi todos llegaron solo a ver el avión.\n\nUna columnista recuerda que había un restaurante redondo, desde donde se miraban los despegues.\n\nDespués, a ese mismo aeropuerto llegaba la familia completa en un picap, para despedir a uno solo. Con la ropa nueva. Con la maleta amarrada.\n\nEn un comentario, alguien dejó escrita la fecha exacta: el veinticuatro de agosto de 1974, dos hermanos, de catorce y trece años, se subieron a un avión de TACA rumbo a Chicago. Han pasado más de cincuenta años, y todavía se acuerda del día.\n\nEn enero de 1980 abrió el aeropuerto de Comalapa, y los vuelos internacionales se fueron para allá. La pista de Ilopango sigue ahí. Los que ya no están son los que se quedaban viendo el avión hasta que era un puntito.\n\nSi ese puntito eras vos, escribí tu fecha abajo. Aunque sea solo el año.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "ilo_terminal",
+     "frase": "bajó en Ilopango",
+     "mov": "push",
+     "rotulo": "Aeropuerto de Ilopango"
+    },
+    {
+     "tipo": "F",
+     "img": "ilo_multitud64",
+     "frase": "Más de",
+     "mov": "lento",
+     "rotulo": "Ilopango, 28 de abril de 1964"
+    },
+    {
+     "tipo": "F",
+     "img": "ilo_pareja",
+     "frase": "Una columnista",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "ilopango70",
+     "frase": "desde donde se",
+     "desde": 0.6,
+     "rotulo": "Ilopango, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "g_pickup",
+     "frase": "Después, a ese",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CARRETERA: año 1974, una familia salvadoreña grande viaja en la cama de un pick-up viejo, vestida con ropa de domingo; en medio, un muchacho de camisa nueva con una maleta amarrada con lazo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_maleta",
+     "frase": "Con la ropa nueva",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN LA ENTRADA DE UN AEROPUERTO PEQUEÑO: año 1974, primer plano de una maleta de cartón amarrada con lazo junto a los zapatos recién lustrados de un muchacho y los de su mamá. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_hermanos",
+     "frase": "En un comentario",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN LA PISTA DE UN AEROPUERTO: agosto de 1974, dos hermanos salvadoreños de 14 y 13 años, vistos de espaldas, con saco y una maleta pequeña cada uno, caminan hacia la escalerilla de un avión blanco de los años 70. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "H",
+     "img": "g_hoy",
+     "frase": "Han pasado más",
+     "mov": "push",
+     "prompt": "Un señor salvadoreño de unos 64 años, de pie junto a una ventana en su casa de Chicago, mira la nieve caer con una sonrisa leve y nostálgica; taza de café en la mano. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "taca80",
+     "frase": "abrió el aeropuerto",
+     "desde": 47
+    },
+    {
+     "tipo": "A",
+     "clip": "ilopango70",
+     "frase": "La pista de",
+     "desde": 0.8
+    },
+    {
+     "tipo": "E",
+     "img": "g_terraza",
+     "frase": "Los que ya no",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN LA TERRAZA DE UN AEROPUERTO PEQUEÑO: año 1974, una familia salvadoreña vista de espaldas, abuela, papás y niños, apoyada en la baranda, levanta la mano para despedir a un avión que ya va en el aire, chiquito, sobre las montañas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "g_puntito",
+     "frase": "Si ese puntito",
+     "mov": "lento",
+     "prompt": "ESTA FOTO ES DEL CIELO: año 1974, un avión de pasajeros muy lejano, casi un punto, en un cielo de atardecer enorme sobre las montañas y el lago; mucho espacio vacío. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "placa_img": "ilo_taca",
+   "sonidos": [
+    {
+     "despues": "se miraban los despegues",
+     "clip": "taca80",
+     "desde": 60,
+     "dur": 5,
+     "rotulo": "Comercial de TACA, años 80"
+    }
+   ]
   },
   {
    "id": "10_subida",
    "numero": "",
    "titulo": "Teleférico de San Jacinto",
    "texto": "Y ahora sí, volvamos al cerro.\n\nA finales de los ochenta, entre la guerra y los daños del terremoto, las góndolas dejaron de subir. En 1996 volvieron, y por unos años los que habían ido de niños llevaron a los suyos.\n\nEsta familia lo grabó en agosto de 1999. No sabían que quedaba tan poco. En 2001 vinieron los dos terremotos, y el Reino del Pájaro y la Nube cerró para siempre. Después lo embargaron por deudas.\n\nHoy se puede subir a pie, o en carro. Quedan los quioscos de techo de punta, con el monte metido adentro. El gusanito, entre las hojas. Los carros chocones, donde los dejaron. En San Salvador están construyendo otro teleférico, pero ese es para ir a trabajar.\n\nPero uno se para en la orilla, y la vista es la misma. Para un lado, el centro y la Catedral. Para el otro, el lago. Falta la carpa de la Concepción, falta el tobogán, falta la Milagrosa con las luces encendidas. Y el que estuvo ahí los puede señalar con el dedo, uno por uno.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "tel_gondola_cerro",
+     "frase": "entre la guerra",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "tel96",
+     "frase": "volvieron, y por",
+     "desde": 49
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_entrada",
+     "frase": "los que habían ido",
+     "desde": 28
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_familia",
+     "frase": "Esta familia lo",
+     "desde": 9
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_trencito",
+     "frase": "No sabían que",
+     "desde": 15
+    },
+    {
+     "tipo": "F",
+     "img": "tel_ruina_gondolas",
+     "frase": "vinieron los dos",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_letrero",
+     "frase": "y el Reino del",
+     "desde": 3.6
+    },
+    {
+     "tipo": "F",
+     "img": "tel_ruina_tren",
+     "frase": "Después lo embargaron",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "tel_ruina_quioscos",
+     "frase": "Hoy se puede",
+     "mov": "push",
+     "rotulo": "Exteleférico de San Jacinto, después del cierre"
+    },
+    {
+     "tipo": "F",
+     "img": "tel_ruina_gusano",
+     "frase": "El gusanito",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "tel_ruina_chocones",
+     "frase": "Los carros chocones",
+     "mov": "der"
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_vista",
+     "frase": "están construyendo",
+     "desde": 5
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Pero uno se para",
+     "desde": 41
+    },
+    {
+     "tipo": "A",
+     "clip": "centro95",
+     "frase": "el centro y la",
+     "desde": 1
+    },
+    {
+     "tipo": "A",
+     "clip": "ilopango70",
+     "frase": "Para el otro",
+     "desde": 18.2
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_arena_vuelo_color",
+     "frase": "Falta la carpa",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "plaza_tobogan2",
+     "frase": "falta el tobogán",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "milagrosa_edificio",
+     "frase": "falta la Milagrosa",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Y el que estuvo",
+     "desde": 44
+    }
+   ],
+   "placa_img": "tel_quioscos2",
+   "sonidos": [
+    {
+     "despues": "llevaron a los suyos",
+     "clip": "t99_familia",
+     "desde": 8,
+     "dur": 5,
+     "rotulo": "Agosto de 1999"
+    }
+   ]
   },
   {
    "id": "11_cierre",
    "texto": "Los edificios se cayeron, los vendieron o los botaron. Lo que se hacía adentro todavía lo sabés vos. Contáselo a alguien esta semana.\n\n¿A cuál volverías una tarde, si se pudiera? Escribilo aquí abajo, con el nombre del que iría con vos.\n\nY cuando volvía la luz, la góndola arrancaba otra vez.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "rd_antes",
+     "frase": null,
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "rancho_rotulo",
+     "frase": "los vendieron",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "mg11_familia_centro",
+     "frase": "Lo que se hacía",
+     "mov": "push"
+    },
+    {
+     "tipo": "H",
+     "img": "g_abuelo",
+     "frase": "Contáselo a alguien",
+     "mov": "push",
+     "prompt": "Un abuelo salvadoreño de unos 70 años, en una sala actual, le muestra una foto vieja a su nieta de unos 10 años; los dos se ríen. Luz cálida de tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_trencito",
+     "frase": "A cuál volverías",
+     "desde": 22
+    },
+    {
+     "tipo": "A",
+     "clip": "t99_plaza",
+     "frase": "Escribilo aquí",
+     "desde": 42
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Y cuando volvía",
+     "desde": 65
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "que iría con vos",
+     "clip": "gondolas77",
+     "desde": 50,
+     "dur": 5
+    }
+   ]
   }
  ]
 }
