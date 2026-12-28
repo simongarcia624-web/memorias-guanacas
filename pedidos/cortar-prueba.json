@@ -1,0 +1,1 @@
+{"tipo":"cortar","video":"00-prueba","clips":[{"de":"n2.mp4","nombre":"corte_a","crop":"1916:1078:0:0","desde":3,"dur":3,"limpiar":true},{"de":"n3.mp4","nombre":"corte_b","desde":4,"dur":3}]}

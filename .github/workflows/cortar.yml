@@ -1,0 +1,50 @@
+name: Cortar clips
+# Pedido: {"tipo":"cortar","video":"<id>","clips":[{"de":"t1_tel99.mp4","nombre":"t99_entrada","crop":"1570:1064:168:4","alto":720,"desde":0,"dur":50,"limpiar":true}, ...]}
+# Los originales grabados con OBS se suben antes a medios/<id>/crudo/ (< 100 MB cada uno). Una máquina por clip.
+on:
+  push:
+    branches: [main]
+    paths: ["pedidos/cortar-*.json"]
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      video: ${{ steps.p.outputs.video }}
+      n: ${{ steps.p.outputs.n }}
+      pedido: ${{ steps.p.outputs.pedido }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - id: p
+        run: |
+          P=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'pedidos/cortar-*.json' | head -1); [ -n "$P" ] || P=$(ls pedidos/cortar-*.json | head -1)
+          python3 -c "import json,sys;p=json.load(open(sys.argv[1]));print('video='+p['video']);print('pedido='+sys.argv[1]);print('n='+json.dumps(list(range(len(p['clips'])))))" "$P" >> "$GITHUB_OUTPUT"
+  corte:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        i: ${{ fromJSON(needs.plan.outputs.n) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for i in 1 2 3 4; do timeout -k 5 90 bash -c "sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg" && break; sudo pkill apt-get || true; done
+          timeout 120 pip install -q numpy opencv-python-headless
+          python herramientas/rapido/cortar.py "${{ needs.plan.outputs.pedido }}" ${{ matrix.i }}
+          bash herramientas/ci/medios_subir.sh "${{ needs.plan.outputs.video }}" "Corte ${{ matrix.i }}"
+  cerrar:
+    needs: [plan, corte]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash herramientas/ci/pedido_hecho.sh "${{ needs.plan.outputs.pedido }}"

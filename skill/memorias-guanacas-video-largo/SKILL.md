@@ -77,6 +77,18 @@ Marcá cada etapa en la lista de tareas. Entre corchetes, el archivo con el deta
 9. **Publicación y difusión**: programado ~1 h después de subir (procesado HD), tarde/noche de El Salvador; responder comentarios; enlace en grupos de Facebook salvadoreños (2–3 por día); "Probar y comparar" recién a los 3–4 días.
 10. **Después**: anotá en `videos/<id>/pedidos_publico.md` las correcciones y los pedidos de los comentarios (insumo del próximo tema y de una posible parte 2).
 
+## Fórmula rápida (video 11: seguila en este orden)
+La prueba del 11 tardó 1 h por errores evitables; el video entero, desde el OK de Simon, unos 40 min. Para que no vuelva a pasar:
+1. **Apenas aprueba el guion**: `video.json` con los textos y voz ×3 (~10 min) **y** la lista de clips completa para OBS. Todo clip que suena en el guion tiene que estar en `lista.txt`; compará una cosa con la otra antes de pedirle que grabe.
+2. **Clips**: hoja con `herramientas/rapido/hojas_clips.py` (escribe el segundo exacto; la de `fps=` de ffmpeg corre los tiempos un paso y arruina todos los `desde`). Los primeros 3 s de cada grabación tienen el título y el ícono de pausa de YouTube: no usarlos. Cortes en máquinas de GitHub con `pedidos/cortar-*.json` (`"limpiar": true` en VHS), no en local: acá tardaron 12 min.
+3. **Tomas en un `tomas.py`** con funciones cortas (clip, foto, imagen); un recorte de diario o foto filmada va como foto fija (`F`), nunca como clip de 1–3 s estirado. Fotos verticales: clip quieto con `marco`.
+4. **Imágenes**: un solo pedido (12 máquinas). El freno es el límite por minuto de Google: si faltan pocas, reemplazalas por archivo y seguí. Escenas que no son en una casa: `"prefijo": "X"`.
+5. **Antes de cualquier render**: `anclas.py` (todas las tomas de voz), `hojas_tomas.py` (todo el video ya montado; 2 min) y mirar cada hoja. Comprobá que `git status -sb` de `medios` no diga "ahead": un push fallido hizo renderizar un clip viejo.
+6. **Render en 20 máquinas** (`"partes":20`). La preparación se corta y se reintenta sola si se cuelga. Mientras corre: miniaturas, capítulos y textos.
+7. **Después**: `ruido.py` y `franjas.py` sobre `vista_previa.mp4`, más una hoja cada 3 s. Recién ahí avisarle a Simon.
+8. Una espera de más de 5 min sin avance se mira job por job (`actions/runs/<id>/jobs`), no se sigue esperando.
+- `"numero": ""` en una sección = placa solo con el nombre (videos sin cuenta regresiva). Los rótulos ahora también se ven en las fotos `F`.
+
 ## Agentes en paralelo: lo mínimo (cada agente gasta el uso de Simon)
 En el 05 se lanzaron ~20 agentes y Simon se quedó sin uso. Regla: **por defecto, cero agentes**; hacé vos la investigación con búsquedas y lecturas puntuales. La calidad no baja: lo que se recorta es lo repetido. Agentes solo donde rinden, y así:
 1. **Máximo 2 agentes en todo el video**: uno de investigación (paso 2, el frente más pesado de fuentes escritas: diarios, PDFs, libros) y uno de verificación del guion (paso 4, datos frase por frase contra las fuentes; es el que más vale: en el 05 encontró 6 errores reales). La lectura "como el público" la hacés vos.
