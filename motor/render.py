@@ -218,7 +218,7 @@ def placa(L, numero, titulo, fondo, t, dur):
     else:
         ft = fuente("PlayfairDisplay-Italic[wght].ttf", int(136 * esc), 600); y0 = L.H * 0.41 - 290 * esc
     bw = dr.textbbox((0, 0), titulo, font=ft)[2]; dr.text(((L.W - bw) / 2, y0 + 290 * esc + dy), titulo, font=ft, fill=(250, 244, 232, 255))
-    ln = int(260 * esc * suave((t - 0.2) / 0.8)); yl = y0 + 435 * esc + dy
+    ln = int(260 * esc * suave((t - 0.2) / 0.8)); yl = y0 + (435 if str(numero) else 510) * esc + dy
     dr.line([(L.W / 2 - ln, yl), (L.W / 2 + ln, yl)], fill=(245, 222, 179, 200), width=2)
     sh = np.array(im.filter(ImageFilter.GaussianBlur(10)), np.float32) / 255; tx = np.array(im, np.float32) / 255
     out = bg * (1 - sh[..., 3:] * 0.6)
