@@ -1101,7 +1101,8 @@
      "tipo": "A",
      "clip": "centro95",
      "frase": "Donde estaba el Rubén",
-     "desde": 22
+     "desde": 11.5,
+     "rotulo": "San Salvador, 1995"
     }
    ],
    "placa_img": "rd_antes"
@@ -1227,7 +1228,13 @@
      "tipo": "A",
      "clip": "milagrosa_santa",
      "frase": "En los brazos",
-     "desde": 29.6
+     "desde": 29
+    },
+    {
+     "tipo": "A",
+     "clip": "milagrosa_santa",
+     "frase": "y otros que",
+     "desde": 17.3
     },
     {
      "tipo": "F",
