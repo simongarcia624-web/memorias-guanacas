@@ -1,0 +1,12 @@
+{
+ "11_cierre_t2": {
+  "segundos": 20.3,
+  "diferencias": [
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ]
+  ]
+ }
+}
