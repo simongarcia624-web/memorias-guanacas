@@ -171,7 +171,8 @@
      "tipo": "A",
      "clip": "t99_voces",
      "frase": "Los papás decían",
-     "desde": 88
+     "desde": 88,
+     "cy": 0.0
     },
     {
      "tipo": "A",
@@ -254,7 +255,7 @@
      "tipo": "A",
      "clip": "t99_vista",
      "frase": "Y uno miraba",
-     "desde": 52
+     "desde": 40
     }
    ],
    "placa_img": "mg11_tel_1985",
