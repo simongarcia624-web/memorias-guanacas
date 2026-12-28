@@ -1,0 +1,84 @@
+20:41:43 00_intro toma 3: 46.5 s
+20:41:44 00_intro toma 1: 48.1 s
+20:41:47 00_intro toma 2: 52.4 s
+20:41:50 01_teleferico toma descartada (falló o salió cortada)
+20:41:53 01_teleferico toma 2: 64.8 s
+20:41:56 01_teleferico toma descartada (falló o salió cortada)
+20:41:59 03_quinta toma 1: 9.0 s
+20:42:05 03_quinta toma descartada (falló o salió cortada)
+20:42:14 03_quinta toma 2: 11.7 s
+20:42:20 03_quinta toma descartada (falló o salió cortada)
+20:42:21 02_zoo toma 1: 66.9 s
+20:42:23 02_zoo toma 2: 71.2 s
+20:42:25 01_teleferico toma 3: 63.6 s
+20:42:25 02_zoo toma 3: 69.9 s
+20:42:26 03_quinta toma descartada (falló o salió cortada)
+20:42:31 01_teleferico toma 1: 65.4 s
+20:42:33 03_quinta toma descartada (falló o salió cortada)
+20:42:45 03_milagrosa toma 1: 33.9 s
+20:42:45 03_tapa toma 1: 42.5 s
+20:42:50 03_tapa toma 2: 49.5 s
+20:42:50 03_milagrosa toma 2: 32.4 s
+20:42:53 03_milagrosa toma 3: 35.4 s
+20:42:55 03_tapa toma 3: 53.1 s
+20:43:09 04_kismet toma 1: 41.1 s
+20:43:11 04_kismet toma 2: 46.3 s
+20:43:11 04_kismet toma 3: 36.7 s
+20:43:18 04_disco toma descartada (falló o salió cortada)
+20:43:19 04_disco toma 2: 44.5 s
+20:43:25 04_disco toma 3: 54.0 s
+20:43:41 05_dario toma descartada (falló o salió cortada)
+20:43:46 04_disco toma 1: 50.3 s
+20:43:49 05_dario toma 2: 41.1 s
+20:43:54 05_arena toma descartada (falló o salió cortada)
+20:43:54 05_arena toma 3: 78.4 s
+20:43:59 05_arena toma 2: 88.9 s
+20:44:05 05_dario toma 1: 41.9 s
+20:44:09 05_dario toma descartada (falló o salió cortada)
+20:44:27 07_autopista toma 1: 39.3 s
+20:44:30 05_dario toma 3: 37.9 s
+20:44:41 05_arena toma descartada (falló o salió cortada)
+20:44:45 06_ruben toma descartada (falló o salió cortada)
+20:44:48 06_ruben toma 1: 106.7 s
+20:44:50 07_autopista toma 2: 40.1 s
+20:44:52 06_ruben toma 3: 98.2 s
+20:44:52 07_autopista toma 3: 37.8 s
+20:45:06 07_rancho toma descartada (falló o salió cortada)
+20:45:10 07_sears toma 1: 37.6 s
+20:45:11 07_sears toma 2: 36.0 s
+20:45:12 07_sears toma 3: 33.8 s
+20:45:21 07_rancho toma descartada (falló o salió cortada)
+20:45:24 07_rancho toma 3: 22.5 s
+20:45:26 07_rancho toma 2: 27.8 s
+20:45:29 05_arena toma descartada (falló o salió cortada)
+20:45:35 07_rancho toma 1: 22.7 s
+20:45:39 06_ruben toma 2: 100.1 s
+20:45:39 08_caribe toma descartada (falló o salió cortada)
+20:45:50 08_caribe toma 3: 43.1 s
+20:45:51 08_caribe toma descartada (falló o salió cortada)
+20:45:58 08_plaza toma descartada (falló o salió cortada)
+20:46:04 08_caribe toma descartada (falló o salió cortada)
+20:46:04 08_plaza toma 2: 51.1 s
+20:46:09 08_plaza toma 3: 54.3 s
+20:46:15 08_caribe toma 2: 41.5 s
+20:46:20 09_tren toma 1: 52.5 s
+20:46:28 08_plaza toma descartada (falló o salió cortada)
+20:46:31 08_caribe toma 1: 48.4 s
+20:46:31 09_tren toma 2: 48.0 s
+20:46:39 09_tren toma 3: 52.1 s
+20:46:59 09_ilopango toma 2: 71.3 s
+20:47:00 09_ilopango toma 1: 78.9 s
+20:47:01 08_plaza toma 1: 60.5 s
+20:47:08 09_ilopango toma 3: 67.0 s
+20:47:09 10_subida toma 1: 68.6 s
+20:47:12 11_cierre toma 1: 19.3 s
+20:47:15 10_subida toma descartada (falló o salió cortada)
+20:47:15 11_cierre toma 2: 20.3 s
+20:47:23 11_cierre toma descartada (falló o salió cortada)
+20:47:34 10_subida toma descartada (falló o salió cortada)
+20:47:35 11_cierre toma descartada (falló o salió cortada)
+20:47:47 11_cierre toma descartada (falló o salió cortada)
+20:47:51 10_subida toma descartada (falló o salió cortada)
+20:48:07 10_subida toma descartada (falló o salió cortada)
+20:48:28 10_subida toma 2: 65.5 s
+20:48:46 10_subida toma 3: 72.7 s
