@@ -1,0 +1,47 @@
+{
+ "01_teleferico_t2": {
+  "segundos": 64.8,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "replace",
+    "credisa",
+    "crediza"
+   ],
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "movás",
+    "movas"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "disneilán",
+    "disneyland"
+   ],
+   [
+    "replace",
+    "las góndolas",
+    "la góndola"
+   ],
+   [
+    "replace",
+    "adentro",
+    "dentro"
+   ]
+  ]
+ }
+}
