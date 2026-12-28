@@ -1,0 +1,57 @@
+{
+ "09_ilopango_t2": {
+  "segundos": 71.3,
+  "diferencias": [
+   [
+    "delete",
+    "y",
+    ""
+   ],
+   [
+    "delete",
+    "veintiocho",
+    ""
+   ],
+   [
+    "replace",
+    "bóing setecientos siete",
+    "boeing"
+   ],
+   [
+    "replace",
+    "pan américan",
+    "panamerican"
+   ],
+   [
+    "delete",
+    "picap",
+    ""
+   ],
+   [
+    "delete",
+    "veinticuatro",
+    ""
+   ],
+   [
+    "delete",
+    "catorce",
+    ""
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ]
+  ]
+ }
+}
