@@ -74,8 +74,8 @@ jobs:
           mkdir -p partes && gh release download "tmp-${{ github.run_id }}" -p "parte_*.mp4" -D partes
           V="${{ needs.armar.outputs.video }}"; C="${{ needs.armar.outputs.carpeta }}"
           bash herramientas/ci/medios_bajar.sh "$V" "$C"
-          python herramientas/unir.py "$V" partes "$C"
-          bash herramientas/ci/medios_subir.sh "$V" "Render ($C): vista previa y hojas de contacto"
+          python herramientas/unir.py "$V" partes "$C" final
+          ln -f final.mp4 copia.mp4
           if [ "$C" = "prueba" ]; then
             mv final.mp4 prueba.mp4
             gh release create "$V-prueba-$(date +%Y%m%d-%H%M)" prueba.mp4 --title "$V: prueba de 1 minuto ($(date +%d/%m/%Y))" --notes "Prueba (intro + un punto) para aprobar antes del video entero." --prerelease
@@ -83,6 +83,9 @@ jobs:
             TAG="$V-$(date +%Y%m%d-%H%M)"
             gh release create "$TAG" final.mp4 "medios/$V/render/subtitulos.srt" --title "$V ($(date +%d/%m/%Y))" --notes "Video final en calidad completa y subtítulos exactos del guion." --prerelease
           fi
+          mv copia.mp4 final.mp4   # ya está publicado: ahora la vista previa y las hojas, sin hacer esperar al video
+          python herramientas/unir.py "$V" partes "$C" revision
+          bash herramientas/ci/medios_subir.sh "$V" "Render ($C): vista previa y hojas de contacto"
           bash herramientas/ci/pedido_hecho.sh "${{ needs.armar.outputs.pedido }}"
       - name: Borrar el Release temporal con las partes
         if: always()
