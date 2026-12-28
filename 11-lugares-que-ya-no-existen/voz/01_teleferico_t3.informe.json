@@ -1,0 +1,47 @@
+{
+ "01_teleferico_t3": {
+  "segundos": 63.6,
+  "diferencias": [
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "replace",
+    "credisa",
+    "crediza"
+   ],
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "movás",
+    "movas"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "chito",
+    "chimoto"
+   ],
+   [
+    "replace",
+    "ala",
+    "a la"
+   ],
+   [
+    "replace",
+    "disneilán",
+    "disneyland"
+   ]
+  ]
+ }
+}
