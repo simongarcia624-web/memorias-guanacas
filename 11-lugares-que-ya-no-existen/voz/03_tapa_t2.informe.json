@@ -1,0 +1,17 @@
+{
+ "03_tapa_t2": {
+  "segundos": 49.5,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "cision"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ]
+  ]
+ }
+}
