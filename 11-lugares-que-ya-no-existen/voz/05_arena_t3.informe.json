@@ -1,0 +1,57 @@
+{
+ "05_arena_t3": {
+  "segundos": 78.4,
+  "diferencias": [
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "ring",
+    "rin"
+   ],
+   [
+    "replace",
+    "migueleña",
+    "miguel eña"
+   ],
+   [
+    "replace",
+    "toni yákson",
+    "tony jackson"
+   ],
+   [
+    "replace",
+    "gory",
+    "gori"
+   ],
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "hay",
+    "a"
+   ],
+   [
+    "replace",
+    "unos",
+    "uno"
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ]
+  ]
+ }
+}
