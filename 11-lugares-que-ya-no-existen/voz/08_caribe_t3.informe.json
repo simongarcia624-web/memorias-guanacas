@@ -1,0 +1,12 @@
+{
+ "08_caribe_t3": {
+  "segundos": 43.1,
+  "diferencias": [
+   [
+    "replace",
+    "acondicionado",
+    "condicionado"
+   ]
+  ]
+ }
+}
