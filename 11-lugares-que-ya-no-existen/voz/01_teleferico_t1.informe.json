@@ -1,0 +1,37 @@
+{
+ "01_teleferico_t1": {
+  "segundos": 65.4,
+  "diferencias": [
+   [
+    "delete",
+    "el viaje empezaba mucho antes de llegar",
+    ""
+   ],
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "replace",
+    "credisa",
+    "crediza"
+   ],
+   [
+    "replace",
+    "movás",
+    "movas"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "disneilán",
+    "disneyland"
+   ]
+  ]
+ }
+}
