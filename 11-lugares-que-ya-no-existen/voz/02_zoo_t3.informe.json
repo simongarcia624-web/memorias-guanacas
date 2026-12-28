@@ -1,0 +1,67 @@
+{
+ "02_zoo_t3": {
+  "segundos": 69.9,
+  "diferencias": [
+   [
+    "delete",
+    "ahí abajo",
+    ""
+   ],
+   [
+    "replace",
+    "manyula",
+    "barcelos"
+   ],
+   [
+    "insert",
+    "",
+    "roportion"
+   ],
+   [
+    "insert",
+    "",
+    "tu mamá"
+   ],
+   [
+    "insert",
+    "",
+    "la tuya"
+   ],
+   [
+    "delete",
+    "seis mil",
+    ""
+   ],
+   [
+    "replace",
+    "opuso",
+    "puso"
+   ],
+   [
+    "replace",
+    "manyula",
+    "manjula"
+   ],
+   [
+    "delete",
+    "veintiuno",
+    ""
+   ],
+   [
+    "replace",
+    "la",
+    "le"
+   ],
+   [
+    "replace",
+    "los",
+    "lo"
+   ],
+   [
+    "replace",
+    "manyula",
+    "manjula"
+   ]
+  ]
+ }
+}
