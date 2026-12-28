@@ -220,7 +220,8 @@ def armar(video, elegida, medios):
         # restos de menos de 1 s que deja un sonido: se sacan y la toma anterior se estira
         limpio = []
         for d in plan_sec:
-            if d["t1"] - d["t0"] < 1.0 and "placa" not in d and not d.get("sonido") and limpio:
+            corta = d["t1"] - d["t0"] < (0.4 if "placa" in d else 1.0)   # una placa partida por un sonido no vuelve por un cuadro
+            if corta and not d.get("sonido") and limpio:
                 limpio[-1]["t1"] = max(limpio[-1]["t1"], d["t1"]); continue
             limpio.append(d)
         for a_, b_ in zip(limpio, limpio[1:]):

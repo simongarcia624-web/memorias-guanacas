@@ -81,7 +81,7 @@
      "tipo": "A",
      "clip": "centro95",
      "frase": "El centro",
-     "desde": 4
+     "desde": 3.2
     },
     {
      "tipo": "A",
@@ -229,7 +229,8 @@
      "img": "g_orquesta",
      "frase": "Tocaba Espíritu",
      "mov": "push",
-     "prompt": "ESTA FOTO ES AL AIRE LIBRE, EN UN PARQUE DE DIVERSIONES EN UN CERRO: año 1981, una orquesta tropical salvadoreña con trompetas, congas y teclado, vestida con camisas iguales, toca sobre una tarima sencilla; parejas y familias bailan en la plaza, de tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESCENA EN LA PLAZA DE UN PARQUE DE DIVERSIONES, AL AIRE LIBRE, DE TARDE: año 1981. Una orquesta tropical de siete músicos con camisas rojas iguales toca trompetas, congas, bajo y teclado sobre una tarima baja, vista de cerca; en primer plano, parejas de espaldas bailan. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "F",
@@ -243,7 +244,8 @@
      "img": "g_gondola_noche",
      "frase": "En los años de la guerra",
      "mov": "lento",
-     "prompt": "ESTA FOTO ES AL AIRE LIBRE: año 1983, al anochecer, una góndola roja pequeña de teleférico, detenida y colgada de su cable sobre los árboles de un cerro, con la silueta de una familia adentro; abajo la ciudad de San Salvador a oscuras, sin luces. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESCENA AL AIRE LIBRE EN UN CERRO: año 1983, al anochecer. Una sola cabina roja de teleférico, pequeña y cuadrada, cuelga quieta de un cable grueso sobre las copas de los árboles; por la ventana se ve la silueta de una familia. Abajo, muy lejos, una ciudad en penumbra casi sin luces. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "A",
@@ -302,10 +304,10 @@
      "desde": 7
     },
     {
-     "tipo": "A",
-     "clip": "zoo_porton",
+     "tipo": "F",
+     "img": "porton_f",
      "frase": "El zoológico estaba",
-     "desde": 0
+     "mov": "push"
     },
     {
      "tipo": "E",
@@ -327,10 +329,10 @@
      "mov": "lento"
     },
     {
-     "tipo": "A",
-     "clip": "hipo86",
+     "tipo": "F",
+     "img": "hipo_f",
      "frase": "El día del terremoto",
-     "desde": 0.3,
+     "mov": "push",
      "rotulo": "El Diario de Hoy, octubre de 1986"
     },
     {
@@ -360,10 +362,10 @@
      "desde": 108
     },
     {
-     "tipo": "A",
-     "clip": "zoo_porton",
+     "tipo": "F",
+     "img": "porton_f",
      "frase": "anunciaron el cierre",
-     "desde": 0
+     "mov": "push"
     },
     {
      "tipo": "A",
@@ -389,15 +391,17 @@
      "tipo": "A",
      "clip": "calle79",
      "frase": "Y en la Quinta",
-     "desde": 96
+     "desde": 290
     }
    ],
    "sonidos": [
     {
      "al_inicio": true,
      "clip": "calle79",
-     "desde": 240,
+     "desde": 245.2,
      "dur": 4,
+     "video": "calle79",
+     "video_desde": 269,
      "rotulo": "San Salvador, 1979"
     }
    ]
@@ -758,7 +762,8 @@
      "img": "g_carpa",
      "frase": "Era una carpa",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1964, de noche, una carpa grande de lona iluminada desde adentro, en un predio de barrio de San Salvador; mucha gente hace fila en la entrada, vendedoras con canastos y un farol en la calle. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: año 1964, de noche, una carpa grande de lona iluminada desde adentro, en un predio de barrio de San Salvador; mucha gente hace fila en la entrada, vendedoras con canastos y un farol en la calle. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "F",
@@ -988,17 +993,17 @@
      "rotulo": "Café Skandia"
     },
     {
-     "tipo": "E",
-     "img": "g_viernes",
+     "tipo": "F",
+     "img": "mg11_ruben_dario_80s",
      "frase": "era viernes",
      "mov": "lento",
-     "prompt": "ESTA FOTO ES EN UNA CALLE, NO EN UNA CASA: octubre de 1986, mediodía soleado, calle comercial del centro de San Salvador llena de gente salvadoreña que camina, oficinistas, estudiantes de uniforme y vendedoras; ambiente normal y tranquilo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "rotulo": "Calle Rubén Darío, años 80"
     },
     {
-     "tipo": "A",
-     "clip": "diario_calle",
+     "tipo": "F",
+     "img": "calle86_f",
      "frase": "La tierra se movió",
-     "desde": 0.2,
+     "mov": "lento",
      "rotulo": "El Diario de Hoy, octubre de 1986"
     },
     {
@@ -1046,7 +1051,8 @@
      "img": "g_helicoptero",
      "frase": "Pidió ayuda",
      "mov": "push",
-     "prompt": "ESTA FOTO ES AL AIRE LIBRE: octubre de 1986, un helicóptero vuela despacio junto a los cables y a una torre blanca de teleférico en la ladera verde de un cerro; góndolas rojas pequeñas detenidas en el cable. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESCENA AÉREA SOBRE UN CERRO VERDE CUBIERTO DE ÁRBOLES, SIN PUEBLO NI CASAS NI GENTE: año 1986. Un helicóptero vuela despacio junto a los cables de un teleférico; dos cabinas rojas pequeñas cuelgan quietas del cable, y una torre blanca de metal sale de entre los árboles. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "A",
@@ -1067,10 +1073,10 @@
      "desde": 30
     },
     {
-     "tipo": "A",
-     "clip": "rd86b",
+     "tipo": "F",
+     "img": "rd86b_f",
      "frase": "Pero la ciudad de",
-     "desde": 0
+     "mov": "push"
     },
     {
      "tipo": "F",
@@ -1089,7 +1095,7 @@
      "tipo": "A",
      "clip": "centro95",
      "frase": "Donde estaba el hotel",
-     "desde": 16,
+     "desde": 11.5,
      "rotulo": "San Salvador, 1995"
     },
     {
@@ -1122,10 +1128,10 @@
      "prompt": "ESTA FOTO ES EN UNA PISTA INFANTIL AL AIRE LIBRE: año 1968, un niño salvadoreño de unos 7 años maneja muy serio un carrito eléctrico rojo en una pista pequeña de cemento con curvas; otros niños esperan detrás de una baranda. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
-     "tipo": "A",
-     "clip": "mf_foto",
+     "tipo": "F",
+     "img": "mf_kids",
      "frase": "Se llamaba la",
-     "desde": 0
+     "mov": "lento"
     },
     {
      "tipo": "F",
@@ -1219,11 +1225,10 @@
      "marco": true
     },
     {
-     "tipo": "E",
-     "img": "g_nino_santa",
+     "tipo": "A",
+     "clip": "milagrosa_santa",
      "frase": "En los brazos",
-     "mov": "push",
-     "prompt": "ESTA FOTO ES EN UN PARQUEO AL AIRE LIBRE: diciembre de 1976, un papá salvadoreño sostiene en brazos a un niño pequeño que llora asustado frente a un Santa Claus que le ofrece un dulce; al lado, una niña se ríe feliz. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "desde": 29.6
     },
     {
      "tipo": "F",
@@ -1323,7 +1328,8 @@
      "img": "g_se_para",
      "frase": "Imaginate la sala",
      "mov": "push",
-     "prompt": "ESTA FOTO ES DENTRO DE UN CINE ELEGANTE, EN PENUMBRA: año 1968, un hombre salvadoreño de saco se levanta apenado de su butaca en medio de la fila; todos los demás espectadores se vuelven a verlo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE ELEGANTE, EN PENUMBRA: año 1968, un hombre salvadoreño de saco se levanta apenado de su butaca en medio de la fila; todos los demás espectadores se vuelven a verlo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "E",
@@ -1350,7 +1356,7 @@
      "tipo": "A",
      "clip": "centro95",
      "frase": "En ese lugar",
-     "desde": 52
+     "desde": 46.5
     }
    ],
    "placa_img": "mg11_caribe_1966"
@@ -1386,7 +1392,8 @@
      "img": "g_gradas",
      "frase": "Se subía por",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UN PARQUE DE DIVERSIONES AL AIRE LIBRE: año 1980, niños salvadoreños suben por unas gradas larguísimas de cemento en la ladera de un cerro, cada uno con un saco de yute en la mano; a la par, un tobogán ancho de carriles. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN UN PARQUE DE DIVERSIONES AL AIRE LIBRE: año 1980, niños salvadoreños suben por unas gradas larguísimas de cemento en la ladera de un cerro, cada uno con un saco de yute en la mano; a la par, un tobogán ancho de carriles. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "F",
@@ -1399,7 +1406,8 @@
      "img": "g_empujon",
      "frase": "Uno se sentaba",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN LO ALTO DE UN TOBOGÁN GIGANTE AL AIRE LIBRE: año 1980, un niño salvadoreño sentado sobre un saco de yute al borde del tobogán, con cara de susto y risa, mientras otro niño lo empuja por la espalda. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN LO ALTO DE UN TOBOGÁN GIGANTE AL AIRE LIBRE: año 1980, un niño salvadoreño sentado sobre un saco de yute al borde del tobogán, con cara de susto y risa, mientras otro niño lo empuja por la espalda. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "F",
@@ -1412,14 +1420,16 @@
      "img": "g_fila",
      "frase": "Y a hacer",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UN PARQUE DE DIVERSIONES AL AIRE LIBRE: año 1980, fila de niños salvadoreños con sacos de yute al hombro, sudados y riéndose; uno se mira el codo raspado. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN UN PARQUE DE DIVERSIONES AL AIRE LIBRE: año 1980, fila de niños salvadoreños con sacos de yute al hombro, sudados y riéndose; uno se mira el codo raspado. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "E",
      "img": "g_periodico",
      "frase": "su anuncio en",
      "mov": "push",
-     "prompt": "Año 1976, domingo por la mañana. Un papá salvadoreño lee el periódico abierto en la mesa del desayuno, visto desde atrás del periódico, y su hijo se asoma emocionado sobre su hombro. Las páginas del periódico salen borrosas e ilegibles. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Año 1976, domingo por la mañana. Un papá salvadoreño lee el periódico abierto en la mesa del desayuno, visto desde atrás del periódico, y su hijo se asoma emocionado sobre su hombro. Las páginas del periódico salen borrosas e ilegibles. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "F",
@@ -1473,14 +1483,16 @@
      "img": "g_estacion",
      "frase": "pan de maíz",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN EL ANDÉN DE UNA ESTACIÓN DE TREN DE PUEBLO: año 1965, vendedoras salvadoreñas con canastos de pan y jarros de café atienden a pasajeros junto a un vagón; una señora lleva una gallina viva bajo el brazo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN EL ANDÉN DE UNA ESTACIÓN DE TREN DE PUEBLO: año 1965, vendedoras salvadoreñas con canastos de pan y jarros de café atienden a pasajeros junto a un vagón; una señora lleva una gallina viva bajo el brazo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "E",
      "img": "g_corre",
      "frase": "Cuando sonaba el pito",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UN PUEBLO JUNTO A LA LÍNEA DEL TREN: año 1965, niños y adultos salvadoreños corren alegres por una calle hacia la estación mientras un tren pequeño se acerca echando humo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESCENA AL AIRE LIBRE JUNTO A UNA LÍNEA DE TREN: año 1965, de día. Niños y adultos salvadoreños corren alegres, vistos de costado, junto a los rieles hacia el andén de una estación de madera; al fondo llega una locomotora de vapor negra echando humo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "F",
@@ -1537,10 +1549,10 @@
      "mov": "push"
     },
     {
-     "tipo": "A",
-     "clip": "ilopango70",
+     "tipo": "F",
+     "img": "ilo70_f",
      "frase": "desde donde se",
-     "desde": 3.6,
+     "mov": "push",
      "rotulo": "Ilopango, años 70"
     },
     {
@@ -1555,7 +1567,8 @@
      "img": "g_maleta",
      "frase": "Con la ropa nueva",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN LA ENTRADA DE UN AEROPUERTO PEQUEÑO: año 1974, primer plano de una maleta de cartón amarrada con lazo junto a los zapatos recién lustrados de un muchacho y los de su mamá. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN LA ENTRADA DE UN AEROPUERTO PEQUEÑO: año 1974, primer plano de una maleta de cartón amarrada con lazo junto a los zapatos recién lustrados de un muchacho y los de su mamá. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "E",
@@ -1578,24 +1591,26 @@
      "desde": 49
     },
     {
-     "tipo": "A",
-     "clip": "ilopango70",
+     "tipo": "F",
+     "img": "ilo70_f",
      "frase": "La pista de",
-     "desde": 3.6
+     "mov": "der"
     },
     {
      "tipo": "E",
      "img": "g_terraza",
      "frase": "Los que ya no",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN LA TERRAZA DE UN AEROPUERTO PEQUEÑO: año 1974, una familia salvadoreña vista de espaldas, abuela, papás y niños, apoyada en la baranda, levanta la mano para despedir a un avión que ya va en el aire, chiquito, sobre las montañas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES EN LA TERRAZA DE UN AEROPUERTO PEQUEÑO: año 1974, una familia salvadoreña vista de espaldas, abuela, papás y niños, apoyada en la baranda, levanta la mano para despedir a un avión que ya va en el aire, chiquito, sobre las montañas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     },
     {
      "tipo": "E",
      "img": "g_puntito",
      "frase": "Si ese puntito",
      "mov": "lento",
-     "prompt": "ESTA FOTO ES DEL CIELO: año 1974, un avión de pasajeros muy lejano, casi un punto, en un cielo de atardecer enorme sobre las montañas y el lago; mucho espacio vacío. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "ESTA FOTO ES DEL CIELO: año 1974, un avión de pasajeros muy lejano, casi un punto, en un cielo de atardecer enorme sobre las montañas y el lago; mucho espacio vacío. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
     }
    ],
    "placa_img": "ilo_taca",
@@ -1656,7 +1671,7 @@
      "tipo": "A",
      "clip": "t99_letrero",
      "frase": "y el Reino del",
-     "desde": 9
+     "desde": 7.0
     },
     {
      "tipo": "F",
@@ -1699,7 +1714,7 @@
      "tipo": "A",
      "clip": "centro95",
      "frase": "el centro y la",
-     "desde": 4
+     "desde": 3.2
     },
     {
      "tipo": "A",
@@ -1740,6 +1755,13 @@
      "desde": 9.15,
      "dur": 4.4,
      "rotulo": "Teleférico de San Jacinto, agosto de 1999"
+    },
+    {
+     "despues": "lo grabó en agosto",
+     "clip": "t99_voces",
+     "desde": 107.35,
+     "dur": 2.6,
+     "rotulo": "Un saludo para Los Ángeles, 1999"
     }
    ]
   },
@@ -1763,7 +1785,15 @@
      "tipo": "F",
      "img": "mg11_familia_centro",
      "frase": "Lo que se hacía",
-     "mov": "push"
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.32
+     ]
     },
     {
      "tipo": "H",
@@ -1794,9 +1824,12 @@
    "sonidos": [
     {
      "despues": "que iría con vos",
-     "clip": "gondolas77",
-     "desde": 50,
-     "dur": 5
+     "clip": "tel96",
+     "desde": 16,
+     "dur": 4.5,
+     "video": "gondolas77",
+     "video_desde": 58,
+     "ganancia_db": -6
     }
    ]
   }

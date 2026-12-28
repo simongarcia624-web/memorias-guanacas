@@ -33,7 +33,7 @@ tomas = {}
 for s in v["secciones"]:
     for t in s["tomas"]:
         if t["tipo"] in ("C", "E", "H") and t.get("prompt"): tomas.setdefault(t["img"], t)
-for t in p.get("extra", []): tomas[t["nombre"]] = dict(img=t["nombre"], tipo=t["tipo"], prompt=t["prompt"])
+for t in p.get("extra", []): tomas[t["nombre"]] = dict(img=t["nombre"], tipo=t["tipo"], prompt=t["prompt"], **({"prefijo": t["prefijo"]} if t.get("prefijo") else {}))
 nombres = p.get("nombres") or list(tomas)
 rehacer = set(p.get("rehacer", []))
 # En paralelo (IMG_PARALELO a la vez); ante el límite por minuto (429) generar() espera y reintenta.
@@ -49,7 +49,7 @@ def _hacer(n):
     ruta = os.path.join(carpeta, n + ".jpg")
     if os.path.exists(ruta) and n not in rehacer: return
     t = tomas[n]
-    datos, m = generar(PREFIJO[t["tipo"]] + "\n\n" + t["prompt"])
+    datos, m = generar(PREFIJO[t.get("prefijo", t["tipo"])] + "\n\n" + t["prompt"])
     if not datos: log(vid, "FALLO imagen", n); return
     Image.open(io.BytesIO(datos)).convert("RGB").save(ruta, quality=93); log(vid, "imagen", n, m)
 

@@ -27,7 +27,14 @@ HOY = (
     "Fotografía realista contemporánea, luz cálida y suave, tono íntimo y nostálgico, cine de autor. Salvadoreños que hoy "
     "viven en el extranjero. Sin texto, sin logos, sin marcas de agua. Imagen a sangre completa, sin bordes ni marcos.")
 
-PREFIJO = {"C": COMIDA, "E": EPOCA, "H": HOY}
+# Época sin casas: para escenas en estaciones, parques, cines, aeropuertos, cerros (EPOCA tira todo hacia casas y cocinas).
+EPOCA_AFUERA = (
+    "Fotografía documental realista de El Salvador en los años 60 a 80, como una foto auténtica tomada con película de 35 mm: luz "
+    "natural, grano fino, colores apenas desvaídos (sin sepia). Gente salvadoreña real, de rasgos mestizos centroamericanos, con ropa "
+    "de diario limpia y variada de la época, sin poses, sin mirar a cámara. La escena ocurre EXACTAMENTE en el lugar que se describe; no "
+    "agregar casas, cocinas ni salas si no se piden. Sin texto, sin carteles legibles, sin marcas de agua. Imagen a sangre completa, sin bordes ni marcos.")
+
+PREFIJO = {"C": COMIDA, "E": EPOCA, "H": HOY, "X": EPOCA_AFUERA}
 
 # Movimientos de cámara (todos rígidos). z = zoom inicio/fin (máx 1.4), c0/c1 = centro inicio/fin, rot = giro en grados.
 MOVIMIENTOS = {

@@ -60,6 +60,7 @@ class Toma:
         self.sh, self.sw = img.shape[:2]
         self.epoca = d.get("tipo") in ("E", "F")
         self.polvo = Polvo(abs(hash(d["img"])) % 1000) if self.epoca else None
+        self.rot = imagen_rotulo(d["rotulo"]) if d.get("rotulo") and "placa" not in d else None
 
     def frame(self, t, dur):
         d, L = self.d, self.L
@@ -79,7 +80,23 @@ class Toma:
         out = cv2.remap(self.src, xs, ys, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         if self.polvo is not None:
             out = out + self.polvo.capa(L, t)[..., None] * np.array([0.75, 0.88, 1.0], np.float32) * 0.18
-        return out
+        return poner_rotulo(L, out, self.rot) if self.rot is not None else out
+
+
+def imagen_rotulo(texto):
+    im = Image.new("RGBA", (1400, 110), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+    dr.text((6, 12), texto, font=fuente("PlayfairDisplay-Italic[wght].ttf", 52, 500), fill=(245, 238, 224, 245),
+            stroke_width=3, stroke_fill=(10, 10, 10, 200))
+    return np.array(im, np.float32) / 255
+
+
+def poner_rotulo(L, f, rot):
+    """Rótulo chico abajo a la izquierda, con sombra (clips y fotos a pantalla completa)."""
+    r = rot[:, :max(1, L.W - 56)]; ry = L.H - 130; rx = 56; a = r[:, :, 3:]
+    sombra = cv2.GaussianBlur(a[..., 0], (0, 0), 6)[..., None]
+    f = f.copy(); reg = f[ry:ry + r.shape[0], rx:rx + r.shape[1]] * (1 - sombra * 0.55)
+    f[ry:ry + r.shape[0], rx:rx + r.shape[1]] = reg * (1 - a) + r[:, :, [2, 1, 0]] * a
+    return f
 
 
 class Clip:
@@ -144,15 +161,15 @@ class Clip:
                 f[ry:ry + r.shape[0], rx:rx + r.shape[1]] = reg * (1 - a) + r[:, :, [2, 1, 0]] * a
             return f
         out = self.fondo.copy(); z = lerp(1.0, 1.035, suave(t / dur))
-        esc = min(L.H * 0.84 / h, L.W * 0.88 / w); fw, fh = int(w * esc), int(h * esc)
+        esc = min(L.H * (0.79 if self.rot is not None else 0.84) / h, L.W * 0.88 / w); fw, fh = int(w * esc), int(h * esc)
         cw, ch = int(w / z), int(h / z); cx, cy = (w - cw) // 2, (h - ch) // 2
         f = cv2.resize(f[cy:cy + ch, cx:cx + cw], (fw, fh), interpolation=cv2.INTER_CUBIC)
-        x0 = (L.W - fw) // 2; y0 = (L.H - fh) // 2 - 8; b = 7
+        x0 = (L.W - fw) // 2; y0 = (L.H - fh) // 2 - (34 if self.rot is not None else 8); b = 7
         out[y0 + 10:y0 + fh + 2 * b + 10, x0 + 10:x0 + fw + 2 * b + 10] *= 0.45
         out[y0:y0 + fh + 2 * b, x0:x0 + fw + 2 * b] = np.array([0.86, 0.92, 0.95], np.float32)
         out[y0 + b:y0 + b + fh, x0 + b:x0 + b + fw] = f
         if self.rot is not None:
-            ry = y0 + fh + 2 * b + 6; rx = x0 + 2; r = self.rot; hh = min(r.shape[0], L.H - ry)
+            ry = y0 + fh + 2 * b + 6; rx = x0 + 2; r = self.rot[:, :max(1, L.W - rx)]; hh = min(r.shape[0], L.H - ry)
             if hh > 0:
                 a = r[:hh, :, 3:]; reg = out[ry:ry + hh, rx:rx + r.shape[1]]
                 out[ry:ry + hh, rx:rx + r.shape[1]] = reg * (1 - a) + r[:hh, :, [2, 1, 0]] * a
