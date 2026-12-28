@@ -1,0 +1,22 @@
+{
+ "06_ruben_t2": {
+  "segundos": 100.1,
+  "diferencias": [
+   [
+    "replace",
+    "diez",
+    "día es"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "habían",
+    ""
+   ]
+  ]
+ }
+}
