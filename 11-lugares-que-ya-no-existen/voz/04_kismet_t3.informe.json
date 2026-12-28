@@ -1,0 +1,32 @@
+{
+ "04_kismet_t3": {
+  "segundos": 36.7,
+  "diferencias": [
+   [
+    "delete",
+    "diez mil",
+    ""
+   ],
+   [
+    "replace",
+    "pol boet",
+    "paul boett"
+   ],
+   [
+    "replace",
+    "oía",
+    "y a"
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta y cinco",
+    ""
+   ]
+  ]
+ }
+}
