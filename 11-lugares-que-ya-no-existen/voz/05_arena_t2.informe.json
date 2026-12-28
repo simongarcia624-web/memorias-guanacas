@@ -1,0 +1,32 @@
+{
+ "05_arena_t2": {
+  "segundos": 88.9,
+  "diferencias": [
+   [
+    "replace",
+    "toni yákson contra gory",
+    "tony jackson contragori"
+   ],
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "unos",
+    "uno"
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ]
+  ]
+ }
+}
