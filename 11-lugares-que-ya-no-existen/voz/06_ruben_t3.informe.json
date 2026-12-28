@@ -1,0 +1,27 @@
+{
+ "06_ruben_t3": {
+  "segundos": 98.2,
+  "diferencias": [
+   [
+    "replace",
+    "escandia",
+    "scandia"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "de",
+    "en"
+   ]
+  ]
+ }
+}
