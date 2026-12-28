@@ -224,6 +224,8 @@ def armar(video, elegida, medios):
             if corta and not d.get("sonido") and limpio:
                 limpio[-1]["t1"] = max(limpio[-1]["t1"], d["t1"]); continue
             limpio.append(d)
+        if len(limpio) > 1 and limpio[0]["t1"] - limpio[0]["t0"] < 0.6 and "placa" not in limpio[0]:   # resto antes de un sonido al inicio
+            limpio[1]["t0"] = limpio[0]["t0"]; limpio.pop(0)
         for a_, b_ in zip(limpio, limpio[1:]):
             if b_["t0"] > a_["t1"]: a_["t1"] = b_["t0"]
         plan_sec = limpio

@@ -81,7 +81,7 @@
      "tipo": "A",
      "clip": "centro95",
      "frase": "El centro",
-     "desde": 3.2
+     "desde": 3.7
     },
     {
      "tipo": "A",
@@ -240,12 +240,11 @@
      "rotulo": "Teleférico, 1980"
     },
     {
-     "tipo": "E",
-     "img": "g_gondola_noche",
+     "tipo": "A",
+     "clip": "tel96",
      "frase": "En los años de la guerra",
-     "mov": "lento",
-     "prompt": "ESCENA AL AIRE LIBRE EN UN CERRO: año 1983, al anochecer. Una sola cabina roja de teleférico, pequeña y cuadrada, cuelga quieta de un cable grueso sobre las copas de los árboles; por la ventana se ve la silueta de una familia. Abajo, muy lejos, una ciudad en penumbra casi sin luces. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
-     "prefijo": "X"
+     "desde": 6,
+     "cy": 1.0
     },
     {
      "tipo": "A",
@@ -384,14 +383,14 @@
      "tipo": "A",
      "clip": "calle79",
      "frase": null,
-     "desde": 230,
+     "desde": 260,
      "rotulo": "San Salvador, 1979"
     },
     {
      "tipo": "A",
      "clip": "calle79",
      "frase": "Y en la Quinta",
-     "desde": 290
+     "desde": 287
     }
    ],
    "sonidos": [
@@ -1606,11 +1605,21 @@
     },
     {
      "tipo": "E",
-     "img": "g_puntito",
+     "img": "g_terraza",
      "frase": "Si ese puntito",
      "mov": "lento",
-     "prompt": "ESTA FOTO ES DEL CIELO: año 1974, un avión de pasajeros muy lejano, casi un punto, en un cielo de atardecer enorme sobre las montañas y el lago; mucho espacio vacío. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
-     "prefijo": "X"
+     "z": [
+      1.38,
+      1.3
+     ],
+     "c0": [
+      0.5,
+      0.25
+     ],
+     "c1": [
+      0.5,
+      0.25
+     ]
     }
    ],
    "placa_img": "ilo_taca",
@@ -1714,7 +1723,7 @@
      "tipo": "A",
      "clip": "centro95",
      "frase": "el centro y la",
-     "desde": 3.2
+     "desde": 3.7
     },
     {
      "tipo": "A",
