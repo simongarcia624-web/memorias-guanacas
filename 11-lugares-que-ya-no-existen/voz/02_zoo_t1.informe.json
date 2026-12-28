@@ -1,0 +1,37 @@
+{
+ "02_zoo_t1": {
+  "segundos": 66.9,
+  "diferencias": [
+   [
+    "delete",
+    "ahí abajo",
+    ""
+   ],
+   [
+    "replace",
+    "manyula",
+    "granjula"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "manyula",
+    "manjula"
+   ],
+   [
+    "replace",
+    "los",
+    "lo"
+   ],
+   [
+    "replace",
+    "manyula",
+    "manjula"
+   ]
+  ]
+ }
+}
