@@ -1,0 +1,37 @@
+{
+ "00_intro_t3": {
+  "segundos": 46.5,
+  "diferencias": [
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "insert",
+    "",
+    "la"
+   ],
+   [
+    "replace",
+    "nube",
+    "numbe"
+   ],
+   [
+    "replace",
+    "desde",
+    "de"
+   ],
+   [
+    "delete",
+    "domingos",
+    ""
+   ],
+   [
+    "replace",
+    "góndola",
+    "góndula"
+   ]
+  ]
+ }
+}
