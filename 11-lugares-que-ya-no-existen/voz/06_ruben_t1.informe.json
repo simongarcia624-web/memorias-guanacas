@@ -1,0 +1,37 @@
+{
+ "06_ruben_t1": {
+  "segundos": 106.7,
+  "diferencias": [
+   [
+    "delete",
+    "todo eso quedaba en unas pocas",
+    ""
+   ],
+   [
+    "replace",
+    "azotea",
+    "zotea"
+   ],
+   [
+    "replace",
+    "gran",
+    "gram"
+   ],
+   [
+    "replace",
+    "escandia",
+    "scandia"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ]
+  ]
+ }
+}
