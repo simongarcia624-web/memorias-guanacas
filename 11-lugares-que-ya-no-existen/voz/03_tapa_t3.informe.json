@@ -1,0 +1,37 @@
+{
+ "03_tapa_t3": {
+  "segundos": 53.1,
+  "diferencias": [
+   [
+    "replace",
+    "tapachulteca",
+    "tapa chulteca"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "tapachula",
+    "tapa chula"
+   ],
+   [
+    "replace",
+    "tienda",
+    "tiende"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "replace",
+    "súper selectos",
+    "superselectos"
+   ]
+  ]
+ }
+}
