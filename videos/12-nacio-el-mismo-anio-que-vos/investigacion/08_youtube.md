@@ -23,3 +23,22 @@
 | 1972 | NdjTBVh4f08; L1gI4I-SO20 (1986) | | comerciales Pollo Campero | buena |
 | general | tYlIMJ2UgVQ | 0:00-1:28 | San Salvador 1970, buses | ya usado en el 11 |
 Descartados: aNXUQ-VufaM (Santa Tecla 1977, marca de agua sobre toda la imagen), 16sgzritxy0 (feria moderna), YhVETTZ8mYQ y qgpeReYdfUw (videos actuales).
+
+## Segunda tanda mirada
+| Uso | id | tramo | qué se ve | calidad |
+|---|---|---|---|---|
+| 1955 | pGhgyl33_zI | 0:04-0:50 | Pan Santa Eduvigis: fachadas, foto de la fundadora, panaderos | buena, subtítulos abajo |
+| 1955 | vXPnLB7YXnE | 0:00-0:40, 0:45-1:00 | fábrica actual, retrato de la fundadora | HOY, muy buena |
+| 1958 | prBpgjjYEUI | 0:02-1:40 | Alianza: fotos viejas y jugadas de archivo | buena |
+| 1958 | iRnRtMt4BDM | 0:00-0:50 | fotos viejas de Mágico | media |
+| 1959 | OxEl_SYroz0 | 0:50-2:10 | fotos viejas de Palaviccini + carnaval | buena |
+| 1963 | 32THgC_nd7c 2:05-2:15, 3:50-4:40; vAeftf1U_-s 0:30-1:20, 2:20-3:40 | | fotos y recortes de Quiteño y FAS | buena |
+| 1963 | k4O1PbdvOMM (Santa Ana 1982) | | ciudad, ferias, catedral | DESCARTADO: marca de agua en el centro |
+| 1964 | yJb209DdY_c (años 70) | 0:00-0:24 | aeropuerto Ilopango, avión, hotel | buena, logo chico; usado en el 11 |
+| 1964 | mnwLdzEf_6Y = misma película Esso que uBVkwidVv-o, fechada "1960" | | | peor copia |
+| 1967 | 8iLErabSmLY | 0:00-0:27 | Cine Libertad reabierto, IMAX, dic. 2026 | HOY, buena |
+| 1968 | oW5R9VGAVf8 | 0:03-0:25 | comercial Mike Mike 1992 | muy buena |
+| 1972 | -KniLYhRQSA (UCA 2002) | 0:35-1:25, 2:05-4:00 | talleres de La Palma | buena |
+| 1973 | tPcEN_y7JUQ | 0:00-1:30 | Pizza Boom por dentro, rótulo "Desde 1973" | HOY, muy buena |
+| general | ko8Sl8paw0M | 0:10-13:00 | comerciales 80s: Kismet, La Nueva Milagrosa, Pilsener, Bazooka | buena |
+| 1956 | 7O_e8QqKxzk | 0:10-3:20 | Parque Infantil | HOY, muy buena |
