@@ -1,0 +1,42 @@
+{
+ "a1962_t2": {
+  "segundos": 40.3,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y dos",
+    ""
+   ],
+   [
+    "replace",
+    "margoth",
+    "margot"
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "colón",
+    "colon"
+   ],
+   [
+    "replace",
+    "margoth",
+    "margot"
+   ],
+   [
+    "delete",
+    "setenta y ocho",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ]
+  ]
+ }
+}
