@@ -1,0 +1,27 @@
+{
+ "a1968_t3": {
+  "segundos": 45.0,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "testostersinco"
+   ],
+   [
+    "insert",
+    "",
+    "componsín"
+   ],
+   [
+    "delete",
+    "elías",
+    ""
+   ],
+   [
+    "replace",
+    "él",
+    "el"
+   ]
+  ]
+ }
+}
