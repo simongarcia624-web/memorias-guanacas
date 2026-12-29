@@ -5,4 +5,9 @@
 15:23:40 imagen i_pared_cruz gemini-3.1-flash-image
 15:23:55 imagen i_senor_puerta gemini-3.1-flash-image
 15:27:24 FALLO imagen i_operarios
-15:33:55 imagen i_discos gemini-3-pro-image
+15:29:21 imagen i_madrugada gemini-3.1-flash-image
+15:29:23 imagen i_avion gemini-3.1-flash-image
+15:29:36 imagen i_cerrado gemini-3.1-flash-image
+15:29:38 imagen i_ultima_fila gemini-3.1-flash-image
+15:30:06 imagen i_chorro gemini-3.1-flash-image
+15:35:08 ERROR ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='aiplatform.googleapis.com', port=443): Read timed out. (read timeout=240)"))
