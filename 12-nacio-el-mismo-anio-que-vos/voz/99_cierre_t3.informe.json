@@ -1,0 +1,27 @@
+{
+ "99_cierre_t3": {
+  "segundos": 34.1,
+  "diferencias": [
+   [
+    "replace",
+    "dos cines",
+    "docines"
+   ],
+   [
+    "replace",
+    "conocés",
+    "conoces"
+   ],
+   [
+    "delete",
+    "cumple",
+    ""
+   ],
+   [
+    "replace",
+    "decile",
+    "decirle"
+   ]
+  ]
+ }
+}
