@@ -214,11 +214,17 @@
    "texto": "Esta sonaba cuando se acercaba la Navidad. \"Comprar en La Nueva Milagrosa es una gran…\".\n\nUna gran cosa. Y vos volvías a la casa jurando que ibas a portarte bien hasta el veinticuatro.",
    "tomas": [
     {
-     "cy": 0.12,
+     "recorte": [
+      0.035,
+      0.035,
+      1,
+      1
+     ],
+     "cy": 0.5,
      "tipo": "A",
      "clip": "milagrosa_santa",
      "frase": null,
-     "desde": 29.9,
+     "desde": 22.2,
      "rotulo": "Comercial de La Nueva Milagrosa",
      "quiz": {
       "n": 2,
@@ -253,10 +259,16 @@
        "tictac": true,
        "dur": 7,
        "vista": {
-        "cy": 0.12,
+        "recorte": [
+         0.035,
+         0.035,
+         1,
+         1
+        ],
+        "cy": 0.5,
         "tipo": "A",
         "clip": "milagrosa_santa",
-        "desde": 20.6
+        "desde": 0
        },
        "quiz": {
         "n": 2,
@@ -279,7 +291,13 @@
         "ancho": 1480
        },
        "quiz_fijo": false,
-       "cy": 0.12,
+       "recorte": [
+        0.035,
+        0.035,
+        1,
+        1
+       ],
+       "cy": 0.5,
        "resuelta": true
       }
      ],
@@ -2228,7 +2246,13 @@
      }
     },
     {
-     "cy": 0.15,
+     "recorte": [
+      0,
+      0.13,
+      1,
+      1
+     ],
+     "cy": 0.0,
      "tipo": "A",
      "clip": "yugo_agosto",
      "frase": "Qué había que abrir",
@@ -2276,15 +2300,16 @@
     },
     {
      "recorte": [
-      0.12,
-      0.12,
-      0.94,
-      0.88
+      0.06,
+      0.13,
+      0.96,
+      0.97
      ],
      "tipo": "A",
      "clip": "yugo_abril",
      "frase": "Ese domingo lo abrió",
-     "desde": 77
+     "desde": 77,
+     "cy": 1.0
     },
     {
      "recorte": [
@@ -2307,7 +2332,13 @@
        "tictac": true,
        "dur": 10,
        "vista": {
-        "cy": 0.15,
+        "recorte": [
+         0,
+         0.13,
+         1,
+         1
+        ],
+        "cy": 0.0,
         "tipo": "A",
         "clip": "yugo_agosto",
         "desde": 38
