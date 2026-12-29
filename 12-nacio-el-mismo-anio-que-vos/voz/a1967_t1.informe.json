@@ -1,0 +1,62 @@
+{
+ "a1967_t1": {
+  "segundos": 58.3,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y siete",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "dos mil cuatrocientas",
+    ""
+   ],
+   [
+    "replace",
+    "casáls",
+    "casals"
+   ],
+   [
+    "replace",
+    "chelo",
+    "cello"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "replace",
+    "mat jelm",
+    "matt helm"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ]
+  ]
+ }
+}
