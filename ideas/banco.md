@@ -20,7 +20,8 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
 ## EN PRODUCCIÓN
-**Video 13: "¿Sabías que estas cosas se fabricaban en El Salvador?"** Concepto de Simon, 29/12/2026 (descartó el enfoque de inventos/patentes: "no me convence para nada"). Etapa: buscar archivo; lista en `videos/13-esto-se-hacia-aqui/investigacion/19_lista_fabricado.md`.
+**Video 13: "¿Cuánto te acordás? 30 preguntas que solo contesta el que vivió los 70 y 80".** Simon, 29/12/2026: "dale si, vamos con esta, tenes que plantear muy bien las preguntas, ese es el mayor desafio". Etapa: armar las 30 preguntas con su clip (`videos/13-cuanto-te-acordas/`).
+(Ese día bajó a la cola "cosas que se fabricaban en El Salvador": "muy flojo" de archivo; investigación en `videos/13-esto-se-hacia-aqui/`. También vio y pasó: comerciales, películas gringas, Miss Universo 1975.)
 (Video 11, lugares que ya no existen: terminado el 28/12/2026, Release `11-lugares-que-ya-no-existen-20261228-2249`.)
 
 ## Al empezar un chat nuevo
