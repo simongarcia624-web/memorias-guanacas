@@ -97,6 +97,8 @@ Simon, 29/12/2026: "guardá la 1, las otras 2 me parecen flojos". La 1 queda GUA
 7. **Una calle del centro en 1978, puerta por puerta** (mostrada el 29/12): demanda indirecta, videos de El Salvador viejo 454 K (9i5IcJy74UA) y 414 K (RvWX-PzosMQ). Riesgo: saber qué local iba al lado de cuál; se cruza con el video 11.
    Simon sobre la 6 y la 7: "no" (a la cola).
 8. Tanda en una línea, sin comprobar demanda ni archivo (29/12): **la cartera de tu mamá, 1980** (recomendada: cada cosa que sale cuenta algo) · todo lo que hay en una sola foto del centro · tu papá de 1980 se despierta hoy en San Salvador · ¿por qué los salvadoreños somos así? · la primera noche con luz eléctrica.
+   Simon, 29/12: **"1, 4, 5 son interesantes, dame más"** (la cartera de tu mamá, por qué los salvadoreños somos así, la primera noche con luz).
+9. Segunda tanda en una línea, sin comprobar demanda ni archivo (29/12): **el mesón, cuarto por cuarto** (la preferida de Claude de esta tanda) · ¿por qué a los José les dicen Chepe? · todo lo que iba en la parrilla del bus · la única tele de la cuadra · ¿por qué las casas de antes eran así? · la primera escalera eléctrica y otras primeras veces.
 Mirado y sin mostrar: leer un periódico entero de los 70 (no apareció ninguna edición completa digitalizada en línea); por qué la comida de antes sabía mejor (7,8 K, 3,7 K; en inglés 372 K).
 Mirado y flojo, sin mostrar como idea: medicinas y remedios de antes en clave de nostalgia (casi todo por debajo de 7 K).
 
