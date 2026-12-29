@@ -20,7 +20,7 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
 ## EN PRODUCCIÓN
-**Video 13: "¿Sabías que estas cosas se fabricaban en El Salvador?"** Concepto de Simon, 29/12/2026 (descartó el enfoque de inventos/patentes: "no me convence para nada"). Etapa: elegir la lista (`videos/13-esto-se-hacia-aqui/investigacion/19_lista_fabricado.md`), falta su OK.
+**Video 13: "¿Sabías que estas cosas se fabricaban en El Salvador?"** Concepto de Simon, 29/12/2026 (descartó el enfoque de inventos/patentes: "no me convence para nada"). Etapa: buscar archivo; lista en `videos/13-esto-se-hacia-aqui/investigacion/19_lista_fabricado.md`.
 (Video 11, lugares que ya no existen: terminado el 28/12/2026, Release `11-lugares-que-ya-no-existen-20261228-2249`.)
 
 ## Al empezar un chat nuevo
