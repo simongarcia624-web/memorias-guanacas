@@ -90,7 +90,9 @@ Simon, 29/12/2026: "guardá la 1, las otras 2 me parecen flojos". La 1 queda GUA
 1. **¿Qué fue de los de la tele?** **GUARDADA** (ya vista el 23/12). Primer paso cuando la pida: contar cuántos finales se pueden confirmar. Cambió que ahora hay archivo y varios finales con fuente en `videos/13-cuanto-te-acordas/guion_datos.md`.
 2. **Quién estaba detrás de los comerciales que te sabés de memoria** (ángulo nuevo; "comerciales" a secas lo pasó ese mismo día): Bacaolinita, Kolashanpan, Pilsener y el Sputnik.
 3. **¿Guardaste colones? Esto valen hoy** (ya vista el 23/12).
-4. **Un domingo de 1985, hora por hora** (mostrada después, sin comprobar demanda): de la misa al himno del cierre de la tele, con el sonido de cada momento. Ojo: se cruza con el video 11 en los lugares del domingo.
+4. **Un domingo de 1985, hora por hora** (mostrada después, sin comprobar demanda): de la misa al himno del cierre de la tele, con el sonido de cada momento. Ojo: se cruza con el video 11 en los lugares del domingo. Simon: "no" (a la cola).
+5. **Los juguetes de los 70 y 80 en El Salvador: los que tuviste y los que solo viste en la vitrina** (mostrada el 29/12). Demanda (YouTube, 29/12/2026): 804 K en 12 años (uAYklWFzYo4), 562 K en 2 años (vpFy8SAMcAM), 122 K en 1 año (Q8ionUB9svk), 92 K en 9 meses en Argentina (8V5Ul3XNL70). También flojos: 906 y 462 vistas en canales chicos. En SV no apareció ninguno en la búsqueda. Archivo ya bajado: Roxana, Juguetelandia de La Milagrosa, Dataman. Falta: más juguetes con prueba de que se vendían acá.
+Mirado y flojo, sin mostrar como idea: medicinas y remedios de antes en clave de nostalgia (casi todo por debajo de 7 K).
 
 ## Nuevas: mostradas el 28/12/2026, esperando que Simon elija
 Datos de YouTube del 28/12/2026. Studio ese día: TV 121.415, colón 85.758, El Salvador de los 80 81.159, música 51.316, Navidad 33.444, comidas 14.154, el que se fue 1.380 (2 días). 975 suscriptores; aceptados en el Programa de socios.
