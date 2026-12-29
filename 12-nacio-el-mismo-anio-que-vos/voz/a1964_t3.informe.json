@@ -1,0 +1,47 @@
+{
+ "a1964_t3": {
+  "segundos": 61.0,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "delete",
+    "dos cincuenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "américan",
+    "american"
+   ],
+   [
+    "delete",
+    "cinco mil",
+    ""
+   ],
+   [
+    "delete",
+    "foto",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "ejército",
+    ""
+   ]
+  ]
+ }
+}
