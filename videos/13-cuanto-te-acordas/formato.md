@@ -9,6 +9,6 @@
 1. Pregunta con el archivo a pantalla completa, 8-9 s. 2. Espera: 7 s sin opciones, 10 s con opciones. 3. Respuesta: sigue el clip o se destapa la palabra, 5 s. 4. Historia corta, 12-15 s.
 - 13 sin opciones: 1,2,3,4,5,7,8,9,12,13,15,17,30. 17 con tres opciones: 6,10,11,14,16,18-29.
 - Espera: el mismo archivo, con la palabra o el rótulo tapado. Contador redondo con número. Nada importante abajo (subtítulos).
-- Sonido de la espera: ambiente real de archivo (calle, bus, mercado), bajo. Sin tictac ni música (regla del canal).
+- Sonido de la espera: TICTAC (lo pidió Simon, 29/12/2026).
 - Puntaje: 1 punto por acierto; corte después de la 10 y la 20. Final con niveles y "poné tu número y desde dónde nos ves".
 - El título y la intro dicen el número exacto: 30. No venderlo como prueba de salud o memoria.

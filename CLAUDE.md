@@ -26,6 +26,7 @@ Más del 70 % del valor de un video depende de que lo que decimos sea exacto. El
 - Formato de lista numerada. Intro gancho de 25 a 30 s. Cada punto empieza con el anuncio hablado
   ("Número diez: los vientos de octubre.") mientras se ve la placa "#10".
 - La narración es lo principal (60 %); las imágenes acompañan (40 %). Un punto lleva al otro.
+- Las reglas sirven al video: si un formato pide otra cosa, se rompe la regla y se avisa (Simon, 29/12/2026; ej.: el tictac del contador en el video de preguntas).
 - Sin música de fondo ni efectos de sonido agregados. Excepción buscada: **momentos de sonido original** de los clips
   (un jingle, la voz de un presentador, una cortina, un gol): el narrador calla y suena el clip, 3–8 s. Usarlos sin
   escatimar cuando el recuerdo también es sonoro (1 o 2 por punto), marcados en el guion con [SUENA: …].
