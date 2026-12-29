@@ -1,0 +1,62 @@
+{
+ "99_cierre_t2": {
+  "segundos": 35.0,
+  "diferencias": [
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "cipote",
+    "zipote"
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "acordás",
+    "acordas"
+   ],
+   [
+    "delete",
+    "veintiuno",
+    ""
+   ],
+   [
+    "delete",
+    "veintinueve",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "replace",
+    "dónde",
+    "donde"
+   ],
+   [
+    "delete",
+    "del",
+    ""
+   ]
+  ]
+ }
+}
