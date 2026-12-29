@@ -458,8 +458,8 @@
     {
      "tipo": "A",
      "clip": "a57_izalco_1958_color",
-     "frase": "el volcán se",
-     "desde": 46,
+     "frase": "A finales de",
+     "desde": 43.6,
      "recorte": [
       0,
       0,
@@ -479,7 +479,7 @@
     {
      "tipo": "F",
      "img": "a58_22",
-     "frase": "Miraron para el",
+     "frase": "en noviembre de",
      "mov": "lento"
     },
     {
@@ -510,7 +510,7 @@
      "tipo": "A",
      "clip": "a57_izalco_1958_color",
      "frase": "y decía que",
-     "desde": 54,
+     "desde": 63.9,
      "recorte": [
       0,
       0,
@@ -521,7 +521,7 @@
     {
      "tipo": "E",
      "img": "i_lava",
-     "frase": "asomó un poco",
+     "frase": "que volviera",
      "mov": "push",
      "prompt": "PAISAJE AL ANOCHECER SIN GENTE: año 1966, una lengua angosta de lava baja despacio por la ladera de un volcán negro de cono perfecto; humo suave. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
      "prefijo": "X"
