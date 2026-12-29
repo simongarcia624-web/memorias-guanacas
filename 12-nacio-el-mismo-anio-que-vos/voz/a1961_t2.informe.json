@@ -1,0 +1,52 @@
+{
+ "a1961_t2": {
+  "segundos": 54.6,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y uno",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "replace",
+    "nápoles",
+    "nápolis"
+   ],
+   [
+    "replace",
+    "manlio argueta",
+    "malio arguieta"
+   ],
+   [
+    "replace",
+    "cea",
+    "sea"
+   ],
+   [
+    "replace",
+    "mamá",
+    "mama"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta y seis",
+    ""
+   ]
+  ]
+ }
+}
