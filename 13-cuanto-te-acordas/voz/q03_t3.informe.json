@@ -1,0 +1,27 @@
+{
+ "q03_t3": {
+  "segundos": 33.0,
+  "diferencias": [
+   [
+    "replace",
+    "kolashanpan",
+    "colashampán"
+   ],
+   [
+    "insert",
+    "",
+    "que"
+   ],
+   [
+    "replace",
+    "batlle",
+    "badle"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ]
+  ]
+ }
+}
