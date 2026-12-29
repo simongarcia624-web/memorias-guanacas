@@ -1,0 +1,27 @@
+{
+ "q26_t3": {
+  "segundos": 35.4,
+  "diferencias": [
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "replace",
+    "be",
+    "b"
+   ],
+   [
+    "replace",
+    "ce",
+    "c"
+   ],
+   [
+    "delete",
+    "planta",
+    ""
+   ]
+  ]
+ }
+}
