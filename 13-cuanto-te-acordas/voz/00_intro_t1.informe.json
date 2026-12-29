@@ -1,0 +1,12 @@
+{
+ "00_intro_t1": {
+  "segundos": 23.4,
+  "diferencias": [
+   [
+    "replace",
+    "sobre el",
+    "del"
+   ]
+  ]
+ }
+}
