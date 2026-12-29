@@ -26,3 +26,18 @@ Leído solo en resultados de búsqueda: abrir cada fuente antes del guion.
 | 1973 | Pizza Boom | eldiariodehoy.com ?p=78486 | alta |
 | 1974 | St. Jack's; Toto's Pizza | video 11; eldiariodehoy.com ?p=78486 | media |
 | 1975 | Pollo Bonanza, calle Arce | elsalvador.com ?p=1291525 | media |
+
+## Segunda pasada (28/12/2026)
+| Año | Qué nació | Fuente | Confianza |
+|---|---|---|---|
+| 1956 | Gimnasio Nacional (obra 1950-1956; "Chorro de Humo" Pineda) | es.wikipedia; ultimahora.sv | media-alta |
+| 1958 | Los Chorros: 17/11/1958 según elsalvador.com 1252465; otras dicen 1952 y 1957 | | contradictorio |
+| 1959 | Carnaval de San Miguel: en 1958 Charlaix vio gente mirando por los balcones una fiesta privada; 1959, cuatro orquestas en la 4.ª calle poniente, 5.000 colones, hasta las 4 am | elsalvador.com 1252451; diarioelsalvador.com 853756, 299275 | alta |
+| 1961 | "Carnaval en San Miguel", de Paquito Palaviccini | infobae 7/10/2026; elsalvador.com 1252451 | alta |
+| 1961/62 | LP "El Xuc" (1961 según 600discoslatam; 1962 según Wikipedia y Pineda) | | contradictorio |
+| 1964 | Los Beats, Los Supersónicos, Los Hollyboys | ecumenico.org (R. Pineda 2023) | media-alta |
+| 1967 | Diario El Mundo, vespertino, 6/2/1967; última edición impresa 1/3/2024 | diario.elmundo.sv; VOA | alta |
+| 1968 | Bolsón escolar Mike Mike: 2.000 primeros, vendidos todos; al año siguiente 6.000; cinco operarios en un sótano del pasaje Montalvo | El Mundo; eleconomista.net; laprensagrafica 20170529 | alta |
+| 1969 | "Camino de hormigas", Los Lovers, gana el Festival de la Canción Juvenil, III Feria Internacional | ecumenico.org (Pineda 2023; O. García 2022) | alta |
+| 1970 | "Miss ADOC" (Scribd); Los Apaches y Los Juniors | | baja/media |
+| 1971 | Iglesia El Rosario terminada (junio), sin columnas; obra desde 1964 | elsalvador.com 1093085; centrohistorico.gob.sv | alta |
