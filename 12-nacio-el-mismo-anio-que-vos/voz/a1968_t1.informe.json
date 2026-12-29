@@ -1,0 +1,22 @@
+{
+ "a1968_t1": {
+  "segundos": 42.9,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y ocho",
+    ""
+   ],
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ],
+   [
+    "replace",
+    "maik maik",
+    "mike mike"
+   ]
+  ]
+ }
+}
