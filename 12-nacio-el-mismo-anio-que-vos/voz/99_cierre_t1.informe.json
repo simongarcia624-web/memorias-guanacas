@@ -1,0 +1,42 @@
+{
+ "99_cierre_t1": {
+  "segundos": 32.5,
+  "diferencias": [
+   [
+    "replace",
+    "volcán",
+    "vulcán"
+   ],
+   [
+    "replace",
+    "dos cines",
+    "docines"
+   ],
+   [
+    "replace",
+    "conocés",
+    "conoces"
+   ],
+   [
+    "delete",
+    "estas",
+    ""
+   ],
+   [
+    "replace",
+    "video",
+    "vídeo"
+   ],
+   [
+    "replace",
+    "decile",
+    "decirle"
+   ],
+   [
+    "replace",
+    "tocó",
+    "toco"
+   ]
+  ]
+ }
+}
