@@ -1,0 +1,47 @@
+{
+ "a1965_t1": {
+  "segundos": 42.1,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "feria",
+    "fea"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "vino",
+    "vio"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "más",
+    ""
+   ],
+   [
+    "replace",
+    "acordás",
+    "acordas"
+   ],
+   [
+    "replace",
+    "acordás",
+    "acordas"
+   ]
+  ]
+ }
+}
