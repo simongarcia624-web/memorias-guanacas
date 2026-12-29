@@ -1,6 +1,8 @@
-15:22:39 imagen i_avion gemini-3.1-flash-image
-15:24:29 imagen i_madrugada gemini-3-pro-image
-15:24:59 imagen i_ultima_fila gemini-3.1-flash-image
-15:26:11 imagen i_cerrado gemini-3-pro-image
-15:26:41 imagen i_parrilla gemini-3.1-flash-image
-15:31:15 ERROR ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='aiplatform.googleapis.com', port=443): Read timed out. (read timeout=240)"))
+15:22:38 imagen i_barco gemini-3.1-flash-image
+15:22:52 imagen i_calendario gemini-3.1-flash-image
+15:22:53 imagen i_botella gemini-3.1-flash-image
+15:23:10 imagen i_obra65 gemini-3.1-flash-image
+15:23:40 imagen i_pared_cruz gemini-3.1-flash-image
+15:23:55 imagen i_senor_puerta gemini-3.1-flash-image
+15:27:24 FALLO imagen i_operarios
+15:33:55 imagen i_discos gemini-3-pro-image
