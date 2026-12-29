@@ -1,0 +1,22 @@
+{
+ "a1955_t2": {
+  "segundos": 56.1,
+  "diferencias": [
+   [
+    "replace",
+    "mil novecientos",
+    "e ntovecientos"
+   ],
+   [
+    "replace",
+    "eduvigis",
+    "edubigis"
+   ],
+   [
+    "replace",
+    "salpores",
+    "alpores"
+   ]
+  ]
+ }
+}
