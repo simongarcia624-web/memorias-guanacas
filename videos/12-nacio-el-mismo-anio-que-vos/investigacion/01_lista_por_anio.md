@@ -54,3 +54,4 @@ Leído solo en resultados de búsqueda: abrir cada fuente antes del guion.
 | 1971 | Metrocentro 25/10/1971 (Wikipedia: 23/3) | El Mundo 25/10/2026 | alta |
 | ~1969 | Bulevar de los Héroes: nombre por la guerra de 1969; falta año | varias | media |
 Pistas: logoselsalvador.com (archivo de marcas con año), eltarget.com anuncios de 1960.
+| 1961 | Café Bella Nápoles (17/6/1961 a 20/1/2018), ver 06_facebook.md | elsalvador.com 1243604 | alta |
