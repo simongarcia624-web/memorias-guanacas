@@ -1,0 +1,17 @@
+{
+ "q08_t2": {
+  "segundos": 21.2,
+  "diferencias": [
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ]
+  ]
+ }
+}
