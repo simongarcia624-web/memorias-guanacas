@@ -10,6 +10,7 @@ uno pasa a "EN PRODUCCIÓN" solo cuando él dice que se haga. Al hacerse, sale d
 3. **¿Por qué los salvadoreños somos así?** Por qué ponemos apodo a todos, por qué hablamos de vos, por qué nadie se va de una casa sin comer: la explicación real de cada cosa. Sin comprobar demanda, archivo ni fuentes.
 4. **La primera noche con luz eléctrica.** Qué cambió en una casa del campo el día que llegó la luz. Sin comprobar demanda, archivo ni fuentes.
 5. **¿Por qué a los José les dicen Chepe?** De dónde salen Chepe, Chico, Toño, Meches y los demás. Sin comprobar demanda ni archivo; cada origen necesita fuente seria.
+6. **¿Por qué nos dicen guanacos?** De dónde salió el apodo y cómo pasó de burla a orgullo; es el nombre del canal. Hay varias versiones del origen: contarlas y decir cuál tiene mejor respaldo. Sin comprobar demanda ni archivo.
 
 ## Lo que pide, con sus palabras
 - "ideas de videos que tengan potencial real (REAL) y que nuestros competidores no lo hayan hecho, pero hay que ser creativos" (15/12/2026)
@@ -110,6 +111,8 @@ Simon, 29/12/2026: "guardá la 1, las otras 2 me parecen flojos". La 1 queda GUA
    Simon, 29/12: **"1, 4, 5 son interesantes, dame más"** (la cartera de tu mamá, por qué los salvadoreños somos así, la primera noche con luz).
 9. Segunda tanda en una línea, sin comprobar demanda ni archivo (29/12): **el mesón, cuarto por cuarto** (la preferida de Claude de esta tanda) · ¿por qué a los José les dicen Chepe? · todo lo que iba en la parrilla del bus · la única tele de la cuadra · ¿por qué las casas de antes eran así? · la primera escalera eléctrica y otras primeras veces. Simon: "la única interesante de ahí es la 2" (Chepe); el resto, a la cola.
 10. Tercera tanda en una línea, sin comprobar demanda ni archivo (29/12): **¿por qué nos dicen guanacos?** (la preferida de Claude de esta tanda; origen discutido) · ¿por qué nadie sonreía en las fotos de antes? · lo que hacían todas las mamás sin haberse puesto de acuerdo · ¿quién era Margoth? la gente real detrás de los rótulos · la noche del velorio · el día que llegaba el circo al pueblo.
+   Simon: "la 1 bien, dame mas" (guanacos, pasó a ELEGIDAS); el resto, a la cola.
+11. Cuarta tanda en una línea, sin comprobar (29/12): **¿por qué Los Ángeles?** (la preferida de Claude de esta tanda) · ¿quién nos puso Pulgarcito de América? (atribución discutida: Gabriela Mistral o Julio Enrique Ávila) · lo que cantabas en la escuela sin entender (himno, Oración a la Bandera) · ¿por qué le dicen Valle de las Hamacas? · ¿quién le puso curtido a la pupusa? · ¿por qué al chucho le dicen aguacatero?
 Mirado y sin mostrar: leer un periódico entero de los 70 (no apareció ninguna edición completa digitalizada en línea); por qué la comida de antes sabía mejor (7,8 K, 3,7 K; en inglés 372 K).
 Mirado y flojo, sin mostrar como idea: medicinas y remedios de antes en clave de nostalgia (casi todo por debajo de 7 K).
 
