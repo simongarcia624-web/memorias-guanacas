@@ -1,0 +1,42 @@
+{
+ "a1974_t1": {
+  "segundos": 36.9,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta y cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "járdis",
+    "hardee s"
+   ],
+   [
+    "replace",
+    "bulevar",
+    "boulevard"
+   ],
+   [
+    "replace",
+    "franquicia",
+    "branquicia"
+   ],
+   [
+    "replace",
+    "bíguest",
+    "biggest"
+   ],
+   [
+    "replace",
+    "al",
+    "del"
+   ],
+   [
+    "replace",
+    "bíguest",
+    "biggest"
+   ]
+  ]
+ }
+}
