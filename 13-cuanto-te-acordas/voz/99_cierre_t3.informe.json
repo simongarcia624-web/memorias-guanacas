@@ -1,0 +1,47 @@
+{
+ "99_cierre_t3": {
+  "segundos": 40.9,
+  "diferencias": [
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "cipote",
+    "zipote"
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "veintiuno",
+    ""
+   ],
+   [
+    "delete",
+    "veintinueve",
+    ""
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ]
+  ]
+ }
+}
