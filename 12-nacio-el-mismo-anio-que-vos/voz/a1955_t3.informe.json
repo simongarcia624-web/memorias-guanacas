@@ -1,0 +1,37 @@
+{
+ "a1955_t3": {
+  "segundos": 57.6,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos cincuenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "con olor a",
+    "como lora"
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "eduvigis",
+    "edubigis"
+   ],
+   [
+    "replace",
+    "salpores",
+    "alpores"
+   ],
+   [
+    "replace",
+    "allá",
+    "ya"
+   ]
+  ]
+ }
+}
