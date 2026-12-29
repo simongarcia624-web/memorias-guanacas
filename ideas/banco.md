@@ -95,6 +95,8 @@ Simon, 29/12/2026: "guardá la 1, las otras 2 me parecen flojos". La 1 queda GUA
    Simon sobre la 5: "tienen que ser más creativos, fijate que el de el colon no es algo que se haya hecho en youtube y le fue re bien, pensá fuera de la caja, pero no me digas cosas sin sentido".
 6. **¿Cuánto tardaba? Lo que hoy tarda un minuto** (recomendada, 29/12): el tiempo como medida, igual que el colón fue el dinero. Nadie la hizo así; sin prueba de demanda. "La vida sin internet" en general rinde poco (1 a 21 K). Datos con fuente ya usados: más de 10 años de espera por un teléfono (video 13), cartas y llamadas (video 09).
 7. **Una calle del centro en 1978, puerta por puerta** (mostrada el 29/12): demanda indirecta, videos de El Salvador viejo 454 K (9i5IcJy74UA) y 414 K (RvWX-PzosMQ). Riesgo: saber qué local iba al lado de cuál; se cruza con el video 11.
+   Simon sobre la 6 y la 7: "no" (a la cola).
+8. Tanda en una línea, sin comprobar demanda ni archivo (29/12): **la cartera de tu mamá, 1980** (recomendada: cada cosa que sale cuenta algo) · todo lo que hay en una sola foto del centro · tu papá de 1980 se despierta hoy en San Salvador · ¿por qué los salvadoreños somos así? · la primera noche con luz eléctrica.
 Mirado y sin mostrar: leer un periódico entero de los 70 (no apareció ninguna edición completa digitalizada en línea); por qué la comida de antes sabía mejor (7,8 K, 3,7 K; en inglés 372 K).
 Mirado y flojo, sin mostrar como idea: medicinas y remedios de antes en clave de nostalgia (casi todo por debajo de 7 K).
 
