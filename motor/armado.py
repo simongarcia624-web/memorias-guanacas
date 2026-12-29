@@ -263,6 +263,9 @@ def armar(video, elegida, medios):
         for a_, b_ in zip(limpio, limpio[1:]):
             if b_["t0"] > a_["t1"]: a_["t1"] = b_["t0"]
         plan_sec = limpio
+        for a_, b_ in zip(plan_sec, plan_sec[1:]):          # la respuesta sigue en pantalla aunque cambie la imagen
+            if a_.get("resuelta") and a_.get("quiz_hasta", 0) > a_["t1"] + 0.2 and not b_.get("quiz") and not b_.get("sonido"):
+                b_.update({k_: a_[k_] for k_ in ("quiz", "resuelta", "quiz_hasta", "quiz_desde")}, quiz_fijo=True)
         plan += plan_sec
         palabras_abs[sec["id"]] = [(w, t + off + a, t + off + b) for w, a, b in alinear_texto(sec["texto"], pal)]
         audio.append(pista); t += total
