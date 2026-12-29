@@ -1,0 +1,12 @@
+{
+ "q08_t3": {
+  "segundos": 22.7,
+  "diferencias": [
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ]
+  ]
+ }
+}
