@@ -1,0 +1,22 @@
+{
+ "q30_t2": {
+  "segundos": 35.9,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "ocho mil",
+    ""
+   ],
+   [
+    "delete",
+    "en",
+    ""
+   ]
+  ]
+ }
+}
