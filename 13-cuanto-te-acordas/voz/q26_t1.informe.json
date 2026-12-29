@@ -1,0 +1,22 @@
+{
+ "q26_t1": {
+  "segundos": 36.1,
+  "diferencias": [
+   [
+    "replace",
+    "en el",
+    "del"
+   ],
+   [
+    "replace",
+    "be",
+    "b"
+   ],
+   [
+    "replace",
+    "ce",
+    "c"
+   ]
+  ]
+ }
+}
