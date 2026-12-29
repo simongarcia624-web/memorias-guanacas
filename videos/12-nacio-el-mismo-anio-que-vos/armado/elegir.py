@@ -28,6 +28,7 @@ for s in v['secciones']:
     if not R: print(s['id'],'SIN VOZ'); continue
     FIJA={'a1958':3,'a1964':4,'a1967':1}   # elegidas a mano leyendo la transcripción
     R.sort(key=lambda q:(q[1]!=FIJA.get(s['id'],q[1]),)+q[:2]); r=R[0]
-    if '-v' in sys.argv: print([ (q[1],q[2],q[3]) for q in R]); el[s['id']]={'toma':r[1],**({'recorte':'Hay una panadería','quitar':[['Nacieron el mismo','Mientras tu mamá'],['En cada uno hay','Buscá tu año']]} if s['id']=='00_intro' else {})}
+    if '-v' in sys.argv: print([ (q[1],q[2],q[3]) for q in R])
+    el[s['id']]={'toma':r[1],**({'recorte':'Hay una panadería','quitar':[['Nacieron el mismo','Mientras tu mamá'],['En cada uno hay','Buscá tu año']]} if s['id']=='00_intro' else {})}
     print(s['id'],'t',r[1],r[4],'s anclas mal:',r[2],'dif:',r[3])
 json.dump(el,open(V+'voz_elegida.json','w'),ensure_ascii=False)
