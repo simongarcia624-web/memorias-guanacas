@@ -1,0 +1,47 @@
+{
+ "a1964_t2": {
+  "segundos": 57.5,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "delete",
+    "dos cincuenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "pan américan y",
+    "panamérica ni"
+   ],
+   [
+    "delete",
+    "cinco mil",
+    ""
+   ],
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "viaje",
+    ""
+   ]
+  ]
+ }
+}
