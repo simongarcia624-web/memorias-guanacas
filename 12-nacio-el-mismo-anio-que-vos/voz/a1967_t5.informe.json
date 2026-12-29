@@ -1,0 +1,72 @@
+{
+ "a1967_t5": {
+  "segundos": 51.1,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y siete",
+    ""
+   ],
+   [
+    "replace",
+    "apolo",
+    "apollo"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "dos mil cuatrocientas",
+    ""
+   ],
+   [
+    "replace",
+    "casáls",
+    "casals"
+   ],
+   [
+    "replace",
+    "chelo",
+    "cello"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "replace",
+    "mat jelm",
+    "matt jaume"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "terremoto",
+    "terramoto"
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ]
+  ]
+ }
+}
