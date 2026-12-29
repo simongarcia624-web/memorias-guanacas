@@ -1,0 +1,62 @@
+{
+ "99_cierre_t1": {
+  "segundos": 36.2,
+  "diferencias": [
+   [
+    "replace",
+    "sumá",
+    "suma"
+   ],
+   [
+    "delete",
+    "cero",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "acordás",
+    "acordas"
+   ],
+   [
+    "delete",
+    "veintiuno",
+    ""
+   ],
+   [
+    "delete",
+    "veintinueve",
+    ""
+   ],
+   [
+    "replace",
+    "vos es",
+    "voces"
+   ],
+   [
+    "delete",
+    "treinta",
+    ""
+   ],
+   [
+    "delete",
+    "ver",
+    ""
+   ]
+  ]
+ }
+}
