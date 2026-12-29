@@ -85,10 +85,12 @@ diciendo que ya se habían mostrado y qué cambió (más archivo, un ángulo mej
 Simon dijo "mi favorita es la 2" entre cinco ideas el 23/12/2026. **No dijo que sea el próximo video.** Va como una opción más, junto a otras.
 Base de datos: elsalvador.com ?p=1123065 (parejas en los 80). Dedicatorias de radio: sin programa con nombre confirmado (video 05).
 
-## Mostradas el 29/12/2026 a la noche, después de terminar el video 13 (esperando que Simon elija)
-1. **¿Qué fue de los de la tele?** (recomendada; ya vista el 23/12). Cambió que ahora hay archivo y varios finales con fuente en `videos/13-cuanto-te-acordas/guion_datos.md`.
+## Mostradas el 29/12/2026 a la noche, después de terminar el video 13 
+Simon, 29/12/2026: "guardá la 1, las otras 2 me parecen flojos". La 1 queda GUARDADA para hacer (no es el próximo video hasta que él lo diga); la 2 y la 3 bajan en la cola.
+1. **¿Qué fue de los de la tele?** **GUARDADA** (ya vista el 23/12). Primer paso cuando la pida: contar cuántos finales se pueden confirmar. Cambió que ahora hay archivo y varios finales con fuente en `videos/13-cuanto-te-acordas/guion_datos.md`.
 2. **Quién estaba detrás de los comerciales que te sabés de memoria** (ángulo nuevo; "comerciales" a secas lo pasó ese mismo día): Bacaolinita, Kolashanpan, Pilsener y el Sputnik.
 3. **¿Guardaste colones? Esto valen hoy** (ya vista el 23/12).
+4. **Un domingo de 1985, hora por hora** (mostrada después, sin comprobar demanda): de la misa al himno del cierre de la tele, con el sonido de cada momento. Ojo: se cruza con el video 11 en los lugares del domingo.
 
 ## Nuevas: mostradas el 28/12/2026, esperando que Simon elija
 Datos de YouTube del 28/12/2026. Studio ese día: TV 121.415, colón 85.758, El Salvador de los 80 81.159, música 51.316, Navidad 33.444, comidas 14.154, el que se fue 1.380 (2 días). 975 suscriptores; aceptados en el Programa de socios.
