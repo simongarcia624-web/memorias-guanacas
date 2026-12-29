@@ -1,0 +1,27 @@
+{
+ "a1964_t1": {
+  "segundos": 54.3,
+  "diferencias": [
+   [
+    "replace",
+    "mil novecientos sesenta y cuatro este",
+    "e que los pasajeros se han derrotado esto"
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "replace",
+    "días",
+    "nouncidías"
+   ],
+   [
+    "replace",
+    "bulevar",
+    "boulevard"
+   ]
+  ]
+ }
+}
