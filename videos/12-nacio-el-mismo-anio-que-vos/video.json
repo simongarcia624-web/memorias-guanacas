@@ -14,35 +14,716 @@
    "id": "00_intro",
    "texto": "Hay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.\n\nNacieron el mismo año. A lo mejor el mismo mes. Mientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.\n\nVamos a ir año por año, de 1955 a 1975. En cada uno hay algo que tiene exactamente tu edad: cómo nació, qué fue para nosotros, y si todavía está en pie.\n\nBuscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue y ya no volvió.",
    "texto_voz": "Mirá, te voy a contar una cosa de aquellos tiempos, de cuando éramos cipotes.\n\nHay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.\n\nNacieron el mismo año. A lo mejor el mismo mes. Mientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.\n\nVamos a ir año por año, de 1955 a 1975. En cada uno hay algo que tiene exactamente tu edad: cómo nació, qué fue para nosotros, y si todavía está en pie.\n\nBuscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue y ya no volvió.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "a55_eduvigis_historia",
+     "frase": null,
+     "desde": 55.5,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "un volcán apagado",
+     "desde": 38,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a63_fas_1979_estadio",
+     "frase": "un estadio",
+     "desde": 26
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_2007",
+     "frase": "y un café",
+     "desde": 58.5,
+     "recorte": [
+      0.02,
+      0.0,
+      0.84,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a62_06",
+     "frase": "Nacieron el mismo",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_bebe",
+     "frase": "Mientras tu mamá",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN EL CORREDOR DE UNA CASA SALVADOREÑA SENCILLA: año 1962, una mamá joven salvadoreña carga envuelto en una manta a su bebé recién nacido y le sonríe, luz suave de la mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "i_semita",
+     "frase": "alguien estaba horneando",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA PANADERÍA ARTESANAL: año 1955, primer plano de unas manos que sacan con pala de madera una bandeja de semita salvadoreña (pan dulce plano, dorado, con cubierta de cuadritos de masa) de un horno de leña de ladrillo encendido. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a67_02c",
+     "frase": "inaugurando un cine",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "a69_01c",
+     "frase": "grabando un disco",
+     "mov": "gira"
+    },
+    {
+     "tipo": "A",
+     "clip": "g1_1954_avenidas_plaza",
+     "frase": "Vamos a ir",
+     "desde": 24,
+     "rotulo": "San Salvador, 1954"
+    },
+    {
+     "tipo": "A",
+     "clip": "g6_postales_60_70",
+     "frase": "En cada uno hay",
+     "desde": 78
+    },
+    {
+     "tipo": "A",
+     "clip": "g3_70s_calles_gente",
+     "frase": "que tiene exactamente",
+     "desde": 48,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a59_carnaval_diarios_60s",
+     "frase": "cómo nació",
+     "desde": 82,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a64_ilopango_torre_aerea",
+     "frase": "y si todavía",
+     "desde": 40.5,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_calendario",
+     "frase": "Buscá tu año",
+     "mov": "der",
+     "prompt": "Año 1968. En la pared pintada de verde agua de una casa salvadoreña, varias fotografías familiares viejas en marcos sencillos de madera: una boda, un niño de primera comunión, un bebé; luz cálida de ventana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "g3_70s_calles_gente",
+     "frase": "Y después buscá",
+     "desde": 24,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a64_jet_braniff_1968",
+     "frase": "el de aquel primo",
+     "desde": 46
+    }
+   ],
+   "sonidos": []
   },
   {
    "id": "a1955",
    "numero": "1955",
    "titulo": "Panadería Santa Eduvigis",
    "texto": "Mil novecientos cincuenta y cinco. Si naciste ese año, naciste con olor a pan dulce.\n\nErnestina Castro era de Metapán. Quedó huérfana, y a los quince años ya vendía dulces en el parque. Empezó haciendo pan en el patio de su casa, con hornos de leña. Y en 1955, en el barrio Candelaria, nació su panadería.\n\nEl nombre tiene su razón. Ella era devota de Santa Eduvigis, y a esa santa le pedía una casa para sus hijos.\n\nDe ahí salieron la semita de piña, las peperechas, las tortas de yema y los salpores que en tantas casas se ponían en la mesa a las cuatro de la tarde, con el café.\n\nY la panadería sigue. En julio de 2026 abrió otra sala, en el centro histórico. Y su semita llega hasta Estados Unidos, para el que la extraña allá.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_pan_bebe",
+     "frase": "Si naciste ese",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA COCINA: año 1955, mesa de madera con mantel de cuadros, canasta con pan dulce salvadoreño recién hecho, semitas y salpores, junto a una taza de café humeante y un biberón de vidrio. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "a55_eduvigis_hoy",
+     "frase": "Ernestina Castro era",
+     "desde": 29.6,
+     "rotulo": "Ernestina Castro, fundadora de Santa Eduvigis"
+    },
+    {
+     "tipo": "E",
+     "img": "i_dulces",
+     "frase": "y a los quince",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN EL PARQUE DE UN PUEBLO: años 1920, una muchacha salvadoreña de quince años, de trenzas y delantal, vende dulces típicos en un azafate de madera, bajo los árboles, frente a una iglesia blanca. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_horno",
+     "frase": "Empezó haciendo",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN EL PATIO DE UNA CASA: año 1952, una mujer salvadoreña de unos 45 años, vista de espaldas, con delantal, mete bandejas de pan a un horno de leña de ladrillo repellado en forma de bóveda; leña apilada, humo suave. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a55_04",
+     "frase": "Y en",
+     "desde": 0,
+     "rotulo": "Iglesia de Candelaria, San Salvador, 1955",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "a55_eduvigis_historia",
+     "frase": "nació su panadería",
+     "desde": 14,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_santa",
+     "frase": "El nombre tiene",
+     "mov": "push",
+     "prompt": "Primer plano de una repisa de madera en una casa salvadoreña de 1955 con una imagen pequeña de yeso de una santa con manto, una vela encendida y flores de papel. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "i_hijos",
+     "frase": "una casa para",
+     "mov": "lento",
+     "prompt": "Año 1955. Una mamá salvadoreña y sus cuatro hijos pequeños comen pan dulce sentados en la mesa de una casa sencilla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "a55_eduvigis_hoy",
+     "frase": "De ahí salieron",
+     "desde": 4
+    },
+    {
+     "tipo": "A",
+     "clip": "a55_eduvigis_hoy",
+     "frase": "las peperechas",
+     "desde": 50
+    },
+    {
+     "tipo": "E",
+     "img": "i_cafe4",
+     "frase": "en tantas casas",
+     "mov": "push",
+     "prompt": "Año 1970. Mesa familiar salvadoreña a media tarde: manos de adultos y niños toman pan dulce, semitas y torta de yema de un plato, con tazas de peltre con café. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "a55_eduvigis_hoy",
+     "frase": "Y la panadería sigue",
+     "desde": 55
+    },
+    {
+     "tipo": "A",
+     "clip": "a55_eduvigis_historia",
+     "frase": "Y su semita",
+     "desde": 26,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a55_04"
   },
   {
    "id": "a1956",
    "numero": "1956",
    "titulo": "Parque Infantil de Diversiones",
    "texto": "Mil novecientos cincuenta y seis. Tu gemelo es un parque.\n\nEse terreno de San Salvador había sido de todo. Se llamaba Campo de Marte. Ahí hubo desfiles, hubo carreras de caballos, y ahí aterrizaron los primeros aviones que vio la capital.\n\nEn septiembre de 1956 se lo dieron a los cipotes. Pasó a ser el Parque Infantil.\n\nMuchos de los que crecieron en la capital tienen una foto ahí. El trencito, el carrusel, el algodón de azúcar pegado en la cara. Y la vuelta a la casa, dormido en el bus.\n\nEl parque perdió terreno con los años. Pero el trencito todavía da la vuelta.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "a56_14",
+     "frase": "Tu gemelo es",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "g1_1954_avenidas_plaza",
+     "frase": "Ese terreno de",
+     "desde": 12,
+     "rotulo": "San Salvador, 1954"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a56_19",
+     "frase": "Se llamaba",
+     "desde": 0,
+     "rotulo": "Campo de Marte, San Salvador",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a56_20",
+     "frase": "Ahí hubo desfiles",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_caballos",
+     "frase": "hubo carreras",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE, EN UN HIPÓDROMO DE TIERRA: año 1930, en blanco y negro, tres caballos con sus jinetes corren en una pista de tierra; gente con sombrero mira desde una tribuna de madera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_avion",
+     "frase": "y ahí aterrizaron",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE: año 1912, en blanco y negro, un aeroplano antiguo de alas dobles, de tela y madera, aterriza en un campo de pasto; una multitud con sombreros lo mira. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a56_17",
+     "frase": "se lo dieron",
+     "mov": "push",
+     "rotulo": "Parque Infantil, octubre de 1970"
+    },
+    {
+     "tipo": "F",
+     "img": "a56_18",
+     "frase": "Pasó a ser",
+     "mov": "lento",
+     "rotulo": "Parque Infantil, octubre de 1970"
+    },
+    {
+     "tipo": "F",
+     "img": "a56_15",
+     "frase": "Muchos de los",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "a56_14",
+     "frase": "El trencito",
+     "mov": "push",
+     "c0": [
+      0.4,
+      0.6
+     ],
+     "c1": [
+      0.45,
+      0.6
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a56_16",
+     "frase": "el carrusel",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_algodon",
+     "frase": "el algodón de",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PARQUE CON ÁRBOLES GRANDES: año 1968, un niño y una niña salvadoreños de unos 6 años comen algodón de azúcar rosado, con la cara embarrada, y se ríen. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_bus_dormido",
+     "frase": "Y la vuelta",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN BUS, NO EN UNA CASA: año 1970, al atardecer, un niño salvadoreño dormido con la cabeza en el regazo de su mamá, en el asiento de un bus de pasajeros. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a56_parque_infantil_hoy",
+     "frase": "El parque perdió",
+     "desde": 9
+    },
+    {
+     "tipo": "F",
+     "img": "a56_08",
+     "frase": "Pero el trencito",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a56_16"
   },
   {
    "id": "a1957",
    "numero": "1957",
    "titulo": "Se apaga el Faro del Pacífico",
    "texto": "Mil novecientos cincuenta y siete. A los de este año les tocó algo distinto: no algo que nació, sino algo que se durmió cuando ustedes llegaban.\n\nEl Izalco llevaba casi doscientos años haciendo erupción, una y otra vez. De noche se miraba desde el mar, y los barcos lo usaban para ubicarse. Por eso le decían el Faro del Pacífico.\n\nTan famoso era que el gobierno mandó a hacer un hotel enfrente, en el Cerro Verde, con los ventanales puestos para ver el fuego de noche.\n\nA finales de 1957, el volcán se calló. El hotel se inauguró un año después, en noviembre de 1958, con unas dos mil personas. Miraron para el frente, y el Izalco no hizo nada.\n\nUna película de aquellos años lo contaba así, y decía que los salvadoreños esperaban que volviera.\n\nEn 1966 asomó un poco de lava, unas semanas. Y se volvió a dormir.\n\nAsí que si naciste en el 57, tus papás alcanzaron a verlo encendido. Vos fuiste de los primeros que lo conocieron en silencio.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_izalco_noche",
+     "frase": "A los de este",
+     "mov": "push",
+     "prompt": "PAISAJE NOCTURNO SIN GENTE: año 1950, un volcán pequeño de cono perfecto y oscuro lanza chorros de lava roja al cielo nocturno; abajo, las luces de un pueblo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a57_04",
+     "frase": "El Izalco llevaba",
+     "mov": "push",
+     "rotulo": "El Izalco y Atecozol, postal de los años 50"
+    },
+    {
+     "tipo": "E",
+     "img": "i_barco",
+     "frase": "De noche se",
+     "mov": "der",
+     "prompt": "PAISAJE NOCTURNO EN EL MAR: año 1940, un barco de vapor navega de noche; en el horizonte, en la costa, un volcán lejano brilla con un resplandor rojo en la cumbre que se refleja en el agua. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a57_06",
+     "frase": "Por eso le",
+     "desde": 0,
+     "rotulo": "\"El hotel del Cerro Verde\", El Diario de Hoy",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a57_05",
+     "frase": "Tan famoso era",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "con los ventanales",
+     "desde": 24.5,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_1958_color",
+     "frase": "el volcán se",
+     "desde": 46,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.88
+     ],
+     "rotulo": "Volcán de Izalco, 1958"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a58_21",
+     "frase": "El hotel se",
+     "desde": 0,
+     "rotulo": "\"Inaugurado Hotel de Montaña\", noviembre de 1958",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "Miraron para el",
+     "desde": 29,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "y el Izalco",
+     "desde": 33.5,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "Una película de",
+     "desde": 41,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "y decía que",
+     "desde": 46,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_lava",
+     "frase": "asomó un poco",
+     "mov": "push",
+     "prompt": "PAISAJE AL ANOCHECER SIN GENTE: año 1966, una lengua angosta de lava baja despacio por la ladera de un volcán negro de cono perfecto; humo suave. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "Y se volvió",
+     "desde": 34,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_papas_volcan",
+     "frase": "Así que si",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES AL AIRE LIBRE, DE NOCHE: año 1956, una pareja joven salvadoreña, ella embarazada, vistos de espaldas, mira desde una loma un volcán lejano que lanza fuego. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "Vos fuiste de",
+     "desde": 12,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "no hizo nada",
+     "clip": "a57_izalco_desde_hotel",
+     "desde": 12.6,
+     "dur": 8.6,
+     "rotulo": "\"De repente se apagó\" · Película de Esso, años 60",
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    }
+   ],
+   "placa_img": "a57_04"
   },
   {
    "id": "a1958",
    "numero": "1958",
    "titulo": "Alianza y el Mágico",
    "texto": "Mil novecientos cincuenta y ocho. Este año jugó con ventaja.\n\nEl trece de marzo, en la colonia Luz de San Salvador, nació el menor de ocho hermanos. Jugaba en los predios, jugaba trompo y jugaba chibola. Se llamaba Jorge González. Todavía faltaba para que le dijeran Mágico.\n\nSiete meses después, el doce de octubre, unos trabajadores de la cervecería La Constancia formaron un equipo. Le pusieron Atlético Constancia. Ese equipo es el Alianza.\n\nY no tardó en hacerse grande. El dieciséis de enero de 1966 llegó el Santos de Brasil, con Pelé. En el estadio no cabía ni una aguja, así lo escribió el periódico. Ganó el Alianza, dos a uno.\n\nEl Mágico tenía siete años. Lo suyo no fue el Alianza, fue el FAS. Pero cuando le tocó la Selecta, ya no importaba de qué equipo era uno.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "a63_fas_1979_estadio",
+     "frase": "Este año jugó",
+     "desde": 12
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a58_01",
+     "frase": "nació el menor",
+     "desde": 0,
+     "rotulo": "Jorge González, de muchacho",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_predio",
+     "frase": "Jugaba en los",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PREDIO DE TIERRA ENTRE CASAS DE COLONIA: año 1966, cinco niños salvadoreños descalzos juegan fútbol con una pelota de trapo; dos piedras hacen de portería. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a58_02c",
+     "frase": "Se llamaba Jorge",
+     "desde": 0,
+     "rotulo": "En la boda de su hermano Pachín",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a58_05",
+     "frase": "Todavía faltaba",
+     "mov": "lento",
+     "rotulo": "El Mágico, con el FAS"
+    },
+    {
+     "tipo": "E",
+     "img": "i_cerveceros",
+     "frase": "unos trabajadores",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN EL PATIO DE UNA FÁBRICA: año 1958, en blanco y negro, once obreros salvadoreños jóvenes con uniforme de fútbol sencillo claro posan en dos filas, cinco agachados y seis de pie, con una pelota de cuero. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a58_20",
+     "frase": "Le pusieron Atlético",
+     "mov": "push",
+     "rotulo": "Alianza, años 60"
+    },
+    {
+     "tipo": "F",
+     "img": "a58_19",
+     "frase": "Ese equipo es",
+     "mov": "push",
+     "rotulo": "Alianza Fútbol Club, años 60"
+    },
+    {
+     "tipo": "A",
+     "clip": "a58_alianza_historia",
+     "frase": "Y no tardó",
+     "desde": 49,
+     "recorte": [
+      0,
+      0.13,
+      1,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a58_12c",
+     "frase": "llegó el Santos",
+     "desde": 0,
+     "rotulo": "Pelé con jugadores del Alianza, 1966",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a58_16c",
+     "frase": "En el estadio no",
+     "mov": "lento",
+     "rotulo": "\"No cabía ni una aguja\", El Diario de Hoy"
+    },
+    {
+     "tipo": "F",
+     "img": "a58_13c",
+     "frase": "Ganó el Alianza",
+     "mov": "push",
+     "rotulo": "Alianza 2, Santos 1 · enero de 1966"
+    },
+    {
+     "tipo": "F",
+     "img": "a58_04",
+     "frase": "Lo suyo no",
+     "mov": "lento",
+     "rotulo": "Llegada al FAS, 1977"
+    },
+    {
+     "tipo": "A",
+     "clip": "a58_magico_mexico_1981",
+     "frase": "Pero cuando le",
+     "desde": 69,
+     "recorte": [
+      0,
+      0.1,
+      0.87,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a58_08",
+     "frase": "ya no importaba",
+     "mov": "push",
+     "rotulo": "La Selecta, 1982"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "de qué equipo era uno",
+     "clip": "a58_magico_mexico_1981",
+     "desde": 33.4,
+     "dur": 6.1,
+     "rotulo": "El Salvador contra México, noviembre de 1981",
+     "recorte": [
+      0,
+      0.1,
+      0.87,
+      1
+     ]
+    }
+   ],
+   "placa_img": "a58_14"
   },
   {
    "id": "a1959",
@@ -50,7 +731,137 @@
    "titulo": "Carnaval de San Miguel",
    "texto": "Mil novecientos cincuenta y nueve. Si sos de este año, sos hermano de la fiesta más grande de oriente.\n\nHasta el año anterior, en San Miguel se bailaba adentro de los clubes. El que era socio entraba. El que no, miraba desde la acera.\n\nA Miguel Félix Charlaix eso no le pareció, y en 1959 sacó la fiesta a la calle. Puso cuatro orquestas en la Cuarta Calle Poniente, y que bailara todo el mundo.\n\nBailaron hasta las cuatro de la mañana. La comida y la bebida se acabaron antes que la gente.\n\nLa fiesta creció rápido. En 1962, el programa oficial anunciaba el cuarto gran carnaval, y ya no eran cuatro orquestas: eran veinticinco.\n\nY para entonces Paquito Palaviccini ya le había hecho la canción.\n\nDesde entonces solo se ha suspendido dos veces: por la guerra, en el 89, y por la pandemia. Todo lo demás lo ha aguantado bailando.",
    "texto_voz": "Mil novecientos cincuenta y nueve. Si sos de este año, sos hermano de la fiesta más grande de oriente.\n\nHasta el año anterior, en San Miguel se bailaba adentro de los clubes. El que era socio entraba. El que no, miraba desde la acera.\n\nA Miguel Félix Charlé eso no le pareció, y en 1959 sacó la fiesta a la calle. Puso cuatro orquestas en la Cuarta Calle Poniente, y que bailara todo el mundo.\n\nBailaron hasta las cuatro de la mañana. La comida y la bebida se acabaron antes que la gente.\n\nLa fiesta creció rápido. En 1962, el programa oficial anunciaba el cuarto gran carnaval, y ya no eran cuatro orquestas: eran veinticinco.\n\nY para entonces Paquito Palaviccini ya le había hecho la canción.\n\nDesde entonces solo se ha suspendido dos veces: por la guerra, en el 89, y por la pandemia. Todo lo demás lo ha aguantado bailando.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "a59_02",
+     "frase": "Si sos de",
+     "mov": "push",
+     "rotulo": "Carnaval de San Miguel"
+    },
+    {
+     "tipo": "E",
+     "img": "i_club",
+     "frase": "en San Miguel se",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CLUB SOCIAL ELEGANTE: año 1958, parejas salvadoreñas de traje y vestido de fiesta bailan en un salón iluminado con lámparas; una orquesta al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_acera",
+     "frase": "El que no",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE, DE NOCHE, NO DENTRO DE UNA CASA: año 1958, gente humilde salvadoreña, niños y adultos, mira desde la acera por las ventanas abiertas e iluminadas de un salón donde hay un baile. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a59_08",
+     "frase": "A Miguel Félix",
+     "mov": "push",
+     "rotulo": "Miguel Félix Charlaix con una reina, 1965"
+    },
+    {
+     "tipo": "E",
+     "img": "i_orquesta_calle",
+     "frase": "Puso cuatro orquestas",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE DE CIUDAD, DE NOCHE: año 1959, una orquesta tropical con trompetas y tambores toca sobre una tarima baja en media calle, adornada con guirnaldas de papel y focos; muchísima gente baila alrededor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a59_carnaval_diarios_60s",
+     "frase": "y que bailara",
+     "desde": 165,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_madrugada",
+     "frase": "Bailaron hasta las",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE DE CIUDAD, DE MADRUGADA: año 1959, dos parejas salvadoreñas siguen bailando entre confeti en el suelo; una vendedora recoge su mesa de comida vacía. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a59_carnaval_diarios_60s",
+     "frase": "La fiesta creció",
+     "desde": 80.5,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a59_prog",
+     "frase": "el programa oficial",
+     "mov": "lento",
+     "rotulo": "El Diario de Hoy, 17 de noviembre de 1962"
+    },
+    {
+     "tipo": "F",
+     "img": "a59_25",
+     "frase": "y ya no eran",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a59_03c",
+     "frase": "Y para entonces",
+     "desde": 0,
+     "rotulo": "Paquito Palaviccini",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a59_09",
+     "frase": "Desde entonces solo",
+     "mov": "lento",
+     "rotulo": "Reina de 1966"
+    },
+    {
+     "tipo": "F",
+     "img": "a59_10",
+     "frase": "y por la pandemia",
+     "mov": "lento",
+     "rotulo": "Reina de 1971"
+    },
+    {
+     "tipo": "F",
+     "img": "a59_17",
+     "frase": "Todo lo demás",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "le había hecho la canción",
+     "clip": "a59_carnaval_cancion",
+     "desde": 20.4,
+     "dur": 8.0,
+     "rotulo": "\"Carnaval en San Miguel\", Paquito Palaviccini",
+     "video": "a59_carnaval_diarios_60s",
+     "video_desde": 86,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.85
+     ]
+    }
+   ],
+   "placa_img": "a59_02"
   },
   {
    "id": "a1960",
@@ -58,28 +869,435 @@
    "titulo": "La leche hasta la puerta",
    "texto": "Mil novecientos sesenta. Ese año, la leche te la llevaban hasta la puerta.\n\nEn un anuncio de 1960 sale un hombre de uniforme, con una botella en cada mano, y detrás un carrito de tres ruedas. Dice: \"Hasta su propia casa llega la leche Foremost\". Para pedirla había dos teléfonos, y tenían cuatro números nada más.\n\nAbajo venía el lema: \"Es leche muy buena\". Pero escrito como lo decía la gente, estirando la palabra.\n\nSi naciste en el sesenta y en tu casa había para eso, esa fue de tus primeras leches. Y si no había, a lo mejor te acordás de los sorbetes. Alguien escribió debajo de ese anuncio, en Facebook, que no ha vuelto a probar otra calidad igual.\n\nLa marca casi desapareció. Contanos vos si la leche era tan buena como decía el anuncio.",
    "texto_voz": "Mil novecientos sesenta. Ese año, la leche te la llevaban hasta la puerta.\n\nEn un anuncio de 1960 sale un hombre de uniforme, con una botella en cada mano, y detrás un carrito de tres ruedas. Dice: \"Hasta su propia casa llega la leche Fórmost\". Para pedirla había dos teléfonos, y tenían cuatro números nada más.\n\nAbajo venía el lema: \"Es leche muy buena\". Pero escrito como lo decía la gente, estirando la palabra.\n\nSi naciste en el sesenta y en tu casa había para eso, esa fue de tus primeras leches. Y si no había, a lo mejor te acordás de los sorbetes. Alguien escribió debajo de ese anuncio, en Féisbuk, que no ha vuelto a probar otra calidad igual.\n\nLa marca casi desapareció. Contanos vos si la leche era tan buena como decía el anuncio.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_lechero_puerta",
+     "frase": "la leche te",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN LA PUERTA DE UNA CASA DE COLONIA: año 1960, de mañana, un repartidor salvadoreño de uniforme claro entrega dos botellas de vidrio con leche a una señora con delantal; un niño se asoma. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a60_foremost",
+     "frase": "En un anuncio",
+     "desde": 0,
+     "rotulo": "Anuncio de Foremost, 1960",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a60_f_hombre",
+     "frase": "con una botella",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "a60_f_carro",
+     "frase": "y detrás un",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "a60_f_arriba",
+     "frase": "Hasta su propia",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "a60_f_tel",
+     "frase": "Para pedirla",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "a60_f_lema",
+     "frase": "Abajo venía",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_mesa_leche",
+     "frase": "Si naciste en",
+     "mov": "push",
+     "prompt": "Año 1960. Una mamá salvadoreña sirve leche de una botella de vidrio en un vaso; su bebé, sentado en una silla alta de madera, estira las manos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "i_sorbete",
+     "frase": "Y si no",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN LA ACERA DE UNA CALLE: año 1967, tres niños salvadoreños comen sorbete en cono, sentados en la grada de una tienda; a uno se le derrite en la mano. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a60_foremost",
+     "frase": "Alguien escribió",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_botella",
+     "frase": "La marca casi",
+     "mov": "lento",
+     "prompt": "Primer plano de una botella antigua de leche, de vidrio, vacía, sin etiqueta, sobre una mesa de madera gastada junto a la ventana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "i_abuela_leche",
+     "frase": "Contanos vos",
+     "mov": "push",
+     "prompt": "Una abuela salvadoreña de unos 66 años, hoy, sonríe mientras sostiene una fotografía vieja en la mesa de su cocina. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a60_foremost"
   },
   {
    "id": "a1961",
    "numero": "1961",
    "titulo": "Café Bella Nápoles",
    "texto": "Mil novecientos sesenta y uno. Tu año abrió una puerta en el centro de San Salvador, y adentro olía a café.\n\nEl diecisiete de junio, Ramón y Marta Matamoros abrieron el Bella Nápoles en la Cuarta Avenida Sur. El café venía en picheles de aluminio, y la vajilla era amarilla. En la puerta de vidrio había un rótulo que no necesitaba más explicación: \"Hay tamales\".\n\nLe decían el café de los poetas, porque ahí se sentaban Roque Dalton, Manlio Argueta y José Roberto Cea. Pero no era solo para poetas. Era un café para sentarse, pedir un pan dulce y arreglar el mundo.\n\nDoña Marta estuvo en la caja hasta que murió, en 2008. Le decían mamá Campanita.\n\nCerró el veinte de enero de 2018. Tenía cincuenta y seis años, los mismos que tenías vos.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "a61_08",
+     "frase": "Tu año abrió",
+     "mov": "push",
+     "rotulo": "Centro de San Salvador"
+    },
+    {
+     "tipo": "F",
+     "img": "a61_06",
+     "frase": "El diecisiete de",
+     "mov": "push",
+     "rotulo": "San Salvador, 1963"
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_2007",
+     "frase": "El café venía",
+     "desde": 57.5,
+     "recorte": [
+      0.02,
+      0.0,
+      0.84,
+      1
+     ],
+     "rotulo": "Café Bella Nápoles, 2007"
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_adentro",
+     "frase": "y la vajilla",
+     "desde": 54.5
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_2007",
+     "frase": "En la puerta",
+     "desde": 112.5,
+     "recorte": [
+      0.02,
+      0.0,
+      0.84,
+      1
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_poetas",
+     "frase": "Le decían el",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CAFÉ, NO EN UNA CASA: año 1965, cinco hombres jóvenes salvadoreños, vistos de lejos y de perfil, conversan animados alrededor de una mesa de madera con tazas amarillas, papeles y cigarros; ventana grande a la calle. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_2007",
+     "frase": "Pero no era",
+     "desde": 95,
+     "recorte": [
+      0.02,
+      0.0,
+      0.84,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_2007",
+     "frase": "Era un café",
+     "desde": 119,
+     "recorte": [
+      0.02,
+      0.0,
+      0.84,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_2007",
+     "frase": "Doña Marta estuvo",
+     "desde": 29.5,
+     "recorte": [
+      0.02,
+      0.0,
+      0.84,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a61_13",
+     "frase": "Le decían mamá",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_adentro",
+     "frase": "Cerró el veinte",
+     "desde": 21
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_adentro",
+     "frase": "Tenía cincuenta",
+     "desde": 46
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_2007",
+     "frase": "los mismos que",
+     "desde": 137,
+     "recorte": [
+      0.02,
+      0.0,
+      0.84,
+      1
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "decían mamá Campanita",
+     "clip": "a61_napoles_adentro",
+     "desde": 9,
+     "dur": 5,
+     "rotulo": "Café Bella Nápoles, antes de cerrar"
+    }
+   ],
+   "placa_img": "a61_06"
   },
   {
    "id": "a1962",
    "numero": "1962",
    "titulo": "Las pupusas de Margoth",
    "texto": "Mil novecientos sesenta y dos. Santa Tecla, frente al parque Daniel Hernández.\n\nMargoth Portillo tenía un comedor pequeño, con comal de barro y leña. Las pupusas las hacía para sus hijos. Los clientes las miraron pasar, y le empezaron a pedir.\n\nLas vendió a diez centavos de colón.\n\nEn diciembre de 1979, con el país como estaba, cerró. Unos años después volvió a encender la plancha. De aquel comedor salió Típicos Margoth.\n\nElla murió en 2013, a los setenta y ocho años. Hoy la dirige su hija, y la pupusa ya no vale diez centavos. Pero todavía hay que esperarla, y todavía uno se quema por no esperar.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_tecla",
+     "frase": "Santa Tecla, frente",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN EL PARQUE DE UNA CIUDAD: año 1962, un parque salvadoreño con kiosco, árboles grandes y bancas; enfrente, un portal con columnas y gente que camina. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a62_03c",
+     "frase": "Margoth Portillo",
+     "desde": 0,
+     "rotulo": "Margoth Portillo de Castellanos",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_comal",
+     "frase": "con comal de",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN COMEDOR PEQUEÑO: año 1962, primer plano de un comal de barro sobre fuego de leña con seis pupusas salvadoreñas gruesas tostándose; unas manos de mujer voltean una. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_hijos_pup",
+     "frase": "Las pupusas las",
+     "mov": "lento",
+     "prompt": "Año 1962. Tres niños salvadoreños comen pupusas con las manos en la mesa de la cocina; su mamá, de espaldas, palmea la masa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "i_clientes",
+     "frase": "Los clientes las",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN COMEDOR PEQUEÑO: año 1962, dos hombres salvadoreños con sombrero, sentados a una mesa, miran con antojo un plato de pupusas que una mujer lleva para otro lado. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a62_06",
+     "frase": "Las vendió a",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_moneda",
+     "frase": "diez centavos",
+     "mov": "push",
+     "prompt": "Primer plano de la palma de una mano con una moneda pequeña y gastada, sin inscripciones; al fondo, desenfocado, un plato de pupusas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "i_cerrado",
+     "frase": "con el país como",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE: diciembre de 1979, al atardecer, la puerta de madera cerrada de un comedor en una calle vacía de Santa Tecla; una silla olvidada en la acera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a62_05",
+     "frase": "Unos años después",
+     "mov": "push",
+     "rotulo": "La plancha, 1982"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a62_02",
+     "frase": "De aquel comedor",
+     "desde": 0,
+     "rotulo": "Doña Margoth",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a62_02",
+     "frase": "Ella murió",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a62_07",
+     "frase": "Hoy la dirige",
+     "mov": "der"
+    },
+    {
+     "tipo": "E",
+     "img": "i_pupusa_hoy",
+     "frase": "Pero todavía hay",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA PUPUSERÍA: hoy, primer plano de una pupusa recién hecha que alguien parte con los dedos; sale vapor y queso derretido, con curtido al lado. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a62_05"
   },
   {
    "id": "a1963",
    "numero": "1963",
    "titulo": "El estadio de Santa Ana",
    "texto": "Mil novecientos sesenta y tres. Los santanecos de este año nacieron con estadio nuevo.\n\nSe inauguró el tres de febrero, con un partido del FAS contra el Oro de México. Ganaron los visitantes. Todavía no tenía el nombre que tiene.\n\nEse nombre costó caro. El trece de diciembre de 1964, el FAS jugaba un amistoso para arreglar el Parque Libertad de Santa Ana. En una jugada, el portero recibió un golpe y cayó frente a la portería sur. Murió esa misma noche, en el hospital San Juan de Dios.\n\nEra Óscar Alberto Quiteño.\n\nEn 1977 le pusieron su nombre al estadio. Así que cada vez que alguien dice \"vamos al Quiteño\", aunque no lo sepa, lo está nombrando a él.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "a63_santa_ana_catedral",
+     "frase": "Los santanecos de",
+     "desde": 4,
+     "rotulo": "Catedral de Santa Ana, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "i_estadio63",
+     "frase": "Se inauguró el",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN ESTADIO DE FÚTBOL PEQUEÑO AL AIRE LIBRE: año 1963, en blanco y negro, gradas de cemento nuevas llenas de gente con sombreros; dos equipos formados en el centro de la cancha. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a63_07",
+     "frase": "con un partido",
+     "mov": "push",
+     "rotulo": "FAS, años 60"
+    },
+    {
+     "tipo": "F",
+     "img": "a63_05",
+     "frase": "Todavía no tenía",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "a63_quiteno_fotos",
+     "frase": "Ese nombre costó",
+     "desde": 50.5
+    },
+    {
+     "tipo": "A",
+     "clip": "a65_edificios_modernos",
+     "frase": "para arreglar el",
+     "desde": 14,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a63_quiteno_fotos_b",
+     "frase": "En una jugada",
+     "desde": 72.5
+    },
+    {
+     "tipo": "A",
+     "clip": "a63_quiteno_fotos_b",
+     "frase": "y cayó frente",
+     "desde": 14,
+     "rotulo": "13 de diciembre de 1964"
+    },
+    {
+     "tipo": "A",
+     "clip": "a63_quiteno_fotos_b",
+     "frase": "Murió esa misma",
+     "desde": 33.5
+    },
+    {
+     "tipo": "A",
+     "clip": "a63_quiteno_fotos",
+     "frase": "Era Óscar Alberto",
+     "desde": 24.2,
+     "rotulo": "Óscar Alberto Quiteño, portero del FAS"
+    },
+    {
+     "tipo": "A",
+     "clip": "a63_quiteno_fotos",
+     "frase": "le pusieron su",
+     "desde": 9
+    },
+    {
+     "tipo": "A",
+     "clip": "a63_quiteno_fotos",
+     "frase": "Así que cada",
+     "desde": 14.3
+    },
+    {
+     "tipo": "F",
+     "img": "a63_06",
+     "frase": "aunque no lo",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a63_07"
   },
   {
    "id": "a1964",
@@ -87,14 +1305,271 @@
    "titulo": "El primer jet",
    "texto": "Mil novecientos sesenta y cuatro. Este es el año en que Estados Unidos quedó más cerca.\n\nEl lunes veintisiete de abril, a las dos cincuenta y cinco de la tarde, bajó en Ilopango el primer jet de pasajeros. Era de Pan American y venía de Miami. Unas cinco mil personas llegaron a verlo, y lo rodearon. Mirá la foto: no se ve el suelo.\n\nDías después bautizaron uno de esos aviones, como se bautiza a un cipote. Lo bendijo el arzobispo, monseñor Luis Chávez y González, y le pusieron nombre: \"El Salvador\". Así, pintado al lado de las ventanas.\n\nLa pista nueva pasaba por encima del Bulevar del Ejército. Abajo, en el túnel, los buses. Arriba, el avión.\n\nEn la terminal vieja hoy hay un museo. Y muchos de los que nacieron en el 64 se fueron un día en avión, y todavía no han hecho el viaje de regreso.",
    "texto_voz": "Mil novecientos sesenta y cuatro. Este es el año en que Estados Unidos quedó más cerca.\n\nEl lunes veintisiete de abril, a las dos cincuenta y cinco de la tarde, bajó en Ilopango el primer jet de pasajeros. Era de Pan Américan y venía de Miami. Unas cinco mil personas llegaron a verlo, y lo rodearon. Mirá la foto: no se ve el suelo.\n\nDías después bautizaron uno de esos aviones, como se bautiza a un cipote. Lo bendijo el arzobispo, monseñor Luis Chávez y González, y le pusieron nombre: \"El Salvador\". Así, pintado al lado de las ventanas.\n\nLa pista nueva pasaba por encima del Bulevar del Ejército. Abajo, en el túnel, los buses. Arriba, el avión.\n\nEn la terminal vieja hoy hay un museo. Y muchos de los que nacieron en el 64 se fueron un día en avión, y todavía no han hecho el viaje de regreso.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "a64_ilopango_torre_aerea",
+     "frase": "Este es el año",
+     "desde": 24.5,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ],
+     "rotulo": "Aeropuerto de Ilopango, años 60"
+    },
+    {
+     "tipo": "A",
+     "clip": "a64_ilopango_torre_aerea",
+     "frase": "bajó en Ilopango",
+     "desde": 49,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a64_02c",
+     "frase": "Unas cinco mil",
+     "mov": "push",
+     "rotulo": "Ilopango, 27 de abril de 1964"
+    },
+    {
+     "tipo": "F",
+     "img": "a64_02c",
+     "frase": "Mirá la foto",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.7
+     ],
+     "c1": [
+      0.4,
+      0.75
+     ],
+     "z": [
+      1.3,
+      1.4
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a64_06",
+     "frase": "Días después",
+     "desde": 0,
+     "rotulo": "\"Bautizan Jet Clipper El Salvador\", 1964",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a64_06c",
+     "frase": "Lo bendijo el",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "a64_06c",
+     "frase": "Así, pintado",
+     "mov": "push",
+     "c0": [
+      0.3,
+      0.3
+     ],
+     "c1": [
+      0.25,
+      0.28
+     ],
+     "z": [
+      1.2,
+      1.36
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a64_ilopango_torre_aerea",
+     "frase": "La pista nueva",
+     "desde": 9.5,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ],
+     "rotulo": "El túnel y la pista, Ilopango"
+    },
+    {
+     "tipo": "F",
+     "img": "a64_11c",
+     "frase": "Abajo, en el",
+     "mov": "push",
+     "rotulo": "El jet, sobre el túnel del Bulevar del Ejército"
+    },
+    {
+     "tipo": "A",
+     "clip": "a64_ilopango_70s",
+     "frase": "En la terminal",
+     "desde": 0.6,
+     "recorte": [
+      0.02,
+      0.17,
+      0.98,
+      0.78
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a64_jet_braniff_1968",
+     "frase": "Y muchos de",
+     "desde": 8,
+     "rotulo": "Ilopango, 1968"
+    },
+    {
+     "tipo": "E",
+     "img": "i_despedida",
+     "frase": "se fueron un",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN AEROPUERTO, NO EN UNA CASA: año 1982, una muchacha salvadoreña de 18 años con una maleta abraza a su mamá junto a una baranda; atrás, familiares con los ojos llorosos y un avión en la pista. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a64_jet_braniff_1968",
+     "frase": "y todavía no",
+     "desde": 50
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a64_02c"
   },
   {
    "id": "a1965",
    "numero": "1965",
    "titulo": "La Feria Internacional",
    "texto": "Mil novecientos sesenta y cinco. Tu año empezó mal y terminó de fiesta.\n\nEn marzo empezaron a construir la Feria Internacional. El tres de mayo vino el terremoto. Lo lógico era dejarla para después.\n\nAbrió el cinco de noviembre, en la fecha que habían dicho.\n\nVinieron Alemania, España, México, Suiza y Estados Unidos, cada uno con su pabellón. Los hoteles no alcanzaron. En un mes entraron más de medio millón de personas.\n\nHasta canción le hicieron.\n\nSi a vos te llevaron de niño, a lo mejor no te acordás de los pabellones. Te acordás de las luces, de la mano de tu papá y de que no te compraron todo lo que pediste.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_obra65",
+     "frase": "empezaron a construir",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA OBRA GRANDE AL AIRE LIBRE: año 1965, obreros salvadoreños con casco y sombrero levantan la estructura de metal de unos pabellones amplios en un terreno; un cerro al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_terremoto65",
+     "frase": "vino el terremoto",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE: mayo de 1965, en blanco y negro, una calle de San Salvador con paredes de adobe caídas y vecinos que recogen sus cosas; sin heridos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_obreros65",
+     "frase": "Lo lógico era",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA OBRA GRANDE AL AIRE LIBRE: año 1965, al anochecer, obreros salvadoreños siguen trabajando con focos encendidos en un pabellón a medio techar. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a65_02",
+     "frase": "Abrió el cinco",
+     "mov": "push",
+     "rotulo": "La Feria Internacional, San Salvador"
+    },
+    {
+     "tipo": "F",
+     "img": "a65_03",
+     "frase": "Vinieron Alemania",
+     "mov": "der",
+     "rotulo": "La Feria Internacional desde el aire"
+    },
+    {
+     "tipo": "F",
+     "img": "a65_03",
+     "frase": "cada uno con",
+     "mov": "push",
+     "c0": [
+      0.35,
+      0.5
+     ],
+     "c1": [
+      0.4,
+      0.55
+     ],
+     "z": [
+      1.25,
+      1.38
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g6_postales_60_70",
+     "frase": "Los hoteles no",
+     "desde": 24.5,
+     "rotulo": "San Salvador, años 60"
+    },
+    {
+     "tipo": "F",
+     "img": "a65_02",
+     "frase": "En un mes",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.65
+     ],
+     "c1": [
+      0.5,
+      0.62
+     ],
+     "z": [
+      1.22,
+      1.36
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a65_mojica",
+     "frase": "Hasta canción",
+     "desde": 0,
+     "rotulo": "Alfredo Mojica",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_feria_noche",
+     "frase": "Si a vos",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA FERIA GRANDE, DE NOCHE: año 1965, una familia salvadoreña vestida de domingo camina entre pabellones iluminados con banderas; el papá lleva de la mano a un niño que mira para arriba. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_no_compro",
+     "frase": "y de que no",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA FERIA, DE NOCHE: año 1965, un niño salvadoreño de 6 años señala un carrito de juguete en un puesto y mira a su papá, que se ríe y niega con la cabeza. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "canción le hicieron",
+     "clip": "a65_cancion_feria",
+     "desde": 45.0,
+     "dur": 8.4,
+     "rotulo": "\"Feria Internacional\", Alfredo Mojica, años 60",
+     "video": "v_a65_mojica",
+     "video_desde": 0,
+     "marco": true
+    }
+   ],
+   "placa_img": "a65_02"
   },
   {
    "id": "a1966",
@@ -102,7 +1577,117 @@
    "titulo": "El Cine Apolo",
    "texto": "Mil novecientos sesenta y seis. En febrero salió al aire la Radio Femenina. Y en el centro de San Salvador se encendió un rótulo vertical que decía Apolo.\n\nEl Cine Apolo tenía la fachada curva, de granito rosado, y fue de los primeros con aire acondicionado. En la marquesina lo anunciaban junto con la película, porque el aire también vendía entradas.\n\nAhí se vieron James Bond y, años después, La guerra de las galaxias. Y ya se sabe: a la última fila de un cine no siempre se iba a ver la película.\n\nYa no es cine. Adentro ha habido de todo: bodega, iglesia y ventas. Pero el rótulo todavía está. Pasá por la Segunda Avenida Sur, levantá la vista, y ahí sigue diciendo Apolo.",
    "texto_voz": "Mil novecientos sesenta y seis. En febrero salió al aire la Radio Femenina. Y en el centro de San Salvador se encendió un rótulo vertical que decía Apolo.\n\nEl Cine Apolo tenía la fachada curva, de granito rosado, y fue de los primeros con aire acondicionado. En la marquesina lo anunciaban junto con la película, porque el aire también vendía entradas.\n\nAhí se vieron Yeims Bond y, años después, La guerra de las galaxias. Y ya se sabe: a la última fila de un cine no siempre se iba a ver la película.\n\nYa no es cine. Adentro ha habido de todo: bodega, iglesia y ventas. Pero el rótulo todavía está. Pasá por la Segunda Avenida Sur, levantá la vista, y ahí sigue diciendo Apolo.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_radio66",
+     "frase": "En febrero salió",
+     "mov": "push",
+     "prompt": "Año 1966. Un radio de transistores de madera encendido sobre una repisa; una muchacha salvadoreña lo escucha mientras plancha. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a66_04",
+     "frase": "Y en el centro",
+     "desde": 0,
+     "rotulo": "Cine Apolo, San Salvador",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a66_04",
+     "frase": "El Cine Apolo",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.45
+     ],
+     "c1": [
+      0.62,
+      0.45
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a66_04",
+     "frase": "En la marquesina",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.6
+     ],
+     "c1": [
+      0.62,
+      0.6
+     ],
+     "z": [
+      1.3,
+      1.4
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_fila_cine",
+     "frase": "porque el aire",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN LA ACERA DE UN CINE, DE NOCHE: año 1967, gente salvadoreña bien vestida hace fila frente a la taquilla iluminada de un cine; hace calor, un señor se abanica con el sombrero. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_sala_llena",
+     "frase": "Ahí se vieron",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE, EN PENUMBRA, VISTA DESDE ATRÁS: año 1977, sala llena, siluetas del público y el haz de luz del proyector. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_ultima_fila",
+     "frase": "Y ya se",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CINE, EN PENUMBRA: año 1970, una pareja joven salvadoreña en la última fila, de unos 22 años, se mira y se sonríe con timidez, tomados de la mano; la pantalla los ilumina. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a66_06",
+     "frase": "Ya no es",
+     "mov": "der"
+    },
+    {
+     "tipo": "F",
+     "img": "a66_05",
+     "frase": "Pero el rótulo",
+     "mov": "sube"
+    },
+    {
+     "tipo": "F",
+     "img": "a66_06",
+     "frase": "Pasá por la",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "a66_05",
+     "frase": "levantá la vista",
+     "mov": "push",
+     "c0": [
+      0.45,
+      0.4
+     ],
+     "c1": [
+      0.45,
+      0.35
+     ],
+     "z": [
+      1.15,
+      1.35
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a66_04"
   },
   {
    "id": "a1967",
@@ -110,7 +1695,97 @@
    "titulo": "El Cine Libertad",
    "texto": "Mil novecientos sesenta y siete. Al Apolo le duró un año el gusto de ser el nuevo.\n\nEl tres de noviembre, frente a la plaza Libertad, abrió uno que se anunciaba como el más grande de Centroamérica: más de dos mil cuatrocientas butacas. Y no lo estrenó una película. Lo estrenó Pablo Casals, el músico más famoso del mundo con un chelo, que tenía noventa años.\n\nEn el anuncio de ese día estaba la primera película, una de Matt Helm, y los precios: balcón, cinco colones; preferencia, tres; luneta, dos.\n\nEl terremoto del 86 lo dañó, y se quedó abandonado por décadas.\n\nY el diecisiete de diciembre de 2026 volvió a abrir. El edificio es nuevo, pero está en la misma esquina. Si naciste en el 67, tu cine acaba de volver a nacer.",
    "texto_voz": "Mil novecientos sesenta y siete. Al Apolo le duró un año el gusto de ser el nuevo.\n\nEl tres de noviembre, frente a la plaza Libertad, abrió uno que se anunciaba como el más grande de Centroamérica: más de dos mil cuatrocientas butacas. Y no lo estrenó una película. Lo estrenó Pablo Casáls, el músico más famoso del mundo con un chelo, que tenía noventa años.\n\nEn el anuncio de ese día estaba la primera película, una de Mat Jelm, y los precios: balcón, cinco colones; preferencia, tres; luneta, dos.\n\nEl terremoto del 86 lo dañó, y se quedó abandonado por décadas.\n\nY el diecisiete de diciembre de 2026 volvió a abrir. El edificio es nuevo, pero está en la misma esquina. Si naciste en el 67, tu cine acaba de volver a nacer.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "a67_07",
+     "frase": "Al Apolo le",
+     "mov": "push",
+     "rotulo": "Cine Libertad, 1967"
+    },
+    {
+     "tipo": "F",
+     "img": "a67_03",
+     "frase": "abrió uno que",
+     "mov": "der",
+     "rotulo": "La sala del Cine Libertad, noviembre de 1967"
+    },
+    {
+     "tipo": "F",
+     "img": "a67_02c",
+     "frase": "Y no lo",
+     "mov": "lento",
+     "rotulo": "Inauguración, 3 de noviembre de 1967"
+    },
+    {
+     "tipo": "F",
+     "img": "a67_04",
+     "frase": "Lo estrenó Pablo",
+     "mov": "push",
+     "rotulo": "Pablo Casals en el Cine Libertad"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a67_06",
+     "frase": "que tenía noventa",
+     "desde": 0,
+     "rotulo": "Afiche del festival, 1967",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a67_09",
+     "frase": "En el anuncio",
+     "desde": 0,
+     "rotulo": "El anuncio del día de la inauguración",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a67_09c",
+     "frase": "y los precios",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "a67_libertad_antes",
+     "frase": "El terremoto del",
+     "desde": 32,
+     "recorte": [
+      0,
+      0.12,
+      1,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a67_libertad_rotulo",
+     "frase": "y se quedó",
+     "desde": 95
+    },
+    {
+     "tipo": "A",
+     "clip": "a67_libertad_reabre",
+     "frase": "volvió a abrir",
+     "desde": 0.8,
+     "rotulo": "Cine Libertad, diciembre de 2026"
+    },
+    {
+     "tipo": "A",
+     "clip": "a67_libertad_reabre",
+     "frase": "El edificio es",
+     "desde": 4
+    },
+    {
+     "tipo": "A",
+     "clip": "a67_libertad_reabre",
+     "frase": "Si naciste en",
+     "desde": 18.5
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a67_07"
   },
   {
    "id": "a1968",
@@ -118,7 +1793,107 @@
    "titulo": "El bolsón Mike Mike",
    "texto": "Mil novecientos sesenta y ocho. Lo que nació con vos lo cargaste en la espalda.\n\nMiguel Elías Miguel hacía cinchos en un sótano del centro. Tenía un cuero grueso, tan tieso que nadie lo quería para zapatos. Entonces hizo bolsones para la escuela.\n\nÉl contaba que el primer año sacó dos mil, con cinco operarios, y que se vendieron todos. El año siguiente hizo seis mil.\n\n¿Y el nombre? Era el suyo. Miguel, Miguel. Lo pasó al inglés para que a la gente se le quedara.\n\nEn muchas casas el bolsón pasaba del hermano grande al mediano, y del mediano al chiquito. Si eras el chiquito, ya sabés: nunca estrenaste.\n\nMike Mike sigue vendiendo. Y tiene un museo en el centro.",
    "texto_voz": "Mil novecientos sesenta y ocho. Lo que nació con vos lo cargaste en la espalda.\n\nMiguel Elías Miguel hacía cinchos en un sótano del centro. Tenía un cuero grueso, tan tieso que nadie lo quería para zapatos. Entonces hizo bolsones para la escuela.\n\nÉl contaba que el primer año sacó dos mil, con cinco operarios, y que se vendieron todos. El año siguiente hizo seis mil.\n\n¿Y el nombre? Era el suyo. Miguel, Miguel. Lo pasó al inglés para que a la gente se le quedara.\n\nEn muchas casas el bolsón pasaba del hermano grande al mediano, y del mediano al chiquito. Si eras el chiquito, ya sabés: nunca estrenaste.\n\nMaik Maik sigue vendiendo. Y tiene un museo en el centro.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_nino_bolson",
+     "frase": "Lo que nació",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE EMPEDRADA: año 1969, un niño salvadoreño de 7 años, visto de espaldas, camina a la escuela con un bolsón de cuero café grande y nuevo en la espalda. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_sotano",
+     "frase": "Miguel Elías Miguel",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN TALLER EN UN SÓTANO: año 1966, un hombre salvadoreño de bigote corta tiras de cuero sobre una mesa larga; cinchos colgados y un foco encendido. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_cuero",
+     "frase": "Tenía un cuero",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN TALLER: año 1968, rollos de cuero grueso color café apilados; una mano dobla con esfuerzo un pedazo tieso. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a68_01",
+     "frase": "Entonces hizo bolsones",
+     "desde": 0,
+     "rotulo": "Anuncio escolar de la época",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_operarios",
+     "frase": "Él contaba que",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN TALLER: año 1968, cinco operarios salvadoreños cosen bolsones de cuero café en máquinas de coser; bolsones terminados apilados en la mesa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a68_06",
+     "frase": "El año siguiente",
+     "desde": 0,
+     "rotulo": "Anuncio de útiles escolares",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a68_11",
+     "frase": "Era el suyo",
+     "mov": "push",
+     "rotulo": "Miguel Elías Miguel, fundador de Mike Mike"
+    },
+    {
+     "tipo": "A",
+     "clip": "a68_mike_mike_1992",
+     "frase": "Lo pasó al",
+     "desde": 11.5
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a68_04",
+     "frase": "En muchas casas",
+     "desde": 0,
+     "rotulo": "Anuncio de regreso a clases",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_hermanos",
+     "frase": "y del mediano",
+     "mov": "push",
+     "prompt": "Año 1974. Tres hermanos salvadoreños de distinta estatura, con uniforme escolar, en la puerta de su casa; el más pequeño lleva con cara resignada un bolsón de cuero viejo y grande. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "a68_mike_mike_bolsones",
+     "frase": "Mike Mike sigue",
+     "desde": 28
+    },
+    {
+     "tipo": "F",
+     "img": "a68_10",
+     "frase": "Y tiene un",
+     "mov": "push",
+     "rotulo": "Museo Mike Mike"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "se le quedara",
+     "clip": "a68_mike_mike_1992",
+     "desde": 22.1,
+     "dur": 7.0,
+     "rotulo": "Comercial de Mike Mike, 1992"
+    }
+   ],
+   "placa_img": "a68_10"
   },
   {
    "id": "a1969",
@@ -126,21 +1901,300 @@
    "titulo": "Camino de hormigas",
    "texto": "Mil novecientos sesenta y nueve. Si naciste ese año, a lo mejor tus papás bailaron esto pegaditos.\n\nLos Lovers eran unos muchachos de San Salvador. Ese año grabaron un disco chiquito, de cuarenta y cinco revoluciones, y de un lado iba esta canción. La letra es de su cantante, Juan Ramón Crespo, y la música la hizo con Rolando Sandoval.\n\nEn ese tiempo las disqueras querían versiones de canciones de afuera. Esta no venía de afuera. Era de aquí.\n\nMucha gente la ha cantado sin saber por qué se llama así. Crespo lo explicó: por la constancia de las hormigas. Van y vienen, van y vienen, y no se rinden. Así quería él.\n\nEl disco cumplió más de cincuenta años. La canción todavía la piden.",
    "texto_voz": "Mil novecientos sesenta y nueve. Si naciste ese año, a lo mejor tus papás bailaron esto pegaditos.\n\nLos Lóvers eran unos muchachos de San Salvador. Ese año grabaron un disco chiquito, de cuarenta y cinco revoluciones, y de un lado iba esta canción. La letra es de su cantante, Juan Ramón Crespo, y la música la hizo con Rolando Sandoval.\n\nEn ese tiempo las disqueras querían versiones de canciones de afuera. Esta no venía de afuera. Era de aquí.\n\nMucha gente la ha cantado sin saber por qué se llama así. Crespo lo explicó: por la constancia de las hormigas. Van y vienen, van y vienen, y no se rinden. Así quería él.\n\nEl disco cumplió más de cincuenta años. La canción todavía la piden.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_baile69",
+     "frase": "Si naciste ese",
+     "mov": "push",
+     "prompt": "Año 1969, de noche. En la sala de una casa salvadoreña, una pareja joven baila pegadita, con los ojos cerrados, junto a un tocadiscos; otras parejas alrededor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "i_banda",
+     "frase": "Los Lovers eran",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA COCHERA: año 1969, cinco muchachos salvadoreños de unos 20 años, con pelo largo y pantalones acampanados, vistos de lado, ensayan con guitarras eléctricas, teclado y batería. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a69_01",
+     "frase": "Ese año grabaron",
+     "desde": 0,
+     "rotulo": "The Lovers, sello Pícaro",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "a69_hormigas_en_vivo",
+     "frase": "La letra es",
+     "desde": 28,
+     "rotulo": "Juan Ramón Crespo"
+    },
+    {
+     "tipo": "A",
+     "clip": "a69_hormigas_en_vivo",
+     "frase": "y la música",
+     "desde": 8.5
+    },
+    {
+     "tipo": "E",
+     "img": "i_discos",
+     "frase": "En ese tiempo",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UNA TIENDA DE DISCOS: año 1969, manos de un joven que pasan discos de vinilo en un cajón de madera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a69_hormigas_en_vivo",
+     "frase": "Esta no venía",
+     "desde": 16
+    },
+    {
+     "tipo": "E",
+     "img": "i_hormigas",
+     "frase": "Mucha gente la",
+     "mov": "push",
+     "prompt": "Primer plano a ras del suelo: una hilera larga de hormigas negras camina sobre tierra húmeda cargando pedacitos de hoja verde; luz dorada de la mañana. Sin personas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a69_hormigas_en_vivo",
+     "frase": "Así quería él",
+     "desde": 21
+    },
+    {
+     "tipo": "F",
+     "img": "a69_01c",
+     "frase": "El disco cumplió",
+     "mov": "gira"
+    },
+    {
+     "tipo": "A",
+     "clip": "a69_hormigas_en_vivo",
+     "frase": "La canción todavía",
+     "desde": 60
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "bailaron esto pegaditos",
+     "clip": "a69_hormigas_disco",
+     "desde": 29.8,
+     "dur": 8.6,
+     "rotulo": "\"Camino de hormigas\", The Lovers, 1969",
+     "video": "v_a69_01",
+     "video_desde": 0,
+     "marco": true
+    }
+   ],
+   "placa_img": "a69_01"
   },
   {
    "id": "a1970",
    "numero": "1970",
    "titulo": "La Zacamil",
    "texto": "Mil novecientos setenta. Tu gemelo tiene cuatro pisos y ropa tendida en las ventanas.\n\nEn 1970 terminaron la primera etapa de la Zacamil. El nombre de papeles es Centro Urbano José Simeón Cañas, pero ese no lo usa nadie. Con los años llegó a tener más de cuatro mil apartamentos.\n\nEn la construcción trabajaron también mujeres. Hay una foto de ellas ahí, con las manos en el ladrillo.\n\nEran de dos o tres cuartos. Para el que venía de un mesón, imaginate: un chorro para su familia nada más.\n\nLos edificios tienen apodo. Los cien, los cuatrocientos, los del hoyo. Si alguien te dice \"yo soy de los cuatrocientos\", ya sabés de dónde es, y seguro conocés a su mamá.\n\nAguantaron el terremoto del 86 y los del 2001. Ahí siguen.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_ropa",
+     "frase": "Tu gemelo tiene",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN MULTIFAMILIAR: año 1972, edificios de apartamentos de cuatro pisos, sencillos y recién pintados, con ropa tendida en las ventanas y niños que juegan en el patio de tierra. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a70_10c",
+     "frase": "terminaron la primera",
+     "mov": "push",
+     "rotulo": "La Zacamil, recién construida"
+    },
+    {
+     "tipo": "A",
+     "clip": "a64_ilopango_torre_aerea",
+     "frase": "El nombre de",
+     "desde": 135,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ],
+     "rotulo": "San Salvador, años 60"
+    },
+    {
+     "tipo": "A",
+     "clip": "a64_ilopango_torre_aerea",
+     "frase": "Con los años",
+     "desde": 140.5,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a70_01",
+     "frase": "En la construcción",
+     "desde": 0,
+     "rotulo": "Memoria del IVU, años 60",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a70_01",
+     "frase": "con las manos",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_mudanza",
+     "frase": "Eran de dos",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN MULTIFAMILIAR: año 1970, una familia salvadoreña sube muebles, colchón y una mesa por las gradas de un edificio de apartamentos nuevo; el papá carga una silla en la cabeza. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_chorro",
+     "frase": "un chorro para",
+     "mov": "push",
+     "prompt": "Año 1970. Primer plano de una mamá salvadoreña que abre el chorro de una pila nueva; su hija pequeña mete las manos en el agua y se ríe. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "a70_zacamil_hoy",
+     "frase": "Los edificios tienen",
+     "desde": 15,
+     "rotulo": "La Zacamil hoy"
+    },
+    {
+     "tipo": "F",
+     "img": "a70_03",
+     "frase": "Si alguien te",
+     "mov": "der"
+    },
+    {
+     "tipo": "E",
+     "img": "i_vecina",
+     "frase": "y seguro conocés",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN MULTIFAMILIAR: año 1980, una señora salvadoreña con delantal, asomada a la ventana de un segundo piso, regaña con el dedo a unos muchachos que están abajo con una pelota. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a70_zacamil_hoy",
+     "frase": "Aguantaron el terremoto",
+     "desde": 21
+    },
+    {
+     "tipo": "F",
+     "img": "a70_06",
+     "frase": "Ahí siguen",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a70_10c"
   },
   {
    "id": "a1971",
    "numero": "1971",
    "titulo": "La Fuente Luminosa",
    "texto": "Mil novecientos setenta y uno. Los de este año salieron de colores.\n\nEn febrero inauguraron el Monumento al Mar, en la Veinticinco Avenida Norte. Así dice la placa. Pero la gente le puso Fuente Luminosa, y así se quedó.\n\nLa hizo un escultor español, Benjamín Saúl, con un grupo de jóvenes salvadoreños. Los chorros subían hasta diez metros, y de noche cambiaban: rojo, verde, azul.\n\nNo había que pagar. A lo mejor a vos te llevaron: una vuelta al redondel, la cara pegada a la ventana, y si tu papá andaba de buenas, otra vuelta.\n\nHoy la escultura sigue ahí, pero la fuente está apagada. Los colores los tiene guardados el que los vio.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "a71_02",
+     "frase": "Los de este",
+     "mov": "push",
+     "rotulo": "Fuente Luminosa, San Salvador"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a71_03c",
+     "frase": "En febrero inauguraron",
+     "desde": 0,
+     "rotulo": "\"Monumento al Mar\", recorte de la época",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a71_07",
+     "frase": "Pero la gente",
+     "mov": "push",
+     "rotulo": "La Fuente Luminosa, desde el aire"
+    },
+    {
+     "tipo": "E",
+     "img": "i_escultor",
+     "frase": "La hizo un",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN TALLER DE ESCULTURA: año 1970, un escultor de barba, de unos 45 años, y tres jóvenes salvadoreños modelan una figura grande de mujer acostada con olas, en cemento. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a71_02",
+     "frase": "Los chorros subían",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.45
+     ],
+     "c1": [
+      0.5,
+      0.4
+     ],
+     "z": [
+      1.15,
+      1.38
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g6_postales_60_70",
+     "frase": "No había que",
+     "desde": 119.5,
+     "rotulo": "La Fuente Luminosa, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "i_carro_fuente",
+     "frase": "A lo mejor",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES DENTRO DE UN CARRO, DE NOCHE: año 1973, dos niños salvadoreños con la cara pegada a la ventana; el vidrio refleja luces rojas, verdes y azules de una fuente. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a71_fuente_luminosa_postal",
+     "frase": "y si tu papá",
+     "desde": 21.5
+    },
+    {
+     "tipo": "F",
+     "img": "a71_08",
+     "frase": "Hoy la escultura",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "a71_02",
+     "frase": "Los colores los",
+     "mov": "pull"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a71_02"
   },
   {
    "id": "a1972",
@@ -148,7 +2202,154 @@
    "titulo": "Los colores de La Palma",
    "texto": "Mil novecientos setenta y dos. Lo que nació con vos está en tu casa. Andá a ver a la cocina, o a la sala.\n\nEs esa cruz pintada. Esa cajita con casitas, pájaros y un sol.\n\nUn pintor joven, Fernando Llort, se había ido a vivir a La Palma. Un día vio a un niño raspando una semilla de copinol. Quedaba lo blanco en el centro y lo café alrededor. Y ahí Llort vio un cuadro, pequeñito.\n\nEn 1972 abrió el primer taller, y enseñó a pintar a los vecinos. Primero en semillas, después en madera.\n\nAños después le preguntaron por qué La Palma era tan importante para él.\n\nEl oficio se regó por todo el pueblo. Y ese dibujo, que nació en una semilla, hoy cuelga en la pared de muchos salvadoreños que viven en otro país.",
    "texto_voz": "Mil novecientos setenta y dos. Lo que nació con vos está en tu casa. Andá a ver a la cocina, o a la sala.\n\nEs esa cruz pintada. Esa cajita con casitas, pájaros y un sol.\n\nUn pintor joven, Fernando Yort, se había ido a vivir a La Palma. Un día vio a un niño raspando una semilla de copinol. Quedaba lo blanco en el centro y lo café alrededor. Y ahí Yort vio un cuadro, pequeñito.\n\nEn 1972 abrió el primer taller, y enseñó a pintar a los vecinos. Primero en semillas, después en madera.\n\nAños después le preguntaron por qué La Palma era tan importante para él.\n\nEl oficio se regó por todo el pueblo. Y ese dibujo, que nació en una semilla, hoy cuelga en la pared de muchos salvadoreños que viven en otro país.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_pared_cruz",
+     "frase": "Lo que nació",
+     "mov": "push",
+     "prompt": "Hoy. En la pared de la sala de una casa, una cruz de madera pintada con casitas, pájaros, flores y un sol de colores vivos, estilo artesanía de La Palma, Chalatenango; luz de ventana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "a72_la_palma_2002",
+     "frase": "Es esa cruz",
+     "desde": 77,
+     "recorte": [
+      0,
+      0.0,
+      0.86,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a72_la_palma_70s",
+     "frase": "Esa cajita",
+     "desde": 59,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ],
+     "rotulo": "Artesanía de La Palma, años 70"
+    },
+    {
+     "tipo": "F",
+     "img": "a72_07",
+     "frase": "Un pintor joven",
+     "mov": "push",
+     "rotulo": "Fernando Llort en La Palma"
+    },
+    {
+     "tipo": "F",
+     "img": "a72_04",
+     "frase": "se había ido",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_copinol",
+     "frase": "Un día vio",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CALLE EMPEDRADA DE PUEBLO DE MONTAÑA: año 1971, un niño salvadoreño de unos 8 años, sentado en la grada de una puerta, frota contra el suelo una semilla ovalada café, muy concentrado. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_semilla",
+     "frase": "Quedaba lo blanco",
+     "mov": "push",
+     "prompt": "Primer plano extremo de una semilla ovalada de copinol en la palma de una mano: el centro lijado, blanco y liso, rodeado de un borde café oscuro brillante. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a72_la_palma_70s",
+     "frase": "Y ahí Llort",
+     "desde": 47,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a72_02",
+     "frase": "abrió el primer",
+     "mov": "push",
+     "rotulo": "Fernando Llort enseñando"
+    },
+    {
+     "tipo": "A",
+     "clip": "a72_la_palma_70s",
+     "frase": "Primero en semillas",
+     "desde": 17,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a72_la_palma_70s",
+     "frase": "Años después le",
+     "desde": 5.5,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a72_la_palma_2002",
+     "frase": "El oficio se",
+     "desde": 95,
+     "recorte": [
+      0,
+      0.0,
+      0.86,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a72_10",
+     "frase": "Y ese dibujo",
+     "mov": "push",
+     "rotulo": "Fernando Llort con artesanos"
+    },
+    {
+     "tipo": "E",
+     "img": "i_pared_usa",
+     "frase": "hoy cuelga en",
+     "mov": "push",
+     "prompt": "Hoy, en un apartamento en Estados Unidos con nieve en la ventana, un señor salvadoreño de unos 55 años acomoda en la pared un cuadro de madera pintado con casitas y pájaros de colores vivos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "importante para él",
+     "clip": "a72_llort_habla",
+     "desde": 31.6,
+     "dur": 7.9,
+     "rotulo": "Fernando Llort, artista",
+     "recorte": [
+      0,
+      0.1,
+      1,
+      1
+     ]
+    }
+   ],
+   "placa_img": "a72_10"
   },
   {
    "id": "a1973",
@@ -156,7 +2357,101 @@
    "titulo": "Pizza Boom",
    "texto": "Mil novecientos setenta y tres. A los de este año les tocó crecer con algo que sus papás no sabían cómo agarrar.\n\nEse año abrió Pizza Boom, en San Salvador, la que se conoce como la primera pizzería del país.\n\nTodavía guardan un menú de aquellos tiempos. La especial se llamaba Mister Pizza: salami, hongos, anchoas, cebolla y chile verde, a seis colones. El tamaño normal, dice el menú, era \"para comilón o para dos personas\". Y al final, una advertencia: \"Solo servimos bebidas con pizza\".\n\nImaginate la primera vez: la familia bien vestida, la pizza al centro, y todos esperando a ver quién la agarraba con la mano.\n\nSigue abierta. Tiene los mismos pisos.",
    "texto_voz": "Mil novecientos setenta y tres. A los de este año les tocó crecer con algo que sus papás no sabían cómo agarrar.\n\nEse año abrió Pitsa Bum, en San Salvador, la que se conoce como la primera pitsería del país.\n\nTodavía guardan un menú de aquellos tiempos. La especial se llamaba Míster Pitsa: salami, hongos, anchoas, cebolla y chile verde, a seis colones. El tamaño normal, dice el menú, era \"para comilón o para dos personas\". Y al final, una advertencia: \"Solo servimos bebidas con pitsa\".\n\nImaginate la primera vez: la familia bien vestida, la pitsa al centro, y todos esperando a ver quién la agarraba con la mano.\n\nSigue abierta. Tiene los mismos pisos.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_pizza_duda",
+     "frase": "A los de",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN RESTAURANTE: año 1973, un señor salvadoreño de camisa blanca mira extrañado una pizza entera en la mesa, con el tenedor en la mano; su familia lo mira. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a73_pizza_boom",
+     "frase": "Ese año abrió",
+     "desde": 0.3
+    },
+    {
+     "tipo": "F",
+     "img": "a73_06c",
+     "frase": "la que se",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a73_04c",
+     "frase": "Todavía guardan",
+     "desde": 0,
+     "rotulo": "Menú antiguo de Pizza Boom",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a73_04m",
+     "frase": "La especial se",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "a73_pizza_boom",
+     "frase": "salami, hongos",
+     "desde": 19
+    },
+    {
+     "tipo": "F",
+     "img": "a73_04t",
+     "frase": "El tamaño normal",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "a73_04b",
+     "frase": "Y al final",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "a73_05c",
+     "frase": "Imaginate la primera",
+     "mov": "push",
+     "rotulo": "Pizza Boom, primeros años"
+    },
+    {
+     "tipo": "E",
+     "img": "i_pizza_mano",
+     "frase": "y todos esperando",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN RESTAURANTE CON MANTELES DE CUADROS ROJOS: año 1974, primer plano de una niña salvadoreña que agarra con la mano una rebanada de pizza con queso estirado; toda la familia se ríe. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "a73_pizza_boom",
+     "frase": "Sigue abierta",
+     "desde": 4.5
+    },
+    {
+     "tipo": "F",
+     "img": "a73_06c",
+     "frase": "Tiene los mismos",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.7
+     ],
+     "c1": [
+      0.6,
+      0.8
+     ],
+     "z": [
+      1.2,
+      1.36
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "a73_05c"
   },
   {
    "id": "a1974",
@@ -164,7 +2459,89 @@
    "titulo": "De Hardee's a Biggest",
    "texto": "Mil novecientos setenta y cuatro. Lo tuyo venía al carbón.\n\nLa familia Salume trajo ese año una cadena de Estados Unidos: Hardee's. Los primeros locales estuvieron en el Bulevar de los Héroes y en la calle Rubén Darío.\n\nEn más de una casa fue premio: si sacabas buena nota, el sábado había hamburguesa.\n\nCon los años la franquicia se fue. La familia no. Siguió con las hamburguesas, y les puso un nombre propio: Biggest. \"Las auténticas hamburguesas al carbón.\"\n\nEl rótulo cambió, pero el que creció ahí te lo dice todavía: \"vamos al Biggest\". Y sabe exactamente a qué olía.",
    "texto_voz": "Mil novecientos setenta y cuatro. Lo tuyo venía al carbón.\n\nLa familia Salume trajo ese año una cadena de Estados Unidos: Járdis. Los primeros locales estuvieron en el Bulevar de los Héroes y en la calle Rubén Darío.\n\nEn más de una casa fue premio: si sacabas buena nota, el sábado había hamburguesa.\n\nCon los años la franquicia se fue. La familia no. Siguió con las hamburguesas, y les puso un nombre propio: Bíguest. \"Las auténticas hamburguesas al carbón.\"\n\nEl rótulo cambió, pero el que creció ahí te lo dice todavía: \"vamos al Bíguest\". Y sabe exactamente a qué olía.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "a74_hardees_70s",
+     "frase": "Lo tuyo venía",
+     "desde": 11.5,
+     "rotulo": "Comercial de Hardee's, Estados Unidos, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "a74_hardees_70s",
+     "frase": "La familia Salume",
+     "desde": 26.6
+    },
+    {
+     "tipo": "F",
+     "img": "a75_07",
+     "frase": "Los primeros locales",
+     "mov": "push",
+     "rotulo": "Bulevar de los Héroes"
+    },
+    {
+     "tipo": "A",
+     "clip": "g7_fotos_san_salvador_70s",
+     "frase": "y en la calle",
+     "desde": 18,
+     "rotulo": "San Salvador, años 70"
+    },
+    {
+     "tipo": "E",
+     "img": "i_nota",
+     "frase": "En más de",
+     "mov": "push",
+     "prompt": "Año 1976. Un niño salvadoreño de uniforme le enseña feliz su libreta de notas a su papá en la sala de la casa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "i_hamburguesa",
+     "frase": "el sábado había",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN RESTAURANTE DE HAMBURGUESAS: año 1976, un niño salvadoreño muerde con las dos manos una hamburguesa enorme; su papá y su mamá, enfrente, sonríen. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "E",
+     "img": "i_parrilla",
+     "frase": "Con los años",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN LA COCINA DE UN RESTAURANTE: años 80, carnes de hamburguesa sobre una parrilla de carbón con llamas; una mano les da vuelta con espátula. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "F",
+     "img": "a74_10",
+     "frase": "y les puso",
+     "mov": "push",
+     "rotulo": "Biggest"
+    },
+    {
+     "tipo": "A",
+     "clip": "a74_biggest_retro",
+     "frase": "El rótulo cambió",
+     "desde": 7.5
+    },
+    {
+     "tipo": "E",
+     "img": "i_brasas",
+     "frase": "Y sabe exactamente",
+     "mov": "push",
+     "prompt": "Primer plano de carne de hamburguesa sobre la parrilla de carbón encendido, humo y chispas; sin personas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "hamburguesas al carbón",
+     "clip": "a74_biggest_retro",
+     "desde": 17.4,
+     "dur": 7.6,
+     "rotulo": "Comercial de Biggest"
+    }
+   ],
+   "placa_img": "a75_07"
   },
   {
    "id": "a1975",
@@ -172,12 +2549,228 @@
    "titulo": "Pollo Bonanza",
    "texto": "Mil novecientos setenta y cinco. Y llegamos a los más jóvenes de la lista, que ya tampoco son tan jóvenes.\n\nEn el centro de San Salvador, un muchacho empezó a vender pollo al carbón. El Diario de Hoy cuenta que tenía diecinueve años. Le puso Bonanza, y de mascota, un dragón que echa fuego.\n\nPollo asado, papas colochas, escabeche y salsa de soya. Nunca puso otra sucursal. La tradición es ir y hacer la fila.\n\nEn esa fila, El Diario de Hoy encontró a una señora que vive en Long Beach, California. Andaba de visita, y estaba ahí por un encargo: su hijo le había pedido el pollo desde allá. Hay antojos que no se quitan viviendo lejos.",
    "texto_voz": "Mil novecientos setenta y cinco. Y llegamos a los más jóvenes de la lista, que ya tampoco son tan jóvenes.\n\nEn el centro de San Salvador, un muchacho empezó a vender pollo al carbón. El Diario de Hoy cuenta que tenía diecinueve años. Le puso Bonanza, y de mascota, un dragón que echa fuego.\n\nPollo asado, papas colochas, escabeche y salsa de soya. Nunca puso otra sucursal. La tradición es ir y hacer la fila.\n\nEn esa fila, El Diario de Hoy encontró a una señora que vive en Long Bich, California. Andaba de visita, y estaba ahí por un encargo: su hijo le había pedido el pollo desde allá. Hay antojos que no se quitan viviendo lejos.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "g3_70s_calles_gente",
+     "frase": "Y llegamos a",
+     "desde": 72,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ],
+     "rotulo": "El Salvador, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "g7_fotos_san_salvador_70s",
+     "frase": "En el centro",
+     "desde": 24
+    },
+    {
+     "tipo": "E",
+     "img": "i_pollo75",
+     "frase": "un muchacho empezó",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UN PARQUEO DE UNA CALLE DEL CENTRO: año 1975, un muchacho salvadoreño de 19 años, con delantal, da vuelta a unos pollos en un asador de carbón improvisado; gente que pasa se detiene. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a75_02",
+     "frase": "Le puso Bonanza",
+     "desde": 0,
+     "rotulo": "La mascota de Pollo Bonanza",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "a75_bonanza",
+     "frase": "Pollo asado",
+     "desde": 50.5
+    },
+    {
+     "tipo": "F",
+     "img": "a75_01c",
+     "frase": "Nunca puso otra",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "a75_bonanza",
+     "frase": "La tradición es",
+     "desde": 4.2
+    },
+    {
+     "tipo": "A",
+     "clip": "a75_bonanza",
+     "frase": "En esa fila",
+     "desde": 99.5
+    },
+    {
+     "tipo": "F",
+     "img": "a75_04",
+     "frase": "Andaba de visita",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_hijo_ca",
+     "frase": "su hijo le",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN UNA CASA EN CALIFORNIA: hoy, un hombre salvadoreño de unos 40 años habla por teléfono celular en su cocina y se ríe con antojo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "A",
+     "clip": "a75_bonanza",
+     "frase": "Hay antojos que",
+     "desde": 35.5
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "y hacer la fila",
+     "clip": "a75_bonanza",
+     "desde": 15.6,
+     "dur": 5,
+     "rotulo": "Pollo Bonanza, centro de San Salvador"
+    }
+   ],
+   "placa_img": "a75_05"
   },
   {
    "id": "99_cierre",
    "texto": "Ahí está la lista completa. La panadería, el parque, el volcán dormido, el estadio, los dos cines, el bolsón, la canción.\n\nUnos ya cerraron. Otros se cayeron y los volvieron a levantar. Y varios siguen abriendo todas las mañanas, con las rodillas malas y todo, como vos.\n\nEscribí aquí abajo tu año y el pueblo donde naciste. Y si conocés a alguien que cumple años con una de estas cosas, mandale el video y decile cuál le tocó.\n\nFeliz cumpleaños, cuando sea.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "a55_eduvigis_hoy",
+     "frase": null,
+     "desde": 4
+    },
+    {
+     "tipo": "F",
+     "img": "a56_16",
+     "frase": "el parque",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "el volcán dormido",
+     "desde": 38,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "a63_06",
+     "frase": "el estadio",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "a67_07",
+     "frase": "los dos cines",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_a68_01",
+     "frase": "el bolsón",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "a69_01c",
+     "frase": "la canción",
+     "mov": "gira"
+    },
+    {
+     "tipo": "A",
+     "clip": "a61_napoles_2007",
+     "frase": "Unos ya cerraron",
+     "desde": 99,
+     "recorte": [
+      0.02,
+      0.0,
+      0.84,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a67_libertad_reabre",
+     "frase": "Otros se cayeron",
+     "desde": 0.8
+    },
+    {
+     "tipo": "A",
+     "clip": "a55_eduvigis_historia",
+     "frase": "Y varios siguen",
+     "desde": 35.5,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_senor_puerta",
+     "frase": "con las rodillas",
+     "mov": "push",
+     "prompt": "ESTA FOTO ES EN LA PUERTA DE UNA TIENDA PEQUEÑA: hoy, temprano en la mañana, un señor salvadoreño de unos 67 años levanta la cortina metálica de su negocio, con una mano en la rodilla, sonriendo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prefijo": "X"
+    },
+    {
+     "tipo": "A",
+     "clip": "g3_70s_calles_gente",
+     "frase": "Escribí aquí abajo",
+     "desde": 12,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g4_70s_fiesta_mercado",
+     "frase": "y el pueblo donde",
+     "desde": 30,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_celular",
+     "frase": "Y si conocés",
+     "mov": "push",
+     "prompt": "Una señora salvadoreña de unos 63 años, con lentes, le enseña riéndose algo en su teléfono a su hermano, sentados en el corredor de la casa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    },
+    {
+     "tipo": "E",
+     "img": "i_pastel",
+     "frase": "Feliz cumpleaños",
+     "mov": "push",
+     "prompt": "Primer plano de un pastel casero sencillo con velitas encendidas en la mesa de una casa salvadoreña; atrás, desenfocada, una familia de varias edades aplaude. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+    }
+   ],
+   "sonidos": []
   }
  ]
 }
