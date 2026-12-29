@@ -1,0 +1,22 @@
+{
+ "a1975_t1": {
+  "segundos": 44.4,
+  "diferencias": [
+   [
+    "replace",
+    "asado",
+    "sado"
+   ],
+   [
+    "replace",
+    "sucursal",
+    "a su cruzal"
+   ],
+   [
+    "replace",
+    "bich",
+    "beach"
+   ]
+  ]
+ }
+}
