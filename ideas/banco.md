@@ -65,7 +65,7 @@ Ninguno trata sobre la migración. Importa el total de vistas de EE. UU., no sol
 Son seis videos: es una pista, no una regla.
 
 ## Ya hechos (no proponer)
-El Salvador de los 80 · 12 comidas · Navidad · televisión · música y radio · un colón · fútbol · hablar con el que se fue · lo que solo tenían los ricos.
+El Salvador de los 80 · 12 comidas · Navidad · televisión · música y radio · un colón · fútbol · hablar con el que se fue · lo que solo tenían los ricos · lugares que ya no existen.
 
 ## Pendientes: ya se mostraron y siguen en pie
 Simon prefirió otra en ese momento. Van más atrás en la cola: primero ofrecer ideas que no vio, y volver a estas cuando toque,
@@ -80,6 +80,14 @@ diciendo que ya se habían mostrado y qué cambió (más archivo, un ángulo mej
 **Así se enamoraba antes**: un noviazgo de principio a fin (la mirada, la carta, la dedicatoria, la serenata, el chaperón, el permiso del papá).
 Simon dijo "mi favorita es la 2" entre cinco ideas el 23/12/2026. **No dijo que sea el próximo video.** Va como una opción más, junto a otras.
 Base de datos: elsalvador.com ?p=1123065 (parejas en los 80). Dedicatorias de radio: sin programa con nombre confirmado (video 05).
+
+## Nuevas: mostradas el 28/12/2026, esperando que Simon elija
+Datos de YouTube del 28/12/2026. Studio ese día: TV 121.415, colón 85.758, El Salvador de los 80 81.159, música 51.316, Navidad 33.444, comidas 14.154, el que se fue 1.380 (2 días). 975 suscriptores; aceptados en el Programa de socios.
+Borradores todavía sin publicar: los ricos (10) y lugares del domingo (11).
+1. **¿Qué pasó en El Salvador el año que naciste?** (recomendada): año por año, qué pasó, qué sonaba, qué se veía en la tele y cuánto costaba algo. Demanda: "¿Qué pasó en España el año que naciste?" 57 K en 1 mes en un canal de 675 suscriptores (La España que Vivimos); 1950-1959, 14 K en 1 mes con 3.480. En SV no apareció ninguno largo. Falta: un hecho con fuente y archivo para cada año; cómo tratar los años de la guerra.
+2. **¿De dónde salió "cipote"?** El origen de las palabras salvadoreñas. Demanda: el competidor sacó "25 palabras que ya casi nadie usa" y lleva 63 K en 3 días. Lo nuestro: el origen, no la lista. Riesgo: etimologías discutidas y poco archivo que las muestre.
+3. **¿Quién inventó a la Siguanaba?** De dónde vienen las leyendas y cómo se contaban en la casa. Demanda: 476 K (Punto Muerto), 297 K (Series El Salvador 4K), 192 K en 1 año (Cofre de Leyendas). Los otros van por el terror. Riesgo: el más flojo en archivo real.
+Así se enamoraba antes: se buscó demanda el 28/12 y es floja (videos largos de 56 a 11 K). No la descarta.
 
 ## Nuevas: mostradas el 23/12/2026, esperando que Simon elija
 Datos de YouTube del 23/12/2026. El colón (video 06) llegó a 56.300 vistas en 3 días.
