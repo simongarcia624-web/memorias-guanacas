@@ -1,0 +1,17 @@
+{
+ "q20_t3": {
+  "segundos": 28.0,
+  "diferencias": [
+   [
+    "replace",
+    "be",
+    "b"
+   ],
+   [
+    "replace",
+    "ce",
+    "c"
+   ]
+  ]
+ }
+}
