@@ -1,0 +1,42 @@
+{
+ "a1973_t1": {
+  "segundos": 50.4,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta y tres",
+    ""
+   ],
+   [
+    "replace",
+    "pitsa bum",
+    "pizza boom"
+   ],
+   [
+    "replace",
+    "pitsería",
+    "pizzería"
+   ],
+   [
+    "replace",
+    "míster pitsa salami",
+    "mr pizza salame"
+   ],
+   [
+    "replace",
+    "cebolla",
+    "cerbolla"
+   ],
+   [
+    "replace",
+    "pitsa",
+    "pizza"
+   ],
+   [
+    "replace",
+    "pitsa",
+    "pizza"
+   ]
+  ]
+ }
+}
