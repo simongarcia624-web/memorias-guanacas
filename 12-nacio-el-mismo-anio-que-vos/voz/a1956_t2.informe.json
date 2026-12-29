@@ -1,0 +1,22 @@
+{
+ "a1956_t2": {
+  "segundos": 45.7,
+  "diferencias": [
+   [
+    "replace",
+    "mil novecientos cincuenta y seis",
+    "lkercentro de"
+   ],
+   [
+    "replace",
+    "ese",
+    "forese"
+   ],
+   [
+    "replace",
+    "en",
+    "presented"
+   ]
+  ]
+ }
+}
