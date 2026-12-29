@@ -1,0 +1,22 @@
+{
+ "q25_t2": {
+  "segundos": 29.7,
+  "diferencias": [
+   [
+    "replace",
+    "be",
+    "b"
+   ],
+   [
+    "replace",
+    "ce",
+    "c"
+   ],
+   [
+    "replace",
+    "tampoco",
+    "tampoto"
+   ]
+  ]
+ }
+}
