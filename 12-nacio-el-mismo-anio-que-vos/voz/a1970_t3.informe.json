@@ -1,0 +1,62 @@
+{
+ "a1970_t3": {
+  "segundos": 47.2,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta",
+    ""
+   ],
+   [
+    "replace",
+    "zacamil",
+    "sacamil"
+   ],
+   [
+    "delete",
+    "cuatro mil",
+    ""
+   ],
+   [
+    "replace",
+    "ladrillo",
+    "ladrío"
+   ],
+   [
+    "delete",
+    "o",
+    ""
+   ],
+   [
+    "delete",
+    "cien",
+    ""
+   ],
+   [
+    "delete",
+    "cuatrocientos",
+    ""
+   ],
+   [
+    "delete",
+    "cuatrocientos",
+    ""
+   ],
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ],
+   [
+    "replace",
+    "conocés",
+    "conoce"
+   ],
+   [
+    "replace",
+    "mamá",
+    "amá"
+   ]
+  ]
+ }
+}
