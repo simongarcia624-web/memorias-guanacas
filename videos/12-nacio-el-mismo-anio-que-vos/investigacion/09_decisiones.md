@@ -2,7 +2,7 @@
 - 1957: se apaga el Izalco (Smithsonian, dic. 1957). NO decir "15 días antes del hotel" ni "nunca más": hubo lava unas semanas en 1966.
 - 1960: Foremost. Anuncio visto en Facebook (Historia de El Salvador, 14/5/2022, 5,2 mil reacciones, 502 comentarios), fechado 1960 por la página: "hasta su propia casa llega la leche Foremost", "es leche muuuuy bueeeena!", teléfonos 4308 y 1562, repartidor en triciclo motorizado. https://www.facebook.com/EShistoria32/photos/a.155176114889428/1260580794348949/ . El año de FUNDACIÓN sigue flojo: decir "en 1960 ya se anunciaba", no "se fundó".
 - 1964: primer jet, LUNES 27 de abril (el 28 es la fecha del diario). "Un jet de Pan American", sin modelo.
-- 1966: Gol de KL (tiene sonido original); reserva Cine Apolo (repite cine).
+- 1966: Cine Apolo (el Gol de KL se cayó: su año es contradictorio).
 - 1969: Camino de hormigas; no decir que ganó el festival.
 - 1972: primer taller de La Palma 1972; Llort llegó a fines de 1971. Pollo Campero 1972 como apoyo.
 - 1974: Hardee's, después Biggest (reemplaza a St. Jack's, cuya primera tienda es de 1989). El comercial Hardee's de los 70 es de EE. UU.: solo mostrar la marca, sin decir que es de El Salvador.

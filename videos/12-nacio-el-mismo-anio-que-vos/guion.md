@@ -1,5 +1,5 @@
 # EL SALVADOR: esto nació el mismo año que vos (1955 a 1975)
-Guion v1 (29/12/2026) · PENDIENTE de aprobación de Simon · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato en pantalla · [PLACA] = el año, grande
+Guion v2 (29/12/2026, corregido con tres verificaciones) · PENDIENTE de aprobación de Simon · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato en pantalla · [PLACA] = el año, grande
 
 ## Intro
 Hay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.
@@ -14,23 +14,23 @@ Buscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel
 [PLACA: 1955 · Panadería Santa Eduvigis]
 Mil novecientos cincuenta y cinco. Si naciste ese año, naciste con olor a pan dulce.
 
-Ernestina Castro era de Metapán. Quedó huérfana, y a los quince años ya vendía dulces en el parque. En 1955, en el barrio Candelaria, empezó a hacer pan en su casa, con hornos de leña en el patio. [RÓTULO: Ernestina Castro, fundadora de Santa Eduvigis]
+Ernestina Castro era de Metapán. Quedó huérfana, y a los quince años ya vendía dulces en el parque. Empezó haciendo pan en el patio de su casa, con hornos de leña. Y en 1955, en el barrio Candelaria, nació su panadería. [RÓTULO: Ernestina Castro, fundadora de Santa Eduvigis]
 
-El nombre no lo buscó mucho. Ella era devota de Santa Eduvigis, y a esa santa le pedía una sola cosa: una casa para sus hijos.
+El nombre tiene su razón. Ella era devota de Santa Eduvigis, y a esa santa le pedía una casa para sus hijos.
 
-De ahí salieron la semita de piña, las peperechas, las tortas de yema y los salpores que tu mamá ponía en la mesa a las cuatro de la tarde.
+De ahí salieron la semita de piña, las peperechas, las tortas de yema y los salpores que en tantas casas se ponían en la mesa a las cuatro de la tarde, con el café.
 
-La casa llegó. Y la panadería sigue: en julio de 2026 abrió otra sala, en el centro histórico, y su semita ya viaja en avión para el que vive lejos.
+Y la panadería sigue. En julio de 2026 abrió otra sala, en el centro histórico. Y su semita llega hasta Estados Unidos, para el que la extraña allá.
 
 ## 1956
 [PLACA: 1956 · Parque Infantil de Diversiones]
-Mil novecientos cincuenta y seis. Tu gemelo es un trencito.
+Mil novecientos cincuenta y seis. Tu gemelo es un parque.
 
 Ese terreno de San Salvador había sido de todo. Se llamaba Campo de Marte. Ahí hubo desfiles, hubo carreras de caballos, y ahí aterrizaron los primeros aviones que vio la capital.
 
 En septiembre de 1956 se lo dieron a los cipotes. Pasó a ser el Parque Infantil. [RÓTULO: Campo de Marte, desde 1892 · Parque Infantil, desde 1956]
 
-El que creció en la capital tiene una foto ahí, o tiene el recuerdo de la foto que nunca le tomaron. El trencito, el carrusel, el algodón de azúcar pegado en la cara. Y la vuelta a la casa, dormido en el bus.
+Muchos de los que crecieron en la capital tienen una foto ahí. El trencito, el carrusel, el algodón de azúcar pegado en la cara. Y la vuelta a la casa, dormido en el bus.
 
 El parque perdió terreno con los años. Pero el trencito todavía da la vuelta.
 
@@ -38,11 +38,15 @@ El parque perdió terreno con los años. Pero el trencito todavía da la vuelta.
 [PLACA: 1957 · Se apaga el Faro del Pacífico]
 Mil novecientos cincuenta y siete. A los de este año les tocó algo distinto: no algo que nació, sino algo que se durmió cuando ustedes llegaban.
 
-El Izalco llevaba casi doscientos años encendido. De noche se miraba desde el mar, y los barcos lo usaban para ubicarse. Por eso le decían el Faro del Pacífico. [RÓTULO: Volcán de Izalco · nació en 1770]
+El Izalco llevaba casi doscientos años haciendo erupción, una y otra vez. De noche se miraba desde el mar, y los barcos lo usaban para ubicarse. Por eso le decían el Faro del Pacífico. [RÓTULO: Volcán de Izalco · nació en 1770]
 
 Tan famoso era que el gobierno mandó a hacer un hotel enfrente, en el Cerro Verde, con los ventanales puestos para ver el fuego de noche.
 
-A finales de 1957, el volcán se calló. El hotel se inauguró un año después, en noviembre de 1958, con unas dos mil personas. Miraron por los ventanales, y el Izalco no hizo nada. [RÓTULO: "Inaugurado Hotel de Montaña" · El Diario de Hoy, noviembre de 1958]
+A finales de 1957, el volcán se calló. El hotel se inauguró un año después, en noviembre de 1958, con unas dos mil personas. Miraron para el frente, y el Izalco no hizo nada. [RÓTULO: "Inaugurado Hotel de Montaña" · El Diario de Hoy, noviembre de 1958]
+
+[SUENA: a57_izalco_desde_hotel, desde 12,6 s, 8,5 s, narrador de la película de Esso, en inglés — RÓTULO: "De repente, y sin explicación, se apagó" · Película de Esso, años 60]
+
+Una película de aquellos años lo contaba así, y decía que los salvadoreños esperaban que volviera.
 
 En 1966 asomó un poco de lava, unas semanas. Y se volvió a dormir.
 
@@ -58,7 +62,9 @@ Siete meses después, el doce de octubre, unos trabajadores de la cervecería La
 
 Y no tardó en hacerse grande. El dieciséis de enero de 1966 llegó el Santos de Brasil, con Pelé. En el estadio no cabía ni una aguja, así lo escribió el periódico. Ganó el Alianza, dos a uno. [RÓTULO: Alianza 2, Santos 1 · 16 de enero de 1966]
 
-El Mágico tenía siete años. Nunca jugó en el Alianza: lo suyo fue el FAS. Pero nacieron el mismo año, y entre los dos le dieron de qué hablar a este país todos los domingos.
+El Mágico tenía siete años. Lo suyo no fue el Alianza, fue el FAS. Pero cuando le tocó la Selecta, ya no importaba de qué equipo era uno.
+
+[SUENA: a58_magico_mexico_1981, desde 33,2 s, 6,3 s, el locutor: "se levanta la expectación en el estadio… cada vez que el Mago conduce la pelota" — RÓTULO: El Salvador contra México, noviembre de 1981]
 
 ## 1959
 [PLACA: 1959 · Carnaval de San Miguel]
@@ -70,23 +76,25 @@ A Miguel Félix Charlaix eso no le pareció, y en 1959 sacó la fiesta a la call
 
 Bailaron hasta las cuatro de la mañana. La comida y la bebida se acabaron antes que la gente.
 
-Dos años después, Paquito Palaviccini le hizo la canción.
+La fiesta creció rápido. En 1962, el programa oficial anunciaba el cuarto gran carnaval, y ya no eran cuatro orquestas: eran veinticinco. [RÓTULO: "Programa oficial del 4o. Gran Carnaval" · El Diario de Hoy, 17 de noviembre de 1962]
 
-[SUENA: a59_carnaval_cancion, el arranque del coro, 6 s — RÓTULO: "Carnaval en San Miguel", Paquito Palaviccini]
+Y para entonces Paquito Palaviccini ya le había hecho la canción.
+
+[SUENA: a59_carnaval_cancion, desde 20,5 s, 8 s, con fotos del carnaval en pantalla — RÓTULO: "Carnaval en San Miguel", Paquito Palaviccini]
 
 Desde entonces solo se ha suspendido dos veces: por la guerra, en el 89, y por la pandemia. Todo lo demás lo ha aguantado bailando.
 
 ## 1960
 [PLACA: 1960 · La leche hasta la puerta]
-Mil novecientos sesenta. Ese año, la leche llegaba sola a la casa.
+Mil novecientos sesenta. Ese año, la leche te la llevaban hasta la puerta.
 
 En un anuncio de 1960 sale un hombre de uniforme, con una botella en cada mano, y detrás un carrito de tres ruedas. Dice: "Hasta su propia casa llega la leche Foremost". Para pedirla había dos teléfonos, y tenían cuatro números nada más. [RÓTULO: Anuncio de Foremost, 1960 · teléfonos 4308 y 1562]
 
 Abajo venía el lema: "Es leche muy buena". Pero escrito como lo decía la gente, estirando la palabra.
 
-Si naciste en el sesenta y en tu casa había para eso, esa fue de tus primeras leches. Y si no había, igual te acordás de los sorbetes. Cuando esa foto salió en Facebook, cientos de personas escribieron lo mismo: que no han vuelto a probar una igual.
+Si naciste en el sesenta y en tu casa había para eso, esa fue de tus primeras leches. Y si no había, a lo mejor te acordás de los sorbetes. Alguien escribió debajo de ese anuncio, en Facebook, que no ha vuelto a probar otra calidad igual.
 
-La marca casi desapareció. El sabor, por lo que cuentan, no.
+La marca casi desapareció. Contanos vos si la leche era tan buena como decía el anuncio.
 
 ## 1961
 [PLACA: 1961 · Café Bella Nápoles]
@@ -94,13 +102,13 @@ Mil novecientos sesenta y uno. Tu año abrió una puerta en el centro de San Sal
 
 El diecisiete de junio, Ramón y Marta Matamoros abrieron el Bella Nápoles en la Cuarta Avenida Sur. El café venía en picheles de aluminio, y la vajilla era amarilla. En la puerta de vidrio había un rótulo que no necesitaba más explicación: "Hay tamales". [RÓTULO: Café Bella Nápoles · 17 de junio de 1961]
 
-Le decían el café de los poetas, porque ahí se sentaban Roque Dalton, Manlio Argueta y José Roberto Cea. Pero también se sentaba el que venía de hacer un mandado, con la bolsa entre los pies.
+Le decían el café de los poetas, porque ahí se sentaban Roque Dalton, Manlio Argueta y José Roberto Cea. Pero no era solo para poetas. Era un café para sentarse, pedir un pan dulce y arreglar el mundo.
 
 Doña Marta estuvo en la caja hasta que murió, en 2008. Le decían mamá Campanita.
 
-[SUENA: a61_napoles_2007, el ambiente del café, 5 s — RÓTULO: Café Bella Nápoles, 2007]
+[SUENA: a61_napoles_adentro, desde 8 s, 5 s, el ruido de las mesas — RÓTULO: Café Bella Nápoles, antes de cerrar]
 
-Cerró el veinte de enero de 2018. Tenía cincuenta y seis años, los mismos que vos.
+Cerró el veinte de enero de 2018. Tenía cincuenta y seis años, los mismos que tenías vos.
 
 ## 1962
 [PLACA: 1962 · Las pupusas de Margoth]
@@ -134,9 +142,9 @@ El lunes veintisiete de abril, a las dos cincuenta y cinco de la tarde, bajó en
 
 Días después bautizaron uno de esos aviones, como se bautiza a un cipote. Lo bendijo el arzobispo, monseñor Luis Chávez y González, y le pusieron nombre: "El Salvador". Así, pintado al lado de las ventanas. [RÓTULO: "Bautizan Jet Clipper El Salvador" · El Diario de Hoy, 1964]
 
-La pista nueva pasaba por encima del Bulevar del Ejército. Uno iba en el bus, y el avión le pasaba arriba.
+La pista nueva pasaba por encima del Bulevar del Ejército. Abajo, en el túnel, los buses. Arriba, el avión.
 
-En la terminal vieja hoy hay un museo. Y hay miles de salvadoreños nacidos en el 64 que un día se subieron a uno de esos aviones, y todavía no han hecho el viaje de regreso.
+En la terminal vieja hoy hay un museo. Y muchos de los que nacieron en el 64 se fueron un día en avión, y todavía no han hecho el viaje de regreso.
 
 ## 1965
 [PLACA: 1965 · La Feria Internacional]
@@ -146,13 +154,13 @@ En marzo empezaron a construir la Feria Internacional. El tres de mayo vino el t
 
 Abrió el cinco de noviembre, en la fecha que habían dicho. [RÓTULO: Primera Feria Internacional · del 5 de noviembre al 4 de diciembre de 1965]
 
-Vinieron Alemania, España, México, Suiza y Estados Unidos, cada uno con su pabellón. Los hoteles no alcanzaron. En un mes entraron más de medio millón de personas, y muchos era la primera vez que veían de cerca algo de otro país.
+Vinieron Alemania, España, México, Suiza y Estados Unidos, cada uno con su pabellón. Los hoteles no alcanzaron. En un mes entraron más de medio millón de personas.
 
 Hasta canción le hicieron.
 
-[SUENA: a65_cancion_feria, Alfredo Mojica, 6 s — RÓTULO: "Feria Internacional", Alfredo Mojica, años 60]
+[SUENA: a65_cancion_feria, desde 45 s, 8,5 s — RÓTULO: "Feria Internacional", Alfredo Mojica, años 60]
 
-El que fue de niño no se acuerda de los pabellones de negocios. Se acuerda de las luces, de la mano del papá y de que no le compraron todo lo que pidió.
+Si a vos te llevaron de niño, a lo mejor no te acordás de los pabellones. Te acordás de las luces, de la mano de tu papá y de que no te compraron todo lo que pediste.
 
 ## 1966
 [PLACA: 1966 · El Cine Apolo]
@@ -160,7 +168,7 @@ Mil novecientos sesenta y seis. En febrero salió al aire la Radio Femenina. Y e
 
 El Cine Apolo tenía la fachada curva, de granito rosado, y fue de los primeros con aire acondicionado. En la marquesina lo anunciaban junto con la película, porque el aire también vendía entradas. [RÓTULO: Cine Apolo · "Aire acondicionado" · en cartelera, "Hawaii"]
 
-Ahí se vieron James Bond y, años después, La guerra de las galaxias. Y ahí más de uno aprendió que a la última fila no se iba a ver la película.
+Ahí se vieron James Bond y, años después, La guerra de las galaxias. Y ya se sabe: a la última fila de un cine no siempre se iba a ver la película.
 
 Ya no es cine. Adentro ha habido de todo: bodega, iglesia y ventas. Pero el rótulo todavía está. Pasá por la Segunda Avenida Sur, levantá la vista, y ahí sigue diciendo Apolo.
 
@@ -168,11 +176,11 @@ Ya no es cine. Adentro ha habido de todo: bodega, iglesia y ventas. Pero el rót
 [PLACA: 1967 · El Cine Libertad]
 Mil novecientos sesenta y siete. Al Apolo le duró un año el gusto de ser el nuevo.
 
-El tres de noviembre, frente a la plaza Libertad, abrió el cine más grande que se había visto: más de dos mil cuatrocientas butacas. Y no lo estrenó una película. Lo estrenó Pablo Casals, el músico más famoso del mundo con un chelo, que tenía noventa años. [RÓTULO: Inauguración del Cine Libertad · 3 de noviembre de 1967]
+El tres de noviembre, frente a la plaza Libertad, abrió uno que se anunciaba como el más grande de Centroamérica: más de dos mil cuatrocientas butacas. Y no lo estrenó una película. Lo estrenó Pablo Casals, el músico más famoso del mundo con un chelo, que tenía noventa años. [RÓTULO: Inauguración del Cine Libertad · 3 de noviembre de 1967]
 
 En el anuncio de ese día estaba la primera película, una de Matt Helm, y los precios: balcón, cinco colones; preferencia, tres; luneta, dos. [RÓTULO: Balcón ¢5 · Preferencia ¢3 · Luneta ¢2]
 
-El terremoto del 86 lo dejó cerrado. Pasaron cuarenta años con las letras arriba y nadie adentro.
+El terremoto del 86 lo dañó, y se quedó abandonado por décadas.
 
 Y el diecisiete de diciembre de 2026 volvió a abrir. El edificio es nuevo, pero está en la misma esquina. Si naciste en el 67, tu cine acaba de volver a nacer.
 
@@ -186,9 +194,9 @@ Miguel Elías Miguel hacía cinchos en un sótano del centro. Tenía un cuero gr
 
 ¿Y el nombre? Era el suyo. Miguel, Miguel. Lo pasó al inglés para que a la gente se le quedara.
 
-[SUENA: a68_mike_mike_1992, 5 s — RÓTULO: Comercial de Mike Mike, 1992]
+[SUENA: a68_mike_mike_1992, desde 22 s, 7 s — RÓTULO: Comercial de Mike Mike, 1992]
 
-Ese cuero tieso tenía una ventaja: no se rompía. Por eso el bolsón pasaba del hermano grande al mediano, y del mediano al chiquito, que nunca en su vida estrenó uno.
+En muchas casas el bolsón pasaba del hermano grande al mediano, y del mediano al chiquito. Si eras el chiquito, ya sabés: nunca estrenaste.
 
 Mike Mike sigue vendiendo. Y tiene un museo en el centro.
 
@@ -196,11 +204,11 @@ Mike Mike sigue vendiendo. Y tiene un museo en el centro.
 [PLACA: 1969 · Camino de hormigas]
 Mil novecientos sesenta y nueve. Si naciste ese año, a lo mejor tus papás bailaron esto pegaditos.
 
-[SUENA: a69_hormigas_disco, el arranque, 7 s — RÓTULO: "Camino de hormigas", The Lovers, 1969]
+[SUENA: a69_hormigas_disco, desde 29,8 s, 8,5 s, sobre la etiqueta del disco — RÓTULO: "Camino de hormigas", The Lovers, 1969]
 
-Los Lovers eran unos muchachos de San Salvador. Ese año grabaron un disco chiquito, de cuarenta y cinco revoluciones, y de un lado iba esta canción. La letra la escribió el cantante, Juan Ramón Crespo. [RÓTULO: The Lovers · sello Pícaro, 1969]
+Los Lovers eran unos muchachos de San Salvador. Ese año grabaron un disco chiquito, de cuarenta y cinco revoluciones, y de un lado iba esta canción. La letra es de su cantante, Juan Ramón Crespo, y la música la hizo con Rolando Sandoval. [RÓTULO: The Lovers · sello Pícaro, 1969]
 
-En ese tiempo las disqueras querían versiones de canciones de afuera. Esta era de ellos, y era de aquí.
+En ese tiempo las disqueras querían versiones de canciones de afuera. Esta no venía de afuera. Era de aquí.
 
 Mucha gente la ha cantado sin saber por qué se llama así. Crespo lo explicó: por la constancia de las hormigas. Van y vienen, van y vienen, y no se rinden. Así quería él.
 
@@ -214,7 +222,7 @@ En 1970 terminaron la primera etapa de la Zacamil. El nombre de papeles es Centr
 
 En la construcción trabajaron también mujeres. Hay una foto de ellas ahí, con las manos en el ladrillo. [RÓTULO: Memoria del IVU, años 60]
 
-Para muchas familias fue la primera casa propia: dos o tres cuartos, y un chorro que no había que compartir con medio mesón.
+Eran de dos o tres cuartos. Para el que venía de un mesón, imaginate: un chorro para su familia nada más.
 
 Los edificios tienen apodo. Los cien, los cuatrocientos, los del hoyo. Si alguien te dice "yo soy de los cuatrocientos", ya sabés de dónde es, y seguro conocés a su mamá.
 
@@ -226,9 +234,9 @@ Mil novecientos setenta y uno. Los de este año salieron de colores.
 
 En febrero inauguraron el Monumento al Mar, en la Veinticinco Avenida Norte. Así dice la placa. Pero la gente le puso Fuente Luminosa, y así se quedó. [RÓTULO: Fuente Luminosa · febrero de 1971]
 
-La hizo un escultor español, Benjamín Saúl, con sus alumnos. Los chorros subían hasta diez metros, y de noche cambiaban: rojo, verde, azul.
+La hizo un escultor español, Benjamín Saúl, con un grupo de jóvenes salvadoreños. Los chorros subían hasta diez metros, y de noche cambiaban: rojo, verde, azul.
 
-No había que pagar. El papá daba la vuelta al redondel en el carro, o en el bus, y los cipotes se pegaban a la ventana. Y si la noche estaba buena, daba otra vuelta.
+No había que pagar. A lo mejor a vos te llevaron: una vuelta al redondel, la cara pegada a la ventana, y si tu papá andaba de buenas, otra vuelta.
 
 Hoy la escultura sigue ahí, pero la fuente está apagada. Los colores los tiene guardados el que los vio.
 
@@ -242,9 +250,11 @@ Un pintor joven, Fernando Llort, se había ido a vivir a La Palma. Un día vio a
 
 En 1972 abrió el primer taller, y enseñó a pintar a los vecinos. Primero en semillas, después en madera.
 
-[SUENA: a72_llort_habla, Llort contándolo, 6 s — RÓTULO: Fernando Llort, artista]
+Años después le preguntaron por qué La Palma era tan importante para él.
 
-Un pueblo entero aprendió ese oficio. Y ese dibujo, que nació en una semilla, hoy es lo primero que un salvadoreño pone en la pared cuando llega a vivir a otro país.
+[SUENA: a72_llort_habla, desde 31,5 s, 8 s, Llort: "porque es donde se hace realidad mi sueño de crear una comunidad artesanal" — RÓTULO: Fernando Llort, Premio Nacional de Cultura 2013]
+
+El oficio se regó por todo el pueblo. Y ese dibujo, que nació en una semilla, hoy cuelga en la pared de muchos salvadoreños que viven en otro país.
 
 ## 1973
 [PLACA: 1973 · Pizza Boom]
@@ -264,11 +274,11 @@ Mil novecientos setenta y cuatro. Lo tuyo venía al carbón.
 
 La familia Salume trajo ese año una cadena de Estados Unidos: Hardee's. Los primeros locales estuvieron en el Bulevar de los Héroes y en la calle Rubén Darío. [RÓTULO: Hardee's llega a San Salvador, 1974]
 
-Era de aquellas salidas que se anunciaban desde el lunes. Si sacabas buena nota, el sábado había hamburguesa.
+En más de una casa fue premio: si sacabas buena nota, el sábado había hamburguesa.
 
-Con los años la franquicia se fue. La familia no. Se quedó con las parrillas, y le puso un nombre propio: Biggest. "Las auténticas hamburguesas al carbón."
+Con los años la franquicia se fue. La familia no. Siguió con las hamburguesas, y les puso un nombre propio: Biggest. "Las auténticas hamburguesas al carbón."
 
-[SUENA: a74_biggest_retro, 5 s — RÓTULO: Comercial de Biggest]
+[SUENA: a74_biggest_retro, desde 21 s, 5 s, "¡nueve noventa y cinco, increíble!" — RÓTULO: Comercial de Biggest]
 
 El rótulo cambió, pero el que creció ahí te lo dice todavía: "vamos al Biggest". Y sabe exactamente a qué olía.
 
@@ -278,14 +288,14 @@ Mil novecientos setenta y cinco. Y llegamos a los más jóvenes de la lista, que
 
 En el centro de San Salvador, un muchacho empezó a vender pollo al carbón. El Diario de Hoy cuenta que tenía diecinueve años. Le puso Bonanza, y de mascota, un dragón que echa fuego. [RÓTULO: Pollo Bonanza, desde 1975]
 
-Pollo asado, papas colochas, escabeche y salsa de soya. Nunca puso otra sucursal. El que quiere, va y hace la fila.
+Pollo asado, papas colochas, escabeche y salsa de soya. Nunca puso otra sucursal. La tradición es ir y hacer la fila.
 
-[SUENA: a75_bonanza, el pollo en las brasas o un cliente, 5 s — RÓTULO: Pollo Bonanza, centro de San Salvador]
+[SUENA: a75_bonanza, desde 16 s, 5 s, el pollo en las brasas — RÓTULO: Pollo Bonanza, centro de San Salvador]
 
-El Diario de Hoy encontró a una señora de Long Beach, California, que se lo encarga a su hijo cuando él viene. Ese pollo hace el mismo viaje que hicieron tantos de tu edad, solo que adentro de una maleta.
+En esa fila, El Diario de Hoy encontró a una señora que vive en Long Beach, California. Andaba de visita, y estaba ahí por un encargo: su hijo le había pedido el pollo desde allá. Hay antojos que no se quitan viviendo lejos.
 
 ## Cierre
-Ahí está la lista completa. La panadería, el trencito, el volcán dormido, el estadio, los dos cines, el bolsón, la canción.
+Ahí está la lista completa. La panadería, el parque, el volcán dormido, el estadio, los dos cines, el bolsón, la canción.
 
 Unos ya cerraron. Otros se cayeron y los volvieron a levantar. Y varios siguen abriendo todas las mañanas, con las rodillas malas y todo, como vos.
 
