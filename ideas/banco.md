@@ -20,7 +20,8 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
 ## EN PRODUCCIÓN
-Ninguno. (Video 11, lugares que ya no existen: terminado el 28/12/2026, Release `11-lugares-que-ya-no-existen-20261228-2249`.)
+**Video 12: esto nació el mismo año que vos** (Simon, 28/12/2026: "sisi, no diría todas cosas que ya dijimos"). Cada año de 1955 a 1975, algo que todos conocieron y tiene tu misma edad: cómo apareció, qué significó y si sigue vivo. No contar hechos históricos ("no me convencen las cosas que contarías de qué es lo que pasó"). La mayoría, cosas que no salieron en otros videos.
+(Video 11, lugares que ya no existen: terminado el 28/12/2026, Release `11-lugares-que-ya-no-existen-20261228-2249`.)
 
 ## Al empezar un chat nuevo
 **No hay ningún video decidido** salvo que acá diga "EN PRODUCCIÓN". Si Simon abre la skill sin pedir un video concreto, mostrarle ideas directamente:
@@ -87,6 +88,7 @@ Borradores todavía sin publicar: los ricos (10) y lugares del domingo (11).
 1. **¿Qué pasó en El Salvador el año que naciste?** (recomendada): año por año, qué pasó, qué sonaba, qué se veía en la tele y cuánto costaba algo. Demanda: "¿Qué pasó en España el año que naciste?" 57 K en 1 mes en un canal de 675 suscriptores (La España que Vivimos); 1950-1959, 14 K en 1 mes con 3.480. En SV no apareció ninguno largo. Falta: un hecho con fuente y archivo para cada año; cómo tratar los años de la guerra.
 2. **¿De dónde salió "cipote"?** El origen de las palabras salvadoreñas. Demanda: el competidor sacó "25 palabras que ya casi nadie usa" y lleva 63 K en 3 días. Lo nuestro: el origen, no la lista. Riesgo: etimologías discutidas y poco archivo que las muestre.
 3. **¿Quién inventó a la Siguanaba?** De dónde vienen las leyendas y cómo se contaban en la casa. Demanda: 476 K (Punto Muerto), 297 K (Series El Salvador 4K), 192 K en 1 año (Cofre de Leyendas). Los otros van por el terror. Riesgo: el más flojo en archivo real.
+**Inventos de El Salvador** (idea de Simon, 28/12/2026: "me parece muy interesante"; "no para hacerlo ahora, pero para tenerlo como opción"). Falta mirar demanda, datos y archivo.
 Así se enamoraba antes: se buscó demanda el 28/12 y es floja (videos largos de 56 a 11 K). No la descarta.
 
 ## Nuevas: mostradas el 23/12/2026, esperando que Simon elija
