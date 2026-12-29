@@ -1,0 +1,52 @@
+{
+ "a1964_t5": {
+  "segundos": 52.9,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "delete",
+    "dos cincuenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "ilopango",
+    "el opango"
+   ],
+   [
+    "replace",
+    "pan américan",
+    "panamerican"
+   ],
+   [
+    "delete",
+    "cinco mil",
+    ""
+   ],
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "monseñor",
+    "señor"
+   ]
+  ]
+ }
+}
