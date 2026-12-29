@@ -1,0 +1,17 @@
+{
+ "q28_t3": {
+  "segundos": 19.1,
+  "diferencias": [
+   [
+    "replace",
+    "be",
+    "b"
+   ],
+   [
+    "replace",
+    "ce",
+    "c"
+   ]
+  ]
+ }
+}
