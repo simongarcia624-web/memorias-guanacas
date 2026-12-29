@@ -3,7 +3,8 @@ import sys,json,os; sys.path.insert(0,'.')
 VID,M=sys.argv.pop(1),sys.argv.pop(1)
 import cv2,numpy as np
 from motor.armado import armar
-from motor.render import crear_toma,Lienzo,placa,grado
+from motor.render import crear_toma,Lienzo,placa,grado,fuente
+from motor import quiz
 RA='videos/'+VID+'/'
 v=json.load(open(RA+'video.json')); el=json.load(open(sys.argv[1])); ids=sys.argv[3:]
 v['secciones']=[s for s in v['secciones'] if not ids or s['id'] in ids]
@@ -16,6 +17,7 @@ for p in plan:
         for q in ((.15,.85) if p['tipo']=='A' and not p.get('marco') else (.6,)):
             c=crear_toma(p,M,L); f=c.frame(max(.7,d*q) if q>.3 else d*q,d)
             if 'placa' in p: f=placa(L,*p['placa'],f,2,d)
+            if p.get('quiz'): f=quiz.dibujar(L,fuente,f,p,d*q,p['t0']+max(.7,d*q))
             f=(np.clip(f,0,1)*255).astype(np.uint8); f=cv2.resize(f,(384,216),interpolation=cv2.INTER_AREA)
             cv2.putText(f,f"{p['t0']:.1f} {p.get('clip',p.get('img'))} {d:.1f}s",(4,16),0,.45,(0,0,0),3); cv2.putText(f,f"{p['t0']:.1f} {p.get('clip',p.get('img'))} {d:.1f}s",(4,16),0,.45,(0,255,255),1); ims.append(f)
     except FileNotFoundError: print('falta',p['img'])

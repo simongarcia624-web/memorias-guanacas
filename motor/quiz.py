@@ -43,7 +43,7 @@ def _panel(L, fuente, q, estado):
     if k in _c: return _c[k]
     im = Image.new("RGBA", (L.W, L.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
     if q.get("cartel"):                       # marcador / niveles
-        g = _f(fuente, 132); ls = _lineas(dr, q["cartel"], g, L.W - 300); alto = len(ls) * 150 + (92 if q.get("sub") else 0); y = int(L.H * 0.43 - alto / 2)
+        g = _f(fuente, 132); ls = _lineas(dr, q["cartel"], g, L.W - 300); alto = len(ls) * 150 + (92 if q.get("sub") else 0); y = int(L.H * 0.64 - alto / 2)
         dr.rounded_rectangle((120, y - 56, L.W - 120, y + alto + 50), 26, fill=OSC + (226,)); dr.rectangle((120, y - 20, 134, y + alto + 14), fill=AMA + (255,))
         for l in ls: dr.text(((L.W - dr.textlength(l, font=g)) / 2, y), l, font=g, fill=AMA + (255,)); y += 150
         if q.get("sub"):
@@ -88,10 +88,10 @@ def tapar(f, cajas, fuente):
 
 def dibujar(L, fuente, f, s, lt, t):
     q = s["quiz"]; cuenta = s.get("cuenta"); res = s.get("resuelta")
-    estado = "resuelta" if res else ("cuenta" if cuenta or s.get("con_opciones") else "pregunta")
-    if q.get("tapa") and not res and not q.get("cartel"): f = tapar(f, q["tapa"], fuente)
+    estado = "resuelta" if res else ("cuenta" if cuenta or s.get("con_opciones") or t >= s.get("opc_t", 1e9) else "pregunta")
+    if s.get("tapa"): f = tapar(f, s["tapa"], fuente)
     ini = s.get("quiz_desde", s["t0"]); u = 1.0 if s.get("quiz_fijo") else min(1.0, max(0.0, (t - ini) / 0.3))
-    if res and s.get("quiz_hasta") is not None: u *= min(1.0, max(0.0, (s["quiz_hasta"] - t) / 0.35))
+    if s.get("quiz_hasta") is not None: u *= min(1.0, max(0.0, (s["quiz_hasta"] - t) / 0.35))
     if u > 0:
         rgb, a = _panel(L, fuente, q, estado); f = f * (1 - a * u) + rgb * a * u
     if cuenta and s["cuenta_t0"] <= t < s["cuenta_t0"] + cuenta:

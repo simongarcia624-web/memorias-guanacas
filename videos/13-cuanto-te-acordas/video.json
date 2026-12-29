@@ -9,183 +9,3791 @@
   {
    "id": "00_intro",
    "texto": "¿Cómo seguía?\n\nSi te salió solo, este video es para vos. Si lo tenés en la punta de la lengua, aguantá: la respuesta está al final.\n\nSon treinta preguntas sobre El Salvador de los setenta y los ochenta. Empiezan fáciles y terminan difíciles. Cada acierto es un punto. Contá con los dedos, y cuando se acaben, pedí prestados los de la familia.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "gallito",
+     "frase": null,
+     "desde": 12.3
+    },
+    {
+     "tipo": "H",
+     "img": "i_familia_juega",
+     "frase": "este video es para vos",
+     "mov": "push"
+    },
+    {
+     "tipo": "H",
+     "img": "i_abuelo_dedos",
+     "frase": "Si lo tenés en la punta",
+     "mov": "der"
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "Son treinta preguntas",
+     "desde": 201,
+     "quiz": {
+      "cartel": "30 preguntas",
+      "sub": "El Salvador, años 70 y 80"
+     },
+     "quiz_dur": 4.6
+    },
+    {
+     "recorte": [
+      0.145,
+      0,
+      0.845,
+      0.79
+     ],
+     "cy": 0.3,
+     "tipo": "A",
+     "clip": "c2_familias2",
+     "frase": "Empiezan fáciles",
+     "desde": 0
+    },
+    {
+     "tipo": "A",
+     "clip": "kismet_salas",
+     "frase": "y terminan difíciles",
+     "desde": 12
+    },
+    {
+     "tipo": "A",
+     "clip": "v_risas",
+     "frase": "Cada acierto",
+     "desde": 0.3
+    },
+    {
+     "tipo": "H",
+     "img": "i_abuelo_dedos",
+     "frase": "Contá con los dedos",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.3
+     ]
+    },
+    {
+     "tipo": "H",
+     "img": "i_familia_suma",
+     "frase": "pedí prestados",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "al_inicio": true,
+     "clip": "gallito",
+     "desde": 9.98,
+     "dur": 6.12,
+     "rotulo": "Comercial de televisión, años 80"
+    }
+   ]
   },
   {
    "id": "q01",
    "texto": "Canal Dos, años ochenta. Terminá la canción.\n\nEl dos. Uno no la aprendió: se le metió.",
-   "tomas": []
+   "tomas": [
+    {
+     "recorte": [
+      0.145,
+      0,
+      0.845,
+      0.79
+     ],
+     "cy": 0.3,
+     "tipo": "A",
+     "clip": "c2_familias1",
+     "frase": null,
+     "desde": 0,
+     "rotulo": "Canal 2, años 80",
+     "quiz": {
+      "n": 1,
+      "total": 30,
+      "pregunta": "Terminá la canción",
+      "respuesta": "El 2"
+     }
+    },
+    {
+     "recorte": [
+      0.145,
+      0,
+      0.845,
+      0.79
+     ],
+     "cy": 0.3,
+     "tipo": "A",
+     "clip": "c2_familias2",
+     "frase": "Uno no la aprendió",
+     "desde": 2,
+     "quiz": {
+      "n": 1,
+      "total": 30,
+      "pregunta": "Terminá la canción",
+      "respuesta": "El 2"
+     },
+     "resuelta": true,
+     "quiz_dur": 1.6,
+     "quiz_fijo": true
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Terminá la canción",
+     "cadena": [
+      {
+       "clip": "c2_jingle",
+       "desde": 22.5,
+       "dur": 1.74,
+       "quiz": {
+        "n": 1,
+        "total": 30,
+        "pregunta": "Terminá la canción",
+        "respuesta": "El 2"
+       },
+       "quiz_fijo": true,
+       "recorte": [
+        0.145,
+        0,
+        0.855,
+        0.79
+       ],
+       "cy": 0.3
+      },
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "recorte": [
+         0.145,
+         0,
+         0.855,
+         0.79
+        ],
+        "cy": 0.3,
+        "tipo": "A",
+        "clip": "c2_jingle",
+        "desde": 49.6
+       },
+       "quiz": {
+        "n": 1,
+        "total": 30,
+        "pregunta": "Terminá la canción",
+        "respuesta": "El 2"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "c2_jingle",
+       "desde": 24.24,
+       "dur": 3.8,
+       "quiz": {
+        "n": 1,
+        "total": 30,
+        "pregunta": "Terminá la canción",
+        "respuesta": "El 2"
+       },
+       "quiz_fijo": false,
+       "recorte": [
+        0.145,
+        0,
+        0.855,
+        0.79
+       ],
+       "cy": 0.3,
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q02",
    "texto": "Esta sonaba cuando se acercaba la Navidad. \"Comprar en La Nueva Milagrosa es una gran…\".\n\nUna gran cosa. Y vos volvías a la casa jurando que ibas a portarte bien hasta el veinticuatro.",
-   "tomas": []
+   "tomas": [
+    {
+     "cy": 0.12,
+     "tipo": "A",
+     "clip": "milagrosa_santa",
+     "frase": null,
+     "desde": 29.9,
+     "rotulo": "Comercial de La Nueva Milagrosa",
+     "quiz": {
+      "n": 2,
+      "total": 30,
+      "pregunta": "«…La Nueva Milagrosa es una gran…»",
+      "respuesta": "Una gran cosa",
+      "ancho": 1480
+     }
+    },
+    {
+     "tipo": "E",
+     "img": "i_ninos_navidad",
+     "frase": "Una gran cosa",
+     "mov": "push",
+     "quiz": {
+      "n": 2,
+      "total": 30,
+      "pregunta": "«…La Nueva Milagrosa es una gran…»",
+      "respuesta": "Una gran cosa",
+      "ancho": 1480
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2,
+     "quiz_fijo": true
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "es una gran",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "cy": 0.12,
+        "tipo": "A",
+        "clip": "milagrosa_santa",
+        "desde": 20.6
+       },
+       "quiz": {
+        "n": 2,
+        "total": 30,
+        "pregunta": "«…La Nueva Milagrosa es una gran…»",
+        "respuesta": "Una gran cosa",
+        "ancho": 1480
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "milagrosa_santa",
+       "desde": 36.18,
+       "dur": 4.75,
+       "quiz": {
+        "n": 2,
+        "total": 30,
+        "pregunta": "«…La Nueva Milagrosa es una gran…»",
+        "respuesta": "Una gran cosa",
+        "ancho": 1480
+       },
+       "quiz_fijo": false,
+       "cy": 0.12,
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q03",
    "texto": "Bueyes, tortillas, el mercado, un bus. Un comercial de 1984 que todavía hace llorar a gente que vive lejos. Al final decía: \"Kolashanpan, el sabor de…\".\n\nDe El Salvador. La canción se llama \"Patria\". La escribió una santaneca, Celina Batlle, a los veinte años, cuando ya vivía en Miami. Por eso le llega tanto al que se fue: la escribió una que también se había ido.",
-   "tomas": []
+   "tomas": [
+    {
+     "marco": true,
+     "tipo": "A",
+     "clip": "kola84",
+     "frase": null,
+     "desde": 17,
+     "rotulo": "Comercial de Kolashanpan, 1984",
+     "quiz": {
+      "n": 3,
+      "total": 30,
+      "pregunta": "«Kolashanpan, el sabor de…»",
+      "respuesta": "El Salvador"
+     }
+    },
+    {
+     "marco": true,
+     "tipo": "A",
+     "clip": "kola84",
+     "frase": "Un comercial de",
+     "desde": 27,
+     "quiz": {
+      "n": 3,
+      "total": 30,
+      "pregunta": "«Kolashanpan, el sabor de…»",
+      "respuesta": "El Salvador"
+     },
+     "quiz_fijo": true
+    },
+    {
+     "marco": true,
+     "tipo": "A",
+     "clip": "kola84",
+     "frase": "Al final decía",
+     "desde": 41,
+     "quiz": {
+      "n": 3,
+      "total": 30,
+      "pregunta": "«Kolashanpan, el sabor de…»",
+      "respuesta": "El Salvador"
+     },
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "A",
+     "clip": "amb_corte",
+     "frase": "De El Salvador",
+     "desde": 0,
+     "marco": true,
+     "quiz": {
+      "n": 3,
+      "total": 30,
+      "pregunta": "«Kolashanpan, el sabor de…»",
+      "respuesta": "El Salvador"
+     },
+     "resuelta": true,
+     "quiz_dur": 2.4,
+     "quiz_fijo": true
+    },
+    {
+     "marco": true,
+     "tipo": "A",
+     "clip": "kola84",
+     "frase": "La canción se llama",
+     "desde": 5
+    },
+    {
+     "marco": true,
+     "tipo": "A",
+     "clip": "kola84",
+     "frase": "La escribió una santaneca",
+     "desde": 29
+    },
+    {
+     "tipo": "A",
+     "clip": "v_aero2",
+     "frase": "cuando ya vivía",
+     "desde": 0,
+     "rotulo": "Aeropuerto de Ilopango, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_nina",
+     "frase": "Por eso le llega tanto",
+     "desde": 0
+    },
+    {
+     "tipo": "H",
+     "img": "i_primo_houston",
+     "frase": "la escribió una que",
+     "mov": "izq"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "el sabor de",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "marco": true,
+        "tipo": "A",
+        "clip": "kola84",
+        "desde": 48.5
+       },
+       "quiz": {
+        "n": 3,
+        "total": 30,
+        "pregunta": "«Kolashanpan, el sabor de…»",
+        "respuesta": "El Salvador"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "kola84",
+       "desde": 56.75,
+       "dur": 2.75,
+       "quiz": {
+        "n": 3,
+        "total": 30,
+        "pregunta": "«Kolashanpan, el sabor de…»",
+        "respuesta": "El Salvador"
+       },
+       "quiz_fijo": false,
+       "marco": true,
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q04",
    "texto": "Esta voz vendía discos, muebles, zapatos y televisores. ¿De quién es?\n\nWillie Maldonado. Salía tanto en los anuncios que alguien escribió hace poco: \"Productores: bueno, señores, a grabar más comerciales. Don Willie: ya vine\".",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "kismet_salas",
+     "frase": null,
+     "desde": 12,
+     "rotulo": "Kismet, principios de los 80",
+     "quiz": {
+      "n": 4,
+      "total": 30,
+      "pregunta": "¿De quién es esta voz?",
+      "respuesta": "Willie Maldonado"
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "kismet_tele",
+     "frase": "Willy Maldonado",
+     "desde": 16,
+     "cy": 1.0,
+     "quiz": {
+      "n": 4,
+      "total": 30,
+      "pregunta": "¿De quién es esta voz?",
+      "respuesta": "Willie Maldonado"
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "cy": 1.0,
+     "tipo": "A",
+     "clip": "kismet_discos",
+     "frase": "Salía tanto",
+     "desde": 10
+    },
+    {
+     "tipo": "A",
+     "clip": "kismet_tele",
+     "frase": "Productores",
+     "desde": 24,
+     "cy": 1.0
+    },
+    {
+     "cy": 1.0,
+     "tipo": "A",
+     "clip": "kismet_discos",
+     "frase": "Don Willie",
+     "desde": 26
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "De quién es",
+     "cadena": [
+      {
+       "clip": "kismet_discos",
+       "desde": 11.15,
+       "dur": 6.25,
+       "quiz": {
+        "n": 4,
+        "total": 30,
+        "pregunta": "¿De quién es esta voz?",
+        "respuesta": "Willie Maldonado"
+       },
+       "quiz_fijo": true,
+       "vista": {
+        "cy": 1.0,
+        "tipo": "A",
+        "clip": "kismet_discos",
+        "desde": 17.7
+       }
+      },
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "F",
+        "img": "s_tvv",
+        "mov": "push",
+        "z": [
+         1,
+         1.05
+        ]
+       },
+       "quiz": {
+        "n": 4,
+        "total": 30,
+        "pregunta": "¿De quién es esta voz?",
+        "respuesta": "Willie Maldonado"
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q05",
    "texto": "¿Qué aeropuerto es este? A, Comalapa. B, Ilopango. C, San Miguel.\n\nIlopango. De aquí salían los vuelos internacionales hasta enero de 1980. Si te fuiste en los setenta, a lo mejor esa torre fue lo último que viste, con toda tu familia parada enfrente.",
    "texto_voz": "¿Qué aeropuerto es este? A: Comalapa. Be: Ilopango. Ce: San Miguel.\n\nIlopango. De aquí salían los vuelos internacionales hasta enero de 1980. Si te fuiste en los setenta, a lo mejor esa torre fue lo último que viste, con toda tu familia parada enfrente.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "s_ilo_q",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.02
+     ],
+     "quiz": {
+      "n": 5,
+      "total": 30,
+      "pregunta": "¿Qué aeropuerto es este?",
+      "respuesta": "Ilopango",
+      "opciones": [
+       "Comalapa",
+       "Ilopango",
+       "San Miguel"
+      ],
+      "correcta": 1
+     },
+     "opc_frase": "Comalapa"
+    },
+    {
+     "tipo": "A",
+     "clip": "g6_postales_60_70",
+     "frase": "Ilopango",
+     "desde": 21,
+     "quiz": {
+      "n": 5,
+      "total": 30,
+      "pregunta": "¿Qué aeropuerto es este?",
+      "respuesta": "Ilopango",
+      "opciones": [
+       "Comalapa",
+       "Ilopango",
+       "San Miguel"
+      ],
+      "correcta": 1
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "A",
+     "clip": "v_aero",
+     "frase": "De aquí salían",
+     "desde": 0,
+     "rotulo": "Aeropuerto de Ilopango, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_aero2",
+     "frase": "Si te fuiste",
+     "desde": 0
+    },
+    {
+     "tipo": "F",
+     "img": "s_ilo",
+     "frase": "esa torre fue",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.38
+     ],
+     "c0": [
+      0.3,
+      0.4
+     ],
+     "c1": [
+      0.27,
+      0.4
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "g_despedida",
+     "frase": "con toda tu familia",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "San Miguel",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "F",
+        "img": "s_ilo_q",
+        "mov": "push",
+        "z": [
+         1.02,
+         1.05
+        ]
+       },
+       "quiz": {
+        "n": 5,
+        "total": 30,
+        "pregunta": "¿Qué aeropuerto es este?",
+        "respuesta": "Ilopango",
+        "opciones": [
+         "Comalapa",
+         "Ilopango",
+         "San Miguel"
+        ],
+        "correcta": 1
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q06",
    "texto": "\"Se busca este gordo. Cuatrocientos mil colones de recompensa al que lo encuentre\". ¿Quién era el gordo?\n\nEl de la lotería. Mucha gente lo buscó toda la vida. Y los que lo encontraron no andaban contándolo.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "s_gordo1",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ],
+     "rot": [
+      0,
+      0
+     ],
+     "tapa": [
+      [
+       0.5112,
+       0.7597,
+       0.7803,
+       0.8544
+      ]
+     ],
+     "quiz": {
+      "n": 6,
+      "total": 30,
+      "pregunta": "¿Quién era el gordo?",
+      "respuesta": "El de la lotería",
+      "ancho": 760
+     }
+    },
+    {
+     "tipo": "F",
+     "img": "s_gordo_lot",
+     "frase": "El de la lotería",
+     "mov": "push",
+     "z": [
+      1,
+      1
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ],
+     "rot": [
+      0,
+      0
+     ],
+     "quiz": {
+      "n": 6,
+      "total": 30,
+      "pregunta": "¿Quién era el gordo?",
+      "respuesta": "El de la lotería",
+      "ancho": 760
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "E",
+     "img": "i_loteria",
+     "frase": "Mucha gente lo buscó",
+     "mov": "der"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Quién era el gordo",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "F",
+        "img": "s_gordo2",
+        "mov": "push",
+        "z": [
+         1,
+         1
+        ],
+        "c0": [
+         0.5,
+         0.5
+        ],
+        "c1": [
+         0.5,
+         0.5
+        ],
+        "rot": [
+         0,
+         0
+        ],
+        "tapa": [
+         [
+          0.4676,
+          0.7658,
+          0.8238,
+          0.8544
+         ]
+        ]
+       },
+       "quiz": {
+        "n": 6,
+        "total": 30,
+        "pregunta": "¿Quién era el gordo?",
+        "respuesta": "El de la lotería",
+        "ancho": 760
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q07",
    "texto": "Domingo en la mañana, Jardín Infantil. Eran cuatro. Decí el que falta.\n\nTío Periquito. Detrás del nombre estaba Salvador Vega Hall, que era cantautor.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "ji_cancion",
+     "frase": null,
+     "desde": 4,
+     "rotulo": "Jardín Infantil, Canal 2",
+     "quiz": {
+      "n": 7,
+      "total": 30,
+      "pregunta": "Decí el que falta",
+      "respuesta": "Tío Periquito"
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_estudio",
+     "frase": "Tío Periquito",
+     "desde": 0,
+     "quiz": {
+      "n": 7,
+      "total": 30,
+      "pregunta": "Decí el que falta",
+      "respuesta": "Tío Periquito"
+     },
+     "resuelta": true,
+     "quiz_dur": 1.8,
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_cancion",
+     "frase": "Salvador Vega",
+     "desde": 39
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Decí el que falta",
+     "cadena": [
+      {
+       "clip": "ji_cancion",
+       "desde": 16.1,
+       "dur": 5.1,
+       "quiz": {
+        "n": 7,
+        "total": 30,
+        "pregunta": "Decí el que falta",
+        "respuesta": "Tío Periquito"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "A",
+        "clip": "ji_cancion",
+        "desde": 27
+       },
+       "quiz": {
+        "n": 7,
+        "total": 30,
+        "pregunta": "Decí el que falta",
+        "respuesta": "Tío Periquito"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "ji_cancion",
+       "desde": 21.22,
+       "dur": 1.85,
+       "quiz": {
+        "n": 7,
+        "total": 30,
+        "pregunta": "Decí el que falta",
+        "respuesta": "Tío Periquito"
+       },
+       "quiz_fijo": false,
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q08",
    "texto": "El bus va lleno. Adentro ya no cabe nadie, y vos igual te vas. ¿Cómo se llama el lugar donde vas a ir?\n\nLa parrilla. Arriba, con los canastos, los costales y el viento.\n\nUn señor confesó en un comentario que a los doce años viajaba ahí, y que se iba comiendo la fruta de los canastos. Si alguna vez te faltaron mangos, ya sabés.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "ap_cobrador",
+     "frase": null,
+     "desde": 8.9,
+     "rotulo": "San Salvador, 1979",
+     "quiz": {
+      "n": 8,
+      "total": 30,
+      "pregunta": "¿Cómo se llama ese lugar?",
+      "respuesta": "La parrilla"
+     }
+    },
+    {
+     "cy": 0.2,
+     "tipo": "A",
+     "clip": "ap_ventanas",
+     "frase": "Adentro ya no cabe",
+     "desde": 4,
+     "quiz": {
+      "n": 8,
+      "total": 30,
+      "pregunta": "¿Cómo se llama ese lugar?",
+      "respuesta": "La parrilla"
+     },
+     "quiz_fijo": true
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.85,
+      0.86
+     ],
+     "tipo": "A",
+     "clip": "bus80_puerta",
+     "frase": "Cómo se llama",
+     "desde": 2,
+     "quiz": {
+      "n": 8,
+      "total": 30,
+      "pregunta": "¿Cómo se llama ese lugar?",
+      "respuesta": "La parrilla"
+     },
+     "quiz_fijo": true
+    },
+    {
+     "recorte": [
+      0.035,
+      0,
+      0.79,
+      0.6
+     ],
+     "cy": 0.0,
+     "tipo": "A",
+     "clip": "bus80_usulutan",
+     "frase": "La parrilla",
+     "desde": 17.5,
+     "quiz": {
+      "n": 8,
+      "total": 30,
+      "pregunta": "¿Cómo se llama ese lugar?",
+      "respuesta": "La parrilla"
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.85,
+      1
+     ],
+     "tipo": "A",
+     "clip": "bus80_techo",
+     "frase": "Arriba, con",
+     "desde": 5
+    },
+    {
+     "recorte": [
+      0.035,
+      0,
+      0.79,
+      0.6
+     ],
+     "cy": 0.0,
+     "tipo": "A",
+     "clip": "bus80_usulutan",
+     "frase": "Un señor confesó",
+     "desde": 5
+    },
+    {
+     "tipo": "F",
+     "img": "cc_naranjas",
+     "frase": "se iba comiendo",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.85,
+      1
+     ],
+     "tipo": "A",
+     "clip": "bus80_techo",
+     "frase": "Si alguna vez",
+     "desde": 14
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "donde vas a ir",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "recorte": [
+         0.13,
+         0,
+         0.85,
+         0.86
+        ],
+        "tipo": "A",
+        "clip": "bus80_puerta",
+        "desde": 8.7
+       },
+       "quiz": {
+        "n": 8,
+        "total": 30,
+        "pregunta": "¿Cómo se llama ese lugar?",
+        "respuesta": "La parrilla"
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q09",
    "texto": "1989. Una señora lleva rato en el teléfono, y ANTEL la interrumpe. ¿Qué le dice?\n\nCuelgue ya. Y tenían por qué cuidar la línea: había familias que esperaron más de diez años por la suya.",
-   "tomas": []
+   "tomas": [
+    {
+     "recorte": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "cy": 0.0,
+     "tipo": "A",
+     "clip": "antel89",
+     "frase": null,
+     "desde": 4.4,
+     "rotulo": "Comercial de ANTEL, 1989",
+     "quiz": {
+      "n": 9,
+      "total": 30,
+      "pregunta": "¿Qué le dice ANTEL a la señora?",
+      "respuesta": "Cuelgue ya"
+     }
+    },
+    {
+     "recorte": [
+      0,
+      0,
+      1,
+      0.76
+     ],
+     "cy": 0.0,
+     "tipo": "A",
+     "clip": "antel89",
+     "frase": "Cuelgue ya",
+     "desde": 16.2,
+     "quiz": {
+      "n": 9,
+      "total": 30,
+      "pregunta": "¿Qué le dice ANTEL a la señora?",
+      "respuesta": "Cuelgue ya"
+     },
+     "resuelta": true,
+     "quiz_dur": 1.8,
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_antel78",
+     "frase": "Y tenían por qué",
+     "desde": 0,
+     "rotulo": "Cabinas de ANTEL, 1978"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Qué le dice",
+     "cadena": [
+      {
+       "clip": "antel89",
+       "desde": 10.8,
+       "dur": 0.98,
+       "quiz": {
+        "n": 9,
+        "total": 30,
+        "pregunta": "¿Qué le dice ANTEL a la señora?",
+        "respuesta": "Cuelgue ya"
+       },
+       "quiz_fijo": true,
+       "recorte": [
+        0,
+        0,
+        1,
+        0.76
+       ],
+       "cy": 0.0
+      },
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "F",
+        "img": "s_antel",
+        "mov": "push",
+        "z": [
+         1,
+         1.05
+        ]
+       },
+       "quiz": {
+        "n": 9,
+        "total": 30,
+        "pregunta": "¿Qué le dice ANTEL a la señora?",
+        "respuesta": "Cuelgue ya"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "antel89",
+       "desde": 11.9,
+       "dur": 4.0,
+       "quiz": {
+        "n": 9,
+        "total": 30,
+        "pregunta": "¿Qué le dice ANTEL a la señora?",
+        "respuesta": "Cuelgue ya"
+       },
+       "quiz_fijo": false,
+       "recorte": [
+        0,
+        0,
+        1,
+        0.76
+       ],
+       "cy": 0.0,
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q10",
    "texto": "A la moneda de veinticinco centavos le decíamos peseta. Pero tenía otros nombres. Decí uno.\n\nChoca. O chimbimba, según de dónde seas. Vale cualquiera de los dos. Y si dijiste otro, date el punto y escribilo abajo, con el nombre de tu pueblo.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "s_m25",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.03
+     ],
+     "quiz": {
+      "n": 10,
+      "total": 30,
+      "pregunta": "¿Cómo le decían, además de peseta?",
+      "respuesta": "Choca o chimbimba"
+     }
+    },
+    {
+     "tipo": "F",
+     "img": "s_m25",
+     "frase": "Choca",
+     "mov": "push",
+     "z": [
+      1.07,
+      1.09
+     ],
+     "quiz": {
+      "n": 10,
+      "total": 30,
+      "pregunta": "¿Cómo le decían, además de peseta?",
+      "respuesta": "Choca o chimbimba"
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "E",
+     "img": "i_chocas",
+     "frase": "según de dónde",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_calle2",
+     "frase": "Y si dijiste otro",
+     "desde": 0,
+     "rotulo": "San Salvador, 1979"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_nina",
+     "frase": "con el nombre de tu",
+     "desde": 2
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Decí uno",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "F",
+        "img": "s_m25",
+        "mov": "push",
+        "z": [
+         1.03,
+         1.07
+        ]
+       },
+       "quiz": {
+        "n": 10,
+        "total": 30,
+        "pregunta": "¿Cómo le decían, además de peseta?",
+        "respuesta": "Choca o chimbimba"
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "z_corte10",
    "texto": "Van diez. Si las hiciste todas, no te confiés.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_risas",
+     "frase": null,
+     "desde": 0.3,
+     "quiz": {
+      "cartel": "¿Cuántas llevás?",
+      "sub": "de 10"
+     }
+    }
+   ]
   },
   {
    "id": "q11",
    "texto": "Un maestro de piano, una fila de cipotes y una cucharada. \"Todos listos para estudiar, pero antes…\".\n\nBacaolinita. El maestro no era maestro ni pianista: era Francisco Bolaños, un empresario que exportaba mariscos. Murió en noviembre de 2026, y Diario El Mundo lo despidió con el nombre que le quedó para siempre: el maestro de piano de Bacaolinita.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "t11_bacaolinita",
+     "frase": null,
+     "desde": 4.2,
+     "rotulo": "Comercial de televisión, años 80",
+     "quiz": {
+      "n": 11,
+      "total": 30,
+      "pregunta": "«Todos listos para estudiar, pero antes…»",
+      "respuesta": "Bacaolinita"
+     }
+    },
+    {
+     "tipo": "F",
+     "img": "s_baca",
+     "frase": "Bacaolinita",
+     "mov": "push",
+     "quiz": {
+      "n": 11,
+      "total": 30,
+      "pregunta": "«Todos listos para estudiar, pero antes…»",
+      "respuesta": "Bacaolinita"
+     },
+     "resuelta": true,
+     "quiz_dur": 1.8,
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "A",
+     "clip": "t11_bacaolinita",
+     "frase": "El maestro no era",
+     "desde": 28.2
+    },
+    {
+     "tipo": "A",
+     "clip": "t11_bacaolinita",
+     "frase": "un empresario",
+     "desde": 4.4
+    },
+    {
+     "tipo": "F",
+     "img": "s_maestro",
+     "frase": "Murió en",
+     "mov": "push",
+     "z": [
+      1,
+      1.08
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "t11_bacaolinita",
+     "frase": "con el nombre que",
+     "desde": 28.2
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "pero antes",
+     "cadena": [
+      {
+       "clip": "t11_bacaolinita",
+       "desde": 2.42,
+       "dur": 4.68,
+       "quiz": {
+        "n": 11,
+        "total": 30,
+        "pregunta": "«Todos listos para estudiar, pero antes…»",
+        "respuesta": "Bacaolinita"
+       },
+       "quiz_fijo": true,
+       "vista": {
+        "tipo": "A",
+        "clip": "t11_bacaolinita",
+        "desde": 5.5
+       }
+      },
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "A",
+        "clip": "t11_bacaolinita",
+        "desde": 12
+       },
+       "quiz": {
+        "n": 11,
+        "total": 30,
+        "pregunta": "«Todos listos para estudiar, pero antes…»",
+        "respuesta": "Bacaolinita"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "t11_bacaolinita",
+       "desde": 7.22,
+       "dur": 2.6,
+       "quiz": {
+        "n": 11,
+        "total": 30,
+        "pregunta": "«Todos listos para estudiar, pero antes…»",
+        "respuesta": "Bacaolinita"
+       },
+       "quiz_fijo": false,
+       "vista": {
+        "tipo": "F",
+        "img": "s_baca",
+        "mov": "push",
+        "z": [
+         1,
+         1.05
+        ]
+       },
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q12",
    "texto": "Le borramos el nombre a este logo. ¿De qué noticiero era?\n\nTeleprensa. Empezó en 1957, y en aquel tiempo daba más bodas y cumpleaños que noticias. Después vinieron años en que uno hubiera querido que siguiera así.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "s_tele",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.03
+     ],
+     "quiz": {
+      "n": 12,
+      "total": 30,
+      "pregunta": "¿De qué noticiero era?",
+      "respuesta": "Teleprensa"
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "t12_teleprensa",
+     "frase": "Teleprensa",
+     "desde": 14.8,
+     "marco": true,
+     "quiz": {
+      "n": 12,
+      "total": 30,
+      "pregunta": "¿De qué noticiero era?",
+      "respuesta": "Teleprensa"
+     },
+     "resuelta": true,
+     "quiz_dur": 1.8,
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "A",
+     "clip": "g1_1954_avenidas_plaza",
+     "frase": "Empezó en",
+     "desde": 24,
+     "rotulo": "San Salvador, años 50"
+    },
+    {
+     "tipo": "A",
+     "clip": "tp_logo_azul",
+     "frase": "Después vinieron",
+     "desde": 0
+    },
+    {
+     "tipo": "A",
+     "clip": "calle79",
+     "frase": "en que uno hubiera",
+     "desde": 261
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "De qué noticiero era",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "F",
+        "img": "s_tele",
+        "mov": "push",
+        "z": [
+         1.03,
+         1.07
+        ]
+       },
+       "quiz": {
+        "n": 12,
+        "total": 30,
+        "pregunta": "¿De qué noticiero era?",
+        "respuesta": "Teleprensa"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "t12_teleprensa",
+       "desde": 10.9,
+       "dur": 2.75,
+       "quiz": {
+        "n": 12,
+        "total": 30,
+        "pregunta": "¿De qué noticiero era?",
+        "respuesta": "Teleprensa"
+       },
+       "quiz_fijo": false,
+       "marco": true,
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q13",
    "texto": "Una frase que servía de disculpa para todo: \"Es que uno de cipote es tonto\". ¿Quién la decía? A, Chilango. B, Aniceto Porsisoca. C, Pánfilo.\n\nAniceto. Lo hacía Carlos Álvarez Pineda, de Santa Ana. Murió en 1993, y la frase la siguen usando señores que ya tienen nietos.",
    "texto_voz": "Una frase que servía de disculpa para todo: \"Es que uno de cipote es tonto\". ¿Quién la decía? A: Chilango. Be: Aniceto Porsisoca. Ce: Pánfilo.\n\nAniceto. Lo hacía Carlos Álvarez Pineda, de Santa Ana. Murió en 1993, y la frase la siguen usando señores que ya tienen nietos.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_sala_tele",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.06
+     ],
+     "quiz": {
+      "n": 13,
+      "total": 30,
+      "pregunta": "«Es que uno de cipote es tonto»",
+      "respuesta": "Aniceto Porsisoca",
+      "opciones": [
+       "Chilango",
+       "Aniceto Porsisoca",
+       "Pánfilo"
+      ],
+      "correcta": 1
+     },
+     "opc_frase": "Chilango"
+    },
+    {
+     "recorte": [
+      0.1333,
+      0.1389,
+      0.8542,
+      0.8593
+     ],
+     "tipo": "A",
+     "clip": "h01_todo_queda",
+     "frase": "Aniceto",
+     "desde": 56.5,
+     "quiz": {
+      "n": 13,
+      "total": 30,
+      "pregunta": "«Es que uno de cipote es tonto»",
+      "respuesta": "Aniceto Porsisoca",
+      "opciones": [
+       "Chilango",
+       "Aniceto Porsisoca",
+       "Pánfilo"
+      ],
+      "correcta": 1
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "recorte": [
+      0.1333,
+      0.1389,
+      0.8542,
+      0.8593
+     ],
+     "tipo": "A",
+     "clip": "h01_todo_queda",
+     "frase": "Murió en",
+     "desde": 72
+    },
+    {
+     "tipo": "H",
+     "img": "i_familia_suma",
+     "frase": "la siguen usando",
+     "mov": "izq"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Pánfilo",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "E",
+        "img": "i_sala_tele",
+        "mov": "push",
+        "z": [
+         1.06,
+         1.14
+        ]
+       },
+       "quiz": {
+        "n": 13,
+        "total": 30,
+        "pregunta": "«Es que uno de cipote es tonto»",
+        "respuesta": "Aniceto Porsisoca",
+        "opciones": [
+         "Chilango",
+         "Aniceto Porsisoca",
+         "Pánfilo"
+        ],
+        "correcta": 1
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    },
+    {
+     "despues": "tienen nietos",
+     "clip": "h03_aniceto",
+     "desde": 73.2,
+     "dur": 8.4,
+     "marco": true,
+     "rotulo": "Aniceto Porsisoca"
+    }
+   ]
   },
   {
    "id": "q14",
    "texto": "El Teleférico de San Jacinto tenía nombre de cuento. \"El Reino del… y la Nube\".\n\nDel Pájaro. El Reino del Pájaro y la Nube, sacado de un poema de Alfredo Espino. Y uno allá arriba, agarrado del asiento, diciéndole al hermano que no se moviera.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "s_telef",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.02
+     ],
+     "quiz": {
+      "n": 14,
+      "total": 30,
+      "pregunta": "«El Reino del… y la Nube»",
+      "respuesta": "Del Pájaro",
+      "ancho": 700
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "Del Pájaro",
+     "desde": 62,
+     "quiz": {
+      "n": 14,
+      "total": 30,
+      "pregunta": "«El Reino del… y la Nube»",
+      "respuesta": "Del Pájaro",
+      "ancho": 700
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "A",
+     "clip": "gondolas77",
+     "frase": "sacado de un poema",
+     "desde": 80
+    },
+    {
+     "tipo": "E",
+     "img": "i_gondola",
+     "frase": "Y uno allá arriba",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "y la Nube",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "A",
+        "clip": "gondolas77",
+        "desde": 52.5
+       },
+       "quiz": {
+        "n": 14,
+        "total": 30,
+        "pregunta": "«El Reino del… y la Nube»",
+        "respuesta": "Del Pájaro",
+        "ancho": 700
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q15",
    "texto": "Con esta canción abría y cerraba Canal Doce, que salió al aire en diciembre de 1984. \"Ahí te nació la…\".\n\nLa patria. A esa hora en la casa ya casi todos estaban dormidos. Y el que quedaba despierto la oía completa.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "t15_canal12",
+     "frase": null,
+     "desde": 5,
+     "rotulo": "Canal 12, años 80",
+     "quiz": {
+      "n": 15,
+      "total": 30,
+      "pregunta": "«Ahí te nació la…»",
+      "respuesta": "La patria"
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "t15_canal12",
+     "frase": "La patria",
+     "desde": 111,
+     "quiz": {
+      "n": 15,
+      "total": 30,
+      "pregunta": "«Ahí te nació la…»",
+      "respuesta": "La patria"
+     },
+     "resuelta": true,
+     "quiz_dur": 1.8,
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_despierto",
+     "frase": "A esa hora",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Ahí te nació la",
+     "cadena": [
+      {
+       "clip": "t15_canal12",
+       "desde": 55.8,
+       "dur": 9.03,
+       "quiz": {
+        "n": 15,
+        "total": 30,
+        "pregunta": "«Ahí te nació la…»",
+        "respuesta": "La patria"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "A",
+        "clip": "t15_canal12",
+        "desde": 12
+       },
+       "quiz": {
+        "n": 15,
+        "total": 30,
+        "pregunta": "«Ahí te nació la…»",
+        "respuesta": "La patria"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "t15_canal12",
+       "desde": 64.83,
+       "dur": 4.9,
+       "quiz": {
+        "n": 15,
+        "total": 30,
+        "pregunta": "«Ahí te nació la…»",
+        "respuesta": "La patria"
+       },
+       "quiz_fijo": false,
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q16",
    "texto": "1986. Kiko, el del Chavo, presenta la Kolashanpan grande, \"en su tamaño de un…\".\n\nUn metro. Si dijiste \"un litro\", tenés razón y no tenés punto.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "kola_kiko",
+     "frase": null,
+     "desde": 2.8,
+     "rotulo": "Comercial de Kolashanpan, 1986",
+     "quiz": {
+      "n": 16,
+      "total": 30,
+      "pregunta": "«En su tamaño de un…»",
+      "respuesta": "Un metro"
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "kola_kiko",
+     "frase": "Un metro",
+     "desde": 25.8,
+     "quiz": {
+      "n": 16,
+      "total": 30,
+      "pregunta": "«En su tamaño de un…»",
+      "respuesta": "Un metro"
+     },
+     "resuelta": true,
+     "quiz_dur": 2,
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "F",
+     "img": "s_kiko",
+     "frase": "tenés razón",
+     "mov": "push",
+     "z": [
+      1.05,
+      1.12
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "en su tamaño de un",
+     "cadena": [
+      {
+       "clip": "kola_kiko",
+       "desde": 7.58,
+       "dur": 2.84,
+       "quiz": {
+        "n": 16,
+        "total": 30,
+        "pregunta": "«En su tamaño de un…»",
+        "respuesta": "Un metro"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "F",
+        "img": "s_kiko",
+        "mov": "push",
+        "z": [
+         1,
+         1.05
+        ]
+       },
+       "quiz": {
+        "n": 16,
+        "total": 30,
+        "pregunta": "«En su tamaño de un…»",
+        "respuesta": "Un metro"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "kola_kiko",
+       "desde": 10.42,
+       "dur": 3.4,
+       "quiz": {
+        "n": 16,
+        "total": 30,
+        "pregunta": "«En su tamaño de un…»",
+        "respuesta": "Un metro"
+       },
+       "quiz_fijo": false,
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q17",
    "texto": "Esta parece mentira. Un restaurante, Pollo Doreño, sacó una promoción: comprabas tu pollo frito, y te regalaban algo. ¿Qué era? A, un vaso. B, un globo. C, un pollito vivo.\n\nUn pollito vivo. Ahí están, a la par del primo frito. Alguien contó que su mamá los llevó a comer y volvieron a la casa con tres.",
    "texto_voz": "Esta parece mentira. Un restaurante, Pollo Doreño, sacó una promoción: comprabas tu pollo frito, y te regalaban algo. ¿Qué era? A: un vaso. Be: un globo. Ce: un pollito vivo.\n\nUn pollito vivo. Ahí están, a la par del primo frito. Alguien contó que su mamá los llevó a comer y volvieron a la casa con tres.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "t17_doreno",
+     "frase": null,
+     "desde": 13.4,
+     "rotulo": "Comercial de Pollo Doreño",
+     "quiz": {
+      "n": 17,
+      "total": 30,
+      "pregunta": "¿Qué te regalaban con el pollo?",
+      "respuesta": "Un pollito vivo",
+      "opciones": [
+       "Un vaso",
+       "Un globo",
+       "Un pollito vivo"
+      ],
+      "correcta": 2
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "t17_doreno",
+     "frase": "sacó una promoción",
+     "desde": 18,
+     "quiz": {
+      "n": 17,
+      "total": 30,
+      "pregunta": "¿Qué te regalaban con el pollo?",
+      "respuesta": "Un pollito vivo",
+      "opciones": [
+       "Un vaso",
+       "Un globo",
+       "Un pollito vivo"
+      ],
+      "correcta": 2
+     },
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "F",
+     "img": "s_pollitos",
+     "frase": "te regalaban algo",
+     "mov": "push",
+     "z": [
+      1,
+      1
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ],
+     "rot": [
+      0,
+      0
+     ],
+     "tapa": [
+      [
+       0.3335,
+       0.4257,
+       0.9485,
+       0.7342
+      ]
+     ],
+     "quiz": {
+      "n": 17,
+      "total": 30,
+      "pregunta": "¿Qué te regalaban con el pollo?",
+      "respuesta": "Un pollito vivo",
+      "opciones": [
+       "Un vaso",
+       "Un globo",
+       "Un pollito vivo"
+      ],
+      "correcta": 2
+     },
+     "quiz_fijo": true,
+     "opc_frase": "un vaso"
+    },
+    {
+     "tipo": "A",
+     "clip": "t17_doreno",
+     "frase": "Un pollito vivo",
+     "desde": 24,
+     "quiz": {
+      "n": 17,
+      "total": 30,
+      "pregunta": "¿Qué te regalaban con el pollo?",
+      "respuesta": "Un pollito vivo",
+      "opciones": [
+       "Un vaso",
+       "Un globo",
+       "Un pollito vivo"
+      ],
+      "correcta": 2
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "E",
+     "img": "i_pollitos",
+     "frase": "Alguien contó",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "pollito vivo",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "F",
+        "img": "s_pollitos",
+        "mov": "push",
+        "z": [
+         1,
+         1
+        ],
+        "c0": [
+         0.5,
+         0.5
+        ],
+        "c1": [
+         0.5,
+         0.5
+        ],
+        "rot": [
+         0,
+         0
+        ],
+        "tapa": [
+         [
+          0.3335,
+          0.4257,
+          0.9485,
+          0.7342
+         ]
+        ]
+       },
+       "quiz": {
+        "n": 17,
+        "total": 30,
+        "pregunta": "¿Qué te regalaban con el pollo?",
+        "respuesta": "Un pollito vivo",
+        "opciones": [
+         "Un vaso",
+         "Un globo",
+         "Un pollito vivo"
+        ],
+        "correcta": 2
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q18",
    "texto": "Panadería, pastel, cumpleaños. \"Yo de Lido…\".\n\n\"No me olvido\". Y nadie se olvidó. A nosotros nos lo escribió alguien de San Jacinto, sin que nadie le preguntara por el anuncio.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "t18_lido_galletas",
+     "frase": null,
+     "desde": 4.5,
+     "rotulo": "Comercial de Lido, años 80",
+     "quiz": {
+      "n": 18,
+      "total": 30,
+      "pregunta": "«Yo de Lido…»",
+      "respuesta": "…no me olvido"
+     }
+    },
+    {
+     "tipo": "F",
+     "img": "s_lido",
+     "frase": "No me olvido",
+     "mov": "push",
+     "z": [
+      1,
+      1.04
+     ],
+     "quiz": {
+      "n": 18,
+      "total": 30,
+      "pregunta": "«Yo de Lido…»",
+      "respuesta": "…no me olvido"
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "E",
+     "img": "i_pastel_cumple",
+     "frase": "Y nadie se olvidó",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_calle2",
+     "frase": "A nosotros nos",
+     "desde": 0
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Yo de Lido",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "A",
+        "clip": "t18_lido_galletas",
+        "desde": 12
+       },
+       "quiz": {
+        "n": 18,
+        "total": 30,
+        "pregunta": "«Yo de Lido…»",
+        "respuesta": "…no me olvido"
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q19",
    "texto": "Quince de junio de 1982, Mundial de España. Perdimos diez a uno con Hungría. ¿Quién metió el uno?\n\nLuis Ramírez Zapata, el Pelé Zapata. Hay quien dice que de ese día solo se acuerda de la goleada. Pero el que gritó ese gol sabe dónde estaba parado.",
-   "tomas": []
+   "tomas": [
+    {
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ],
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": null,
+     "desde": 6,
+     "rotulo": "Elche, 15 de junio de 1982",
+     "quiz": {
+      "n": 19,
+      "total": 30,
+      "pregunta": "¿Quién metió el uno?",
+      "respuesta": "El Pelé Zapata"
+     }
+    },
+    {
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ],
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "Perdimos",
+     "desde": 26,
+     "quiz": {
+      "n": 19,
+      "total": 30,
+      "pregunta": "¿Quién metió el uno?",
+      "respuesta": "El Pelé Zapata"
+     },
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "A",
+     "clip": "m82_gol_zapata",
+     "frase": "Luis Ramírez",
+     "desde": 11.8,
+     "quiz": {
+      "n": 19,
+      "total": 30,
+      "pregunta": "¿Quién metió el uno?",
+      "respuesta": "El Pelé Zapata"
+     },
+     "resuelta": true,
+     "quiz_dur": 2.5,
+     "quiz_fijo": true
+    },
+    {
+     "recorte": [
+      0.04,
+      0.08,
+      0.96,
+      0.88
+     ],
+     "tipo": "A",
+     "clip": "m82_hun_a",
+     "frase": "Hay quien dice",
+     "desde": 40
+    },
+    {
+     "tipo": "E",
+     "img": "i_gol_familia",
+     "frase": "Pero el que gritó",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Quién metió el uno",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "recorte": [
+         0.04,
+         0.08,
+         0.96,
+         0.88
+        ],
+        "tipo": "A",
+        "clip": "m82_hun_a",
+        "desde": 118
+       },
+       "quiz": {
+        "n": 19,
+        "total": 30,
+        "pregunta": "¿Quién metió el uno?",
+        "respuesta": "El Pelé Zapata"
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "m82_gol_zapata",
+       "desde": 0.6,
+       "dur": 11.5,
+       "quiz": {
+        "n": 19,
+        "total": 30,
+        "pregunta": "¿Quién metió el uno?",
+        "respuesta": "El Pelé Zapata"
+       },
+       "quiz_fijo": false,
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q20",
    "texto": "Domingo para Todos, abril de 1989. El premio era un carro Yugo. ¿Qué había que abrir para ganárselo? A, una puerta. B, un candado. C, una caja fuerte.\n\nUn candado. Ese domingo lo abrió uno que había mandado su telegrama desde Santa Tecla. Le entregaron la llave del carro, y le preguntaron la edad.",
    "texto_voz": "Domingo para Todos, abril de 1989. El premio era un carro Yugo. ¿Qué había que abrir para ganárselo? A: una puerta. Be: un candado. Ce: una caja fuerte.\n\nUn candado. Ese domingo lo abrió uno que había mandado su telegrama desde Santa Tecla. Le entregaron la llave del carro, y le preguntaron la edad.",
-   "tomas": []
+   "tomas": [
+    {
+     "recorte": [
+      0.12,
+      0.12,
+      0.94,
+      0.88
+     ],
+     "tipo": "A",
+     "clip": "yugo_abril",
+     "frase": null,
+     "desde": 21,
+     "rotulo": "Domingo para Todos, 30 de abril de 1989",
+     "quiz": {
+      "n": 20,
+      "total": 30,
+      "pregunta": "¿Qué había que abrir para ganarse el carro?",
+      "respuesta": "Un candado",
+      "opciones": [
+       "Una puerta",
+       "Un candado",
+       "Una caja fuerte"
+      ],
+      "correcta": 1
+     }
+    },
+    {
+     "cy": 0.15,
+     "tipo": "A",
+     "clip": "yugo_agosto",
+     "frase": "Qué había que abrir",
+     "desde": 28.5,
+     "quiz": {
+      "n": 20,
+      "total": 30,
+      "pregunta": "¿Qué había que abrir para ganarse el carro?",
+      "respuesta": "Un candado",
+      "opciones": [
+       "Una puerta",
+       "Un candado",
+       "Una caja fuerte"
+      ],
+      "correcta": 1
+     },
+     "quiz_fijo": true,
+     "opc_frase": "una puerta"
+    },
+    {
+     "recorte": [
+      0.12,
+      0.12,
+      0.94,
+      0.88
+     ],
+     "tipo": "A",
+     "clip": "yugo_abril",
+     "frase": "Un candado",
+     "desde": 33.2,
+     "quiz": {
+      "n": 20,
+      "total": 30,
+      "pregunta": "¿Qué había que abrir para ganarse el carro?",
+      "respuesta": "Un candado",
+      "opciones": [
+       "Una puerta",
+       "Un candado",
+       "Una caja fuerte"
+      ],
+      "correcta": 1
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "recorte": [
+      0.12,
+      0.12,
+      0.94,
+      0.88
+     ],
+     "tipo": "A",
+     "clip": "yugo_abril",
+     "frase": "Ese domingo lo abrió",
+     "desde": 77
+    },
+    {
+     "recorte": [
+      0.12,
+      0.12,
+      0.94,
+      0.88
+     ],
+     "tipo": "A",
+     "clip": "yugo_abril",
+     "frase": "Le entregaron",
+     "desde": 168
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "caja fuerte",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "cy": 0.15,
+        "tipo": "A",
+        "clip": "yugo_agosto",
+        "desde": 38
+       },
+       "quiz": {
+        "n": 20,
+        "total": 30,
+        "pregunta": "¿Qué había que abrir para ganarse el carro?",
+        "respuesta": "Un candado",
+        "opciones": [
+         "Una puerta",
+         "Un candado",
+         "Una caja fuerte"
+        ],
+        "correcta": 1
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    },
+    {
+     "despues": "le preguntaron la edad",
+     "clip": "yugo_abril",
+     "desde": 178.3,
+     "dur": 2.3,
+     "rotulo": "30 de abril de 1989"
+    }
+   ]
   },
   {
    "id": "z_corte20",
    "texto": "Van veinte. Con más de quince, ya podés presumir. Ahora vienen las que contestaba tu mamá.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "tqef_risa",
+     "frase": null,
+     "desde": 0,
+     "quiz": {
+      "cartel": "¿Cuántas llevás?",
+      "sub": "de 20"
+     }
+    },
+    {
+     "tipo": "E",
+     "img": "i_radio_cocina",
+     "frase": "Ahora vienen",
+     "mov": "push"
+    }
+   ]
   },
   {
    "id": "q21",
    "texto": "Antes de los cinco centavos había otra moneda, de tres. ¿Cómo le decían? A, cuartillo. B, tostón. C, real.\n\nCuartillo. En algunas casas, también cuis. La última la hicieron en 1974, con la cara de Morazán. Y con un cuartillo en la mano, uno entraba a la tienda como dueño.",
    "texto_voz": "Antes de los cinco centavos había otra moneda, de tres. ¿Cómo le decían? A: cuartillo. Be: tostón. Ce: real.\n\nCuartillo. En algunas casas, también cuis. La última la hicieron en 1974, con la cara de Morazán. Y con un cuartillo en la mano, uno entraba a la tienda como dueño.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "t21_moneda3",
+     "frase": null,
+     "desde": 7,
+     "quiz": {
+      "n": 21,
+      "total": 30,
+      "pregunta": "¿Cómo le decían a esta moneda?",
+      "respuesta": "Cuartillo",
+      "opciones": [
+       "Cuartillo",
+       "Tostón",
+       "Real"
+      ],
+      "correcta": 0
+     },
+     "opc_frase": "cuartillo"
+    },
+    {
+     "tipo": "A",
+     "clip": "t21_moneda3",
+     "frase": "Cuartillo",
+     "desde": 8,
+     "quiz": {
+      "n": 21,
+      "total": 30,
+      "pregunta": "¿Cómo le decían a esta moneda?",
+      "respuesta": "Cuartillo",
+      "opciones": [
+       "Cuartillo",
+       "Tostón",
+       "Real"
+      ],
+      "correcta": 0
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "A",
+     "clip": "t21_moneda3",
+     "frase": "La última la hicieron",
+     "desde": 15
+    },
+    {
+     "tipo": "E",
+     "img": "i_cuartillo",
+     "frase": "Y con un cuartillo",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Ce Real",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "A",
+        "clip": "t21_moneda3",
+        "desde": 4
+       },
+       "quiz": {
+        "n": 21,
+        "total": 30,
+        "pregunta": "¿Cómo le decían a esta moneda?",
+        "respuesta": "Cuartillo",
+        "opciones": [
+         "Cuartillo",
+         "Tostón",
+         "Real"
+        ],
+        "correcta": 0
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q22",
    "texto": "Abril de 1973. Canal Seis vuelve al aire a colores, con un muñequito que iba pintando la pantalla. ¿Cómo se llamaba? A, Pincelín. B, Federico. C, Colorico.\n\nColorico. El pobre pintaba todos los días, y en la mayoría de las casas se seguía viendo gris.",
    "texto_voz": "Abril de 1973. Canal Seis vuelve al aire a colores, con un muñequito que iba pintando la pantalla. ¿Cómo se llamaba? A: Pincelín. Be: Federico. Ce: Colorico.\n\nColorico. El pobre pintaba todos los días, y en la mayoría de las casas se seguía viendo gris.",
-   "tomas": []
+   "tomas": [
+    {
+     "recorte": [
+      0.14,
+      0,
+      0.865,
+      0.85
+     ],
+     "cy": 0.4,
+     "tipo": "A",
+     "clip": "c6_1973",
+     "frase": null,
+     "desde": 0,
+     "rotulo": "Canal 6, 1973",
+     "quiz": {
+      "n": 22,
+      "total": 30,
+      "pregunta": "¿Cómo se llamaba el muñequito?",
+      "respuesta": "Colorico",
+      "opciones": [
+       "Pincelín",
+       "Federico",
+       "Colorico"
+      ],
+      "correcta": 2,
+      "ancho": 1200
+     }
+    },
+    {
+     "tipo": "F",
+     "img": "s_c6",
+     "frase": "con un muñequito",
+     "mov": "push",
+     "z": [
+      1,
+      1.02
+     ],
+     "quiz": {
+      "n": 22,
+      "total": 30,
+      "pregunta": "¿Cómo se llamaba el muñequito?",
+      "respuesta": "Colorico",
+      "opciones": [
+       "Pincelín",
+       "Federico",
+       "Colorico"
+      ],
+      "correcta": 2,
+      "ancho": 1200
+     },
+     "quiz_fijo": true,
+     "opc_frase": "Pincelín"
+    },
+    {
+     "tipo": "F",
+     "img": "s_c6",
+     "frase": "Colorico",
+     "mov": "push",
+     "z": [
+      1.05,
+      1.08
+     ],
+     "quiz": {
+      "n": 22,
+      "total": 30,
+      "pregunta": "¿Cómo se llamaba el muñequito?",
+      "respuesta": "Colorico",
+      "opciones": [
+       "Pincelín",
+       "Federico",
+       "Colorico"
+      ],
+      "correcta": 2,
+      "ancho": 1200
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "E",
+     "img": "i_tele_gris",
+     "frase": "El pobre pintaba",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Colorico",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "F",
+        "img": "s_c6",
+        "mov": "push",
+        "z": [
+         1.02,
+         1.05
+        ]
+       },
+       "quiz": {
+        "n": 22,
+        "total": 30,
+        "pregunta": "¿Cómo se llamaba el muñequito?",
+        "respuesta": "Colorico",
+        "opciones": [
+         "Pincelín",
+         "Federico",
+         "Colorico"
+        ],
+        "correcta": 2,
+        "ancho": 1200
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q23",
    "texto": "¿Quién saludaba en la radio con un \"¡Pulido, primo!\"?\n\nEl Primo Chomo. Se llamaba Roberto Reyes, había estudiado teatro en Bellas Artes, y su programa era \"La hora de la cucharada\".",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f50",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.06
+     ],
+     "quiz": {
+      "n": 23,
+      "total": 30,
+      "pregunta": "«¡Pulido, primo!»",
+      "respuesta": "El Primo Chomo"
+     }
+    },
+    {
+     "tipo": "F",
+     "img": "s_chomo",
+     "frase": "El Primo Chomo",
+     "mov": "push",
+     "z": [
+      1,
+      1.04
+     ],
+     "quiz": {
+      "n": 23,
+      "total": 30,
+      "pregunta": "«¡Pulido, primo!»",
+      "respuesta": "El Primo Chomo"
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "F",
+     "img": "s_chomo2",
+     "frase": "Se llamaba",
+     "mov": "push",
+     "z": [
+      1,
+      1.05
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Pulido primo",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "E",
+        "img": "i_radio_cocina",
+        "mov": "push"
+       },
+       "quiz": {
+        "n": 23,
+        "total": 30,
+        "pregunta": "«¡Pulido, primo!»",
+        "respuesta": "El Primo Chomo"
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    },
+    {
+     "despues": "la hora de la cucharada",
+     "cadena": [
+      {
+       "clip": "t23_chomo_radio",
+       "desde": 35.15,
+       "dur": 8.95,
+       "vista": {
+        "tipo": "F",
+        "img": "s_chomo",
+        "mov": "push",
+        "z": [
+         1,
+         1.05
+        ]
+       }
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "q24",
    "texto": "ADOC tenía una bota de trabajo tan aguantadora que le pusieron nombre de animal. ¿Cuál? A, el Toro. B, el Burro. C, el Venado.\n\nEl Burro. Salió en 1953, y costaba siete colones. Era para el trabajo, pero más de uno fue a la escuela con unos burros, porque ese año no se compraban otros. Y no se compraban.",
    "texto_voz": "ADOC tenía una bota de trabajo tan aguantadora que le pusieron nombre de animal. ¿Cuál? A: el Toro. Be: el Burro. Ce: el Venado.\n\nEl Burro. Salió en 1953, y costaba siete colones. Era para el trabajo, pero más de uno fue a la escuela con unos burros, porque ese año no se compraban otros. Y no se compraban.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "s_burro",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.02
+     ],
+     "quiz": {
+      "n": 24,
+      "total": 30,
+      "pregunta": "¿Qué nombre de animal le pusieron a la bota?",
+      "respuesta": "El Burro",
+      "opciones": [
+       "El Toro",
+       "El Burro",
+       "El Venado"
+      ],
+      "correcta": 1
+     },
+     "opc_frase": "el Toro"
+    },
+    {
+     "tipo": "F",
+     "img": "s_burro",
+     "frase": "El Burro",
+     "mov": "push",
+     "z": [
+      1.05,
+      1.08
+     ],
+     "quiz": {
+      "n": 24,
+      "total": 30,
+      "pregunta": "¿Qué nombre de animal le pusieron a la bota?",
+      "respuesta": "El Burro",
+      "opciones": [
+       "El Toro",
+       "El Burro",
+       "El Venado"
+      ],
+      "correcta": 1
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "F",
+     "img": "p24_burro",
+     "frase": "Salió en",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.38
+     ],
+     "c0": [
+      0.25,
+      0.3
+     ],
+     "c1": [
+      0.25,
+      0.27
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_burros_obrero",
+     "frase": "Era para el trabajo",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_burros_escuela",
+     "frase": "más de uno fue",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "El Venado",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "F",
+        "img": "s_burro",
+        "mov": "push",
+        "z": [
+         1.02,
+         1.05
+        ]
+       },
+       "quiz": {
+        "n": 24,
+        "total": 30,
+        "pregunta": "¿Qué nombre de animal le pusieron a la bota?",
+        "respuesta": "El Burro",
+        "opciones": [
+         "El Toro",
+         "El Burro",
+         "El Venado"
+        ],
+        "correcta": 1
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q25",
    "texto": "La muñeca Roxana se hacía en El Salvador. ¿De dónde salió el nombre? A, de una canción. B, de la hija de la dueña. C, de una novela.\n\nDe la hija, que tenía seis años. La señora pasó un mes en México aprendiendo a hacer muñecas, y en 1971 sacó la suya. A unas se la regalaban cada cumpleaños. Otras la conocieron nada más por el anuncio, y tampoco se les ha olvidado.",
    "texto_voz": "La muñeca Roxana se hacía en El Salvador. ¿De dónde salió el nombre? A: de una canción. Be: de la hija de la dueña. Ce: de una novela.\n\nDe la hija, que tenía seis años. La señora pasó un mes en México aprendiendo a hacer muñecas, y en 1971 sacó la suya. A unas se la regalaban cada cumpleaños. Otras la conocieron nada más por el anuncio, y tampoco se les ha olvidado.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "p25_rox_tres",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.06
+     ],
+     "quiz": {
+      "n": 25,
+      "total": 30,
+      "pregunta": "¿De dónde salió el nombre de Roxana?",
+      "respuesta": "De la hija de la dueña",
+      "opciones": [
+       "De una canción",
+       "De la hija de la dueña",
+       "De una novela"
+      ],
+      "correcta": 1
+     },
+     "opc_frase": "una canción"
+    },
+    {
+     "tipo": "A",
+     "clip": "t25_roxana_taller",
+     "frase": "De la hija",
+     "desde": 23.6,
+     "quiz": {
+      "n": 25,
+      "total": 30,
+      "pregunta": "¿De dónde salió el nombre de Roxana?",
+      "respuesta": "De la hija de la dueña",
+      "opciones": [
+       "De una canción",
+       "De la hija de la dueña",
+       "De una novela"
+      ],
+      "correcta": 1
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "A",
+     "clip": "t25_roxana_taller",
+     "frase": "La señora pasó",
+     "desde": 29.6,
+     "cy": 1.0
+    },
+    {
+     "tipo": "F",
+     "img": "p25_rox_vistiendo",
+     "frase": "aprendiendo a hacer",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "p25_rox_dos",
+     "frase": "en 1971 sacó",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_muneca_cumple",
+     "frase": "A unas se la",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "t25_roxana_chiquis",
+     "frase": "Otras la conocieron",
+     "desde": 4.4
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "una novela",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "A",
+        "clip": "t25_roxana_taller",
+        "desde": 4
+       },
+       "quiz": {
+        "n": 25,
+        "total": 30,
+        "pregunta": "¿De dónde salió el nombre de Roxana?",
+        "respuesta": "De la hija de la dueña",
+        "opciones": [
+         "De una canción",
+         "De la hija de la dueña",
+         "De una novela"
+        ],
+        "correcta": 1
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q26",
    "texto": "Para los que ya estaban en Estados Unidos. Navidad de 1977, y en la tele sale un juguete para aprender a sumar, el Dataman. Hay uno guardado en el museo Smithsonian, en Washington. ¿Qué dice atrás? A, armado en Japón. B, armado en Texas. C, armado en El Salvador.\n\nArmado en El Salvador. Texas Instruments tuvo una planta en el país hasta 1985, y ahí trabajaban sobre todo mujeres. Imaginate comprarle a tu hijo un juguete en Los Ángeles, y que lo haya armado tu vecina.",
    "texto_voz": "Para los que ya estaban en Estados Unidos. Navidad de 1977, y en la tele sale un juguete para aprender a sumar, el Dataman. Hay uno guardado en el museo Smithsonian, en Washington. ¿Qué dice atrás? A: armado en Japón. Be: armado en Texas. Ce: armado en El Salvador.\n\nArmado en El Salvador. Texas Instruments tuvo una planta en el país hasta 1985, y ahí trabajaban sobre todo mujeres. Imaginate comprarle a tu hijo un juguete en Los Ángeles, y que lo haya armado tu vecina.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "t26_dataman",
+     "frase": null,
+     "desde": 3.6,
+     "rotulo": "Comercial de Texas Instruments, 1977",
+     "quiz": {
+      "n": 26,
+      "total": 30,
+      "pregunta": "¿Qué dice atrás?",
+      "respuesta": "Armado en El Salvador",
+      "opciones": [
+       "Armado en Japón",
+       "Armado en Texas",
+       "Armado en El Salvador"
+      ],
+      "correcta": 2
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "t26_dataman",
+     "frase": "Hay uno guardado",
+     "desde": 7.6,
+     "quiz": {
+      "n": 26,
+      "total": 30,
+      "pregunta": "¿Qué dice atrás?",
+      "respuesta": "Armado en El Salvador",
+      "opciones": [
+       "Armado en Japón",
+       "Armado en Texas",
+       "Armado en El Salvador"
+      ],
+      "correcta": 2
+     },
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "F",
+     "img": "s_dataman",
+     "frase": "Qué dice atrás",
+     "mov": "push",
+     "z": [
+      1,
+      1.02
+     ],
+     "quiz": {
+      "n": 26,
+      "total": 30,
+      "pregunta": "¿Qué dice atrás?",
+      "respuesta": "Armado en El Salvador",
+      "opciones": [
+       "Armado en Japón",
+       "Armado en Texas",
+       "Armado en El Salvador"
+      ],
+      "correcta": 2
+     },
+     "quiz_fijo": true,
+     "opc_frase": "armado en Japón"
+    },
+    {
+     "tipo": "F",
+     "img": "s_chip",
+     "frase": "Armado en El Salvador",
+     "mov": "push",
+     "z": [
+      1,
+      1.08
+     ],
+     "quiz": {
+      "n": 26,
+      "total": 30,
+      "pregunta": "¿Qué dice atrás?",
+      "respuesta": "Armado en El Salvador",
+      "opciones": [
+       "Armado en Japón",
+       "Armado en Texas",
+       "Armado en El Salvador"
+      ],
+      "correcta": 2
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "A",
+     "clip": "t26_planta",
+     "frase": "Texas Instruments tuvo",
+     "desde": 14
+    },
+    {
+     "tipo": "A",
+     "clip": "t26_planta",
+     "frase": "trabajaban sobre todo",
+     "desde": 92.5
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_caminan",
+     "frase": "Imaginate comprarle",
+     "desde": 0,
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "A",
+     "clip": "t26_planta",
+     "frase": "que lo haya armado",
+     "desde": 96
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "armado en El Salvador",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "F",
+        "img": "s_dataman",
+        "mov": "push",
+        "z": [
+         1,
+         1.04
+        ]
+       },
+       "quiz": {
+        "n": 26,
+        "total": 30,
+        "pregunta": "¿Qué dice atrás?",
+        "respuesta": "Armado en El Salvador",
+        "opciones": [
+         "Armado en Japón",
+         "Armado en Texas",
+         "Armado en El Salvador"
+        ],
+        "correcta": 2
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q27",
    "texto": "Un casete Maxell, nuevo, en su cajita. ¿Cuánto costaba en este anuncio? A, dos colones con veinticinco. B, siete con veinticinco. C, quince.\n\nSiete con veinticinco. Por eso no se botaba ninguno: se grababa encima. Y el locutor ayudaba.",
    "texto_voz": "Un casete Maxell, nuevo, en su cajita. ¿Cuánto costaba en este anuncio? A: dos colones con veinticinco. Be: siete con veinticinco. Ce: quince.\n\nSiete con veinticinco. Por eso no se botaba ninguno: se grababa encima. Y el locutor ayudaba.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "s_maxell",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ],
+     "rot": [
+      0,
+      0
+     ],
+     "tapa": [
+      [
+       0.5084,
+       0.0471,
+       0.7874,
+       0.1798
+      ],
+      [
+       0.5621,
+       0.7391,
+       0.7423,
+       0.7834
+      ]
+     ],
+     "quiz": {
+      "n": 27,
+      "total": 30,
+      "pregunta": "¿Cuánto costaba?",
+      "respuesta": "Siete con veinticinco",
+      "opciones": [
+       "¢2.25",
+       "¢7.25",
+       "¢15.00"
+      ],
+      "correcta": 1,
+      "ancho": 780
+     },
+     "opc_frase": "dos colones"
+    },
+    {
+     "tipo": "F",
+     "img": "s_maxell",
+     "frase": "Siete con",
+     "mov": "push",
+     "z": [
+      1,
+      1
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ],
+     "rot": [
+      0,
+      0
+     ],
+     "quiz": {
+      "n": 27,
+      "total": 30,
+      "pregunta": "¿Cuánto costaba?",
+      "respuesta": "Siete con veinticinco",
+      "opciones": [
+       "¢2.25",
+       "¢7.25",
+       "¢15.00"
+      ],
+      "correcta": 1,
+      "ancho": 780
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "E",
+     "img": "i_casete_grabar",
+     "frase": "Por eso no se botaba",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "Ce Quince",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "F",
+        "img": "s_maxell",
+        "mov": "push",
+        "z": [
+         1,
+         1
+        ],
+        "c0": [
+         0.5,
+         0.5
+        ],
+        "c1": [
+         0.5,
+         0.5
+        ],
+        "rot": [
+         0,
+         0
+        ],
+        "tapa": [
+         [
+          0.5084,
+          0.0471,
+          0.7874,
+          0.1798
+         ],
+         [
+          0.5621,
+          0.7391,
+          0.7423,
+          0.7834
+         ]
+        ]
+       },
+       "quiz": {
+        "n": 27,
+        "total": 30,
+        "pregunta": "¿Cuánto costaba?",
+        "respuesta": "Siete con veinticinco",
+        "opciones": [
+         "¢2.25",
+         "¢7.25",
+         "¢15.00"
+        ],
+        "correcta": 1,
+        "ancho": 780
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    },
+    {
+     "despues": "el locutor ayudaba",
+     "cadena": [
+      {
+       "clip": "r01_radios_80",
+       "desde": 409.85,
+       "dur": 3.6,
+       "vista": {
+        "tipo": "F",
+        "img": "f49",
+        "mov": "push",
+        "z": [
+         1,
+         1.05
+        ],
+        "rotulo": "Grabación de radio, años 80"
+       }
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "q28",
    "texto": "Había un cine en el centro al que le decían \"el Pulgoso\". ¿Cuál era? A, el Apolo. B, el Popular. C, el Caribe.\n\nEl Popular. El apodo lo explica todo. Pero ahí también hubo lucha libre, y por ese escenario pasó Pedro Infante. En ese mismo terreno hicieron después el Cine Libertad.",
    "texto_voz": "Había un cine en el centro al que le decían \"el Pulgoso\". ¿Cuál era? A: el Apolo. Be: el Popular. Ce: el Caribe.\n\nEl Popular. El apodo lo explica todo. Pero ahí también hubo lucha libre, y por ese escenario pasó Pedro Infante. En ese mismo terreno hicieron después el Cine Libertad.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "mg11_familia_centro",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.06
+     ],
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.38
+     ],
+     "quiz": {
+      "n": 28,
+      "total": 30,
+      "pregunta": "¿A cuál le decían «el Pulgoso»?",
+      "respuesta": "El Popular",
+      "opciones": [
+       "El Apolo",
+       "El Popular",
+       "El Caribe"
+      ],
+      "correcta": 1
+     },
+     "opc_frase": "El Apolo"
+    },
+    {
+     "tipo": "E",
+     "img": "i_galera_cine",
+     "frase": "El Popular",
+     "mov": "push",
+     "quiz": {
+      "n": 28,
+      "total": 30,
+      "pregunta": "¿A cuál le decían «el Pulgoso»?",
+      "respuesta": "El Popular",
+      "opciones": [
+       "El Apolo",
+       "El Popular",
+       "El Caribe"
+      ],
+      "correcta": 1
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "tipo": "F",
+     "img": "s_lucha",
+     "frase": "Pero ahí también",
+     "mov": "push",
+     "z": [
+      1,
+      1.06
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_galera_cine",
+     "frase": "por ese escenario",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.3
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "s_libertad",
+     "frase": "En ese mismo terreno",
+     "mov": "push",
+     "z": [
+      1,
+      1.05
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "El Caribe",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 10,
+       "vista": {
+        "tipo": "A",
+        "clip": "g1_1954_avenidas_plaza",
+        "desde": 30
+       },
+       "quiz": {
+        "n": 28,
+        "total": 30,
+        "pregunta": "¿A cuál le decían «el Pulgoso»?",
+        "respuesta": "El Popular",
+        "opciones": [
+         "El Apolo",
+         "El Popular",
+         "El Caribe"
+        ],
+        "correcta": 1
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q29",
    "texto": "Un comercial de finales de los sesenta, en blanco y negro. \"Antes que nada, una… helada\".\n\nUna Pilsener. Lo hizo un cineasta salvadoreño, Max Mejía Vides. Si te acordás de este, los demás de la sala tienen que decirte de usted.",
-   "tomas": []
+   "tomas": [
+    {
+     "marco": true,
+     "tipo": "A",
+     "clip": "t29_pilsener",
+     "frase": null,
+     "desde": 4,
+     "rotulo": "Comercial de fines de los 60",
+     "quiz": {
+      "n": 29,
+      "total": 30,
+      "pregunta": "«Antes que nada, una… helada»",
+      "respuesta": "Una Pilsener",
+      "ancho": 560
+     }
+    },
+    {
+     "tipo": "F",
+     "img": "s_pils",
+     "frase": "Una Pilsener",
+     "mov": "push",
+     "z": [
+      1,
+      1
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ],
+     "rot": [
+      0,
+      0
+     ],
+     "quiz": {
+      "n": 29,
+      "total": 30,
+      "pregunta": "«Antes que nada, una… helada»",
+      "respuesta": "Una Pilsener",
+      "ancho": 560
+     },
+     "resuelta": true,
+     "quiz_dur": 2,
+     "quiz_fijo": true
+    },
+    {
+     "marco": true,
+     "tipo": "A",
+     "clip": "t29_pilsener",
+     "frase": "Lo hizo un cineasta",
+     "desde": 8.5
+    },
+    {
+     "tipo": "H",
+     "img": "i_familia_juega",
+     "frase": "Si te acordás de este",
+     "mov": "izq"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "helada",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "F",
+        "img": "s_pils",
+        "mov": "push",
+        "z": [
+         1,
+         1
+        ],
+        "c0": [
+         0.5,
+         0.5
+        ],
+        "c1": [
+         0.5,
+         0.5
+        ],
+        "rot": [
+         0,
+         0
+        ],
+        "tapa": [
+         [
+          0.5162,
+          0.2447,
+          0.7633,
+          0.5271
+         ]
+        ]
+       },
+       "quiz": {
+        "n": 29,
+        "total": 30,
+        "pregunta": "«Antes que nada, una… helada»",
+        "respuesta": "Una Pilsener",
+        "ancho": 560
+       },
+       "quiz_fijo": true
+      },
+      {
+       "clip": "t29_pilsener",
+       "desde": 17.5,
+       "dur": 5.0,
+       "quiz": {
+        "n": 29,
+        "total": 30,
+        "pregunta": "«Antes que nada, una… helada»",
+        "respuesta": "Una Pilsener",
+        "ancho": 560
+       },
+       "quiz_fijo": false,
+       "vista": {
+        "tipo": "F",
+        "img": "s_pils",
+        "mov": "push",
+        "z": [
+         1,
+         1
+        ],
+        "c0": [
+         0.5,
+         0.5
+        ],
+        "c1": [
+         0.5,
+         0.5
+        ],
+        "rot": [
+         0,
+         0
+        ]
+       },
+       "resuelta": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "q30",
    "texto": "Y la última. Noviembre de 1975. En el periódico sale un camioncito, y a la par, una vaca. Dice el anuncio: \"Más eficiente que cualquier cosa en cuatro…\".\n\nPatas. Era el Cherito. Costaba unos ocho mil colones, y tenía hermanos en otros países: el Chato en Guatemala, el Pinolero en Nicaragua. Quedan pocos. Este todavía trae su placa: \"Producto centroamericano, hecho en El Salvador\".",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "p30_cherito_dibujo",
+     "frase": null,
+     "mov": "push",
+     "z": [
+      1,
+      1.05
+     ],
+     "quiz": {
+      "n": 30,
+      "total": 30,
+      "pregunta": "«Más eficiente que cualquier cosa en cuatro…»",
+      "respuesta": "Patas",
+      "ancho": 640
+     }
+    },
+    {
+     "tipo": "F",
+     "img": "s_cherito",
+     "frase": "Más eficiente",
+     "mov": "push",
+     "z": [
+      1,
+      1
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ],
+     "rot": [
+      0,
+      0
+     ],
+     "tapa": [
+      [
+       0.6795,
+       0.7103,
+       0.8077,
+       0.7833
+      ]
+     ],
+     "quiz": {
+      "n": 30,
+      "total": 30,
+      "pregunta": "«Más eficiente que cualquier cosa en cuatro…»",
+      "respuesta": "Patas",
+      "ancho": 640
+     },
+     "quiz_fijo": true
+    },
+    {
+     "tipo": "F",
+     "img": "s_cherito",
+     "frase": "Patas",
+     "mov": "push",
+     "z": [
+      1,
+      1
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ],
+     "rot": [
+      0,
+      0
+     ],
+     "quiz": {
+      "n": 30,
+      "total": 30,
+      "pregunta": "«Más eficiente que cualquier cosa en cuatro…»",
+      "respuesta": "Patas",
+      "ancho": 640
+     },
+     "resuelta": true,
+     "quiz_dur": 3.2
+    },
+    {
+     "recorte": [
+      0,
+      0,
+      1,
+      0.71
+     ],
+     "cy": 0.0,
+     "tipo": "A",
+     "clip": "t30_cherito",
+     "frase": "Era el Cherito",
+     "desde": 3.6
+    },
+    {
+     "tipo": "F",
+     "img": "p30_cherito_dibujo",
+     "frase": "Costaba unos",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "s_cherito_bus",
+     "frase": "y tenía hermanos",
+     "mov": "push",
+     "z": [
+      1,
+      1.04
+     ]
+    },
+    {
+     "recorte": [
+      0,
+      0,
+      1,
+      0.71
+     ],
+     "cy": 0.0,
+     "tipo": "A",
+     "clip": "t30_cherito",
+     "frase": "Quedan pocos",
+     "desde": 44
+    },
+    {
+     "tipo": "F",
+     "img": "s_placa",
+     "frase": "Este todavía trae",
+     "mov": "push",
+     "z": [
+      1,
+      1.06
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "cosa en cuatro",
+     "cadena": [
+      {
+       "tictac": true,
+       "dur": 7,
+       "vista": {
+        "tipo": "F",
+        "img": "s_cherito",
+        "mov": "push",
+        "z": [
+         1,
+         1
+        ],
+        "c0": [
+         0.5,
+         0.5
+        ],
+        "c1": [
+         0.5,
+         0.5
+        ],
+        "rot": [
+         0,
+         0
+        ],
+        "tapa": [
+         [
+          0.6795,
+          0.7103,
+          0.8077,
+          0.7833
+         ]
+        ]
+       },
+       "quiz": {
+        "n": 30,
+        "total": 30,
+        "pregunta": "«Más eficiente que cualquier cosa en cuatro…»",
+        "respuesta": "Patas",
+        "ancho": 640
+       },
+       "quiz_fijo": true
+      }
+     ],
+     "exacto": true
+    }
+   ]
   },
   {
    "id": "99_cierre",
    "texto": "Sumá.\n\nDe cero a diez: o eras muy cipote, o no te dejaban ver tele.\n\nDe once a veinte: te acordás bien. Te falta platicar más con tus tías.\n\nDe veintiuno a veintinueve: a vos es al que llaman cuando nadie se acuerda de un nombre.\n\nY si hiciste las treinta, queremos saber quién sos.\n\nEscribí tu número aquí abajo, y desde dónde nos estás viendo. Después mandáselo a tu hermano, al primo de Houston, a la comadre de Los Ángeles. A ver quién gana.\n\nAh, y la del principio.\n\nMentas. Mentas Gallito. Esa no da punto. Esa era de regalo.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "H",
+     "img": "i_familia_suma",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cipotes2",
+     "frase": "eras muy cipote",
+     "desde": 0,
+     "quiz": {
+      "cartel": "De 0 a 10",
+      "sub": "Eras muy cipote"
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "v_gente",
+     "frase": "te acordás bien",
+     "desde": 0,
+     "quiz": {
+      "cartel": "De 11 a 20",
+      "sub": "Te acordás bien"
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "v_sonrisa",
+     "frase": "a vos es al que llaman",
+     "desde": 0,
+     "quiz": {
+      "cartel": "De 21 a 29",
+      "sub": "A vos te llaman para preguntar"
+     }
+    },
+    {
+     "tipo": "A",
+     "clip": "v_risas",
+     "frase": "Y si hiciste",
+     "desde": 0,
+     "quiz": {
+      "cartel": "Las 30",
+      "sub": "¿Quién sos?"
+     }
+    },
+    {
+     "tipo": "H",
+     "img": "i_abuelo_dedos",
+     "frase": "Escribí tu número",
+     "mov": "izq"
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_calle",
+     "frase": "desde dónde nos estás",
+     "desde": 2,
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "H",
+     "img": "i_primo_houston",
+     "frase": "Después mandáselo",
+     "mov": "push"
+    },
+    {
+     "tipo": "H",
+     "img": "i_familia_juega",
+     "frase": "A ver quién gana",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "gallito",
+     "frase": "y la del principio",
+     "desde": 2.2
+    },
+    {
+     "tipo": "F",
+     "img": "s_gallito",
+     "frase": "Mentas Mentas Gallito",
+     "mov": "push",
+     "z": [
+      1,
+      1.08
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "la del principio",
+     "clip": "gallito",
+     "desde": 13.2,
+     "dur": 5.6
+    }
+   ]
   }
+ ],
+ "prueba": [
+  "00_intro",
+  "q01",
+  "q05"
  ]
 }

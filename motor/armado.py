@@ -35,7 +35,7 @@ def anclar(palabras, frase, desde=0):
     raise ValueError(f"No encontré la frase de anclaje: «{frase}»")
 
 
-def fin_frase(palabras, frase, desde=0):
+def fin_frase(palabras, frase, desde=0, exacto=False):
     """Tiempo en que termina `frase` (última palabra) e índice de esa palabra."""
     _, i = anclar(palabras, frase, desde); n = len(norm(frase)); k = i; c = 0
     while k < len(palabras):
@@ -43,14 +43,14 @@ def fin_frase(palabras, frase, desde=0):
         if c >= n: break
         k += 1
     k = min(k, len(palabras) - 1)
-    for e in range(k, min(k + 6, len(palabras))):   # llegar al final de la oración
+    for e in range(k, k if exacto else min(k + 6, len(palabras))):   # llegar al final de la oración
         if re.search(r'[.!?"”»]$', palabras[e]["w"]): k = e; break
     return palabras[k]["b"], k
 
 
 def audio_clip(ruta, desde, dur):
     """Audio original de un clip (mono 48 kHz) con fundidos cortos."""
-    tmp = "/tmp/_sonido.wav"
+    tmp = f"/tmp/_sonido_{os.getpid()}.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{desde:.3f}", "-t", f"{dur:.3f}", "-i", ruta, "-vn", "-ac", "1",
                     "-ar", str(SR), "-af", "afade=t=in:d=0.05,areverse,afade=t=in:d=0.12,areverse", tmp], check=True)
     return leer_wav(tmp)
@@ -113,7 +113,7 @@ def voz_seccion(medios, sec, eleccion, tempo=TEMPO, pmax=PAUSA_MAX):
     pal = json.load(open(base + ".palabras.json", encoding="utf-8"))
     ruta = base + ".wav"
     if tempo != 1.0:
-        tmp = f"/tmp/_tempo_{sec['id']}.wav"
+        tmp = f"/tmp/_tempo_{os.getpid()}_{sec['id']}.wav"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", ruta, "-af", f"atempo={tempo}", "-ar", str(SR), "-ac", "1", tmp], check=True)
         ruta = tmp; pal = [dict(p, a=p["a"] / tempo, b=p["b"] / tempo) for p in pal]
     x = leer_wav(ruta)
@@ -165,7 +165,7 @@ def armar(video, elegida, medios):
         hay_placa = sec.get("numero") is not None
         off = 0.3 if hay_placa else 0.0
         # momentos [SUENA]: el narrador calla y suena el clip original
-        sonidos, j = [], 0
+        sonidos, j, tras_resp = [], 0, None
         rms_voz = float(np.sqrt(np.mean(voz[np.abs(voz) > 0.02] ** 2))) if np.any(np.abs(voz) > 0.02) else 0.1
         for so in sec.get("sonidos", []):
             if not so.get("clip") and not so.get("cadena"): continue
@@ -173,13 +173,14 @@ def armar(video, elegida, medios):
             if so.get("al_inicio"): fin = -0.12
             else:
                 if so.get("tras"): _, j = anclar(pal, so["tras"], j)
-                fin, j = fin_frase(pal, so["despues"], j)
+                fin, j = fin_frase(pal, so["despues"], j, so.get("exacto", False))
             sig = pal[j + 1]["a"] if not so.get("al_inicio") and j + 1 < len(pal) else fin + 0.3
             corte = 0.0 if so.get("al_inicio") else max(0.0, min(corte_en_silencio(voz, fin, sig), len(voz) / SR)); hueco = PAD_SON * 2 + so["dur"]
             voz = np.concatenate([voz[:int(corte * SR)], np.zeros(int(hueco * SR), np.float32), voz[int(corte * SR):]])
             pal = [dict(p, a=p["a"] + hueco, b=p["b"] + hueco) if (p["a"] + p["b"]) / 2 > corte else p for p in pal]
             sonidos = [dict(s, c=s["c"] + hueco if s["c"] > corte else s["c"]) for s in sonidos]
             sonidos.append(dict(so, c=corte, h=hueco)); j += 1
+            if so.get("cadena") and tras_resp is None: tras_resp = j
         total = off + len(voz) / SR + COLA
         pista = np.zeros(int(total * SR), np.float32); pista[int(off * SR):int(off * SR) + len(voz)] = voz
         huecos = []
@@ -196,7 +197,7 @@ def armar(video, elegida, medios):
                     k = int((pos - t) * SR); pista[k:k + len(x)] += x[:len(pista) - k]
                     v_ = dict(e.get("vista") or dict(tipo="A", clip=e["clip"], desde=max(0.0, e["desde"] - (pos - ant))))
                     if v_["tipo"] != "A": v_.update({q: z for q, z in movimiento(v_).items() if q not in v_})
-                    v_.update({q: e[q] for q in ("quiz", "resuelta", "quiz_fijo", "con_opciones", "rotulo", "recorte", "marco", "cy", "caja") if q in e})
+                    v_.update({q: e[q] for q in ("quiz", "tapa", "resuelta", "quiz_fijo", "con_opciones", "rotulo", "recorte", "marco", "cy", "caja") if q in e})
                     if e.get("tictac"): v_.update(cuenta=e["dur"], cuenta_t0=pos)
                     huecos.append((ant, fin_, dict(v_, t0=ant, t1=fin_, fade=0.0 if e.get("corte_seco") else 0.25, sonido=True)))
                     ant = fin_; pos += e["dur"] + 0.3
@@ -209,8 +210,11 @@ def armar(video, elegida, medios):
             vclip = so.get("video", so["clip"]); vini = so.get("video_desde", ini if vclip == so["clip"] else 0.0)
             huecos.append((t0, t1, dict(clip=vclip, tipo="A", desde=vini, t0=t0, t1=t1, fade=fade, sonido=True,
                                         **{q: so[q] for q in ("rotulo", "recorte", "cy", "marco", "caja") if q in so})))
+        if huecos and t + total - huecos[-1][1] < 1.6:     # si la sección termina con un sonido, su imagen queda hasta el final
+            h0, h1, dd = huecos[-1]; huecos[-1] = (h0, t + total, dict(dd, t1=t + total))
         idx, tiempos = 0, []
         for tm in sec["tomas"]:
+            if tm.get("resuelta") and tras_resp is not None: idx = max(idx, tras_resp)   # la respuesta se busca después de la espera
             if tm.get("frase"):
                 x, idx = anclar(pal, tm["frase"], idx); tiempos.append(t + off + max(0.0, x - 0.25))
             else: tiempos.append(t + off)
@@ -229,6 +233,10 @@ def armar(video, elegida, medios):
             d = dict(tm); d.pop("frase", None); d.pop("prompt", None); d.pop("prompt_animacion", None)
             d.update(t0=tiempos[i], t1=tiempos[i + 1] if i + 1 < len(sec["tomas"]) else t + total)
             d.setdefault("fade", 0.4 if tm["tipo"] == "A" else 0.5)
+            if d.get("quiz"):                        # tiempos fijos del cartel (aunque la toma se parta en planos)
+                d["quiz_desde"] = tiempos[i]
+                if d.get("quiz_dur"): d["quiz_hasta"] = tiempos[i] + d["quiz_dur"]
+                if d.get("opc_frase"): d["opc_t"] = t + off + anclar(pal, d.pop("opc_frase"))[0] - 0.15
             if tm["tipo"] != "A": d.update(movimiento(tm))
             if tm.get("animar") and os.path.exists(os.path.join(medios, "animadas", tm["img"] + ".mp4")): d["animada"] = True
             plan_sec.append(d)
@@ -272,7 +280,7 @@ def _ajustar_duraciones(plan):
     final = []
     for s in unidas:
         d = s["t1"] - s["t0"]
-        if "placa" in s or s["tipo"] == "A" or s.get("animada") or d <= TOMA_MAX: final.append(s); continue
+        if "placa" in s or s["tipo"] == "A" or s.get("animada") or s.get("quiz") or s.get("sonido") or d <= TOMA_MAX: final.append(s); continue
         n = 2 if d <= 15 else 3; paso = d / n; cx, cy = s.get("detalle") or [0.5, 0.55]
         for i in range(n):
             q = dict(s); q["t0"] = s["t0"] + i * paso; q["t1"] = s["t0"] + (i + 1) * paso
