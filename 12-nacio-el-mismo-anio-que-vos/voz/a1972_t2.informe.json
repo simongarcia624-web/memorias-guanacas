@@ -1,0 +1,22 @@
+{
+ "a1972_t2": {
+  "segundos": 52.1,
+  "diferencias": [
+   [
+    "replace",
+    "mil novecientos setenta y dos",
+    "bruna en"
+   ],
+   [
+    "delete",
+    "a ver",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "y"
+   ]
+  ]
+ }
+}
