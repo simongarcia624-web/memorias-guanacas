@@ -1,0 +1,12 @@
+{
+ "q04_t3": {
+  "segundos": 17.6,
+  "diferencias": [
+   [
+    "replace",
+    "willie",
+    "willy"
+   ]
+  ]
+ }
+}
