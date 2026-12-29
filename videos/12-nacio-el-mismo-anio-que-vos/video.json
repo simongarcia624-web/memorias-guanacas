@@ -1957,7 +1957,7 @@
      "img": "i_hormigas",
      "frase": "Mucha gente la",
      "mov": "push",
-     "prompt": "Primer plano a ras del suelo: una hilera larga de hormigas negras camina sobre tierra húmeda cargando pedacitos de hoja verde; luz dorada de la mañana. Sin personas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+     "prompt": "FOTOGRAFÍA MACRO DE NATURALEZA, SIN PERSONAS NI CASAS: hormigas cortadoras de hojas (zompopos) café rojizo, grandes y muy nítidas, se ven sus patas y cabezas; caminan en fila sobre un tronco cargando cada una un pedazo de hoja verde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
      "prefijo": "X"
     },
     {
@@ -2327,11 +2327,11 @@
      "rotulo": "Fernando Llort con artesanos"
     },
     {
-     "tipo": "E",
+     "tipo": "H",
      "img": "i_pared_usa",
      "frase": "hoy cuelga en",
      "mov": "push",
-     "prompt": "Hoy, en un apartamento en Estados Unidos con nieve en la ventana, un señor salvadoreño de unos 55 años acomoda en la pared un cuadro de madera pintado con casitas y pájaros de colores vivos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Sala de un apartamento moderno en Estados Unidos, en invierno, con nieve afuera de la ventana grande y calefacción; un señor salvadoreño de unos 55 años, con suéter, cuelga en la pared blanca una cruz de madera pintada con casitas y pájaros de colores vivos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     }
    ],
    "sonidos": [
@@ -2616,11 +2616,11 @@
      "mov": "push"
     },
     {
-     "tipo": "E",
+     "tipo": "H",
      "img": "i_hijo_ca",
      "frase": "su hijo le",
      "mov": "push",
-     "prompt": "ESTA FOTO ES EN UNA CASA EN CALIFORNIA: hoy, un hombre salvadoreño de unos 40 años habla por teléfono celular en su cocina y se ríe con antojo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+     "prompt": "Cocina moderna de una casa en California, con refrigeradora grande y ventana a una calle con palmeras; un hombre salvadoreño de unos 40 años habla por teléfono celular y se ríe con antojo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
      "tipo": "A",
