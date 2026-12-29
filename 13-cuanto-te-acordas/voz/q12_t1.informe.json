@@ -1,0 +1,17 @@
+{
+ "q12_t1": {
+  "segundos": 17.8,
+  "diferencias": [
+   [
+    "replace",
+    "teleprensa",
+    "tele prensa"
+   ],
+   [
+    "insert",
+    "",
+    "mil novecientos cincuenta y siete"
+   ]
+  ]
+ }
+}
