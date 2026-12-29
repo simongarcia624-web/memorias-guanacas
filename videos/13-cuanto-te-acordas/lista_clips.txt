@@ -1,0 +1,22 @@
+# Video 13 - nombre | enlace | desde | hasta   (m:ss) - todos de YouTube: usar GRABAR_CLIPS.bat (OBS abierto)
+carpeta=C:\Users\Felipe\Desktop\Memorias Guanacas\Archivo\Cuanto te acordas
+t05_ilopango | https://www.youtube.com/watch?v=TyhoQ3z5vM4 | 2:16 | 2:28
+t06_gordo | https://www.youtube.com/watch?v=cnM67ycIKGU | 0:57 | 1:20
+t11_bacaolinita | https://www.youtube.com/watch?v=Bzm42wvtMQo | 0:00 | 0:37
+t12_teleprensa | https://www.youtube.com/watch?v=zTOseTA8KyY | 0:00 | 0:21
+t14_teleferico | https://www.youtube.com/watch?v=P8xFBWVHqpc | 2:42 | 2:54
+t15_canal12 | https://www.youtube.com/watch?v=Gf3qM9A4FqM | 0:00 | 2:00
+t17_doreno | https://www.youtube.com/watch?v=ko8Sl8paw0M | 23:48 | 24:16
+t18_lido_galletas | https://www.youtube.com/watch?v=r3oHFbkteeM | 0:00 | 0:33
+t18_lido_cancion | https://www.youtube.com/watch?v=iwkbIvl7gOw | 0:00 | 1:04
+t18_lido_generaciones | https://www.youtube.com/watch?v=-PhsFb2I1pQ | 0:00 | 0:32
+t21_moneda3 | https://www.youtube.com/watch?v=8QRQtgss9LA | 0:02 | 0:32
+t23_chomo_radio | https://www.youtube.com/watch?v=pVAIBV9KCRk | 0:00 | 0:56
+t23_chomo_vivo | https://www.youtube.com/watch?v=eT6n2reQdmQ | 0:00 | 1:45
+t25_roxana_chiquis | https://www.youtube.com/watch?v=jJM21pIoA7Y | 0:00 | 0:35
+t25_roxana_taller | https://www.youtube.com/watch?v=D-5PNrDqXek | 0:10 | 1:35
+t26_dataman | https://www.youtube.com/watch?v=cdORgQvsxHs | 0:00 | 0:31
+t26_planta | https://www.youtube.com/watch?v=2HqpsDfr0K4 | 0:25 | 2:10
+t27_maxell | https://www.youtube.com/watch?v=P8xFBWVHqpc | 6:17 | 6:29
+t29_pilsener | https://www.youtube.com/watch?v=3gdE9qeSWQw | 0:00 | 0:25
+t30_cherito | https://www.youtube.com/watch?v=9KvbDV4Frk8 | 0:08 | 0:52
