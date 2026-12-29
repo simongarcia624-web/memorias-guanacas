@@ -1,0 +1,42 @@
+{
+ "a1974_t2": {
+  "segundos": 36.9,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta y cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "salume",
+    "salú me"
+   ],
+   [
+    "replace",
+    "járdis",
+    "hardee s"
+   ],
+   [
+    "replace",
+    "bulevar",
+    "boulevard"
+   ],
+   [
+    "delete",
+    "nombre",
+    ""
+   ],
+   [
+    "replace",
+    "bíguest",
+    "biggest"
+   ],
+   [
+    "replace",
+    "bíguest",
+    "biggest"
+   ]
+  ]
+ }
+}
