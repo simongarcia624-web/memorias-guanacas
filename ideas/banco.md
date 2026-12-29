@@ -1,6 +1,16 @@
 # Qué ideas quiere Simon (leer ANTES de proponer un tema)
 Este archivo manda sobre cualquier otra guía de temas. Se actualiza cada vez que Simon elige, descarta o comenta una idea.
 
+## ⭐ ELEGIDAS POR SIMON: mostrar SIEMPRE PRIMERO
+Pedido de Simon, 29/12/2026: "todas las que te dije que iban bien, guardalas separadas, para que cada vez que le pregunte en un nuevo chat tenga esas primero".
+Cuando pida ideas, empezar por esta lista, completa y en una línea cada una; recién después ofrecer nuevas. Son las que le gustaron, no videos decididos:
+uno pasa a "EN PRODUCCIÓN" solo cuando él dice que se haga. Al hacerse, sale de acá y va a "Ya hechos". Si le gusta otra, se agrega acá.
+1. **¿Qué fue de los de la tele?** Las caras y voces de la televisión de los 70 y 80, y qué pasó después con cada una. Demanda: Cocolito 330 K en 2 meses (BhEaawgq-uc); "ayer y hoy" 380 K (5tsxFskMNfs). Hay archivo y algunos finales con fuente en `videos/13-cuanto-te-acordas/guion_datos.md`. Primer paso: contar cuántos finales se pueden confirmar.
+2. **La cartera de tu mamá, 1980.** Se abre y se van sacando cosas (la cédula, el billete de lotería, la receta, la foto del que se fue); cada una cuenta una historia. Sin comprobar demanda ni archivo.
+3. **¿Por qué los salvadoreños somos así?** Por qué ponemos apodo a todos, por qué hablamos de vos, por qué nadie se va de una casa sin comer: la explicación real de cada cosa. Sin comprobar demanda, archivo ni fuentes.
+4. **La primera noche con luz eléctrica.** Qué cambió en una casa del campo el día que llegó la luz. Sin comprobar demanda, archivo ni fuentes.
+5. **¿Por qué a los José les dicen Chepe?** De dónde salen Chepe, Chico, Toño, Meches y los demás. Sin comprobar demanda ni archivo; cada origen necesita fuente seria.
+
 ## Lo que pide, con sus palabras
 - "ideas de videos que tengan potencial real (REAL) y que nuestros competidores no lo hayan hecho, pero hay que ser creativos" (15/12/2026)
 - "hay que pensar out of the box, no podemos hacer videos de los típicos que ya están muy hechos, 'así era El Salvador en los 80', 'estas son las comidas de los 70', que no están mal pero caen un poco en lo repetitivo […] eventualmente los vamos a hacer" (21/12/2026)
@@ -26,7 +36,7 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 
 ## Al empezar un chat nuevo
 **No hay ningún video decidido** salvo que acá diga "EN PRODUCCIÓN". Si Simon abre la skill sin pedir un video concreto, mostrarle ideas directamente:
-nuevas, más alguna de las que esperan si es fuerte. No anunciar un tema como el que toca ni ofrecer investigarlo. Un video pasa a
+**primero las ELEGIDAS POR SIMON (arriba)**, después nuevas, más alguna de las que esperan si es fuerte. No anunciar un tema como el que toca ni ofrecer investigarlo. Un video pasa a
 "EN PRODUCCIÓN" solo cuando él dice que se haga ("hagamos ese", "dale con ese").
 
 ## Cómo buscar ideas: proceso abierto
@@ -98,7 +108,7 @@ Simon, 29/12/2026: "guardá la 1, las otras 2 me parecen flojos". La 1 queda GUA
    Simon sobre la 6 y la 7: "no" (a la cola).
 8. Tanda en una línea, sin comprobar demanda ni archivo (29/12): **la cartera de tu mamá, 1980** (recomendada: cada cosa que sale cuenta algo) · todo lo que hay en una sola foto del centro · tu papá de 1980 se despierta hoy en San Salvador · ¿por qué los salvadoreños somos así? · la primera noche con luz eléctrica.
    Simon, 29/12: **"1, 4, 5 son interesantes, dame más"** (la cartera de tu mamá, por qué los salvadoreños somos así, la primera noche con luz).
-9. Segunda tanda en una línea, sin comprobar demanda ni archivo (29/12): **el mesón, cuarto por cuarto** (la preferida de Claude de esta tanda) · ¿por qué a los José les dicen Chepe? · todo lo que iba en la parrilla del bus · la única tele de la cuadra · ¿por qué las casas de antes eran así? · la primera escalera eléctrica y otras primeras veces.
+9. Segunda tanda en una línea, sin comprobar demanda ni archivo (29/12): **el mesón, cuarto por cuarto** (la preferida de Claude de esta tanda) · ¿por qué a los José les dicen Chepe? · todo lo que iba en la parrilla del bus · la única tele de la cuadra · ¿por qué las casas de antes eran así? · la primera escalera eléctrica y otras primeras veces. Simon: "la única interesante de ahí es la 2" (Chepe); el resto, a la cola.
 Mirado y sin mostrar: leer un periódico entero de los 70 (no apareció ninguna edición completa digitalizada en línea); por qué la comida de antes sabía mejor (7,8 K, 3,7 K; en inglés 372 K).
 Mirado y flojo, sin mostrar como idea: medicinas y remedios de antes en clave de nostalgia (casi todo por debajo de 7 K).
 
