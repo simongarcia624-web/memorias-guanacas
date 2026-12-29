@@ -20,7 +20,7 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
 ## EN PRODUCCIÓN
-**Video 13: inventos de El Salvador.** Simon, 29/12/2026: se refiere a inventos "tipo la birome", no a cosas fabricadas aquí. Simon, 29/12/2026: "yeah go deep", "swarm it"; sobre la poca demanda de los videos parecidos: "maybe the videos were just trash, but we can make it better". Etapa: investigación (`videos/13-esto-se-hacia-aqui/`).
+**Video 13: "¿Sabías que estas cosas se fabricaban en El Salvador?"** Concepto de Simon, 29/12/2026 (descartó el enfoque de inventos/patentes: "no me convence para nada"). Etapa: elegir la lista (`videos/13-esto-se-hacia-aqui/investigacion/19_lista_fabricado.md`), falta su OK.
 (Video 11, lugares que ya no existen: terminado el 28/12/2026, Release `11-lugares-que-ya-no-existen-20261228-2249`.)
 
 ## Al empezar un chat nuevo
