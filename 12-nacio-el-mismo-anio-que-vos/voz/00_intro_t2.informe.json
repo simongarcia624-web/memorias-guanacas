@@ -1,0 +1,32 @@
+{
+ "00_intro_t2": {
+  "segundos": 50.5,
+  "diferencias": [
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "volcán",
+    "vulcán"
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "replace",
+    "buscá",
+    "busca"
+   ],
+   [
+    "replace",
+    "buscá",
+    "busca"
+   ]
+  ]
+ }
+}
