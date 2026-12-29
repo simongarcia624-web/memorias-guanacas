@@ -1,0 +1,52 @@
+{
+ "a1967_t3": {
+  "segundos": 53.5,
+  "diferencias": [
+   [
+    "replace",
+    "mil novecientos",
+    "ninueveciento"
+   ],
+   [
+    "replace",
+    "el tres",
+    "dubbedel tre"
+   ],
+   [
+    "insert",
+    "",
+    "growth"
+   ],
+   [
+    "replace",
+    "tenía",
+    "tenia"
+   ],
+   [
+    "replace",
+    "mat jelm",
+    "matt helm"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ]
+  ]
+ }
+}
