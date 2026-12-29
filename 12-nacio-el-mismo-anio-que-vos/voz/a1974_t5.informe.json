@@ -1,0 +1,37 @@
+{
+ "a1974_t5": {
+  "segundos": 41.5,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta y cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "járdis",
+    "hardee s"
+   ],
+   [
+    "replace",
+    "bulevar",
+    "boulevard"
+   ],
+   [
+    "replace",
+    "darío en",
+    "dario el"
+   ],
+   [
+    "replace",
+    "bíguest",
+    "biggest"
+   ],
+   [
+    "replace",
+    "bíguest",
+    "biggest"
+   ]
+  ]
+ }
+}
