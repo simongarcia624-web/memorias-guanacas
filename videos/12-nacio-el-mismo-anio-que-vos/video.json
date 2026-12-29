@@ -615,7 +615,7 @@
      "tipo": "A",
      "clip": "a58_alianza_historia",
      "frase": "Y no tardó",
-     "desde": 49,
+     "desde": 47.1,
      "recorte": [
       0,
       0.13,
@@ -960,12 +960,12 @@
      "tipo": "A",
      "clip": "a61_napoles_2007",
      "frase": "El café venía",
-     "desde": 60.8,
+     "desde": 57.1,
      "recorte": [
-      0.0,
-      0.0,
-      0.6,
-      0.62
+      0.03,
+      0.02,
+      0.84,
+      0.97
      ],
      "rotulo": "Café Bella Nápoles, 2007"
     },
@@ -981,10 +981,10 @@
      "frase": "En la puerta",
      "desde": 112.5,
      "recorte": [
-      0.03,
-      0.02,
-      0.84,
-      0.97
+      0,
+      0.27,
+      1,
+      1
      ]
     },
     {
@@ -1232,33 +1232,47 @@
      ]
     },
     {
-     "tipo": "A",
-     "clip": "a63_quiteno_fotos_b",
+     "tipo": "F",
+     "img": "a63_salto",
      "frase": "En una jugada",
-     "desde": 72.5,
-     "cy": 0.25
+     "mov": "lento",
+     "c0": [
+      0.5,
+      0.2
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
     },
     {
-     "tipo": "A",
-     "clip": "a63_quiteno_fotos_b",
-     "frase": "y cayó frente",
-     "desde": 14,
-     "rotulo": "13 de diciembre de 1964",
-     "cy": 0.0
-    },
-    {
-     "tipo": "A",
-     "clip": "a63_quiteno_fotos_b",
+     "tipo": "F",
+     "img": "a63_ultima",
      "frase": "Murió esa misma",
-     "desde": 33.5
+     "mov": "lento",
+     "c0": [
+      0.5,
+      0.25
+     ],
+     "c1": [
+      0.5,
+      0.6
+     ]
     },
     {
-     "tipo": "A",
-     "clip": "a63_quiteno_fotos",
+     "tipo": "F",
+     "img": "a63_portero",
      "frase": "Era Óscar Alberto",
-     "desde": 24.2,
+     "mov": "lento",
      "rotulo": "Óscar Alberto Quiteño, portero del FAS",
-     "cy": 0.0
+     "c0": [
+      0.5,
+      0.12
+     ],
+     "c1": [
+      0.5,
+      0.2
+     ]
     },
     {
      "tipo": "A",
@@ -1772,7 +1786,7 @@
      "tipo": "A",
      "clip": "a67_libertad_reabre",
      "frase": "Si naciste en",
-     "desde": 18.5
+     "desde": 15.7
     }
    ],
    "sonidos": [],
@@ -2331,7 +2345,7 @@
      "clip": "a72_llort_habla",
      "desde": 31.6,
      "dur": 7.9,
-     "rotulo": "Fernando Llort, artista",
+     "rotulo": "Habla Fernando Llort",
      "recorte": [
       0,
       0.1,
@@ -2361,7 +2375,15 @@
      "tipo": "F",
      "img": "a73_06c",
      "frase": "Ese año abrió",
-     "mov": "baja"
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.45
+     ]
     },
     {
      "tipo": "A",
@@ -2437,16 +2459,16 @@
      "frase": "Tiene los mismos",
      "mov": "push",
      "c0": [
-      0.6,
-      0.7
+      0.45,
+      0.45
      ],
      "c1": [
-      0.6,
-      0.8
+      0.4,
+      0.55
      ],
      "z": [
-      1.2,
-      1.36
+      1.1,
+      1.25
      ]
     }
    ],
@@ -2465,7 +2487,8 @@
      "clip": "a74_hardees_70s",
      "frase": "Lo tuyo venía",
      "desde": 11.5,
-     "rotulo": "Comercial de Hardee's, Estados Unidos, años 70"
+     "rotulo": "Comercial de Hardee's, Estados Unidos, años 70",
+     "marco": true
     },
     {
      "tipo": "A",

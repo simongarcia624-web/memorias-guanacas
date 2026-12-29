@@ -26,7 +26,7 @@ for s in v['secciones']:
         if s['id']!='00_intro' and np.sqrt((x**2).mean())>.04: bad.append('ARRANCA CORTADA')
         R.append((len(bad)*3+len(dif),k,bad,dif,round(pal[-1]['b'],1)))
     if not R: print(s['id'],'SIN VOZ'); continue
-    FIJA={'a1958':3,'a1964':4,'a1967':1}   # elegidas a mano leyendo la transcripción
+    FIJA={'a1958':3,'a1964':4,'a1967':1,'a1974':4}   # elegidas a mano leyendo la transcripción
     R.sort(key=lambda q:(q[1]!=FIJA.get(s['id'],q[1]),)+q[:2]); r=R[0]
     if '-v' in sys.argv: print([ (q[1],q[2],q[3]) for q in R])
     el[s['id']]={'toma':r[1],**({'recorte':'Hay una panadería','quitar':[['Nacieron el mismo','Mientras tu mamá'],['En cada uno hay','Buscá tu año']]} if s['id']=='00_intro' else {})}
