@@ -20,7 +20,7 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
 ## EN PRODUCCIÓN
-**Video 12: esto nació el mismo año que vos** (Simon, 28/12/2026: "sisi, no diría todas cosas que ya dijimos"). Cada año de 1955 a 1975, algo que todos conocieron y tiene tu misma edad: cómo apareció, qué significó y si sigue vivo. No contar hechos históricos ("no me convencen las cosas que contarías de qué es lo que pasó"). La mayoría, cosas que no salieron en otros videos.
+(Nada decidido.)
 (Video 11, lugares que ya no existen: terminado el 28/12/2026, Release `11-lugares-que-ya-no-existen-20261228-2249`.)
 
 ## Al empezar un chat nuevo
@@ -66,6 +66,7 @@ Ninguno trata sobre la migración. Importa el total de vistas de EE. UU., no sol
 Son seis videos: es una pista, no una regla.
 
 ## Ya hechos (no proponer)
+- 12: esto nació el mismo año que vos, 1955 a 1975 (entregado el 29/12/2026, falta que Simon lo suba)
 El Salvador de los 80 · 12 comidas · Navidad · televisión · música y radio · un colón · fútbol · hablar con el que se fue · lo que solo tenían los ricos · lugares que ya no existen.
 
 ## Pendientes: ya se mostraron y siguen en pie
