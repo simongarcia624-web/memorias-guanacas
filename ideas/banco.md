@@ -11,6 +11,10 @@ uno pasa a "EN PRODUCCIÓN" solo cuando él dice que se haga. Al hacerse, sale d
 4. **La primera noche con luz eléctrica.** Qué cambió en una casa del campo el día que llegó la luz. Sin comprobar demanda, archivo ni fuentes.
 5. **¿Por qué a los José les dicen Chepe?** De dónde salen Chepe, Chico, Toño, Meches y los demás. Sin comprobar demanda ni archivo; cada origen necesita fuente seria.
 6. **¿Por qué nos dicen guanacos?** De dónde salió el apodo y cómo pasó de burla a orgullo; es el nombre del canal. Hay varias versiones del origen: contarlas y decir cuál tiene mejor respaldo. Sin comprobar demanda ni archivo.
+7. **SERIE: ¿por qué tu pueblo se llama así?** (idea de Simon, 29/12/2026: "que tal si hacemos una serie de el por qué de los nombres de los diferentes pueblos/ciudades"). Es la mejor probada de la lista junto con la 1.
+   - Demanda (YouTube, 29/12/2026): "Los 12 pueblos de El Salvador con los nombres más raros" 147 K en 11 días (O5bR9BFTjAY; el 23/12 tenía 107 K). En contra: "15 nombres curiosos" 13 K en 3 meses (gAUnRyETksI); los otros del mismo canal, 4,1 K en 9 días.
+   - Fuentes: Geoffroy Rivas, "Toponimia náhuat" (oldri.ues.edu.sv/id/eprint/23896) y su libro de 1961/1973; Lardé y Larín, "Toponimia autóctona de El Salvador", 1975 (citado en dialnet 5075766); topónimos de oriente, tesis UES (repositorio.ues.edu.sv f9b1534d; OJO: usa también prensa y EcuRed). Geoffroy Rivas avisa que hay nombres mal interpretados por otros: comparar fuentes en cada pueblo.
+   - Propuesta de Claude: video 1 con los pueblos y ciudades más conocidos de todo el país; si anda, seguir por zona (occidente, centro, paracentral, oriente). Falta: archivo real por pueblo.
 
 ## Lo que pide, con sus palabras
 - "ideas de videos que tengan potencial real (REAL) y que nuestros competidores no lo hayan hecho, pero hay que ser creativos" (15/12/2026)
@@ -113,6 +117,7 @@ Simon, 29/12/2026: "guardá la 1, las otras 2 me parecen flojos". La 1 queda GUA
 10. Tercera tanda en una línea, sin comprobar demanda ni archivo (29/12): **¿por qué nos dicen guanacos?** (la preferida de Claude de esta tanda; origen discutido) · ¿por qué nadie sonreía en las fotos de antes? · lo que hacían todas las mamás sin haberse puesto de acuerdo · ¿quién era Margoth? la gente real detrás de los rótulos · la noche del velorio · el día que llegaba el circo al pueblo.
    Simon: "la 1 bien, dame mas" (guanacos, pasó a ELEGIDAS); el resto, a la cola.
 11. Cuarta tanda en una línea, sin comprobar (29/12): **¿por qué Los Ángeles?** (la preferida de Claude de esta tanda) · ¿quién nos puso Pulgarcito de América? (atribución discutida: Gabriela Mistral o Julio Enrique Ávila) · lo que cantabas en la escuela sin entender (himno, Oración a la Bandera) · ¿por qué le dicen Valle de las Hamacas? · ¿quién le puso curtido a la pupusa? · ¿por qué al chucho le dicen aguacatero?
+   Simon sobre la cuarta tanda: "ninguna de esas"; propuso la serie de los nombres de los pueblos (en ELEGIDAS).
 Mirado y sin mostrar: leer un periódico entero de los 70 (no apareció ninguna edición completa digitalizada en línea); por qué la comida de antes sabía mejor (7,8 K, 3,7 K; en inglés 372 K).
 Mirado y flojo, sin mostrar como idea: medicinas y remedios de antes en clave de nostalgia (casi todo por debajo de 7 K).
 
