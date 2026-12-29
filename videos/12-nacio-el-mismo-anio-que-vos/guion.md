@@ -1,5 +1,5 @@
 # EL SALVADOR: esto nació el mismo año que vos (1955 a 1975)
-Guion v2 (29/12/2026, corregido con tres verificaciones) · PENDIENTE de aprobación de Simon · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato en pantalla · [PLACA] = el año, grande
+Guion v2 (29/12/2026, corregido con tres verificaciones) · APROBADO por Simon el 29/12/2026 · [SUENA] = el narrador calla y suena el audio original del clip · [RÓTULO] = dato en pantalla · [PLACA] = el año, grande
 
 ## Intro
 Hay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.
