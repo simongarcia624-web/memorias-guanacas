@@ -44,8 +44,8 @@ Hay canciones para terminar, voces para reconocer, anuncios, monedas, juguetes, 
 14:31 Pregunta 27: el casete
 15:04 Pregunta 28: el cine
 15:34 Pregunta 29: blanco y negro
-16:04 Pregunta 30: el camioncito
-16:42 Sumá tus puntos
+16:02 Pregunta 30: el camioncito
+16:40 Sumá tus puntos
 
 Además del material real de archivo, este video tiene recreaciones de época hechas con inteligencia artificial.
 
