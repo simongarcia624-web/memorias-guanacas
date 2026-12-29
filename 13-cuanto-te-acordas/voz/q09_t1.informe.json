@@ -1,0 +1,12 @@
+{
+ "q09_t1": {
+  "segundos": 16.7,
+  "diferencias": [
+   [
+    "replace",
+    "cuelgue",
+    "cuergue"
+   ]
+  ]
+ }
+}
