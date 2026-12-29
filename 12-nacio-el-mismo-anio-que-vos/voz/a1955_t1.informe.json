@@ -1,0 +1,37 @@
+{
+ "a1955_t1": {
+  "segundos": 55.5,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos cincuenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "eduvigis",
+    "edubigis"
+   ],
+   [
+    "replace",
+    "pedía",
+    "pedió"
+   ],
+   [
+    "replace",
+    "hasta",
+    "de"
+   ],
+   [
+    "replace",
+    "la",
+    "le"
+   ]
+  ]
+ }
+}
