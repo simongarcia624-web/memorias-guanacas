@@ -1094,7 +1094,7 @@
     {
      "tipo": "A",
      "clip": "a61_napoles_adentro",
-     "frase": "Tenía cincuenta",
+     "frase": "Tenía",
      "desde": 46
     },
     {
@@ -1175,7 +1175,7 @@
     {
      "tipo": "E",
      "img": "i_moneda",
-     "frase": "diez centavos",
+     "frase": "centavos de colón",
      "mov": "push",
      "prompt": "Primer plano de la palma de una mano con una moneda pequeña y gastada, sin inscripciones; al fondo, desenfocado, un plato de pupusas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
@@ -1341,7 +1341,7 @@
     {
      "tipo": "A",
      "clip": "a64_ilopango_torre_aerea",
-     "frase": "Este es el año",
+     "frase": "el año en que",
      "desde": 24.5,
      "recorte": [
       0.01,
