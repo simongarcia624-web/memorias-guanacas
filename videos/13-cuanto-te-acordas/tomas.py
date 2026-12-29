@@ -8,7 +8,7 @@ DEF = dict(   # recortes que sacan marcas y agregados
     milagrosa_santa=dict(recorte=[0.035, 0.035, 1, 1], cy=0.5), kola84=dict(marco=True), ap_ventanas=dict(cy=0.2), bus80_calle=dict(recorte=[0.13, 0, 0.85, 1]), bus80_puerta=dict(recorte=[0.13, 0, 0.85, 0.86]), bus80_techo=dict(recorte=[0.13, 0, 0.85, 1]),
     bus80_usulutan=dict(recorte=[0.035, 0, 0.79, 0.6], cy=0.0), yugo_abril=dict(recorte=[0.115, 0.12, 0.9, 0.92], cy=0.3), yugo_agosto=dict(recorte=[0, 0.14, 1, 0.95], cy=1.0), antel89=dict(recorte=[0, 0, 1, 0.76], cy=0.0), g3_70s_calles_gente=dict(recorte=[0.03, 0.12, 0.97, 0.86]), g4_70s_fiesta_mercado=dict(recorte=[0.03, 0.12, 0.97, 0.86]),
     m82_hun_a=dict(recorte=[0.04, 0.08, 0.96, 0.88]), kismet_discos=dict(cy=1.0), c6_1973=dict(recorte=[0.14, 0, 0.865, 0.85], cy=0.4), h01_todo_queda=dict(recorte=[0.1333, 0.1389, 0.8542, 0.8593]),
-    h03_aniceto=dict(marco=True), v_ss70b=dict(recorte=[0.07, 0, 0.95, 1]), t29_pilsener=dict(marco=True), t30_cherito=dict(recorte=[0, 0, 1, 0.71], cy=0.0))
+    h03_aniceto=dict(marco=True), v_ss70b=dict(recorte=[0.07, 0, 0.95, 1]), t29_pilsener=dict(marco=True), v_antel78=dict(recorte=[0, 0, 1, 0.9], cy=0.0), tqef_risa=dict(recorte=[0.045, 0, 0.955, 1]), t30_cherito=dict(recorte=[0, 0, 1, 0.71], cy=0.0))
 def A(clip, frase=None, desde=0, **k): return {**DEF.get(clip, {}), 'tipo': 'A', 'clip': clip, 'frase': frase, 'desde': desde, **k}
 def F(img, frase=None, mov='push', **k): return dict(tipo='F', img=img, frase=frase, mov=mov, **k)
 def FIJA(img, frase=None, **k): return dict(tipo='F', img=img, frase=frase, mov='push', z=Z1, c0=[.5, .5], c1=[.5, .5], rot=[0, 0], **k)
@@ -59,8 +59,8 @@ SON['00_intro'] = [dict(al_inicio=True, clip='gallito', desde=9.98, dur=6.12, ro
 P(1, 'Terminá la canción', 'El 2', [A('c2_familias1', None, 0, rotulo='Canal 2, años 80')], 'Terminá la canción',
   [('suena', 'c2_jingle', 22.50, 1.74), ('tictac', A('c2_jingle', None, 49.6)), ('resp', 'c2_jingle', 24.24, 3.8)],
   [A('c2_familias2', 'Uno no la aprendió', 2)], dur=1.6)
-P(2, '«…La Nueva Milagrosa es una gran…»', 'Una gran cosa', [A('milagrosa_santa', None, 22.2, rotulo='Comercial de La Nueva Milagrosa')], 'es una gran',
-  [('tictac', A('milagrosa_santa', None, 0)), ('resp', 'milagrosa_santa', 36.18, 4.75)],
+P(2, '«…La Nueva Milagrosa es una gran…»', 'Una gran cosa', [A('milagrosa_santa', None, 16.7, rotulo='Comercial de La Nueva Milagrosa')], 'es una gran',
+  [('tictac', A('milagrosa_santa', None, 22.4)), ('resp', 'milagrosa_santa', 36.18, 4.75)],
   [E('i_ninos_navidad', 'Una gran cosa', 'push')], ancho=1480)
 P(3, '«Kolashanpan, el sabor de…»', 'El Salvador', [A('kola84', None, 17, rotulo='Comercial de Kolashanpan, 1984'), A('kola84', 'Un comercial de', 27), A('kola84', 'Al final decía', 41)], 'el sabor de',
   [('tictac', A('kola84', None, 48.5)), ('resp', 'kola84', 56.75, 2.75)],
@@ -134,7 +134,7 @@ P(27, '¿Cuánto costaba?', 'Siete con veinticinco', [FIJA('s_maxell', tapa=TAPA
 P(28, '¿A cuál le decían «el Pulgoso»?', 'El Popular', [F('mg11_familia_centro', z=[1, 1.06], c0=[.5, .4], c1=[.5, .38])], 'El Caribe', [('tictac', A('g1_1954_avenidas_plaza', None, 30))],
   [E('i_galera_cine', 'El Popular'), F('s_lucha', 'Pero ahí también', z=[1, 1.06]), E('i_galera_cine', 'por ese escenario', z=[1.2, 1.3]), F('s_libertad', 'En ese mismo terreno', z=[1, 1.05])],
   ['El Apolo', 'El Popular', 'El Caribe'], 1, 'El Apolo')
-P(29, '«Antes que nada, una… helada»', 'Una Pilsener', [A('t29_pilsener', None, 4, rotulo='Comercial de fines de los 60')], 'helada', [('tictac', FIJA('s_pils', tapa=TAPA['s_pils'])), ('resp', 't29_pilsener', 17.5, 5.0, FIJA('s_pils'))],
+P(29, '«Antes que nada, una… helada»', 'Una Pilsener', [A('t29_pilsener', None, 4, rotulo='Comercial de fines de los 60')], 'helada', [('tictac', FIJA('s_pils', tapa=TAPA['s_pils'])), ('resp', 't29_pilsener', 20.08, 3.2, FIJA('s_pils'))],
   [FIJA('s_pils', 'Una Pilsener'), A('t29_pilsener', 'Lo hizo un cineasta', 8.5), H('i_familia_juega', 'Si te acordás de este', 'izq')], dur=2, ancho=560)
 P(30, '«Más eficiente que cualquier cosa en cuatro…»', 'Patas', [F('p30_cherito_dibujo', z=[1, 1.05]), FIJA('s_cherito', 'Más eficiente', tapa=TAPA['s_cherito'])], 'cosa en cuatro', [('tictac', FIJA('s_cherito', tapa=TAPA['s_cherito']))],
   [FIJA('s_cherito', 'Patas'), A('t30_cherito', 'Era el Cherito', 3.6), F('p30_cherito_dibujo', 'Costaba unos'), F('s_cherito_bus', 'y tenía hermanos', z=[1, 1.04]), A('t30_cherito', 'Quedan pocos', 44), F('s_placa', 'Este todavía trae', z=[1, 1.06])], ancho=640)
