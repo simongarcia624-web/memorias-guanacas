@@ -118,6 +118,8 @@ Simon, 29/12/2026: "guardá la 1, las otras 2 me parecen flojos". La 1 queda GUA
    Simon: "la 1 bien, dame mas" (guanacos, pasó a ELEGIDAS); el resto, a la cola.
 11. Cuarta tanda en una línea, sin comprobar (29/12): **¿por qué Los Ángeles?** (la preferida de Claude de esta tanda) · ¿quién nos puso Pulgarcito de América? (atribución discutida: Gabriela Mistral o Julio Enrique Ávila) · lo que cantabas en la escuela sin entender (himno, Oración a la Bandera) · ¿por qué le dicen Valle de las Hamacas? · ¿quién le puso curtido a la pupusa? · ¿por qué al chucho le dicen aguacatero?
    Simon sobre la cuarta tanda: "ninguna de esas"; propuso la serie de los nombres de los pueblos (en ELEGIDAS).
+   Simon, 29/12, sobre la serie de los pueblos: "guardalo y seguí dandome ideas" (guardada, no decidida).
+12. Quinta tanda en una línea, sin comprobar (29/12): **¿por qué en Nejapa se tiran bolas de fuego?** y otras tradiciones que nadie de afuera entiende (la preferida de Claude de esta tanda; Talcigüines de Texistepeque, la Calabiuza de Tonacatepeque, Flores y Palmas de Panchimalco) · ¿por qué en tu pueblo todos hacían lo mismo? (Ilobasco, Nahuizalco, Concepción Quezaltepeque, Cojutepeque) · lo que quedó debajo del agua (represa del Cerrón Grande) · ¿quién era el señor de tu calle? · lo que comían en tu pueblo y en ningún otro.
 Mirado y sin mostrar: leer un periódico entero de los 70 (no apareció ninguna edición completa digitalizada en línea); por qué la comida de antes sabía mejor (7,8 K, 3,7 K; en inglés 372 K).
 Mirado y flojo, sin mostrar como idea: medicinas y remedios de antes en clave de nostalgia (casi todo por debajo de 7 K).
 
