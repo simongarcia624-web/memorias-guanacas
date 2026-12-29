@@ -1,0 +1,32 @@
+{
+ "a1963_t2": {
+  "segundos": 46.8,
+  "diferencias": [
+   [
+    "replace",
+    "mil novecientos sesenta",
+    "edin nouvesenta canta"
+   ],
+   [
+    "replace",
+    "se inauguró",
+    "rzyingrubossi nauguró"
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "tenía",
+    "tenia"
+   ],
+   [
+    "replace",
+    "ese",
+    "se"
+   ]
+  ]
+ }
+}
