@@ -154,7 +154,7 @@ Camino al Cielo. Más corto que por las gradas. Y en el mismo disco, "Black Dog"
 
 **29.** Había un cine en el centro al que le decían "el Pulgoso". ¿Cuál era? A, el Apolo. B, el Popular. C, el Caribe.
 **[SE VE: el centro, años 60]** **[TICTAC 10]**
-El Popular. Y el apodo se lo había ganado. Pero ahí también hubo lucha libre, y por ese escenario pasó Pedro Infante. En ese mismo terreno hicieron después el Cine Libertad, que en este mes de diciembre volvió a abrir.
+El Popular. Y el apodo se lo había ganado. Pero ahí también hubo lucha libre, y por ese escenario pasó Pedro Infante. En ese mismo terreno hicieron después el Cine Libertad, que volvió a abrir en diciembre de 2026.
 
 **30.** Y la última. Noviembre de 1975. Sale en el periódico un camioncito, al lado de una vaca. El anuncio dice: "Más eficiente que cualquier cosa en cuatro…".
 **[SE VE: el dibujo, con la palabra tapada]** **[TICTAC 7]**
