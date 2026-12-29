@@ -20,7 +20,7 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
 ## EN PRODUCCIÓN
-**Video 13: "¿Cuánto te acordás? 30 preguntas que solo contesta el que vivió los 70 y 80".** Simon, 29/12/2026: "dale si, vamos con esta, tenes que plantear muy bien las preguntas, ese es el mayor desafio". Etapa: 30 preguntas armadas en `videos/13-cuanto-te-acordas/preguntas.md`, preguntas aprobadas ("me gusta"); formato en `formato.md` (con tictac); guion v2 en `guion.md` (rehecho con 1,937 comentarios), falta su OK.
+**Video 13: "¿Cuánto te acordás? 30 preguntas que solo contesta el que vivió los 70 y 80".** Simon, 29/12/2026: "dale si, vamos con esta, tenes que plantear muy bien las preguntas, ese es el mayor desafio". Etapa: 30 preguntas armadas en `videos/13-cuanto-te-acordas/preguntas.md`, preguntas aprobadas ("me gusta"); formato en `formato.md` (con tictac); guion v2 en `guion.md` (rehecho con 1,937 comentarios), aprobado; prueba aprobada el 29/12/2026 ("apruebo, video entero").
 (Ese día bajó a la cola "cosas que se fabricaban en El Salvador": "muy flojo" de archivo; investigación en `videos/13-esto-se-hacia-aqui/`. También vio y pasó: comerciales, películas gringas, Miss Universo 1975.)
 (Video 11, lugares que ya no existen: terminado el 28/12/2026, Release `11-lugares-que-ya-no-existen-20261228-2249`.)
 
