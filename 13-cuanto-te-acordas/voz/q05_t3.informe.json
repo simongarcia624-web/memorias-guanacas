@@ -1,0 +1,27 @@
+{
+ "q05_t3": {
+  "segundos": 22.9,
+  "diferencias": [
+   [
+    "replace",
+    "este",
+    "éste"
+   ],
+   [
+    "replace",
+    "be",
+    "b"
+   ],
+   [
+    "replace",
+    "ce",
+    "c"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ]
+  ]
+ }
+}
