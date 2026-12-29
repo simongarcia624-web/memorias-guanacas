@@ -1,0 +1,27 @@
+{
+ "a1963_t3": {
+  "segundos": 51.1,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y tres",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "replace",
+    "óscar",
+    "oscar"
+   ]
+  ]
+ }
+}
