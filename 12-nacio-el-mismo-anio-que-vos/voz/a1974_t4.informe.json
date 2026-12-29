@@ -1,0 +1,47 @@
+{
+ "a1974_t4": {
+  "segundos": 39.7,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta y cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "al",
+    "el"
+   ],
+   [
+    "replace",
+    "járdis",
+    "hardee s"
+   ],
+   [
+    "replace",
+    "bulevar",
+    "boulevard"
+   ],
+   [
+    "replace",
+    "darío",
+    "dario"
+   ],
+   [
+    "replace",
+    "sacabas",
+    "sacaba"
+   ],
+   [
+    "replace",
+    "bíguest",
+    "biggest"
+   ],
+   [
+    "replace",
+    "bíguest",
+    "biggest"
+   ]
+  ]
+ }
+}
