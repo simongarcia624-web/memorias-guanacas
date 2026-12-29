@@ -1,0 +1,27 @@
+{
+ "q21_t1": {
+  "segundos": 22.9,
+  "diferencias": [
+   [
+    "replace",
+    "cómo",
+    "como"
+   ],
+   [
+    "replace",
+    "be",
+    "b"
+   ],
+   [
+    "replace",
+    "ce",
+    "c"
+   ],
+   [
+    "replace",
+    "cuis",
+    "quiz"
+   ]
+  ]
+ }
+}
