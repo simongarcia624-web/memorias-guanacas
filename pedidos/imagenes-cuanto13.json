@@ -1,0 +1,147 @@
+{
+ "tipo": "imagenes",
+ "video": "13-cuanto-te-acordas",
+ "nombres": [
+  "i_familia_juega",
+  "i_abuelo_dedos",
+  "i_familia_suma",
+  "i_loteria",
+  "i_ninos_navidad",
+  "i_despierto",
+  "i_gondola",
+  "i_gol_familia",
+  "i_cuartillo",
+  "i_tele_gris",
+  "i_sala_tele",
+  "i_radio_cocina",
+  "i_burros_escuela",
+  "i_burros_obrero",
+  "i_muneca_cumple",
+  "i_dataman_nino",
+  "i_galera_cine",
+  "i_casete_grabar",
+  "i_pastel_cumple",
+  "i_pollitos",
+  "i_chocas",
+  "i_primo_houston"
+ ],
+ "extra": [
+  {
+   "nombre": "i_familia_juega",
+   "tipo": "H",
+   "prompt": "ESTA FOTO ES EN LA SALA DE UNA CASA MODESTA EN ESTADOS UNIDOS, DE NOCHE: una familia salvadoreña de hoy, abuela de 70 años, abuelo, hija de 45 y dos nietos, sentados en el sofá mirando hacia la cámara como si vieran el televisor; la abuela levanta la mano con la respuesta y todos se ríen; luz cálida de lámpara. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_abuelo_dedos",
+   "tipo": "H",
+   "prompt": "PRIMER PLANO: un señor salvadoreño de 68 años, de hoy, sentado en su sillón, cuenta con los dedos de una mano y sonríe con picardía; luz cálida de la sala. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_familia_suma",
+   "tipo": "H",
+   "prompt": "ESTA FOTO ES EN UNA MESA DE COMEDOR SENCILLA: dos hermanas salvadoreñas de unos 62 años, de hoy, se ríen a carcajadas mientras una escribe rayitas en una libreta con un lápiz; tazas de café y pan dulce. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_loteria",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN UN PARQUE DEL CENTRO DE SAN SALVADOR: año 1974, un vendedor de lotería salvadoreño de unos 55 años, con sombrero y una tira larga de papelitos de colores en la mano, le ofrece uno a un señor sentado en una banca. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+   "prefijo": "X"
+  },
+  {
+   "nombre": "i_ninos_navidad",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN LA SALA DE UNA CASA SALVADOREÑA SENCILLA: año 1982, dos niños salvadoreños de 7 y 9 años sentados en el piso de ladrillo miran con ilusión hacia arriba, muy portaditos, manos juntas; al fondo un arbolito de Navidad de ramas pintadas con bolitas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_despierto",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN UNA SALA A OSCURAS, DE NOCHE: año 1985, un muchacho salvadoreño de 17 años, el único despierto, sentado frente a un televisor de tubo que le ilumina la cara de azul; al fondo, en una hamaca, alguien duerme. La pantalla del televisor se ve de espaldas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_gondola",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES ADENTRO DE UNA GÓNDOLA DE TELEFÉRICO PEQUEÑA CON VENTANAS: año 1979, dos hermanos salvadoreños de 8 y 11 años; el menor va agarrado con fuerza del asiento con cara de susto y el mayor se ríe; por la ventana se ven árboles y la ciudad abajo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+   "prefijo": "X"
+  },
+  {
+   "nombre": "i_gol_familia",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN LA SALA DE UNA CASA SALVADOREÑA HUMILDE: año 1982, una familia y varios vecinos apretados saltan y gritan de alegría con los brazos arriba frente a un televisor de tubo pequeño que se ve de espaldas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_cuartillo",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN UNA TIENDITA DE BARRIO SALVADOREÑA: año 1965, un niño salvadoreño de 6 años, en puntillas, pone una monedita dorada sobre el mostrador de madera; detrás hay frascos de vidrio con dulces; la señora de la tienda le sonríe. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+   "prefijo": "X"
+  },
+  {
+   "nombre": "i_tele_gris",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN LA SALA DE UNA CASA SALVADOREÑA SENCILLA: año 1973, una familia de cinco mira un televisor de madera de los años sesenta que se ve de costado, con la pantalla brillando en gris; el papá mueve la antena. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_sala_tele",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN LA SALA VACÍA DE UNA CASA SALVADOREÑA SENCILLA, DE NOCHE: año 1984, un televisor de tubo encendido, con la pantalla en blanco sin imagen, sobre un mueble de madera con un tapete tejido; dos sillas de plástico trenzado enfrente, sin gente. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_radio_cocina",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN UNA COCINA SALVADOREÑA SENCILLA: año 1978, una señora de 45 años se ríe mientras echa tortillas en el comal; a la par, sobre una repisa, un radio de transistores con la antena levantada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_burros_escuela",
+   "tipo": "E",
+   "prompt": "PRIMER PLANO DE PIES EN EL PATIO DE TIERRA DE UNA ESCUELA RURAL SALVADOREÑA: año 1972, un niño de uniforme, pantalón corto azul, lleva unas botas de cuero café gruesas y muy gastadas, bastante grandes para él; a la par, otros niños con zapatos comunes. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+   "prefijo": "X"
+  },
+  {
+   "nombre": "i_burros_obrero",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN UNA OBRA DE CONSTRUCCIÓN EN SAN SALVADOR: año 1956, un albañil salvadoreño de 40 años, sentado sobre unos ladrillos, se amarra unas botas de trabajo de cuero café; herramientas y polvo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+   "prefijo": "X"
+  },
+  {
+   "nombre": "i_muneca_cumple",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN EL CORREDOR DE UNA CASA SALVADOREÑA SENCILLA: año 1975, una niña salvadoreña de 7 años abre una caja de regalo y abraza una muñeca de pelo rojo con vestido de cuadros; la mamá la mira sonriendo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_dataman_nino",
+   "tipo": "H",
+   "prompt": "ESTA FOTO ES EN UN APARTAMENTO MODESTO DE LOS ÁNGELES, DE NOCHE: año 1977, un papá salvadoreño de 32 años, con uniforme de trabajo, le entrega a su hijo de 7 un aparatito electrónico de juguete gris y celeste; arbolito de Navidad detrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_galera_cine",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES ADENTRO DE UN CINE VIEJO Y POBRE, EN PENUMBRA: año 1962, un público salvadoreño apretado en bancas de madera se ríe iluminado por la luz del proyector; un señor se rasca una pierna. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+   "prefijo": "X"
+  },
+  {
+   "nombre": "i_casete_grabar",
+   "tipo": "E",
+   "prompt": "PRIMER PLANO: año 1986, las manos de una muchacha salvadoreña de 17 años ponen un casete en una grabadora de mesa y tienen un dedo listo sobre el botón de grabar; al lado, varios casetes; cuarto sencillo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_pastel_cumple",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN EL PATIO DE UNA CASA SALVADOREÑA: año 1981, un cumpleaños sencillo, un pastel blanco con velitas en una mesa con mantel, niños salvadoreños alrededor soplando y una piñata colgada detrás. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_pollitos",
+   "tipo": "E",
+   "prompt": "ESTA FOTO ES EN EL CORREDOR DE UNA CASA SALVADOREÑA SENCILLA: año 1985, tres niños salvadoreños en el piso, cada uno con un pollito amarillo vivo en las manos, muertos de risa; la mamá los mira con las manos en la cintura. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  },
+  {
+   "nombre": "i_chocas",
+   "tipo": "E",
+   "prompt": "PRIMER PLANO: la mano abierta de una señora salvadoreña mayor con varias monedas plateadas viejas y gastadas, sin detalle legible; año 1970, delantal de cuadros. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+   "prefijo": "X"
+  },
+  {
+   "nombre": "i_primo_houston",
+   "tipo": "H",
+   "prompt": "ESTA FOTO ES EN UNA COCINA MODESTA EN HOUSTON: un señor salvadoreño de 60 años, de hoy, habla por teléfono celular y se ríe con ganas; ventana con luz de tarde. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+  }
+ ]
+}
