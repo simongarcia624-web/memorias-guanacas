@@ -1,0 +1,67 @@
+{
+ "a1967_t4": {
+  "segundos": 50.6,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y siete",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "dos mil cuatrocientas",
+    ""
+   ],
+   [
+    "replace",
+    "casáls",
+    "casals"
+   ],
+   [
+    "replace",
+    "chelo",
+    "cello"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "replace",
+    "mat jelm",
+    "matt helm"
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "subtítulos por la comunidad de amara org"
+   ]
+  ]
+ }
+}
