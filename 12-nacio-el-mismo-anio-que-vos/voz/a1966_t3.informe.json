@@ -1,0 +1,32 @@
+{
+ "a1966_t3": {
+  "segundos": 50.0,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "apolo",
+    "apollo"
+   ],
+   [
+    "replace",
+    "apolo",
+    "apollo"
+   ],
+   [
+    "replace",
+    "yeims",
+    "james"
+   ],
+   [
+    "replace",
+    "rótulo",
+    "rotulo"
+   ]
+  ]
+ }
+}
