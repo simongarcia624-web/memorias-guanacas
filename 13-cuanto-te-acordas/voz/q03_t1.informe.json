@@ -1,0 +1,27 @@
+{
+ "q03_t1": {
+  "segundos": 29.8,
+  "diferencias": [
+   [
+    "replace",
+    "bueyes tortillas",
+    "el"
+   ],
+   [
+    "replace",
+    "kolashanpan",
+    "cola champagne"
+   ],
+   [
+    "replace",
+    "batlle",
+    "valle"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ]
+  ]
+ }
+}
