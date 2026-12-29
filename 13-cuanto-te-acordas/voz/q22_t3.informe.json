@@ -1,0 +1,22 @@
+{
+ "q22_t3": {
+  "segundos": 23.1,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "be",
+    "b"
+   ],
+   [
+    "replace",
+    "ce",
+    "c"
+   ]
+  ]
+ }
+}
