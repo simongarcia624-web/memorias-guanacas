@@ -1,0 +1,42 @@
+{
+ "a1957_t3": {
+  "segundos": 71.4,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos cincuenta y siete",
+    ""
+   ],
+   [
+    "delete",
+    "doscientos",
+    ""
+   ],
+   [
+    "replace",
+    "erupción",
+    "inducción"
+   ],
+   [
+    "replace",
+    "enfrente",
+    "en frente"
+   ],
+   [
+    "replace",
+    "calló",
+    "cayó"
+   ],
+   [
+    "delete",
+    "dos mil",
+    ""
+   ],
+   [
+    "replace",
+    "izalco",
+    "hizalco"
+   ]
+  ]
+ }
+}
