@@ -1,0 +1,42 @@
+{
+ "00_intro_t1": {
+  "segundos": 46.0,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "replace",
+    "buscá",
+    "busca"
+   ],
+   [
+    "replace",
+    "buscá",
+    "busca"
+   ],
+   [
+    "replace",
+    "de",
+    "que a"
+   ]
+  ]
+ }
+}
