@@ -1,0 +1,37 @@
+{
+ "a1960_t3": {
+  "segundos": 49.1,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "fórmost",
+    "formost"
+   ],
+   [
+    "delete",
+    "gente",
+    ""
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "sorbetes",
+    "ormetes"
+   ],
+   [
+    "replace",
+    "féisbuk",
+    "facebook"
+   ]
+  ]
+ }
+}
