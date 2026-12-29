@@ -1,0 +1,32 @@
+{
+ "a1971_t2": {
+  "segundos": 43.1,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta y uno",
+    ""
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "está apagada",
+    "estaba pagada"
+   ],
+   [
+    "replace",
+    "vio",
+    "vídeo"
+   ]
+  ]
+ }
+}
