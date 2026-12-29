@@ -14,29 +14,29 @@ Vamos año por año: la semita de Santa Eduvigis, el Parque Infantil, el Izalco,
 
 Buscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue. Escribí en los comentarios tu año y el pueblo donde naciste.
 
-PENDIENTE Los que cumplen años con vos
-PENDIENTE 1955: Panadería Santa Eduvigis
-PENDIENTE 1956: El Parque Infantil
-PENDIENTE 1957: Se apaga el Faro del Pacífico (Izalco)
-PENDIENTE 1958: El Alianza y el Mágico González
-PENDIENTE 1959: El Carnaval de San Miguel
-PENDIENTE 1960: La leche Foremost hasta la puerta
-PENDIENTE 1961: El Café Bella Nápoles
-PENDIENTE 1962: Las pupusas de Margoth
-PENDIENTE 1963: El estadio de Santa Ana
-PENDIENTE 1964: El primer jet en Ilopango
-PENDIENTE 1965: La primera Feria Internacional
-PENDIENTE 1966: El Cine Apolo
-PENDIENTE 1967: El Cine Libertad
-PENDIENTE 1968: El bolsón Mike Mike
-PENDIENTE 1969: “Camino de hormigas”, de The Lovers
-PENDIENTE 1970: La Zacamil
-PENDIENTE 1971: La Fuente Luminosa
-PENDIENTE 1972: La artesanía de La Palma y Fernando Llort
-PENDIENTE 1973: Pizza Boom
-PENDIENTE 1974: De Hardee's a Biggest
-PENDIENTE 1975: Pollo Bonanza
-PENDIENTE Feliz cumpleaños, cuando sea
+00:00 Los que cumplen años con vos
+00:30 1955: Panadería Santa Eduvigis
+01:23 1956: El Parque Infantil
+02:01 1957: Se apaga el Faro del Pacífico (Izalco)
+03:13 1958: El Alianza y el Mágico González
+04:13 1959: El Carnaval de San Miguel
+05:19 1960: La leche Foremost hasta la puerta
+06:04 1961: El Café Bella Nápoles
+06:59 1962: Las pupusas de Margoth
+07:38 1963: El estadio de Santa Ana
+08:27 1964: El primer jet en Ilopango
+09:19 1965: La primera Feria Internacional
+10:04 1966: El Cine Apolo
+10:52 1967: El Cine Libertad
+11:47 1968: El bolsón Mike Mike
+12:36 1969: “Camino de hormigas”, de The Lovers
+13:35 1970: La Zacamil
+14:30 1971: La Fuente Luminosa
+15:13 1972: La artesanía de La Palma y Fernando Llort
+16:14 1973: Pizza Boom
+17:02 1974: De Hardee's a Biggest
+17:49 1975: Pollo Bonanza
+18:38 Feliz cumpleaños, cuando sea
 
 Además del material real de archivo, este video tiene recreaciones de época hechas con inteligencia artificial.
 
