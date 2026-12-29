@@ -1,0 +1,22 @@
+{
+ "a1972_t1": {
+  "segundos": 53.6,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta y dos",
+    ""
+   ],
+   [
+    "replace",
+    "andá",
+    "anda"
+   ],
+   [
+    "replace",
+    "yort",
+    "jord"
+   ]
+  ]
+ }
+}
