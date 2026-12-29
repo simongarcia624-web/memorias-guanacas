@@ -1,0 +1,22 @@
+{
+ "a1975_t3": {
+  "segundos": 47.1,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "diecinueve",
+    ""
+   ],
+   [
+    "replace",
+    "bich",
+    "beach"
+   ]
+  ]
+ }
+}
