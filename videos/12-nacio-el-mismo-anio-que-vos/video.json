@@ -12,8 +12,8 @@
  "secciones": [
   {
    "id": "00_intro",
-   "texto": "Hay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.\n\nNacieron el mismo año. A lo mejor el mismo mes. Mientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.\n\nVamos a ir año por año, de 1955 a 1975. En cada uno hay algo que tiene exactamente tu edad: cómo nació, qué fue para nosotros, y si todavía está en pie.\n\nBuscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue y ya no volvió.",
-   "texto_voz": "Mirá, te voy a contar una cosa de aquellos tiempos, de cuando éramos cipotes.\n\nHay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.\n\nNacieron el mismo año. A lo mejor el mismo mes. Mientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.\n\nVamos a ir año por año, de 1955 a 1975. En cada uno hay algo que tiene exactamente tu edad: cómo nació, qué fue para nosotros, y si todavía está en pie.\n\nBuscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue y ya no volvió.",
+   "texto": "Hay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.\n\nMientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.\n\nVamos a ir año por año, de 1955 a 1975.\n\nBuscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue y ya no volvió.",
+   "texto_voz": "Mirá, te voy a contar una cosa de aquellos tiempos, de cuando éramos cipotes.\n\nHay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.\n\nMientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.\n\nVamos a ir año por año, de 1955 a 1975.\n\nBuscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue y ya no volvió.",
    "tomas": [
     {
      "tipo": "A",
@@ -52,12 +52,6 @@
      "desde": 12
     },
     {
-     "tipo": "F",
-     "img": "a62_06",
-     "frase": "Nacieron el mismo",
-     "mov": "push"
-    },
-    {
      "tipo": "E",
      "img": "i_bebe",
      "frase": "Mientras tu mamá",
@@ -90,48 +84,6 @@
      "frase": "Vamos a ir",
      "desde": 24,
      "rotulo": "San Salvador, 1954"
-    },
-    {
-     "tipo": "A",
-     "clip": "g6_postales_60_70",
-     "frase": "En cada uno hay",
-     "desde": 78
-    },
-    {
-     "tipo": "A",
-     "clip": "g3_70s_calles_gente",
-     "frase": "que tiene exactamente",
-     "desde": 48,
-     "recorte": [
-      0.03,
-      0.12,
-      0.97,
-      0.86
-     ]
-    },
-    {
-     "tipo": "A",
-     "clip": "a59_carnaval_diarios_60s",
-     "frase": "cómo nació",
-     "desde": 82,
-     "recorte": [
-      0,
-      0,
-      1,
-      0.85
-     ]
-    },
-    {
-     "tipo": "A",
-     "clip": "a64_ilopango_torre_aerea",
-     "frase": "y si todavía",
-     "desde": 38.2,
-     "recorte": [
-      0.01,
-      0.0,
-      0.99,
-      0.86
-     ]
     },
     {
      "tipo": "E",
@@ -759,7 +711,7 @@
     {
      "tipo": "F",
      "img": "a59_02",
-     "frase": "Si sos de",
+     "frase": "de este año",
      "mov": "push",
      "rotulo": "Carnaval de San Miguel"
     },
@@ -1366,7 +1318,7 @@
     {
      "tipo": "F",
      "img": "a64_02c",
-     "frase": "Unas cinco mil",
+     "frase": "personas llegaron a",
      "mov": "push",
      "rotulo": "Ilopango, 27 de abril de 1964"
     },

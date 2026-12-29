@@ -118,8 +118,16 @@ def voz_seccion(medios, sec, eleccion, tempo=TEMPO, pmax=PAUSA_MAX):
     x = leer_wav(ruta)
     if eleccion.get("recorte"):
         _, i = anclar(pal, eleccion["recorte"]); pal = pal[i:]
+    for ini_f, fin_f in eleccion.get("quitar", []):   # sacar oraciones: desde `ini_f` hasta justo antes de `fin_f`
+        _, i = anclar(pal, ini_f); _, j = anclar(pal, fin_f, i)
+        c0, c1 = [max((q for q in silencios(x, 0.08) if q[0] < pal[k]["a"] + 0.15 and q[1] > pal[k]["a"] - 0.6), key=lambda q: q[1] - q[0]) for k in (i, j)]
+        c0 = min(c0[0] + 0.25, sum(c0) / 2); c1 = max(c1[1] - 0.25, sum(c1) / 2)
+        x = np.concatenate([x[:int(c0 * SR)], x[int(c1 * SR):]])
+        pal = pal[:i] + [dict(q, a=q["a"] - (c1 - c0), b=q["b"] - (c1 - c0)) for q in pal[j:]]
     x, pal = comprimir_pausas(x, pal, pmax)
     ini = max(0.0, pal[0]["a"] - 0.15)
+    if not eleccion.get("recorte"):          # empezar donde empieza el SONIDO: Whisper marca "1957" recién en "…y siete" y se comía "mil novecientos"
+        s = silencios(x, 0.05); ini = min(ini, max(0.0, s[0][1] - 0.12) if s and s[0][0] < 0.05 else 0.0)
     if eleccion.get("recorte"):              # empezar en el silencio que hay antes de la frase
         s = [q for q in silencios(x, 0.08) if q[0] < pal[0]["a"] + 0.1 and q[1] > pal[0]["a"] - 0.5]
         if s: ini = max(s[-1][0], s[-1][1] - 0.12)

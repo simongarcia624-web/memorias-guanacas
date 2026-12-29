@@ -4,9 +4,9 @@ Guion v2 (29/12/2026, corregido con tres verificaciones) · APROBADO por Simon e
 ## Intro
 Hay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.
 
-Nacieron el mismo año. A lo mejor el mismo mes. Mientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.
+Mientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.
 
-Vamos a ir año por año, de 1955 a 1975. En cada uno hay algo que tiene exactamente tu edad: cómo nació, qué fue para nosotros, y si todavía está en pie.
+Vamos a ir año por año, de 1955 a 1975.
 
 Buscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue y ya no volvió.
 
