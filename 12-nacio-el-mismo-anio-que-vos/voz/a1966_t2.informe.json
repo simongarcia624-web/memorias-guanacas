@@ -1,0 +1,32 @@
+{
+ "a1966_t2": {
+  "segundos": 44.9,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "yeims",
+    "jim s"
+   ],
+   [
+    "delete",
+    "y",
+    ""
+   ],
+   [
+    "replace",
+    "pasá",
+    "pasa"
+   ],
+   [
+    "replace",
+    "levantá",
+    "levanta"
+   ]
+  ]
+ }
+}
