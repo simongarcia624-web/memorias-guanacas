@@ -1,0 +1,12 @@
+{
+ "q23_t1": {
+  "segundos": 14.3,
+  "diferencias": [
+   [
+    "replace",
+    "teatro",
+    "teapro"
+   ]
+  ]
+ }
+}
