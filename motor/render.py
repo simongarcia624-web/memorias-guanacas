@@ -230,7 +230,7 @@ def placa(L, numero, titulo, fondo, t, dur):
     ft = fuente("PlayfairDisplay-Italic[wght].ttf", int(96 * esc), 500)
     dy = int(14 * (1 - a_in)); y0 = L.H * 0.28
     if str(numero):                     # numero "" = placa solo con el nombre (videos sin cuenta regresiva)
-        txt = "#" + str(numero)
+        txt = str(numero) if len(str(numero)) == 4 else "#" + str(numero)   # un año va sin #
         bw = dr.textbbox((0, 0), txt, font=fn)[2]; dr.text(((L.W - bw) / 2, y0 + dy), txt, font=fn, fill=(245, 222, 179, 255))
     else:
         ft = fuente("PlayfairDisplay-Italic[wght].ttf", int(136 * esc), 600); y0 = L.H * 0.41 - 290 * esc

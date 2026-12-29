@@ -1,0 +1,183 @@
+{
+ "id": "12-nacio-el-mismo-anio-que-vos",
+ "titulo": "EL SALVADOR: esto nació el mismo año que vos",
+ "voz": {
+  "nombre": "Iapetus",
+  "estilo": "Hablá con acento salvadoreño muy marcado, el de un hombre de San Salvador: voseo, la s final aspirada y suave como en el habla salvadoreña de la calle, la j suave, y la entonación cantadita típica de El Salvador, bien notoria. Nada de español neutro, mexicano ni de locutor. Es un señor salvadoreño de unos 50 años que le cuenta a un amigo las cosas de El Salvador que nacieron el mismo año que cada quien: cálido, cercano, con una sonrisa en la voz, ritmo ágil y conversado, sin pausas largas. Misma voz, mismo tono y misma energía de principio a fin."
+ },
+ "prueba": [
+  "00_intro",
+  "a1957"
+ ],
+ "secciones": [
+  {
+   "id": "00_intro",
+   "texto": "Hay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.\n\nNacieron el mismo año. A lo mejor el mismo mes. Mientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.\n\nVamos a ir año por año, de 1955 a 1975. En cada uno hay algo que tiene exactamente tu edad: cómo nació, qué fue para nosotros, y si todavía está en pie.\n\nBuscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue y ya no volvió.",
+   "texto_voz": "Mirá, te voy a contar una cosa de aquellos tiempos, de cuando éramos cipotes.\n\nHay una panadería, un volcán apagado, un estadio y un café que cumplen años con vos.\n\nNacieron el mismo año. A lo mejor el mismo mes. Mientras tu mamá te cargaba, alguien estaba horneando la primera semita, inaugurando un cine o grabando un disco en San Salvador.\n\nVamos a ir año por año, de 1955 a 1975. En cada uno hay algo que tiene exactamente tu edad: cómo nació, qué fue para nosotros, y si todavía está en pie.\n\nBuscá tu año. Y después buscá el de tu hermano, el de tu esposa, el de aquel primo que se fue y ya no volvió.",
+   "tomas": []
+  },
+  {
+   "id": "a1955",
+   "numero": "1955",
+   "titulo": "Panadería Santa Eduvigis",
+   "texto": "Mil novecientos cincuenta y cinco. Si naciste ese año, naciste con olor a pan dulce.\n\nErnestina Castro era de Metapán. Quedó huérfana, y a los quince años ya vendía dulces en el parque. Empezó haciendo pan en el patio de su casa, con hornos de leña. Y en 1955, en el barrio Candelaria, nació su panadería.\n\nEl nombre tiene su razón. Ella era devota de Santa Eduvigis, y a esa santa le pedía una casa para sus hijos.\n\nDe ahí salieron la semita de piña, las peperechas, las tortas de yema y los salpores que en tantas casas se ponían en la mesa a las cuatro de la tarde, con el café.\n\nY la panadería sigue. En julio de 2026 abrió otra sala, en el centro histórico. Y su semita llega hasta Estados Unidos, para el que la extraña allá.",
+   "tomas": []
+  },
+  {
+   "id": "a1956",
+   "numero": "1956",
+   "titulo": "Parque Infantil de Diversiones",
+   "texto": "Mil novecientos cincuenta y seis. Tu gemelo es un parque.\n\nEse terreno de San Salvador había sido de todo. Se llamaba Campo de Marte. Ahí hubo desfiles, hubo carreras de caballos, y ahí aterrizaron los primeros aviones que vio la capital.\n\nEn septiembre de 1956 se lo dieron a los cipotes. Pasó a ser el Parque Infantil.\n\nMuchos de los que crecieron en la capital tienen una foto ahí. El trencito, el carrusel, el algodón de azúcar pegado en la cara. Y la vuelta a la casa, dormido en el bus.\n\nEl parque perdió terreno con los años. Pero el trencito todavía da la vuelta.",
+   "tomas": []
+  },
+  {
+   "id": "a1957",
+   "numero": "1957",
+   "titulo": "Se apaga el Faro del Pacífico",
+   "texto": "Mil novecientos cincuenta y siete. A los de este año les tocó algo distinto: no algo que nació, sino algo que se durmió cuando ustedes llegaban.\n\nEl Izalco llevaba casi doscientos años haciendo erupción, una y otra vez. De noche se miraba desde el mar, y los barcos lo usaban para ubicarse. Por eso le decían el Faro del Pacífico.\n\nTan famoso era que el gobierno mandó a hacer un hotel enfrente, en el Cerro Verde, con los ventanales puestos para ver el fuego de noche.\n\nA finales de 1957, el volcán se calló. El hotel se inauguró un año después, en noviembre de 1958, con unas dos mil personas. Miraron para el frente, y el Izalco no hizo nada.\n\nUna película de aquellos años lo contaba así, y decía que los salvadoreños esperaban que volviera.\n\nEn 1966 asomó un poco de lava, unas semanas. Y se volvió a dormir.\n\nAsí que si naciste en el 57, tus papás alcanzaron a verlo encendido. Vos fuiste de los primeros que lo conocieron en silencio.",
+   "tomas": []
+  },
+  {
+   "id": "a1958",
+   "numero": "1958",
+   "titulo": "Alianza y el Mágico",
+   "texto": "Mil novecientos cincuenta y ocho. Este año jugó con ventaja.\n\nEl trece de marzo, en la colonia Luz de San Salvador, nació el menor de ocho hermanos. Jugaba en los predios, jugaba trompo y jugaba chibola. Se llamaba Jorge González. Todavía faltaba para que le dijeran Mágico.\n\nSiete meses después, el doce de octubre, unos trabajadores de la cervecería La Constancia formaron un equipo. Le pusieron Atlético Constancia. Ese equipo es el Alianza.\n\nY no tardó en hacerse grande. El dieciséis de enero de 1966 llegó el Santos de Brasil, con Pelé. En el estadio no cabía ni una aguja, así lo escribió el periódico. Ganó el Alianza, dos a uno.\n\nEl Mágico tenía siete años. Lo suyo no fue el Alianza, fue el FAS. Pero cuando le tocó la Selecta, ya no importaba de qué equipo era uno.",
+   "tomas": []
+  },
+  {
+   "id": "a1959",
+   "numero": "1959",
+   "titulo": "Carnaval de San Miguel",
+   "texto": "Mil novecientos cincuenta y nueve. Si sos de este año, sos hermano de la fiesta más grande de oriente.\n\nHasta el año anterior, en San Miguel se bailaba adentro de los clubes. El que era socio entraba. El que no, miraba desde la acera.\n\nA Miguel Félix Charlaix eso no le pareció, y en 1959 sacó la fiesta a la calle. Puso cuatro orquestas en la Cuarta Calle Poniente, y que bailara todo el mundo.\n\nBailaron hasta las cuatro de la mañana. La comida y la bebida se acabaron antes que la gente.\n\nLa fiesta creció rápido. En 1962, el programa oficial anunciaba el cuarto gran carnaval, y ya no eran cuatro orquestas: eran veinticinco.\n\nY para entonces Paquito Palaviccini ya le había hecho la canción.\n\nDesde entonces solo se ha suspendido dos veces: por la guerra, en el 89, y por la pandemia. Todo lo demás lo ha aguantado bailando.",
+   "texto_voz": "Mil novecientos cincuenta y nueve. Si sos de este año, sos hermano de la fiesta más grande de oriente.\n\nHasta el año anterior, en San Miguel se bailaba adentro de los clubes. El que era socio entraba. El que no, miraba desde la acera.\n\nA Miguel Félix Charlé eso no le pareció, y en 1959 sacó la fiesta a la calle. Puso cuatro orquestas en la Cuarta Calle Poniente, y que bailara todo el mundo.\n\nBailaron hasta las cuatro de la mañana. La comida y la bebida se acabaron antes que la gente.\n\nLa fiesta creció rápido. En 1962, el programa oficial anunciaba el cuarto gran carnaval, y ya no eran cuatro orquestas: eran veinticinco.\n\nY para entonces Paquito Palaviccini ya le había hecho la canción.\n\nDesde entonces solo se ha suspendido dos veces: por la guerra, en el 89, y por la pandemia. Todo lo demás lo ha aguantado bailando.",
+   "tomas": []
+  },
+  {
+   "id": "a1960",
+   "numero": "1960",
+   "titulo": "La leche hasta la puerta",
+   "texto": "Mil novecientos sesenta. Ese año, la leche te la llevaban hasta la puerta.\n\nEn un anuncio de 1960 sale un hombre de uniforme, con una botella en cada mano, y detrás un carrito de tres ruedas. Dice: \"Hasta su propia casa llega la leche Foremost\". Para pedirla había dos teléfonos, y tenían cuatro números nada más.\n\nAbajo venía el lema: \"Es leche muy buena\". Pero escrito como lo decía la gente, estirando la palabra.\n\nSi naciste en el sesenta y en tu casa había para eso, esa fue de tus primeras leches. Y si no había, a lo mejor te acordás de los sorbetes. Alguien escribió debajo de ese anuncio, en Facebook, que no ha vuelto a probar otra calidad igual.\n\nLa marca casi desapareció. Contanos vos si la leche era tan buena como decía el anuncio.",
+   "texto_voz": "Mil novecientos sesenta. Ese año, la leche te la llevaban hasta la puerta.\n\nEn un anuncio de 1960 sale un hombre de uniforme, con una botella en cada mano, y detrás un carrito de tres ruedas. Dice: \"Hasta su propia casa llega la leche Fórmost\". Para pedirla había dos teléfonos, y tenían cuatro números nada más.\n\nAbajo venía el lema: \"Es leche muy buena\". Pero escrito como lo decía la gente, estirando la palabra.\n\nSi naciste en el sesenta y en tu casa había para eso, esa fue de tus primeras leches. Y si no había, a lo mejor te acordás de los sorbetes. Alguien escribió debajo de ese anuncio, en Féisbuk, que no ha vuelto a probar otra calidad igual.\n\nLa marca casi desapareció. Contanos vos si la leche era tan buena como decía el anuncio.",
+   "tomas": []
+  },
+  {
+   "id": "a1961",
+   "numero": "1961",
+   "titulo": "Café Bella Nápoles",
+   "texto": "Mil novecientos sesenta y uno. Tu año abrió una puerta en el centro de San Salvador, y adentro olía a café.\n\nEl diecisiete de junio, Ramón y Marta Matamoros abrieron el Bella Nápoles en la Cuarta Avenida Sur. El café venía en picheles de aluminio, y la vajilla era amarilla. En la puerta de vidrio había un rótulo que no necesitaba más explicación: \"Hay tamales\".\n\nLe decían el café de los poetas, porque ahí se sentaban Roque Dalton, Manlio Argueta y José Roberto Cea. Pero no era solo para poetas. Era un café para sentarse, pedir un pan dulce y arreglar el mundo.\n\nDoña Marta estuvo en la caja hasta que murió, en 2008. Le decían mamá Campanita.\n\nCerró el veinte de enero de 2018. Tenía cincuenta y seis años, los mismos que tenías vos.",
+   "tomas": []
+  },
+  {
+   "id": "a1962",
+   "numero": "1962",
+   "titulo": "Las pupusas de Margoth",
+   "texto": "Mil novecientos sesenta y dos. Santa Tecla, frente al parque Daniel Hernández.\n\nMargoth Portillo tenía un comedor pequeño, con comal de barro y leña. Las pupusas las hacía para sus hijos. Los clientes las miraron pasar, y le empezaron a pedir.\n\nLas vendió a diez centavos de colón.\n\nEn diciembre de 1979, con el país como estaba, cerró. Unos años después volvió a encender la plancha. De aquel comedor salió Típicos Margoth.\n\nElla murió en 2013, a los setenta y ocho años. Hoy la dirige su hija, y la pupusa ya no vale diez centavos. Pero todavía hay que esperarla, y todavía uno se quema por no esperar.",
+   "tomas": []
+  },
+  {
+   "id": "a1963",
+   "numero": "1963",
+   "titulo": "El estadio de Santa Ana",
+   "texto": "Mil novecientos sesenta y tres. Los santanecos de este año nacieron con estadio nuevo.\n\nSe inauguró el tres de febrero, con un partido del FAS contra el Oro de México. Ganaron los visitantes. Todavía no tenía el nombre que tiene.\n\nEse nombre costó caro. El trece de diciembre de 1964, el FAS jugaba un amistoso para arreglar el Parque Libertad de Santa Ana. En una jugada, el portero recibió un golpe y cayó frente a la portería sur. Murió esa misma noche, en el hospital San Juan de Dios.\n\nEra Óscar Alberto Quiteño.\n\nEn 1977 le pusieron su nombre al estadio. Así que cada vez que alguien dice \"vamos al Quiteño\", aunque no lo sepa, lo está nombrando a él.",
+   "tomas": []
+  },
+  {
+   "id": "a1964",
+   "numero": "1964",
+   "titulo": "El primer jet",
+   "texto": "Mil novecientos sesenta y cuatro. Este es el año en que Estados Unidos quedó más cerca.\n\nEl lunes veintisiete de abril, a las dos cincuenta y cinco de la tarde, bajó en Ilopango el primer jet de pasajeros. Era de Pan American y venía de Miami. Unas cinco mil personas llegaron a verlo, y lo rodearon. Mirá la foto: no se ve el suelo.\n\nDías después bautizaron uno de esos aviones, como se bautiza a un cipote. Lo bendijo el arzobispo, monseñor Luis Chávez y González, y le pusieron nombre: \"El Salvador\". Así, pintado al lado de las ventanas.\n\nLa pista nueva pasaba por encima del Bulevar del Ejército. Abajo, en el túnel, los buses. Arriba, el avión.\n\nEn la terminal vieja hoy hay un museo. Y muchos de los que nacieron en el 64 se fueron un día en avión, y todavía no han hecho el viaje de regreso.",
+   "texto_voz": "Mil novecientos sesenta y cuatro. Este es el año en que Estados Unidos quedó más cerca.\n\nEl lunes veintisiete de abril, a las dos cincuenta y cinco de la tarde, bajó en Ilopango el primer jet de pasajeros. Era de Pan Américan y venía de Miami. Unas cinco mil personas llegaron a verlo, y lo rodearon. Mirá la foto: no se ve el suelo.\n\nDías después bautizaron uno de esos aviones, como se bautiza a un cipote. Lo bendijo el arzobispo, monseñor Luis Chávez y González, y le pusieron nombre: \"El Salvador\". Así, pintado al lado de las ventanas.\n\nLa pista nueva pasaba por encima del Bulevar del Ejército. Abajo, en el túnel, los buses. Arriba, el avión.\n\nEn la terminal vieja hoy hay un museo. Y muchos de los que nacieron en el 64 se fueron un día en avión, y todavía no han hecho el viaje de regreso.",
+   "tomas": []
+  },
+  {
+   "id": "a1965",
+   "numero": "1965",
+   "titulo": "La Feria Internacional",
+   "texto": "Mil novecientos sesenta y cinco. Tu año empezó mal y terminó de fiesta.\n\nEn marzo empezaron a construir la Feria Internacional. El tres de mayo vino el terremoto. Lo lógico era dejarla para después.\n\nAbrió el cinco de noviembre, en la fecha que habían dicho.\n\nVinieron Alemania, España, México, Suiza y Estados Unidos, cada uno con su pabellón. Los hoteles no alcanzaron. En un mes entraron más de medio millón de personas.\n\nHasta canción le hicieron.\n\nSi a vos te llevaron de niño, a lo mejor no te acordás de los pabellones. Te acordás de las luces, de la mano de tu papá y de que no te compraron todo lo que pediste.",
+   "tomas": []
+  },
+  {
+   "id": "a1966",
+   "numero": "1966",
+   "titulo": "El Cine Apolo",
+   "texto": "Mil novecientos sesenta y seis. En febrero salió al aire la Radio Femenina. Y en el centro de San Salvador se encendió un rótulo vertical que decía Apolo.\n\nEl Cine Apolo tenía la fachada curva, de granito rosado, y fue de los primeros con aire acondicionado. En la marquesina lo anunciaban junto con la película, porque el aire también vendía entradas.\n\nAhí se vieron James Bond y, años después, La guerra de las galaxias. Y ya se sabe: a la última fila de un cine no siempre se iba a ver la película.\n\nYa no es cine. Adentro ha habido de todo: bodega, iglesia y ventas. Pero el rótulo todavía está. Pasá por la Segunda Avenida Sur, levantá la vista, y ahí sigue diciendo Apolo.",
+   "texto_voz": "Mil novecientos sesenta y seis. En febrero salió al aire la Radio Femenina. Y en el centro de San Salvador se encendió un rótulo vertical que decía Apolo.\n\nEl Cine Apolo tenía la fachada curva, de granito rosado, y fue de los primeros con aire acondicionado. En la marquesina lo anunciaban junto con la película, porque el aire también vendía entradas.\n\nAhí se vieron Yeims Bond y, años después, La guerra de las galaxias. Y ya se sabe: a la última fila de un cine no siempre se iba a ver la película.\n\nYa no es cine. Adentro ha habido de todo: bodega, iglesia y ventas. Pero el rótulo todavía está. Pasá por la Segunda Avenida Sur, levantá la vista, y ahí sigue diciendo Apolo.",
+   "tomas": []
+  },
+  {
+   "id": "a1967",
+   "numero": "1967",
+   "titulo": "El Cine Libertad",
+   "texto": "Mil novecientos sesenta y siete. Al Apolo le duró un año el gusto de ser el nuevo.\n\nEl tres de noviembre, frente a la plaza Libertad, abrió uno que se anunciaba como el más grande de Centroamérica: más de dos mil cuatrocientas butacas. Y no lo estrenó una película. Lo estrenó Pablo Casals, el músico más famoso del mundo con un chelo, que tenía noventa años.\n\nEn el anuncio de ese día estaba la primera película, una de Matt Helm, y los precios: balcón, cinco colones; preferencia, tres; luneta, dos.\n\nEl terremoto del 86 lo dañó, y se quedó abandonado por décadas.\n\nY el diecisiete de diciembre de 2026 volvió a abrir. El edificio es nuevo, pero está en la misma esquina. Si naciste en el 67, tu cine acaba de volver a nacer.",
+   "texto_voz": "Mil novecientos sesenta y siete. Al Apolo le duró un año el gusto de ser el nuevo.\n\nEl tres de noviembre, frente a la plaza Libertad, abrió uno que se anunciaba como el más grande de Centroamérica: más de dos mil cuatrocientas butacas. Y no lo estrenó una película. Lo estrenó Pablo Casáls, el músico más famoso del mundo con un chelo, que tenía noventa años.\n\nEn el anuncio de ese día estaba la primera película, una de Mat Jelm, y los precios: balcón, cinco colones; preferencia, tres; luneta, dos.\n\nEl terremoto del 86 lo dañó, y se quedó abandonado por décadas.\n\nY el diecisiete de diciembre de 2026 volvió a abrir. El edificio es nuevo, pero está en la misma esquina. Si naciste en el 67, tu cine acaba de volver a nacer.",
+   "tomas": []
+  },
+  {
+   "id": "a1968",
+   "numero": "1968",
+   "titulo": "El bolsón Mike Mike",
+   "texto": "Mil novecientos sesenta y ocho. Lo que nació con vos lo cargaste en la espalda.\n\nMiguel Elías Miguel hacía cinchos en un sótano del centro. Tenía un cuero grueso, tan tieso que nadie lo quería para zapatos. Entonces hizo bolsones para la escuela.\n\nÉl contaba que el primer año sacó dos mil, con cinco operarios, y que se vendieron todos. El año siguiente hizo seis mil.\n\n¿Y el nombre? Era el suyo. Miguel, Miguel. Lo pasó al inglés para que a la gente se le quedara.\n\nEn muchas casas el bolsón pasaba del hermano grande al mediano, y del mediano al chiquito. Si eras el chiquito, ya sabés: nunca estrenaste.\n\nMike Mike sigue vendiendo. Y tiene un museo en el centro.",
+   "texto_voz": "Mil novecientos sesenta y ocho. Lo que nació con vos lo cargaste en la espalda.\n\nMiguel Elías Miguel hacía cinchos en un sótano del centro. Tenía un cuero grueso, tan tieso que nadie lo quería para zapatos. Entonces hizo bolsones para la escuela.\n\nÉl contaba que el primer año sacó dos mil, con cinco operarios, y que se vendieron todos. El año siguiente hizo seis mil.\n\n¿Y el nombre? Era el suyo. Miguel, Miguel. Lo pasó al inglés para que a la gente se le quedara.\n\nEn muchas casas el bolsón pasaba del hermano grande al mediano, y del mediano al chiquito. Si eras el chiquito, ya sabés: nunca estrenaste.\n\nMaik Maik sigue vendiendo. Y tiene un museo en el centro.",
+   "tomas": []
+  },
+  {
+   "id": "a1969",
+   "numero": "1969",
+   "titulo": "Camino de hormigas",
+   "texto": "Mil novecientos sesenta y nueve. Si naciste ese año, a lo mejor tus papás bailaron esto pegaditos.\n\nLos Lovers eran unos muchachos de San Salvador. Ese año grabaron un disco chiquito, de cuarenta y cinco revoluciones, y de un lado iba esta canción. La letra es de su cantante, Juan Ramón Crespo, y la música la hizo con Rolando Sandoval.\n\nEn ese tiempo las disqueras querían versiones de canciones de afuera. Esta no venía de afuera. Era de aquí.\n\nMucha gente la ha cantado sin saber por qué se llama así. Crespo lo explicó: por la constancia de las hormigas. Van y vienen, van y vienen, y no se rinden. Así quería él.\n\nEl disco cumplió más de cincuenta años. La canción todavía la piden.",
+   "texto_voz": "Mil novecientos sesenta y nueve. Si naciste ese año, a lo mejor tus papás bailaron esto pegaditos.\n\nLos Lóvers eran unos muchachos de San Salvador. Ese año grabaron un disco chiquito, de cuarenta y cinco revoluciones, y de un lado iba esta canción. La letra es de su cantante, Juan Ramón Crespo, y la música la hizo con Rolando Sandoval.\n\nEn ese tiempo las disqueras querían versiones de canciones de afuera. Esta no venía de afuera. Era de aquí.\n\nMucha gente la ha cantado sin saber por qué se llama así. Crespo lo explicó: por la constancia de las hormigas. Van y vienen, van y vienen, y no se rinden. Así quería él.\n\nEl disco cumplió más de cincuenta años. La canción todavía la piden.",
+   "tomas": []
+  },
+  {
+   "id": "a1970",
+   "numero": "1970",
+   "titulo": "La Zacamil",
+   "texto": "Mil novecientos setenta. Tu gemelo tiene cuatro pisos y ropa tendida en las ventanas.\n\nEn 1970 terminaron la primera etapa de la Zacamil. El nombre de papeles es Centro Urbano José Simeón Cañas, pero ese no lo usa nadie. Con los años llegó a tener más de cuatro mil apartamentos.\n\nEn la construcción trabajaron también mujeres. Hay una foto de ellas ahí, con las manos en el ladrillo.\n\nEran de dos o tres cuartos. Para el que venía de un mesón, imaginate: un chorro para su familia nada más.\n\nLos edificios tienen apodo. Los cien, los cuatrocientos, los del hoyo. Si alguien te dice \"yo soy de los cuatrocientos\", ya sabés de dónde es, y seguro conocés a su mamá.\n\nAguantaron el terremoto del 86 y los del 2001. Ahí siguen.",
+   "tomas": []
+  },
+  {
+   "id": "a1971",
+   "numero": "1971",
+   "titulo": "La Fuente Luminosa",
+   "texto": "Mil novecientos setenta y uno. Los de este año salieron de colores.\n\nEn febrero inauguraron el Monumento al Mar, en la Veinticinco Avenida Norte. Así dice la placa. Pero la gente le puso Fuente Luminosa, y así se quedó.\n\nLa hizo un escultor español, Benjamín Saúl, con un grupo de jóvenes salvadoreños. Los chorros subían hasta diez metros, y de noche cambiaban: rojo, verde, azul.\n\nNo había que pagar. A lo mejor a vos te llevaron: una vuelta al redondel, la cara pegada a la ventana, y si tu papá andaba de buenas, otra vuelta.\n\nHoy la escultura sigue ahí, pero la fuente está apagada. Los colores los tiene guardados el que los vio.",
+   "tomas": []
+  },
+  {
+   "id": "a1972",
+   "numero": "1972",
+   "titulo": "Los colores de La Palma",
+   "texto": "Mil novecientos setenta y dos. Lo que nació con vos está en tu casa. Andá a ver a la cocina, o a la sala.\n\nEs esa cruz pintada. Esa cajita con casitas, pájaros y un sol.\n\nUn pintor joven, Fernando Llort, se había ido a vivir a La Palma. Un día vio a un niño raspando una semilla de copinol. Quedaba lo blanco en el centro y lo café alrededor. Y ahí Llort vio un cuadro, pequeñito.\n\nEn 1972 abrió el primer taller, y enseñó a pintar a los vecinos. Primero en semillas, después en madera.\n\nAños después le preguntaron por qué La Palma era tan importante para él.\n\nEl oficio se regó por todo el pueblo. Y ese dibujo, que nació en una semilla, hoy cuelga en la pared de muchos salvadoreños que viven en otro país.",
+   "texto_voz": "Mil novecientos setenta y dos. Lo que nació con vos está en tu casa. Andá a ver a la cocina, o a la sala.\n\nEs esa cruz pintada. Esa cajita con casitas, pájaros y un sol.\n\nUn pintor joven, Fernando Yort, se había ido a vivir a La Palma. Un día vio a un niño raspando una semilla de copinol. Quedaba lo blanco en el centro y lo café alrededor. Y ahí Yort vio un cuadro, pequeñito.\n\nEn 1972 abrió el primer taller, y enseñó a pintar a los vecinos. Primero en semillas, después en madera.\n\nAños después le preguntaron por qué La Palma era tan importante para él.\n\nEl oficio se regó por todo el pueblo. Y ese dibujo, que nació en una semilla, hoy cuelga en la pared de muchos salvadoreños que viven en otro país.",
+   "tomas": []
+  },
+  {
+   "id": "a1973",
+   "numero": "1973",
+   "titulo": "Pizza Boom",
+   "texto": "Mil novecientos setenta y tres. A los de este año les tocó crecer con algo que sus papás no sabían cómo agarrar.\n\nEse año abrió Pizza Boom, en San Salvador, la que se conoce como la primera pizzería del país.\n\nTodavía guardan un menú de aquellos tiempos. La especial se llamaba Mister Pizza: salami, hongos, anchoas, cebolla y chile verde, a seis colones. El tamaño normal, dice el menú, era \"para comilón o para dos personas\". Y al final, una advertencia: \"Solo servimos bebidas con pizza\".\n\nImaginate la primera vez: la familia bien vestida, la pizza al centro, y todos esperando a ver quién la agarraba con la mano.\n\nSigue abierta. Tiene los mismos pisos.",
+   "texto_voz": "Mil novecientos setenta y tres. A los de este año les tocó crecer con algo que sus papás no sabían cómo agarrar.\n\nEse año abrió Pitsa Bum, en San Salvador, la que se conoce como la primera pitsería del país.\n\nTodavía guardan un menú de aquellos tiempos. La especial se llamaba Míster Pitsa: salami, hongos, anchoas, cebolla y chile verde, a seis colones. El tamaño normal, dice el menú, era \"para comilón o para dos personas\". Y al final, una advertencia: \"Solo servimos bebidas con pitsa\".\n\nImaginate la primera vez: la familia bien vestida, la pitsa al centro, y todos esperando a ver quién la agarraba con la mano.\n\nSigue abierta. Tiene los mismos pisos.",
+   "tomas": []
+  },
+  {
+   "id": "a1974",
+   "numero": "1974",
+   "titulo": "De Hardee's a Biggest",
+   "texto": "Mil novecientos setenta y cuatro. Lo tuyo venía al carbón.\n\nLa familia Salume trajo ese año una cadena de Estados Unidos: Hardee's. Los primeros locales estuvieron en el Bulevar de los Héroes y en la calle Rubén Darío.\n\nEn más de una casa fue premio: si sacabas buena nota, el sábado había hamburguesa.\n\nCon los años la franquicia se fue. La familia no. Siguió con las hamburguesas, y les puso un nombre propio: Biggest. \"Las auténticas hamburguesas al carbón.\"\n\nEl rótulo cambió, pero el que creció ahí te lo dice todavía: \"vamos al Biggest\". Y sabe exactamente a qué olía.",
+   "texto_voz": "Mil novecientos setenta y cuatro. Lo tuyo venía al carbón.\n\nLa familia Salume trajo ese año una cadena de Estados Unidos: Járdis. Los primeros locales estuvieron en el Bulevar de los Héroes y en la calle Rubén Darío.\n\nEn más de una casa fue premio: si sacabas buena nota, el sábado había hamburguesa.\n\nCon los años la franquicia se fue. La familia no. Siguió con las hamburguesas, y les puso un nombre propio: Bíguest. \"Las auténticas hamburguesas al carbón.\"\n\nEl rótulo cambió, pero el que creció ahí te lo dice todavía: \"vamos al Bíguest\". Y sabe exactamente a qué olía.",
+   "tomas": []
+  },
+  {
+   "id": "a1975",
+   "numero": "1975",
+   "titulo": "Pollo Bonanza",
+   "texto": "Mil novecientos setenta y cinco. Y llegamos a los más jóvenes de la lista, que ya tampoco son tan jóvenes.\n\nEn el centro de San Salvador, un muchacho empezó a vender pollo al carbón. El Diario de Hoy cuenta que tenía diecinueve años. Le puso Bonanza, y de mascota, un dragón que echa fuego.\n\nPollo asado, papas colochas, escabeche y salsa de soya. Nunca puso otra sucursal. La tradición es ir y hacer la fila.\n\nEn esa fila, El Diario de Hoy encontró a una señora que vive en Long Beach, California. Andaba de visita, y estaba ahí por un encargo: su hijo le había pedido el pollo desde allá. Hay antojos que no se quitan viviendo lejos.",
+   "texto_voz": "Mil novecientos setenta y cinco. Y llegamos a los más jóvenes de la lista, que ya tampoco son tan jóvenes.\n\nEn el centro de San Salvador, un muchacho empezó a vender pollo al carbón. El Diario de Hoy cuenta que tenía diecinueve años. Le puso Bonanza, y de mascota, un dragón que echa fuego.\n\nPollo asado, papas colochas, escabeche y salsa de soya. Nunca puso otra sucursal. La tradición es ir y hacer la fila.\n\nEn esa fila, El Diario de Hoy encontró a una señora que vive en Long Bich, California. Andaba de visita, y estaba ahí por un encargo: su hijo le había pedido el pollo desde allá. Hay antojos que no se quitan viviendo lejos.",
+   "tomas": []
+  },
+  {
+   "id": "99_cierre",
+   "texto": "Ahí está la lista completa. La panadería, el parque, el volcán dormido, el estadio, los dos cines, el bolsón, la canción.\n\nUnos ya cerraron. Otros se cayeron y los volvieron a levantar. Y varios siguen abriendo todas las mañanas, con las rodillas malas y todo, como vos.\n\nEscribí aquí abajo tu año y el pueblo donde naciste. Y si conocés a alguien que cumple años con una de estas cosas, mandale el video y decile cuál le tocó.\n\nFeliz cumpleaños, cuando sea.",
+   "tomas": []
+  }
+ ]
+}
