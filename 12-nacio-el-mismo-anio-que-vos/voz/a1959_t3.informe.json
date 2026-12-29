@@ -1,0 +1,27 @@
+{
+ "a1959_t3": {
+  "segundos": 57.8,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos cincuenta y nueve",
+    ""
+   ],
+   [
+    "replace",
+    "acera",
+    "cera"
+   ],
+   [
+    "replace",
+    "félix charlé",
+    "felix charle"
+   ],
+   [
+    "replace",
+    "palaviccini",
+    "pallavicini"
+   ]
+  ]
+ }
+}
