@@ -1,0 +1,27 @@
+{
+ "a1969_t3": {
+  "segundos": 52.0,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y nueve",
+    ""
+   ],
+   [
+    "replace",
+    "lóvers",
+    "lovers"
+   ],
+   [
+    "delete",
+    "cuarenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "disqueras",
+    "disquenas"
+   ]
+  ]
+ }
+}
