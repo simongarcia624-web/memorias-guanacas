@@ -1,0 +1,17 @@
+{
+ "a1959_t2": {
+  "segundos": 60.3,
+  "diferencias": [
+   [
+    "replace",
+    "mil novecientos cincuenta y nueve si sos",
+    "sisot"
+   ],
+   [
+    "replace",
+    "palaviccini",
+    "palavicini"
+   ]
+  ]
+ }
+}
