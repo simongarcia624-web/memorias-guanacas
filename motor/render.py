@@ -7,6 +7,7 @@
 import os, math, subprocess
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from . import quiz
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 FUENTES = os.path.join(AQUI, "fuentes")
@@ -268,6 +269,7 @@ def render(plan, medios, salida, total, desde=0.0, hasta=None, ancho=1920, alto=
             if "placa" in s: f = placa(L, s["placa"][0], s["placa"][1], f, lt, dur)
             f = grado(L, f, tm.epoca, fi)
             if s.get("precio"): f = cartel(L, f, s["precio"], lt)
+            if s.get("quiz"): f = quiz.dibujar(L, fuente, f, s, lt, t)
             w = suave(lt / fade) if fade > 0 else 1.0
             out = f if out is None else out * (1 - w) + f * w
         if out is None: out = np.zeros((alto, ancho, 3), np.float32)

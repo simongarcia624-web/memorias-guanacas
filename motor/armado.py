@@ -4,6 +4,7 @@
 import json, os, re, wave, difflib, unicodedata, subprocess
 import numpy as np
 from .estilo import movimiento
+from .quiz import tictac
 
 SR = 48000
 COLA = 0.9        # silencio al final de cada sección
@@ -167,7 +168,8 @@ def armar(video, elegida, medios):
         sonidos, j = [], 0
         rms_voz = float(np.sqrt(np.mean(voz[np.abs(voz) > 0.02] ** 2))) if np.any(np.abs(voz) > 0.02) else 0.1
         for so in sec.get("sonidos", []):
-            if not so.get("clip"): continue
+            if not so.get("clip") and not so.get("cadena"): continue
+            if so.get("cadena"): so = dict(so, dur=sum(e["dur"] for e in so["cadena"]) + 0.3 * (len(so["cadena"]) - 1))
             if so.get("al_inicio"): fin = -0.12
             else:
                 if so.get("tras"): _, j = anclar(pal, so["tras"], j)
@@ -183,6 +185,22 @@ def armar(video, elegida, medios):
         huecos = []
         for so in sonidos:
             a0 = t + off + so["c"]; t0 = a0 + 0.15; t1 = a0 + so["h"] - 0.1; fade = 0.3
+            if so.get("cadena"):
+                pos = a0 + PAD_SON; ant = t0
+                for n_, e in enumerate(so["cadena"]):
+                    fin_ = t1 if n_ == len(so["cadena"]) - 1 else pos + e["dur"] + 0.15
+                    if e.get("tictac"): x = tictac(e["dur"]) * min(1.0, rms_voz / 0.1)
+                    else:
+                        x = audio_clip(os.path.join(medios, "archivo", e["clip"] + ".mp4"), e["desde"], e["dur"])
+                        x = x * (rms_voz * 0.9 / (float(np.sqrt(np.mean(x ** 2))) or 1.0)) * 10 ** (e.get("ganancia_db", 0) / 20)
+                    k = int((pos - t) * SR); pista[k:k + len(x)] += x[:len(pista) - k]
+                    v_ = dict(e.get("vista") or dict(tipo="A", clip=e["clip"], desde=max(0.0, e["desde"] - (pos - ant))))
+                    if v_["tipo"] != "A": v_.update({q: z for q, z in movimiento(v_).items() if q not in v_})
+                    v_.update({q: e[q] for q in ("quiz", "resuelta", "quiz_fijo", "con_opciones", "rotulo", "recorte", "marco", "cy", "caja") if q in e})
+                    if e.get("tictac"): v_.update(cuenta=e["dur"], cuenta_t0=pos)
+                    huecos.append((ant, fin_, dict(v_, t0=ant, t1=fin_, fade=0.0 if e.get("corte_seco") else 0.25, sonido=True)))
+                    ant = fin_; pos += e["dur"] + 0.3
+                continue
             ini = max(0.0, so["desde"] - (PAD_SON - 0.15 + fade))
             x = audio_clip(os.path.join(medios, "archivo", so["clip"] + ".mp4"), so["desde"], so["dur"])
             rms = float(np.sqrt(np.mean(x ** 2))) or 1.0
