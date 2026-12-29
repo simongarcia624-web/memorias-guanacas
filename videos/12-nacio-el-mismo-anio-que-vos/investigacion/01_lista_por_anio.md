@@ -41,3 +41,16 @@ Leído solo en resultados de búsqueda: abrir cada fuente antes del guion.
 | 1969 | "Camino de hormigas", Los Lovers, gana el Festival de la Canción Juvenil, III Feria Internacional | ecumenico.org (Pineda 2023; O. García 2022) | alta |
 | 1970 | "Miss ADOC" (Scribd); Los Apaches y Los Juniors | | baja/media |
 | 1971 | Iglesia El Rosario terminada (junio), sin columnas; obra desde 1964 | elsalvador.com 1093085; centrohistorico.gob.sv | alta |
+
+## Tercera pasada (28/12/2026)
+| Año | Qué nació | Fuente | Confianza |
+|---|---|---|---|
+| 1961 | Lápices Facela, planta en el Boulevard del Ejército (LinkedIn dice 1962) | facela.com/pages/acerca-de-nosotros | alta |
+| 1963 | Estadio Quiteño de Santa Ana, 3/2/1963, primero "Estadio Santaneco"; lleva el nombre del portero que murió jugando ahí | es.wikipedia; historico.elsalvador.com 264855 | alta |
+| 1964 | Jet: Pan American vuelo 503, Boeing 707, 28/4, 2:55 pm | elsalvador.com ?p=1255340 | alta |
+| 1967 | Cine Libertad: concierto inaugural de Pablo Casals (El Pesebre), 2.400 butacas; dañado en 1986; DEMOLIDO en 2024 y rehecho; reabrió 17/12/2026 con IMAX. OJO: "El Pulgoso" era el cine Popular ANTERIOR, no el Libertad | elsalvador.com 1309767 | alta |
+| 1970 | Chocolate Popeye, de Delicia S.A. (empresa 1970-2005) | elsalvador.com 773627/2020 | media |
+| 1970/71 | Fuente Luminosa: hecha en 1970, inaugurada en febrero de 1971; Benjamín Saúl; chorros de 10 m y luces de colores; hoy apagada | elsalvador.com 1239542 | alta |
+| 1971 | Metrocentro 25/10/1971 (Wikipedia: 23/3) | El Mundo 25/10/2026 | alta |
+| ~1969 | Bulevar de los Héroes: nombre por la guerra de 1969; falta año | varias | media |
+Pistas: logoselsalvador.com (archivo de marcas con año), eltarget.com anuncios de 1960.
