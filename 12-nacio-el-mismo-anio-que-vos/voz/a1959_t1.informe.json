@@ -1,0 +1,32 @@
+{
+ "a1959_t1": {
+  "segundos": 60.0,
+  "diferencias": [
+   [
+    "replace",
+    "mil novecientos cincuenta y nueve si sos",
+    "sisot"
+   ],
+   [
+    "replace",
+    "acera",
+    "cera"
+   ],
+   [
+    "replace",
+    "charlé",
+    "charle"
+   ],
+   [
+    "delete",
+    "veinticinco",
+    ""
+   ],
+   [
+    "replace",
+    "palaviccini",
+    "palavicini"
+   ]
+  ]
+ }
+}
