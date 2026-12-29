@@ -1,0 +1,22 @@
+{
+ "a1956_t1": {
+  "segundos": 45.8,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos cincuenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ]
+  ]
+ }
+}
