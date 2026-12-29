@@ -960,7 +960,7 @@
      "tipo": "A",
      "clip": "a61_napoles_2007",
      "frase": "El café venía",
-     "desde": 57.1,
+     "desde": 54.95,
      "recorte": [
       0.03,
       0.02,
@@ -2494,7 +2494,9 @@
      "tipo": "A",
      "clip": "a74_hardees_70s",
      "frase": "La familia Salume",
-     "desde": 26.6
+     "desde": 26.6,
+     "rotulo": "Comercial de Hardee's, Estados Unidos, años 70",
+     "marco": true
     },
     {
      "tipo": "F",
