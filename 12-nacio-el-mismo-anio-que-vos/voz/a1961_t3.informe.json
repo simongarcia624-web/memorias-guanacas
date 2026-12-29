@@ -1,0 +1,52 @@
+{
+ "a1961_t3": {
+  "segundos": 50.4,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y uno",
+    ""
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "replace",
+    "bella nápoles",
+    "bellanápolis"
+   ],
+   [
+    "delete",
+    "cuarta",
+    ""
+   ],
+   [
+    "replace",
+    "hay",
+    "ay"
+   ],
+   [
+    "replace",
+    "cea",
+    "sea"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "tenías vos",
+    "tenía voz"
+   ]
+  ]
+ }
+}
