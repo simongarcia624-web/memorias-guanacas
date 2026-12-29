@@ -1,0 +1,57 @@
+{
+ "a1958_t1": {
+  "segundos": 57.5,
+  "diferencias": [
+   [
+    "replace",
+    "mil novecientos cincuenta y ocho este",
+    "adesheste"
+   ],
+   [
+    "replace",
+    "siete",
+    "fendimizsiete"
+   ],
+   [
+    "delete",
+    "la",
+    ""
+   ],
+   [
+    "delete",
+    "dieciséis",
+    ""
+   ],
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "suyo",
+    "yo"
+   ],
+   [
+    "replace",
+    "el",
+    "la"
+   ],
+   [
+    "replace",
+    "fas",
+    "faz"
+   ]
+  ]
+ }
+}
