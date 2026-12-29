@@ -47,15 +47,9 @@
     },
     {
      "tipo": "A",
-     "clip": "a61_napoles_2007",
+     "clip": "a61_napoles_adentro",
      "frase": "y un café",
-     "desde": 58.5,
-     "recorte": [
-      0.02,
-      0.0,
-      0.84,
-      1
-     ]
+     "desde": 12
     },
     {
      "tipo": "F",
@@ -131,7 +125,7 @@
      "tipo": "A",
      "clip": "a64_ilopango_torre_aerea",
      "frase": "y si todavía",
-     "desde": 40.5,
+     "desde": 38.2,
      "recorte": [
       0.01,
       0.0,
@@ -181,10 +175,10 @@
      "prompt": "ESTA FOTO ES EN UNA COCINA: año 1955, mesa de madera con mantel de cuadros, canasta con pan dulce salvadoreño recién hecho, semitas y salpores, junto a una taza de café humeante y un biberón de vidrio. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
     },
     {
-     "tipo": "A",
-     "clip": "a55_eduvigis_hoy",
+     "tipo": "F",
+     "img": "a55_retrato",
      "frase": "Ernestina Castro era",
-     "desde": 29.6,
+     "mov": "push",
      "rotulo": "Ernestina Castro, fundadora de Santa Eduvigis"
     },
     {
@@ -215,7 +209,7 @@
      "tipo": "A",
      "clip": "a55_eduvigis_historia",
      "frase": "nació su panadería",
-     "desde": 14,
+     "desde": 15.2,
      "recorte": [
       0,
       0,
@@ -258,9 +252,15 @@
     },
     {
      "tipo": "A",
-     "clip": "a55_eduvigis_hoy",
+     "clip": "a55_eduvigis_historia",
      "frase": "Y la panadería sigue",
-     "desde": 55
+     "desde": 19.4,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ]
     },
     {
      "tipo": "A",
@@ -447,7 +447,7 @@
      "tipo": "A",
      "clip": "a57_izalco_desde_hotel",
      "frase": "con los ventanales",
-     "desde": 24.5,
+     "desde": 4.6,
      "recorte": [
       0.01,
       0.0,
@@ -477,22 +477,16 @@
      "marco": true
     },
     {
-     "tipo": "A",
-     "clip": "a57_izalco_desde_hotel",
+     "tipo": "F",
+     "img": "a58_22",
      "frase": "Miraron para el",
-     "desde": 29,
-     "recorte": [
-      0.01,
-      0.0,
-      0.99,
-      0.86
-     ]
+     "mov": "lento"
     },
     {
      "tipo": "A",
      "clip": "a57_izalco_desde_hotel",
      "frase": "y el Izalco",
-     "desde": 33.5,
+     "desde": 34,
      "recorte": [
       0.01,
       0.0,
@@ -514,14 +508,14 @@
     },
     {
      "tipo": "A",
-     "clip": "a57_izalco_desde_hotel",
+     "clip": "a57_izalco_1958_color",
      "frase": "y decía que",
-     "desde": 46,
+     "desde": 54,
      "recorte": [
-      0.01,
-      0.0,
-      0.99,
-      0.86
+      0,
+      0,
+      1,
+      0.88
      ]
     },
     {
@@ -536,7 +530,7 @@
      "tipo": "A",
      "clip": "a57_izalco_desde_hotel",
      "frase": "Y se volvió",
-     "desde": 34,
+     "desde": 37,
      "recorte": [
       0.01,
       0.0,
@@ -572,6 +566,8 @@
      "desde": 12.6,
      "dur": 8.6,
      "rotulo": "\"De repente se apagó\" · Película de Esso, años 60",
+     "video": "a57_izalco_desde_hotel",
+     "video_desde": 24.4,
      "recorte": [
       0.01,
       0.0,
@@ -623,7 +619,15 @@
      "img": "a58_05",
      "frase": "Todavía faltaba",
      "mov": "lento",
-     "rotulo": "El Mágico, con el FAS"
+     "rotulo": "El Mágico, con el FAS",
+     "c0": [
+      0.5,
+      0.22
+     ],
+     "c1": [
+      0.5,
+      0.26
+     ]
     },
     {
      "tipo": "E",
@@ -644,8 +648,16 @@
      "tipo": "F",
      "img": "a58_19",
      "frase": "Ese equipo es",
-     "mov": "push",
-     "rotulo": "Alianza Fútbol Club, años 60"
+     "mov": "lento",
+     "rotulo": "Alianza Fútbol Club, años 60",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.45
+     ]
     },
     {
      "tipo": "A",
@@ -686,7 +698,15 @@
      "img": "a58_04",
      "frase": "Lo suyo no",
      "mov": "lento",
-     "rotulo": "Llegada al FAS, 1977"
+     "rotulo": "Llegada al FAS, 1977",
+     "c0": [
+      0.5,
+      0.1
+     ],
+     "c1": [
+      0.5,
+      0.2
+     ]
     },
     {
      "tipo": "A",
@@ -696,16 +716,20 @@
      "recorte": [
       0,
       0.1,
-      0.87,
-      1
+      0.8,
+      0.92
      ]
     },
     {
      "tipo": "F",
      "img": "a58_08",
      "frase": "ya no importaba",
-     "mov": "push",
-     "rotulo": "La Selecta, 1982"
+     "mov": "lento",
+     "rotulo": "La Selecta, 1982",
+     "z": [
+      1.0,
+      1.03
+     ]
     }
    ],
    "sonidos": [
@@ -718,8 +742,8 @@
      "recorte": [
       0,
       0.1,
-      0.87,
-      1
+      0.8,
+      0.92
      ]
     }
    ],
@@ -835,7 +859,11 @@
      "img": "a59_10",
      "frase": "y por la pandemia",
      "mov": "lento",
-     "rotulo": "Reina de 1971"
+     "rotulo": "Reina de 1971",
+     "z": [
+      1.0,
+      1.03
+     ]
     },
     {
      "tipo": "F",
@@ -980,12 +1008,12 @@
      "tipo": "A",
      "clip": "a61_napoles_2007",
      "frase": "El café venía",
-     "desde": 57.5,
+     "desde": 60.8,
      "recorte": [
-      0.02,
       0.0,
-      0.84,
-      1
+      0.0,
+      0.6,
+      0.62
      ],
      "rotulo": "Café Bella Nápoles, 2007"
     },
@@ -1001,10 +1029,10 @@
      "frase": "En la puerta",
      "desde": 112.5,
      "recorte": [
+      0.03,
       0.02,
-      0.0,
       0.84,
-      1
+      0.97
      ]
     },
     {
@@ -1021,10 +1049,10 @@
      "frase": "Pero no era",
      "desde": 95,
      "recorte": [
+      0.03,
       0.02,
-      0.0,
       0.84,
-      1
+      0.97
      ]
     },
     {
@@ -1033,22 +1061,22 @@
      "frase": "Era un café",
      "desde": 119,
      "recorte": [
+      0.03,
       0.02,
-      0.0,
       0.84,
-      1
+      0.97
      ]
     },
     {
      "tipo": "A",
      "clip": "a61_napoles_2007",
      "frase": "Doña Marta estuvo",
-     "desde": 29.5,
+     "desde": 74.5,
      "recorte": [
+      0.03,
       0.02,
-      0.0,
       0.84,
-      1
+      0.97
      ]
     },
     {
@@ -1075,10 +1103,10 @@
      "frase": "los mismos que",
      "desde": 137,
      "recorte": [
+      0.03,
       0.02,
-      0.0,
       0.84,
-      1
+      0.97
      ]
     }
    ],
@@ -1163,8 +1191,7 @@
      "tipo": "F",
      "img": "a62_05",
      "frase": "Unos años después",
-     "mov": "push",
-     "rotulo": "La plancha, 1982"
+     "mov": "push"
     },
     {
      "tipo": "A",
@@ -1237,7 +1264,8 @@
      "tipo": "A",
      "clip": "a63_quiteno_fotos",
      "frase": "Ese nombre costó",
-     "desde": 50.5
+     "desde": 50.5,
+     "cy": 0.25
     },
     {
      "tipo": "A",
@@ -1255,14 +1283,16 @@
      "tipo": "A",
      "clip": "a63_quiteno_fotos_b",
      "frase": "En una jugada",
-     "desde": 72.5
+     "desde": 72.5,
+     "cy": 0.25
     },
     {
      "tipo": "A",
      "clip": "a63_quiteno_fotos_b",
      "frase": "y cayó frente",
      "desde": 14,
-     "rotulo": "13 de diciembre de 1964"
+     "rotulo": "13 de diciembre de 1964",
+     "cy": 0.0
     },
     {
      "tipo": "A",
@@ -1275,13 +1305,15 @@
      "clip": "a63_quiteno_fotos",
      "frase": "Era Óscar Alberto",
      "desde": 24.2,
-     "rotulo": "Óscar Alberto Quiteño, portero del FAS"
+     "rotulo": "Óscar Alberto Quiteño, portero del FAS",
+     "cy": 0.0
     },
     {
      "tipo": "A",
      "clip": "a63_quiteno_fotos",
      "frase": "le pusieron su",
-     "desde": 9
+     "desde": 9,
+     "cy": 0.25
     },
     {
      "tipo": "A",
@@ -1409,16 +1441,11 @@
      "rotulo": "El jet, sobre el túnel del Bulevar del Ejército"
     },
     {
-     "tipo": "A",
-     "clip": "a64_ilopango_70s",
+     "tipo": "F",
+     "img": "a64_panam",
      "frase": "En la terminal",
-     "desde": 0.6,
-     "recorte": [
-      0.02,
-      0.17,
-      0.98,
-      0.78
-     ]
+     "mov": "push",
+     "rotulo": "Ilopango, años 70"
     },
     {
      "tipo": "A",
@@ -1509,9 +1536,15 @@
     },
     {
      "tipo": "A",
-     "clip": "g6_postales_60_70",
+     "clip": "a65_edificios_modernos",
      "frase": "Los hoteles no",
-     "desde": 24.5,
+     "desde": 64.5,
+     "recorte": [
+      0.01,
+      0.0,
+      0.99,
+      0.86
+     ],
      "rotulo": "San Salvador, años 60"
     },
     {
@@ -1697,11 +1730,17 @@
    "texto_voz": "Mil novecientos sesenta y siete. Al Apolo le duró un año el gusto de ser el nuevo.\n\nEl tres de noviembre, frente a la plaza Libertad, abrió uno que se anunciaba como el más grande de Centroamérica: más de dos mil cuatrocientas butacas. Y no lo estrenó una película. Lo estrenó Pablo Casáls, el músico más famoso del mundo con un chelo, que tenía noventa años.\n\nEn el anuncio de ese día estaba la primera película, una de Mat Jelm, y los precios: balcón, cinco colones; preferencia, tres; luneta, dos.\n\nEl terremoto del 86 lo dañó, y se quedó abandonado por décadas.\n\nY el diecisiete de diciembre de 2026 volvió a abrir. El edificio es nuevo, pero está en la misma esquina. Si naciste en el 67, tu cine acaba de volver a nacer.",
    "tomas": [
     {
-     "tipo": "F",
-     "img": "a67_07",
+     "tipo": "A",
+     "clip": "a67_libertad_antes",
      "frase": "Al Apolo le",
-     "mov": "push",
-     "rotulo": "Cine Libertad, 1967"
+     "desde": 60.2,
+     "recorte": [
+      0.12,
+      0.0,
+      1,
+      1
+     ],
+     "rotulo": "Cine Libertad"
     },
     {
      "tipo": "F",
@@ -1765,10 +1804,10 @@
      "desde": 95
     },
     {
-     "tipo": "A",
-     "clip": "a67_libertad_reabre",
+     "tipo": "F",
+     "img": "a67_noche",
      "frase": "volvió a abrir",
-     "desde": 0.8,
+     "mov": "push",
      "rotulo": "Cine Libertad, diciembre de 2026"
     },
     {
@@ -1785,7 +1824,7 @@
     }
    ],
    "sonidos": [],
-   "placa_img": "a67_07"
+   "placa_img": "a67_03"
   },
   {
    "id": "a1968",
@@ -2175,10 +2214,10 @@
      "prefijo": "X"
     },
     {
-     "tipo": "A",
-     "clip": "a71_fuente_luminosa_postal",
+     "tipo": "F",
+     "img": "a71_postal",
      "frase": "y si tu papá",
-     "desde": 21.5
+     "mov": "lento"
     },
     {
      "tipo": "F",
@@ -2367,16 +2406,16 @@
      "prefijo": "X"
     },
     {
-     "tipo": "A",
-     "clip": "a73_pizza_boom",
-     "frase": "Ese año abrió",
-     "desde": 0.3
-    },
-    {
      "tipo": "F",
      "img": "a73_06c",
+     "frase": "Ese año abrió",
+     "mov": "baja"
+    },
+    {
+     "tipo": "A",
+     "clip": "a73_pizza_boom",
      "frase": "la que se",
-     "mov": "push"
+     "desde": 27.5
     },
     {
      "tipo": "A",
@@ -2387,10 +2426,15 @@
      "marco": true
     },
     {
-     "tipo": "F",
-     "img": "a73_04m",
+     "tipo": "A",
+     "clip": "v_a73_04c",
      "frase": "La especial se",
-     "mov": "lento"
+     "desde": 4,
+     "marco": true,
+     "precio": [
+      "6 colones",
+      "Mister Pizza · menú antiguo"
+     ]
     },
     {
      "tipo": "A",
@@ -2399,16 +2443,20 @@
      "desde": 19
     },
     {
-     "tipo": "F",
-     "img": "a73_04t",
+     "tipo": "A",
+     "clip": "v_a73_04c",
      "frase": "El tamaño normal",
-     "mov": "lento"
+     "desde": 2,
+     "rotulo": "\"Normal: para comilón o para 2 personas\"",
+     "marco": true
     },
     {
-     "tipo": "F",
-     "img": "a73_04b",
+     "tipo": "A",
+     "clip": "v_a73_04c",
      "frase": "Y al final",
-     "mov": "lento"
+     "desde": 6,
+     "rotulo": "\"Sólo servimos bebidas con pizza\"",
+     "marco": true
     },
     {
      "tipo": "F",
@@ -2484,7 +2532,7 @@
      "tipo": "A",
      "clip": "g7_fotos_san_salvador_70s",
      "frase": "y en la calle",
-     "desde": 18,
+     "desde": 11.5,
      "rotulo": "San Salvador, años 70"
     },
     {
@@ -2518,10 +2566,22 @@
      "rotulo": "Biggest"
     },
     {
-     "tipo": "A",
-     "clip": "a74_biggest_retro",
+     "tipo": "F",
+     "img": "a74_10",
      "frase": "El rótulo cambió",
-     "desde": 7.5
+     "mov": "push",
+     "c0": [
+      0.35,
+      0.5
+     ],
+     "c1": [
+      0.3,
+      0.5
+     ],
+     "z": [
+      1.2,
+      1.36
+     ]
     },
     {
      "tipo": "E",
@@ -2565,9 +2625,10 @@
     },
     {
      "tipo": "A",
-     "clip": "g7_fotos_san_salvador_70s",
+     "clip": "g6_postales_60_70",
      "frase": "En el centro",
-     "desde": 24
+     "desde": 58.5,
+     "rotulo": "Centro de San Salvador"
     },
     {
      "tipo": "E",
@@ -2626,7 +2687,13 @@
      "tipo": "A",
      "clip": "a75_bonanza",
      "frase": "Hay antojos que",
-     "desde": 35.5
+     "desde": 19,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.85
+     ]
     }
    ],
    "sonidos": [
@@ -2676,9 +2743,17 @@
     },
     {
      "tipo": "F",
-     "img": "a67_07",
+     "img": "a66_04",
      "frase": "los dos cines",
-     "mov": "lento"
+     "mov": "lento",
+     "c0": [
+      0.6,
+      0.5
+     ],
+     "c1": [
+      0.6,
+      0.5
+     ]
     },
     {
      "tipo": "A",
@@ -2699,17 +2774,17 @@
      "frase": "Unos ya cerraron",
      "desde": 99,
      "recorte": [
+      0.03,
       0.02,
-      0.0,
       0.84,
-      1
+      0.97
      ]
     },
     {
-     "tipo": "A",
-     "clip": "a67_libertad_reabre",
+     "tipo": "F",
+     "img": "a67_noche",
      "frase": "Otros se cayeron",
-     "desde": 0.8
+     "mov": "lento"
     },
     {
      "tipo": "A",
