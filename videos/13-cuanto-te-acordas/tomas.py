@@ -6,7 +6,7 @@ Z1 = [1, 1]
 DEF = dict(   # recortes que sacan marcas y agregados
     c2_jingle=dict(recorte=[0.145, 0, 0.855, 0.79], cy=0.3), c2_familias1=dict(recorte=[0.145, 0, 0.845, 0.79], cy=0.3), c2_familias2=dict(recorte=[0.145, 0, 0.845, 0.79], cy=0.3), c2_familias3=dict(recorte=[0.145, 0, 0.845, 0.79], cy=0.3),
     milagrosa_santa=dict(recorte=[0.035, 0.035, 1, 1], cy=0.5), kola84=dict(marco=True), ap_ventanas=dict(cy=0.2), bus80_calle=dict(recorte=[0.13, 0, 0.85, 1]), bus80_puerta=dict(recorte=[0.13, 0, 0.85, 0.86]), bus80_techo=dict(recorte=[0.13, 0, 0.85, 1]),
-    bus80_usulutan=dict(recorte=[0.035, 0, 0.79, 0.6], cy=0.0), yugo_abril=dict(recorte=[0.12, 0.12, 0.94, 0.88]), yugo_agosto=dict(recorte=[0, 0.13, 1, 1], cy=0.0), antel89=dict(recorte=[0, 0, 1, 0.76], cy=0.0), g3_70s_calles_gente=dict(recorte=[0.03, 0.12, 0.97, 0.86]), g4_70s_fiesta_mercado=dict(recorte=[0.03, 0.12, 0.97, 0.86]),
+    bus80_usulutan=dict(recorte=[0.035, 0, 0.79, 0.6], cy=0.0), yugo_abril=dict(recorte=[0.115, 0.12, 0.9, 0.92], cy=0.3), yugo_agosto=dict(recorte=[0, 0.14, 1, 0.95], cy=1.0), antel89=dict(recorte=[0, 0, 1, 0.76], cy=0.0), g3_70s_calles_gente=dict(recorte=[0.03, 0.12, 0.97, 0.86]), g4_70s_fiesta_mercado=dict(recorte=[0.03, 0.12, 0.97, 0.86]),
     m82_hun_a=dict(recorte=[0.04, 0.08, 0.96, 0.88]), kismet_discos=dict(cy=1.0), c6_1973=dict(recorte=[0.14, 0, 0.865, 0.85], cy=0.4), h01_todo_queda=dict(recorte=[0.1333, 0.1389, 0.8542, 0.8593]),
     h03_aniceto=dict(marco=True), v_ss70b=dict(recorte=[0.07, 0, 0.95, 1]), t29_pilsener=dict(marco=True), t30_cherito=dict(recorte=[0, 0, 1, 0.71], cy=0.0))
 def A(clip, frase=None, desde=0, **k): return {**DEF.get(clip, {}), 'tipo': 'A', 'clip': clip, 'frase': frase, 'desde': desde, **k}
@@ -109,9 +109,9 @@ P(18, '«Yo de Lido…»', '…no me olvido', [A('t18_lido_galletas', None, 4.5,
   [F('s_lido', 'No me olvido', z=[1, 1.04]), E('i_pastel_cumple', 'Y nadie se olvidó'), A('v_calle2', 'A nosotros nos', 0)])
 P(19, '¿Quién metió el uno?', 'El Pelé Zapata', [A('m82_hun_a', None, 6, rotulo='Elche, 15 de junio de 1982'), A('m82_hun_a', 'Perdimos', 26)], 'Quién metió el uno', [('tictac', A('m82_hun_a', None, 118)), ('resp', 'm82_gol_zapata', 0.6, 11.5)],
   [A('m82_gol_zapata', 'Luis Ramírez', 11.8), A('m82_hun_a', 'Hay quien dice', 40), E('i_gol_familia', 'Pero el que gritó')], dur=2.5)
-P(20, '¿Qué había que abrir para ganarse el carro?', 'Un candado', [A('yugo_abril', None, 21, rotulo='Domingo para Todos, 30 de abril de 1989'), A('yugo_agosto', 'Qué había que abrir', 28.5)], 'caja fuerte', [('tictac', A('yugo_agosto', None, 38))],
+P(20, '¿Qué había que abrir para ganarse el carro?', 'Un candado', [A('yugo_abril', None, 17.5, rotulo='Domingo para Todos, 30 de abril de 1989')], 'caja fuerte', [('tictac', A('yugo_agosto', None, 60))],
   [A('yugo_abril', 'Un candado', 33.2), A('yugo_abril', 'Ese domingo lo abrió', 77, recorte=[0.06, 0.13, 0.96, 0.97], cy=1.0), A('yugo_abril', 'Le entregaron', 168)], ['Una puerta', 'Un candado', 'Una caja fuerte'], 1, 'una puerta',
-  final=[dict(despues='le preguntaron la edad', clip='yugo_abril', desde=178.3, dur=2.3, rotulo='30 de abril de 1989')])
+  final=[dict(despues='le preguntaron la edad', clip='yugo_abril', desde=178.3, dur=2.3, recorte=[0.115, 0.12, 0.9, 0.92], cy=0.3, rotulo='30 de abril de 1989')])
 T['z_corte20'] = [A('tqef_risa', None, 0, quiz=cartel('¿Cuántas llevás?', 'de 20')), E('i_radio_cocina', 'Ahora vienen')]
 
 # ---------- Ronda 3 ----------

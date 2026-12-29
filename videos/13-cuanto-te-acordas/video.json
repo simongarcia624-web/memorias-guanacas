@@ -2222,15 +2222,16 @@
    "tomas": [
     {
      "recorte": [
+      0.115,
       0.12,
-      0.12,
-      0.94,
-      0.88
+      0.9,
+      0.92
      ],
+     "cy": 0.3,
      "tipo": "A",
      "clip": "yugo_abril",
      "frase": null,
-     "desde": 21,
+     "desde": 17.5,
      "rotulo": "Domingo para Todos, 30 de abril de 1989",
      "quiz": {
       "n": 20,
@@ -2243,42 +2244,17 @@
        "Una caja fuerte"
       ],
       "correcta": 1
-     }
-    },
-    {
-     "recorte": [
-      0,
-      0.13,
-      1,
-      1
-     ],
-     "cy": 0.0,
-     "tipo": "A",
-     "clip": "yugo_agosto",
-     "frase": "Qué había que abrir",
-     "desde": 28.5,
-     "quiz": {
-      "n": 20,
-      "total": 30,
-      "pregunta": "¿Qué había que abrir para ganarse el carro?",
-      "respuesta": "Un candado",
-      "opciones": [
-       "Una puerta",
-       "Un candado",
-       "Una caja fuerte"
-      ],
-      "correcta": 1
      },
-     "quiz_fijo": true,
      "opc_frase": "una puerta"
     },
     {
      "recorte": [
+      0.115,
       0.12,
-      0.12,
-      0.94,
-      0.88
+      0.9,
+      0.92
      ],
+     "cy": 0.3,
      "tipo": "A",
      "clip": "yugo_abril",
      "frase": "Un candado",
@@ -2305,19 +2281,20 @@
       0.96,
       0.97
      ],
+     "cy": 1.0,
      "tipo": "A",
      "clip": "yugo_abril",
      "frase": "Ese domingo lo abrió",
-     "desde": 77,
-     "cy": 1.0
+     "desde": 77
     },
     {
      "recorte": [
+      0.115,
       0.12,
-      0.12,
-      0.94,
-      0.88
+      0.9,
+      0.92
      ],
+     "cy": 0.3,
      "tipo": "A",
      "clip": "yugo_abril",
      "frase": "Le entregaron",
@@ -2334,14 +2311,14 @@
        "vista": {
         "recorte": [
          0,
-         0.13,
+         0.14,
          1,
-         1
+         0.95
         ],
-        "cy": 0.0,
+        "cy": 1.0,
         "tipo": "A",
         "clip": "yugo_agosto",
-        "desde": 38
+        "desde": 60
        },
        "quiz": {
         "n": 20,
@@ -2365,6 +2342,13 @@
      "clip": "yugo_abril",
      "desde": 178.3,
      "dur": 2.3,
+     "recorte": [
+      0.115,
+      0.12,
+      0.9,
+      0.92
+     ],
+     "cy": 0.3,
      "rotulo": "30 de abril de 1989"
     }
    ]
@@ -3821,10 +3805,5 @@
     }
    ]
   }
- ],
- "prueba": [
-  "00_intro",
-  "q01",
-  "q05"
  ]
 }
