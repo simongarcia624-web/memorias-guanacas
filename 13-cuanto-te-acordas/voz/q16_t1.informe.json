@@ -1,0 +1,17 @@
+{
+ "q16_t1": {
+  "segundos": 14.0,
+  "diferencias": [
+   [
+    "delete",
+    "un",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "es"
+   ]
+  ]
+ }
+}
