@@ -1,0 +1,37 @@
+{
+ "a1969_t1": {
+  "segundos": 46.3,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y nueve",
+    ""
+   ],
+   [
+    "replace",
+    "lóvers",
+    "lovers"
+   ],
+   [
+    "delete",
+    "cuarenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "ha",
+    ""
+   ],
+   [
+    "replace",
+    "crespo",
+    "crees por"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ }
+}
