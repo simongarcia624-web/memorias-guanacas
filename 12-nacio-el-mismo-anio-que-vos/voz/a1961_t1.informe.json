@@ -1,0 +1,57 @@
+{
+ "a1961_t1": {
+  "segundos": 51.1,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y uno",
+    ""
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "replace",
+    "vajilla",
+    "bajía"
+   ],
+   [
+    "replace",
+    "amarilla",
+    "amariga"
+   ],
+   [
+    "replace",
+    "hay",
+    "ay"
+   ],
+   [
+    "replace",
+    "cea",
+    "sea"
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "tenías",
+    "tenía"
+   ]
+  ]
+ }
+}
