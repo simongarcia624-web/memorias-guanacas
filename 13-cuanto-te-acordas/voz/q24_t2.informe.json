@@ -1,0 +1,32 @@
+{
+ "q24_t2": {
+  "segundos": 25.9,
+  "diferencias": [
+   [
+    "replace",
+    "adoc",
+    "a doc"
+   ],
+   [
+    "replace",
+    "pusieron",
+    "pusiera un"
+   ],
+   [
+    "replace",
+    "be",
+    "b"
+   ],
+   [
+    "replace",
+    "ce",
+    "c"
+   ],
+   [
+    "replace",
+    "porque ese",
+    "por qué hace"
+   ]
+  ]
+ }
+}
