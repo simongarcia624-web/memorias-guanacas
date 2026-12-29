@@ -1,0 +1,42 @@
+{
+ "a1964_t4": {
+  "segundos": 54.3,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos sesenta y cuatro",
+    ""
+   ],
+   [
+    "delete",
+    "veintisiete",
+    ""
+   ],
+   [
+    "delete",
+    "dos cincuenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "pan américan",
+    "panamerican"
+   ],
+   [
+    "delete",
+    "cinco mil",
+    ""
+   ],
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "bulevar",
+    "boulevard"
+   ]
+  ]
+ }
+}
