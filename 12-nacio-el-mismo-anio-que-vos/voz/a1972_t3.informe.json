@@ -1,0 +1,42 @@
+{
+ "a1972_t3": {
+  "segundos": 51.0,
+  "diferencias": [
+   [
+    "delete",
+    "mil novecientos setenta y dos",
+    ""
+   ],
+   [
+    "replace",
+    "andá",
+    "anda"
+   ],
+   [
+    "replace",
+    "quedaba",
+    "que daba"
+   ],
+   [
+    "replace",
+    "café alrededor",
+    "al rededor"
+   ],
+   [
+    "replace",
+    "yort",
+    "york"
+   ],
+   [
+    "delete",
+    "pequeñito en abrió el primer taller y enseñó a pintar a los vecinos primero en semillas después en madera años después le preguntaron por qué la palma era tan importante",
+    ""
+   ],
+   [
+    "replace",
+    "nació en",
+    "nacían"
+   ]
+  ]
+ }
+}
