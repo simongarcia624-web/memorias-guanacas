@@ -5,7 +5,7 @@ on:
     paths: ["pedidos/archivo-*.json"]
   workflow_dispatch:
 concurrency:
-  group: archivo
+  group: archivo-${{ github.run_id }}   # cada pedido corre aparte
   cancel-in-progress: false
 permissions:
   contents: write
@@ -19,13 +19,16 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U yt-dlp requests pillow google-auth opencv-python-headless numpy
       - name: Procesar pedidos
         run: |
-          for P in pedidos/archivo-*.json; do
+          L=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'pedidos/archivo-*.json'); [ -n "$L" ] || L=$(ls pedidos/archivo-*.json)
+          for P in $L; do
             [ -f "$P" ] || continue
             VIDEO=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['video'])" "$P")
             rm -rf medios; bash herramientas/ci/medios_bajar.sh "$VIDEO" archivo

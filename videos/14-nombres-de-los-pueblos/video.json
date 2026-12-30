@@ -25,7 +25,13 @@
      "tipo": "A",
      "clip": "la80_calle",
      "frase": "en Los Ángeles",
-     "desde": 2,
+     "desde": 10.5,
+     "recorte": [
+      0.13,
+      0.13,
+      0.87,
+      0.87
+     ],
      "rotulo": "Los Ángeles, años 80"
     },
     {
@@ -56,7 +62,13 @@
      "tipo": "A",
      "clip": "la80_caminan",
      "frase": "Toda la vida",
-     "desde": 2
+     "desde": 1.7,
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      0.74
+     ]
     },
     {
      "tipo": "E",
@@ -105,43 +117,73 @@
      "tipo": "A",
      "clip": "ap_bus_tecla",
      "frase": "y la gente",
-     "desde": 1
+     "desde": 6.8,
+     "recorte": [
+      0.13,
+      0.04,
+      0.87,
+      0.78
+     ]
     },
     {
      "tipo": "A",
      "clip": "bus80_usulutan",
      "frase": "Vamos a pasar",
-     "desde": 1
+     "desde": 3.2,
+     "recorte": [
+      0.02,
+      0.2,
+      0.82,
+      1
+     ]
     },
     {
      "tipo": "A",
      "clip": "bus80_techo",
      "frase": "Y en el",
-     "desde": 1
+     "desde": 16.6,
+     "recorte": [
+      0.14,
+      0.05,
+      0.86,
+      0.77
+     ]
     },
     {
      "tipo": "A",
      "clip": "h70_mercado",
      "frase": "bien cortas",
-     "desde": 2
+     "desde": 10.6,
+     "recorte": [
+      0.15,
+      0.13,
+      0.85,
+      0.83
+     ]
     },
     {
      "tipo": "A",
      "clip": "g4_70s_fiesta_mercado",
      "frase": "Con esas tres",
-     "desde": 20,
+     "desde": 74,
      "recorte": [
-      0.03,
-      0.12,
-      0.97,
-      0.86
+      0.15,
+      0.13,
+      0.85,
+      0.83
      ]
     },
     {
      "tipo": "A",
      "clip": "v_sonrisa",
      "frase": "Tal vez",
-     "desde": 0.5
+     "desde": 0.5,
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      0.74
+     ]
     }
    ],
    "sonidos": []
@@ -273,7 +315,7 @@
      "tipo": "A",
      "clip": "c20_cojute_2004_b",
      "frase": "Tepeque cerro",
-     "desde": 7.6,
+     "desde": 7,
      "recorte": [
       0,
       0.14,
@@ -302,12 +344,12 @@
      "tipo": "A",
      "clip": "g_1946_coatepeque",
      "frase": "Coatepeque",
-     "desde": 26,
+     "desde": 35,
      "recorte": [
-      0.12,
+      0.13,
       0.05,
-      0.88,
-      0.81
+      0.87,
+      0.79
      ],
      "rotulo": "Lago de Coatepeque, 1946",
      "pieza": [
@@ -332,10 +374,10 @@
    ],
    "sonidos": [
     {
-     "despues": "veinte Cojutepeque",
+     "despues": "Cojutepeque",
      "clip": "c20_adentro_cancion",
-     "desde": 20,
-     "dur": 6,
+     "desde": 49.45,
+     "dur": 4.95,
      "rotulo": "\"Adentro Cojutepeque\", Paquito Palaviccini, 1942",
      "video": "c20_cojute_2004_a",
      "video_desde": 13.6,
