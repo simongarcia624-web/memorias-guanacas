@@ -34,7 +34,15 @@ EPOCA_AFUERA = (
     "de diario limpia y variada de la época, sin poses, sin mirar a cámara. La escena ocurre EXACTAMENTE en el lugar que se describe; no "
     "agregar casas, cocinas ni salas si no se piden. Sin texto, sin carteles legibles, sin marcas de agua. Imagen a sangre completa, sin bordes ni marcos.")
 
-PREFIJO = {"C": COMIDA, "E": EPOCA, "H": HOY, "X": EPOCA_AFUERA}
+# Escenas anteriores a la fotografía (siglos XVI a XIX): video 14 en adelante. No cambia los otros prefijos.
+ANTIGUA = (
+    "Fotograma realista de una película histórica muy cuidada, ambientada en lo que hoy es El Salvador. Luz natural, colores sobrios y "
+    "reales (sin sepia), detalle fino, encuadre de cine. Ropa, casas y objetos fieles al año que se indica, SIN anacronismos: nada de "
+    "electricidad, plástico, vehículos de motor ni ropa moderna. Gente indígena y mestiza centroamericana de rasgos reales, retratada con "
+    "dignidad, sin disfraces ni caricatura. La escena ocurre EXACTAMENTE en el lugar que se describe. Sin texto, sin marcas de agua. "
+    "Imagen a sangre completa, sin bordes ni marcos.")
+
+PREFIJO = {"C": COMIDA, "E": EPOCA, "H": HOY, "X": EPOCA_AFUERA, "A": ANTIGUA}
 
 # Movimientos de cámara (todos rígidos). z = zoom inicio/fin (máx 1.4), c0/c1 = centro inicio/fin, rot = giro en grados.
 MOVIMIENTOS = {

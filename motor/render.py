@@ -221,6 +221,26 @@ def cartel(L, f, precio, t):
     return f
 
 
+_piezas = {}
+def pieza(L, f, datos, t):
+    """Palabra dentro de un nombre: datos = [nombre, raíz, significado]. La raíz va en amarillo; debajo, "raíz = significado"."""
+    k = tuple(datos)
+    if k not in _piezas:
+        nom, raiz, sig = datos; i = nom.lower().index(raiz.lower())
+        fn = fuente("WorkSans-Bold.ttf", 150); fd = fuente("WorkSans-Bold.ttf", 66)
+        partes = [(nom[:i], (250, 246, 238, 255)), (nom[i:i + len(raiz)], (255, 214, 102, 255)), (nom[i + len(raiz):], (250, 246, 238, 255))]
+        largo = sum(fn.getlength(p) for p, _ in partes); pie = f"{raiz.lower()} = {sig}"; lp = fd.getlength(pie)
+        an = int(max(largo, lp) + 120); al = 310; im = Image.new("RGBA", (an, al), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+        dr.rounded_rectangle((0, 0, an - 1, al - 1), 18, fill=(14, 17, 20, 224)); x = (an - largo) / 2
+        for p, c in partes: dr.text((x, 8), p, font=fn, fill=c); x += fn.getlength(p)
+        dr.text(((an - lp) / 2, 208), pie, font=fd, fill=(255, 214, 102, 255))
+        a = np.array(im, np.float32) / 255; _piezas[k] = (a[..., [2, 1, 0]], a[..., 3:])
+    rgb, a = _piezas[k]; a = a * suave((t - 0.1) / 0.3)
+    h, w = a.shape[:2]; x = (L.W - w) // 2; y = L.H - h - 150
+    f = f.copy(); f[y:y + h, x:x + w] = f[y:y + h, x:x + w] * (1 - a) + rgb * a
+    return f
+
+
 def placa(L, numero, titulo, fondo, t, dur):
     """Placa de número: fondo desenfocado y oscurecido + '#12' + nombre de la comida."""
     a_in = suave(t / 0.6)
@@ -269,6 +289,7 @@ def render(plan, medios, salida, total, desde=0.0, hasta=None, ancho=1920, alto=
             if "placa" in s: f = placa(L, s["placa"][0], s["placa"][1], f, lt, dur)
             f = grado(L, f, tm.epoca, fi)
             if s.get("precio"): f = cartel(L, f, s["precio"], lt)
+            if s.get("pieza"): f = pieza(L, f, s["pieza"], lt)
             if s.get("quiz"): f = quiz.dibujar(L, fuente, f, s, lt, t)
             w = suave(lt / fade) if fade > 0 else 1.0
             out = f if out is None else out * (1 - w) + f * w
