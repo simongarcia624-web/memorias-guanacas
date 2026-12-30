@@ -1,0 +1,42 @@
+{
+ "p18_t1": {
+  "segundos": 44.9,
+  "diferencias": [
+   [
+    "replace",
+    "número dieciocho",
+    "no"
+   ]
+  ]
+ },
+ "p18_t2": {
+  "segundos": 46.9,
+  "diferencias": [
+   [
+    "replace",
+    "número dieciocho",
+    "no"
+   ]
+  ]
+ },
+ "p18_t3": {
+  "segundos": 51.6,
+  "diferencias": [
+   [
+    "replace",
+    "número dieciocho",
+    "no"
+   ],
+   [
+    "replace",
+    "profundas",
+    "agrias"
+   ],
+   [
+    "replace",
+    "agrias",
+    "almas"
+   ]
+  ]
+ }
+}
