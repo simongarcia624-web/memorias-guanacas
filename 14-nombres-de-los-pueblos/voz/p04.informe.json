@@ -1,0 +1,117 @@
+{
+ "p04_t1": {
+  "segundos": 61.7,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "replace",
+    "el",
+    "il"
+   ],
+   [
+    "replace",
+    "apellido",
+    "apelido"
+   ],
+   [
+    "replace",
+    "unos",
+    "uno se"
+   ],
+   [
+    "replace",
+    "bremenk",
+    "bremen"
+   ],
+   [
+    "replace",
+    "italianos",
+    "italienos"
+   ],
+   [
+    "replace",
+    "traída",
+    "traídas"
+   ],
+   [
+    "replace",
+    "puro cuento",
+    "procuento"
+   ]
+  ]
+ },
+ "p04_t2": {
+  "segundos": 56.5,
+  "diferencias": [
+   [
+    "delete",
+    "cuatro",
+    ""
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "replace",
+    "tecapa",
+    "teca pa"
+   ],
+   [
+    "delete",
+    "ningún",
+    ""
+   ],
+   [
+    "replace",
+    "apellido",
+    "apelido"
+   ],
+   [
+    "replace",
+    "bremenk",
+    "bremenc"
+   ],
+   [
+    "replace",
+    "sí",
+    "si"
+   ],
+   [
+    "replace",
+    "bélgica",
+    "belgica"
+   ],
+   [
+    "replace",
+    "contalo",
+    "contálo"
+   ]
+  ]
+ },
+ "p04_t3": {
+  "segundos": 58.9,
+  "diferencias": [
+   [
+    "replace",
+    "serafín",
+    "seraphim"
+   ],
+   [
+    "replace",
+    "contalo",
+    "contarlo"
+   ]
+  ]
+ }
+}
