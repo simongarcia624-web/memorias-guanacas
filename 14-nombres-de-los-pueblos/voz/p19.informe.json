@@ -14,7 +14,7 @@
    ],
    [
     "delete",
-    "más de",
+    "más de cuatro",
     ""
    ],
    [
@@ -35,7 +35,7 @@
    [
     "replace",
     "náhuat",
-    "naguat"
+    "náhuatl"
    ],
    [
     "replace",
@@ -45,7 +45,7 @@
    [
     "replace",
     "geoffroy",
-    "yo freud"
+    "jofroy"
    ]
   ]
  },
@@ -54,13 +54,18 @@
   "diferencias": [
    [
     "replace",
-    "diecinueve olocuilta",
-    "holocuilta"
+    "número",
+    "izzanúmero"
    ],
    [
     "replace",
-    "olocuilta",
-    "holocuilta"
+    "cuentan",
+    "yddcuentan"
+   ],
+   [
+    "insert",
+    "",
+    "brun"
    ],
    [
     "delete",
@@ -141,6 +146,131 @@
     "replace",
     "geoffroy",
     "jofroy"
+   ],
+   [
+    "insert",
+    "",
+    "gracias por ver el vídeo"
+   ]
+  ]
+ },
+ "p19_t4": {
+  "segundos": 58.8,
+  "diferencias": [
+   [
+    "replace",
+    "diecinueve olocuilta",
+    "holocuilta"
+   ],
+   [
+    "replace",
+    "olocuilta",
+    "holocuilta"
+   ],
+   [
+    "replace",
+    "guines",
+    "guinness"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "jofroy"
+   ],
+   [
+    "replace",
+    "náhuat",
+    "náhuatl"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "yo freud"
+   ]
+  ]
+ },
+ "p19_t5": {
+  "segundos": 53.2,
+  "diferencias": [
+   [
+    "delete",
+    "diecinueve",
+    ""
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "replace",
+    "acaba",
+    "acabe"
+   ],
+   [
+    "replace",
+    "sale",
+    "sane"
+   ],
+   [
+    "replace",
+    "guines",
+    "guinness"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "jofroy"
+   ],
+   [
+    "replace",
+    "náhuat",
+    "nahuatl"
+   ],
+   [
+    "replace",
+    "pupusa",
+    "popusa"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "jofroy"
+   ]
+  ]
+ },
+ "p19_t6": {
+  "segundos": 54.1,
+  "diferencias": [
+   [
+    "replace",
+    "diecinueve olocuilta",
+    "holocuilta"
+   ],
+   [
+    "replace",
+    "olocuilta",
+    "holocuilta"
+   ],
+   [
+    "replace",
+    "guines",
+    "guinness"
+   ],
+   [
+    "replace",
+    "pedro geoffroy",
+    "pedroio freud"
+   ],
+   [
+    "replace",
+    "náhuat",
+    "nahuatl"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "geofroy"
    ]
   ]
  }
