@@ -1,0 +1,67 @@
+{
+ "p02_t1": {
+  "segundos": 54.9,
+  "diferencias": [
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "insert",
+    "",
+    "mil ochocientos cincuenta y cuatro"
+   ],
+   [
+    "replace",
+    "oíste",
+    "subiste"
+   ],
+   [
+    "replace",
+    "pero",
+    "por"
+   ]
+  ]
+ },
+ "p02_t2": {
+  "segundos": 63.9,
+  "diferencias": [
+   [
+    "delete",
+    "dos",
+    ""
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "insert",
+    "",
+    "mil ochocientos cincuenta y cuatro"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ]
+  ]
+ },
+ "p02_t3": {
+  "segundos": 62.3,
+  "diferencias": [
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "replace",
+    "juayúa sonsonate",
+    "guayuya sonzonate"
+   ]
+  ]
+ }
+}
