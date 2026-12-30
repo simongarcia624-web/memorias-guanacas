@@ -1,0 +1,52 @@
+{
+ "p06_t1": {
+  "segundos": 48.6,
+  "diferencias": [
+   [
+    "replace",
+    "llegá",
+    "llega"
+   ]
+  ]
+ },
+ "p06_t2": {
+  "segundos": 41.4,
+  "diferencias": [
+   [
+    "replace",
+    "de el",
+    "del"
+   ]
+  ]
+ },
+ "p06_t3": {
+  "segundos": 40.2,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "chimalli",
+    "ichimalí"
+   ],
+   [
+    "replace",
+    "llegá",
+    "llega"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ]
+  ]
+ }
+}
