@@ -1,7 +1,7 @@
 # Baja material REAL de archivo (videos y fotos) de cualquier enlace: YouTube, Facebook, TikTok, Instagram o una imagen directa.
 # Pedido: {"tipo":"archivo","video":"<id>","clips":[{"nombre","url","desde":"mm:ss","hasta":"mm:ss"}],"fotos":[{"nombre","url"}]}
 # Salida: medios/<id>/archivo/<nombre>.mp4 (sin audio, hasta 1080p) y <nombre>.jpg. Anota la fuente en fuentes.json.
-import os, json, glob, subprocess
+import os, json, glob, subprocess, time
 import requests
 from comun import medios, log, pedido
 
@@ -19,11 +19,23 @@ for c in p.get("clips", []):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp[0], "-an", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", dst])
     for f in tmp: os.remove(f)
     fuentes[c["nombre"]] = {k: c.get(k) for k in ("url", "desde", "hasta", "nota")}; log(vid, "clip", c["nombre"])
+def bajar(url):
+    """Wikimedia pide identificarse, ir de a una y respetar la espera que indica (429)."""
+    wiki = "wikimedia.org" in url
+    ua = "MemoriasGuanacas/1.0 (https://github.com/simongarcia624-web/memorias-guanacas) requests" if wiki else "Mozilla/5.0"
+    for i in range(4 if wiki else 1):
+        if wiki: time.sleep(4)
+        r = requests.get(url, timeout=90, headers={"User-Agent": ua})
+        if r.status_code != 429: break
+        e = r.headers.get("Retry-After", ""); time.sleep(min(int(e) if e.isdigit() else 60, 180))
+    return r
+
+
 for f in p.get("fotos", []):
     dst = os.path.join(out, f["nombre"] + ".jpg")
     if os.path.exists(dst): continue
     try:
-        r = requests.get(f["url"], timeout=60, headers={"User-Agent": "Mozilla/5.0"}); r.raise_for_status()
+        r = bajar(f["url"]); r.raise_for_status()
         from PIL import Image; import io
         Image.open(io.BytesIO(r.content)).convert("RGB").save(dst, quality=95)
         fuentes[f["nombre"]] = {"url": f["url"], "nota": f.get("nota")}; log(vid, "foto", f["nombre"])
