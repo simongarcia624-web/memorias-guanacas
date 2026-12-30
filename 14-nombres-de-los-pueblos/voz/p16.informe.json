@@ -1,0 +1,47 @@
+{
+ "p16_t1": {
+  "segundos": 50.7,
+  "diferencias": [
+   [
+    "replace",
+    "número dieciséis",
+    "no"
+   ],
+   [
+    "replace",
+    "izal co",
+    "isalco"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "geofroy"
+   ]
+  ]
+ },
+ "p16_t2": {
+  "segundos": 53.4,
+  "diferencias": [
+   [
+    "replace",
+    "número dieciséis",
+    "no"
+   ],
+   [
+    "replace",
+    "izal",
+    "i sa l"
+   ]
+  ]
+ },
+ "p16_t3": {
+  "segundos": 55.4,
+  "diferencias": [
+   [
+    "replace",
+    "número dieciséis",
+    "no"
+   ]
+  ]
+ }
+}
