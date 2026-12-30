@@ -1,0 +1,92 @@
+{
+ "p10_t1": {
+  "segundos": 64.9,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "wíliam dámpier",
+    "william dumpier"
+   ],
+   [
+    "replace",
+    "déivis",
+    "davis"
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ]
+  ]
+ },
+ "p10_t2": {
+  "segundos": 62.7,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "wíliam dámpier",
+    "william dumpier"
+   ],
+   [
+    "replace",
+    "déivis",
+    "davis"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "unos",
+    "uno"
+   ],
+   [
+    "replace",
+    "traducen",
+    "traduce en"
+   ]
+  ]
+ },
+ "p10_t3": {
+  "segundos": 69.8,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "voiceovernúmero"
+   ],
+   [
+    "replace",
+    "conchagua",
+    "con chagua"
+   ],
+   [
+    "replace",
+    "el capitán",
+    "nuscapsar"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "volcán",
+    "vulcán"
+   ]
+  ]
+ }
+}
