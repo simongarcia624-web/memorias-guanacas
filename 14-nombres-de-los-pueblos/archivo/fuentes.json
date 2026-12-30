@@ -898,5 +898,227 @@
  "f_santaana_06": {
   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_Ana_y_la_Virgen.jpg",
   "nota": "https://commons.wikimedia.org/wiki/File:Santa_Ana_y_la_Virgen.jpg"
+ },
+ "bus80_calle": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/bus80_calle.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "bus80_puerta": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/bus80_puerta.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "ap_cobrador": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/ap_cobrador.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "ap_ventanas": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/ap_ventanas.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_ss70": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_ss70.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_ss70b": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_ss70b.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_merc1": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_merc1.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_merc2": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_merc2.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_nina": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_nina.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_risas": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_risas.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_caras": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_caras.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_cipotes2": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_cipotes2.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_comal": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_comal.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_comal2": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_comal2.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_iglesia": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_iglesia.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_campo": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_campo.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_canasto_cafe": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_canasto_cafe.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_cortadores": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/06-colon-70-80/archivo/v_cortadores.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "h70_calle": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/09-hablar-con-el-que-se-fue/archivo/h70_calle.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "h70_iglesia": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/09-hablar-con-el-que-se-fue/archivo/h70_iglesia.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "h70_musicos": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/09-hablar-con-el-que-se-fue/archivo/h70_musicos.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "h70_procesion": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/09-hablar-con-el-que-se-fue/archivo/h70_procesion.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "intipuca_cartel": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/09-hablar-con-el-que-se-fue/archivo/intipuca_cartel.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "taca_pista": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/09-hablar-con-el-que-se-fue/archivo/taca_pista.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "v_esperan": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/09-hablar-con-el-que-se-fue/archivo/v_esperan.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "a57_izalco_1958_color": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/a57_izalco_1958_color.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "a57_izalco_cerro_verde": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/a57_izalco_cerro_verde.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "a57_izalco_desde_hotel": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/a57_izalco_desde_hotel.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "a59_carnaval_diarios_60s": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/a59_carnaval_diarios_60s.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "a59_carnaval_palaviccini": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/a59_carnaval_palaviccini.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "a63_santa_ana_catedral": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/a63_santa_ana_catedral.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "g1_1954_avenidas_plaza": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/g1_1954_avenidas_plaza.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "g3_70s_calles_gente": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/g3_70s_calles_gente.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "g5_70s_fiesta_juegos": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/g5_70s_fiesta_juegos.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "g6_postales_60_70": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/12-nacio-el-mismo-anio-que-vos/archivo/g6_postales_60_70.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "amb_bueyes": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/04-television-70-80/archivo/amb_bueyes.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
+ },
+ "amb_buses": {
+  "url": "https://raw.githubusercontent.com/simongarcia624-web/memorias-guanacas/medios/04-television-70-80/archivo/amb_buses.mp4",
+  "desde": null,
+  "hasta": null,
+  "nota": null
  }
 }
