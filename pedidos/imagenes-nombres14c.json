@@ -1,0 +1,141 @@
+{
+"tipo": "imagenes",
+"video": "14-nombres-de-los-pueblos",
+"extra": [
+{
+"nombre": "i_soledad",
+"tipo": "E",
+"prompt": "Año 1874. Una señora salvadoreña de unos 30 años, de vestido oscuro largo y mantilla, vista de perfil junto a la ventana de una casona, mira al patio. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_playon_1658",
+"tipo": "E",
+"prompt": "Año 1658, de noche. Un río de lava roja avanza lento hacia un pueblo pequeño de casas de paja y una iglesia blanca; volcán al fondo. Vista lejana, sin personas heridas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_mudanza_1658",
+"tipo": "E",
+"prompt": "Año 1658, al amanecer, con ceniza en el aire. Familias indígenas caminan por un sendero con bultos en la espalda y canastos en la cabeza; un hombre carga una imagen de santo envuelta en manta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_fraile",
+"tipo": "E",
+"prompt": "Año 1586. Un fraile franciscano mayor, con hábito café, sandalias y bordón, camina por un sendero polvoriento de Centroamérica; volcán al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_autores",
+"tipo": "E",
+"prompt": "ESTA FOTO ES EN UNA REDACCIÓN DE PERIÓDICO: año 1920, dos hombres salvadoreños de traje y anteojos, de unos 50 años, discuten con el dedo levantado sobre un periódico abierto en la mesa. Texto del periódico ilegible. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_villa_1528",
+"tipo": "E",
+"prompt": "Año 1530. Villa colonial pequeña sobre una meseta: calles rectas de tierra, casas de adobe con techo de paja, una iglesia sencilla y una plaza con gente indígena y pocos españoles; colinas verdes alrededor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_pajaro_flor",
+"tipo": "E",
+"prompt": "FOTOGRAFÍA DE NATURALEZA, SIN PERSONAS: un colibrí verde brillante suspendido frente a una flor roja, fondo verde desenfocado, muy nítido. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_barcos_golfo",
+"tipo": "E",
+"prompt": "Año 1684. Dos barcos de vela ingleses del siglo XVII anclados en un golfo tranquilo con islas verdes y volcanes, al amanecer. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_secretario",
+"tipo": "E",
+"prompt": "Año 1684. Un hombre indígena de unos 50 años, con camisa blanca y manta sobre el hombro, recibe con la mano extendida a unos marineros de casaca frente a una iglesia pequeña de isla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_estampida",
+"tipo": "E",
+"prompt": "Año 1684. La gente de un pueblo de isla sale corriendo de una iglesia pequeña hacia los árboles, vista de lejos y de espaldas, polvo en el aire. Sin heridos, sin sangre. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_cacao",
+"tipo": "C",
+"prompt": "Mazorcas de cacao abiertas y granos de cacao secándose sobre un petate, en un patio colonial, luz de mañana. Sin platos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+},
+{
+"nombre": "i_mil_veces",
+"tipo": "E",
+"prompt": "Año 1975. Una mamá salvadoreña con delantal y la mano en la cintura regaña a su hijo de 9 años, que mira al suelo con cara de travieso; en el piso, un guacal volcado. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "E"
+},
+{
+"nombre": "i_incendio_sm",
+"tipo": "E",
+"prompt": "Año 1586, de noche. Casas de paja de una villa colonial arden a lo lejos, con humo y chispas; siluetas de vecinos con cántaros de agua. Sin heridos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_gato",
+"tipo": "E",
+"prompt": "Año 1586, de noche. Un gato atigrado camina por el borde de un techo de paja con una vela delgada encendida entre los dientes; la llama le alumbra la cara. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_queja",
+"tipo": "E",
+"prompt": "Año 1634. Cuatro hombres indígenas con ropa blanca y sombrero en la mano están de pie, con dignidad, ante un funcionario español sentado tras una mesa con papeles, en un salón de piedra. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_guerreros",
+"tipo": "E",
+"prompt": "Año 1520. Guerreros pipiles con escudos redondos adornados con plumas y banderas de tela de colores, formados en una colina verde al amanecer. Sin combate. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_obispo",
+"tipo": "E",
+"prompt": "26 de julio de 1569. Un obispo con mitra y capa celebra misa al aire libre ante gente indígena y unos pocos españoles, en un pueblo de casas de paja; altar sencillo con flores. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_archivo_vacio",
+"tipo": "E",
+"prompt": "ESTA FOTO ES EN UN ARCHIVO: manos de una persona que buscan entre libros viejos y carpetas en un estante de metal; una gaveta abierta, vacía. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_lavaplatos",
+"tipo": "E",
+"prompt": "ESTA FOTO ES EN LA COCINA DE UN RESTAURANTE EN ESTADOS UNIDOS: año 1968, un hombre salvadoreño de unos 30 años, con delantal blanco, lava platos en un fregadero grande de metal con vapor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_llave",
+"tipo": "H",
+"prompt": "Un señor salvadoreño de unos 60 años abre con llave el portón de una casa grande y moderna, cerrada, en un pueblo de El Salvador; hojas secas en la entrada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+},
+{
+"nombre": "i_cobrador",
+"tipo": "E",
+"prompt": "ESTA FOTO ES EN LA PUERTA DE UN BUS: año 1980, un cobrador salvadoreño joven va colgado de la puerta de un bus de colores, grita la ruta con la mano junto a la boca. El bus no tiene letras. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_escuela",
+"tipo": "E",
+"prompt": "ESTA FOTO ES EN UN AULA: año 1970, una maestra salvadoreña señala un mapa sin letras en la pared; niños con uniforme la escuchan. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_parada3",
+"tipo": "H",
+"prompt": "Parada de bus en Los Ángeles al atardecer: tres salvadoreños de unos 65 años, dos hombres y una mujer, conversan y se ríen en la banca, mientras un bus se acerca al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+}
+]
+}
