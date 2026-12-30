@@ -28,10 +28,11 @@ def anclar(palabras, frase, desde=0):
     """Índice y tiempo de la primera aparición de `frase` (tolera acentos y una palabra distinta cada tres)."""
     flat = [(x, i) for i, p in enumerate(palabras) for x in norm(p["w"])]
     q = norm(frase)
-    for k in range(len(flat) - len(q) + 1):
-        if flat[k][1] < desde: continue
-        if _igual(flat[k][0], q[0]) and sum(not _igual(flat[k + j][0], q[j]) for j in range(len(q))) <= len(q) // 3:
-            return palabras[flat[k][1]]["a"], flat[k][1]
+    for tol in (0, len(q) // 3):   # primero la coincidencia completa ("Yo, de Nejapa" no debe caer en "Yo, de Cojutepeque")
+        for k in range(len(flat) - len(q) + 1):
+            if flat[k][1] < desde: continue
+            if _igual(flat[k][0], q[0]) and sum(not _igual(flat[k + j][0], q[j]) for j in range(len(q))) <= tol:
+                return palabras[flat[k][1]]["a"], flat[k][1]
     raise ValueError(f"No encontré la frase de anclaje: «{frase}»")
 
 

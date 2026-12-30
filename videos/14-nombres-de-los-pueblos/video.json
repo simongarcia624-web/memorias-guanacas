@@ -27,17 +27,17 @@
      "frase": "en Los Ángeles",
      "desde": 10.5,
      "recorte": [
-      0.13,
-      0.13,
-      0.87,
-      0.87
+      0,
+      0.1,
+      1,
+      0.85
      ],
      "rotulo": "Los Ángeles, años 80"
     },
     {
      "tipo": "E",
      "img": "i_parada2",
-     "frase": "y tarde o",
+     "frase": "sale esa pregunta",
      "mov": "push"
     },
     {
@@ -56,7 +56,8 @@
      "tipo": "F",
      "img": "f_nejapa_07",
      "frase": "Yo, de Nejapa",
-     "mov": "lento"
+     "mov": "lento",
+     "rotulo": "Nejapa"
     },
     {
      "tipo": "A",
@@ -64,10 +65,10 @@
      "frase": "Toda la vida",
      "desde": 1.7,
      "recorte": [
-      0.13,
       0,
-      0.87,
-      0.74
+      0,
+      1,
+      0.75
      ]
     },
     {
@@ -119,10 +120,10 @@
      "frase": "y la gente",
      "desde": 6.8,
      "recorte": [
-      0.13,
-      0.04,
-      0.87,
-      0.78
+      0,
+      0.05,
+      1,
+      0.8
      ]
     },
     {
@@ -155,10 +156,10 @@
      "frase": "bien cortas",
      "desde": 10.6,
      "recorte": [
-      0.15,
-      0.13,
-      0.85,
-      0.83
+      0.03,
+      0.14,
+      0.97,
+      0.84
      ]
     },
     {
@@ -167,10 +168,10 @@
      "frase": "Con esas tres",
      "desde": 74,
      "recorte": [
-      0.15,
-      0.13,
-      0.85,
-      0.83
+      0.03,
+      0.14,
+      0.97,
+      0.84
      ]
     },
     {
@@ -179,10 +180,10 @@
      "frase": "Tal vez",
      "desde": 0.5,
      "recorte": [
-      0.13,
       0,
-      0.87,
-      0.74
+      0,
+      1,
+      0.75
      ]
     }
    ],
@@ -224,7 +225,7 @@
     },
     {
      "tipo": "F",
-     "img": "f_cojutepeque_10",
+     "img": "f_cojutepeque_12",
      "frase": "fue un grito",
      "mov": "push"
     },
@@ -282,16 +283,34 @@
      ]
     },
     {
-     "tipo": "F",
-     "img": "f_cojutepeque_16",
+     "tipo": "A",
+     "clip": "c20_cojute_2004_b",
      "frase": "Que si pavas",
-     "mov": "lento"
+     "desde": 61.2,
+     "recorte": [
+      0.22,
+      0.23,
+      0.99,
+      1
+     ]
     },
     {
      "tipo": "E",
      "img": "i_coyote",
      "frase": "que si coyotes",
-     "mov": "push"
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.46,
+      0.5
+     ],
+     "c1": [
+      0.46,
+      0.5
+     ]
     },
     {
      "tipo": "A",
@@ -346,10 +365,10 @@
      "frase": "Coatepeque",
      "desde": 35,
      "recorte": [
-      0.13,
-      0.05,
-      0.87,
-      0.79
+      0,
+      0.1,
+      1,
+      0.85
      ],
      "rotulo": "Lago de Coatepeque, 1946",
      "pieza": [
