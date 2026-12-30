@@ -1,0 +1,147 @@
+{
+ "p19_t1": {
+  "segundos": 57.7,
+  "diferencias": [
+   [
+    "replace",
+    "diecinueve olocuilta",
+    "holocuilta"
+   ],
+   [
+    "replace",
+    "olocuilta",
+    "holocuilta"
+   ],
+   [
+    "delete",
+    "más de",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "y medio"
+   ],
+   [
+    "replace",
+    "guines",
+    "guinness"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "jofroy"
+   ],
+   [
+    "replace",
+    "náhuat",
+    "naguat"
+   ],
+   [
+    "replace",
+    "pupusa",
+    "popusa"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "yo freud"
+   ]
+  ]
+ },
+ "p19_t2": {
+  "segundos": 52.9,
+  "diferencias": [
+   [
+    "replace",
+    "diecinueve olocuilta",
+    "holocuilta"
+   ],
+   [
+    "replace",
+    "olocuilta",
+    "holocuilta"
+   ],
+   [
+    "delete",
+    "más de",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "y medio"
+   ],
+   [
+    "replace",
+    "guines",
+    "guinness"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "joffroy"
+   ],
+   [
+    "replace",
+    "náhuat",
+    "naguat"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "joffroy"
+   ],
+   [
+    "insert",
+    "",
+    "gracias por ver el vídeo"
+   ]
+  ]
+ },
+ "p19_t3": {
+  "segundos": 51.8,
+  "diferencias": [
+   [
+    "replace",
+    "diecinueve olocuilta",
+    "holocuilta"
+   ],
+   [
+    "replace",
+    "olocuilta",
+    "holocuilta"
+   ],
+   [
+    "delete",
+    "más de",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "y medio"
+   ],
+   [
+    "replace",
+    "guines",
+    "guinness"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "jofroy"
+   ],
+   [
+    "replace",
+    "náhuat",
+    "nahuatl"
+   ],
+   [
+    "replace",
+    "geoffroy",
+    "jofroy"
+   ]
+  ]
+ }
+}
