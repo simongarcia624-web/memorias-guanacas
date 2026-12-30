@@ -1,0 +1,67 @@
+{
+ "p09_t1": {
+  "segundos": 42.3,
+  "diferencias": [
+   [
+    "delete",
+    "número nueve sonsonate",
+    ""
+   ]
+  ]
+ },
+ "p09_t2": {
+  "segundos": 46.7,
+  "diferencias": [
+   [
+    "replace",
+    "nueve sonsonate",
+    "sonzonate"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "replace",
+    "izalcos",
+    "isalcos"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "delete",
+    "la",
+    ""
+   ],
+   [
+    "replace",
+    "séntson cuatrocientos",
+    "senson"
+   ],
+   [
+    "delete",
+    "cuatrocientas",
+    ""
+   ],
+   [
+    "replace",
+    "náhuat cuatrocientos",
+    "náhuatl"
+   ]
+  ]
+ },
+ "p09_t3": {
+  "segundos": 44.4,
+  "diferencias": [
+   [
+    "delete",
+    "número nueve sonsonate",
+    ""
+   ]
+  ]
+ }
+}
