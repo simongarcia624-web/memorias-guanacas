@@ -1,0 +1,137 @@
+{
+ "p01_t1": {
+  "segundos": 71.1,
+  "diferencias": [
+   [
+    "delete",
+    "número uno",
+    ""
+   ],
+   [
+    "replace",
+    "del",
+    "de el"
+   ],
+   [
+    "replace",
+    "escribió",
+    "escribía"
+   ],
+   [
+    "delete",
+    "más",
+    ""
+   ],
+   [
+    "replace",
+    "el",
+    "él"
+   ],
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ],
+   [
+    "replace",
+    "yur",
+    "you re"
+   ],
+   [
+    "replace",
+    "sálvador",
+    "salvador"
+   ]
+  ]
+ },
+ "p01_t2": {
+  "segundos": 68.8,
+  "diferencias": [
+   [
+    "delete",
+    "número uno",
+    ""
+   ],
+   [
+    "replace",
+    "salvador a",
+    "salvadoras"
+   ],
+   [
+    "replace",
+    "quitara",
+    "quitará"
+   ],
+   [
+    "replace",
+    "el",
+    "él"
+   ],
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ],
+   [
+    "replace",
+    "yur",
+    "you re"
+   ],
+   [
+    "replace",
+    "sálvador",
+    "salvador"
+   ]
+  ]
+ },
+ "p01_t3": {
+  "segundos": 69.6,
+  "diferencias": [
+   [
+    "replace",
+    "se hunde",
+    "segunde"
+   ],
+   [
+    "replace",
+    "escribió a",
+    "escribía"
+   ],
+   [
+    "replace",
+    "salvador a",
+    "salvadoras"
+   ],
+   [
+    "replace",
+    "de el",
+    "del"
+   ],
+   [
+    "delete",
+    "claro",
+    ""
+   ],
+   [
+    "replace",
+    "el",
+    "él"
+   ],
+   [
+    "replace",
+    "yur",
+    "you re"
+   ],
+   [
+    "replace",
+    "sálvador",
+    "salvador"
+   ],
+   [
+    "replace",
+    "decretos",
+    "cretos"
+   ]
+  ]
+ }
+}
