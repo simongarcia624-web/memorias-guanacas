@@ -1,0 +1,39 @@
+{
+"tipo": "imagenes",
+"video": "14-nombres-de-los-pueblos",
+"nombres": [
+"i_cipote_bus",
+"i_siguanaba",
+"i_lavaplatos",
+"i_colon_mar"
+],
+"extra": [
+{
+"nombre": "i_cipote_bus",
+"tipo": "E",
+"prompt": "ESTA FOTO ES ADENTRO DE UN BUS: año 1978, El Salvador. Un niño salvadoreño moreno de 8 años, de pelo negro lacio y corto, parado junto a su mamá sentada, señala emocionado por la ventana; pasajeros salvadoreños alrededor, se ríen. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_siguanaba",
+"tipo": "E",
+"prompt": "De noche, a la orilla de un río con luna: una mujer de pelo larguísimo que le tapa la cara y vestido blanco, vista de espaldas, lava ropa entre la neblina. Misterioso, sin sangre. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_lavaplatos",
+"tipo": "E",
+"prompt": "ESTA FOTO ES EN LA COCINA DE UN RESTAURANTE EN ESTADOS UNIDOS: año 1968, un hombre salvadoreño de unos 30 años, con delantal blanco, lava platos en un fregadero grande de metal con vapor. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_colon_mar",
+"tipo": "E",
+"prompt": "Año 1502. Un barco de vela de Cristóbal Colón en medio de una tormenta en el Caribe, olas altas y cielo negro. Vista lejana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+}
+],
+"rehacer": [
+"i_cipote_bus"
+]
+}
