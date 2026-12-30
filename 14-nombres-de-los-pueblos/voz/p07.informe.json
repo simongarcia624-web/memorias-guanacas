@@ -1,0 +1,112 @@
+{
+ "p07_t1": {
+  "segundos": 55.5,
+  "diferencias": [
+   [
+    "delete",
+    "número siete",
+    ""
+   ],
+   [
+    "replace",
+    "comerciantes",
+    "convenciantes"
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "samayoa",
+    "samayoba"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ },
+ "p07_t2": {
+  "segundos": 60.4,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ]
+  ]
+ },
+ "p07_t3": {
+  "segundos": 53.0,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "sonsonate",
+    "sonzonate"
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "el",
+    "del"
+   ],
+   [
+    "replace",
+    "les",
+    "le"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "gracias por ver el vídeo"
+   ]
+  ]
+ }
+}
