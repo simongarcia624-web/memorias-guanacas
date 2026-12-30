@@ -1,0 +1,37 @@
+{
+ "p14_t1": {
+  "segundos": 59.3,
+  "diferencias": [
+   [
+    "delete",
+    "de",
+    ""
+   ]
+  ]
+ },
+ "p14_t2": {
+  "segundos": 56.5,
+  "diferencias": [
+   [
+    "delete",
+    "número catorce",
+    ""
+   ],
+   [
+    "replace",
+    "fortis",
+    "fortiz"
+   ]
+  ]
+ },
+ "p14_t3": {
+  "segundos": 49.5,
+  "diferencias": [
+   [
+    "replace",
+    "gramal",
+    "gran mal"
+   ]
+  ]
+ }
+}
