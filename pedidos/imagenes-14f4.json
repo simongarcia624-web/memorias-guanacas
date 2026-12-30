@@ -1,0 +1,36 @@
+{
+"tipo": "imagenes",
+"video": "14-nombres-de-los-pueblos",
+"nombres": [
+"i_guerreros",
+"i_brennen_cerro",
+"i_cobrador",
+"i_abuelo_cuenta"
+],
+"extra": [
+{
+"nombre": "i_guerreros",
+"tipo": "E",
+"prompt": "Año 1520. Guerreros pipiles con escudos redondos adornados con plumas y banderas de tela de colores, formados en una colina verde al amanecer. Sin combate. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_brennen_cerro",
+"tipo": "E",
+"prompt": "Año 1885. Un hombre europeo de barba rubia y sombrero conversa con campesinos salvadoreños en una loma con cafetales y neblina; señala el valle. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_cobrador",
+"tipo": "E",
+"prompt": "ESTA FOTO ES EN LA PUERTA DE UN BUS: año 1980, un cobrador salvadoreño joven va colgado de la puerta de un bus de colores, grita la ruta con la mano junto a la boca. El bus no tiene letras. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_abuelo_cuenta",
+"tipo": "H",
+"prompt": "Sala de un apartamento en Estados Unidos: un abuelo salvadoreño le cuenta una historia a su nieto de 8 años con las manos abiertas; el niño lo escucha fascinado; una foto vieja de un pueblo en la mesa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+}
+],
+"rehacer": []
+}
