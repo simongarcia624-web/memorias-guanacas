@@ -70,7 +70,7 @@ I=[
 # 8
 ('i_incendio_sm','E',A,'Año 1586, de noche. Casas de paja de una villa colonial arden a lo lejos, con humo y chispas; siluetas de vecinos con cántaros de agua. Sin heridos.'),
 ('i_campanas','E',A,'Año 1586. Una carreta de bueyes lleva dos campanas grandes de bronce por un camino de tierra; hombres con sombrero y vecinos caminan alrededor; atrás, humo.'),
-('i_gato','E',A,'UNA SOLA ESCENA, UN SOLO ENCUADRE a pantalla completa. Año 1586, de noche. Un gato atigrado, de cerca, camina por el borde de un techo de paja y lleva entre los dientes una candela de sebo encendida, que le alumbra la cara; detrás, a oscuras, otros ranchos de paja.'),
+('i_gato','E',A,'UNA SOLA ESCENA. Año 1586, de noche. Primer plano de un gato atigrado parado sobre un techo de paja: agarra con los dientes la punta de abajo de UNA sola candela de cera corta, parada casi vertical, con UNA sola llama arriba que le alumbra la cara. Detrás, a oscuras, ranchos de paja.'),
 ('i_pleito','E',A,'Año 1586. Dos grupos de vecinos españoles y mestizos de una villa colonial discuten en una plaza de tierra, con los brazos levantados, entre casas de paja quemadas.'),
 # 7
 ('i_queja','E',A,'Año 1634. Cuatro hombres indígenas con ropa blanca y sombrero en la mano están de pie, con dignidad, ante un funcionario español sentado tras una mesa con papeles, en un salón de piedra.'),
