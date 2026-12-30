@@ -1,0 +1,72 @@
+{
+ "p08_t1": {
+  "segundos": 60.2,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "sebo",
+    "cebo"
+   ],
+   [
+    "delete",
+    "fraile",
+    ""
+   ]
+  ]
+ },
+ "p08_t2": {
+  "segundos": 63.5,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "acordás del fraile",
+    "acordaste el fraele"
+   ],
+   [
+    "replace",
+    "sebo",
+    "cebo"
+   ]
+  ]
+ },
+ "p08_t3": {
+  "segundos": 69.7,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "acordás",
+    "acordas"
+   ],
+   [
+    "replace",
+    "fueron con ellas a poblar a otra parte los demás se opusieron",
+    "pusieron"
+   ],
+   [
+    "replace",
+    "sebo",
+    "cebo"
+   ],
+   [
+    "delete",
+    "de",
+    ""
+   ]
+  ]
+ }
+}
