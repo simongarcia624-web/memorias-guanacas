@@ -25,7 +25,7 @@ I=[
 ('i_orquidea','E',X,'FOTOGRAFÍA DE NATURALEZA, SIN PERSONAS: orquídeas moradas silvestres en la rama de un árbol, a la orilla de un río claro entre montañas verdes.'),
 ('i_vecinos','E',A,'Año 1906. Grupo de vecinos salvadoreños, hombres con sombrero en la mano y dos mujeres con rebozo, de pie frente al escritorio de un funcionario, en una oficina con ventanal.'),
 # 17
-('i_cipote_bus','E',X,'ESTA FOTO ES DENTRO DE UN BUS URBANO: año 1978, un niño salvadoreño de 8 años, junto a la ventana, le pregunta algo a su mamá y señala para afuera.'),
+('i_cipote_bus','E',X,'ESTA FOTO ES ADENTRO DE UN BUS: año 1978, El Salvador. Un niño salvadoreño moreno de 8 años, de pelo negro lacio y corto, parado junto a su mamá sentada, señala emocionado por la ventana; pasajeros salvadoreños alrededor, se ríen.'),
 ('i_aliados','E',A,'Año 1524. Columna de guerreros indígenas tlaxcaltecas con trajes de algodón, penachos de plumas y escudos redondos camina por un sendero de montaña, junto a unos pocos españoles con casco. Vista lejana, sin combate.'),
 ('i_yuca_sra','C',None,'Año 1935. Una señora salvadoreña de unos 50 años, con delantal y trenzas, fríe yuca en una cazuela sobre fuego de leña, en un puesto sencillo en la calle; en la mesa, yuca con curtido servida en hojas de huerta.'),
 # 16
@@ -70,7 +70,7 @@ I=[
 # 8
 ('i_incendio_sm','E',A,'Año 1586, de noche. Casas de paja de una villa colonial arden a lo lejos, con humo y chispas; siluetas de vecinos con cántaros de agua. Sin heridos.'),
 ('i_campanas','E',A,'Año 1586. Una carreta de bueyes lleva dos campanas grandes de bronce por un camino de tierra; hombres con sombrero y vecinos caminan alrededor; atrás, humo.'),
-('i_gato','E',A,'Año 1586, de noche. Un gato atigrado camina por el borde de un techo de paja con una vela delgada encendida entre los dientes; la llama le alumbra la cara.'),
+('i_gato','E',A,'UNA SOLA ESCENA, UN SOLO ENCUADRE. Año 1586, de noche. Un gato corre por el borde de un techo de paja con una mecha encendida atada a la cola, que suelta chispas; al fondo, más ranchos de paja de un poblado colonial a oscuras. El gato no está herido.'),
 ('i_pleito','E',A,'Año 1586. Dos grupos de vecinos españoles y mestizos de una villa colonial discuten en una plaza de tierra, con los brazos levantados, entre casas de paja quemadas.'),
 # 7
 ('i_queja','E',A,'Año 1634. Cuatro hombres indígenas con ropa blanca y sombrero en la mano están de pie, con dignidad, ante un funcionario español sentado tras una mesa con papeles, en un salón de piedra.'),
