@@ -1,0 +1,112 @@
+{
+ "p03_t1": {
+  "segundos": 70.1,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "sesenta sigfredo",
+    "cifredo"
+   ],
+   [
+    "replace",
+    "lavó platos",
+    "lavoplatos"
+   ],
+   [
+    "replace",
+    "sigfredo",
+    "siegfredo"
+   ],
+   [
+    "replace",
+    "sigfredo",
+    "siegfredo"
+   ],
+   [
+    "replace",
+    "mochila",
+    "muchila"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ]
+  ]
+ },
+ "p03_t2": {
+  "segundos": 69.3,
+  "diferencias": [
+   [
+    "replace",
+    "después",
+    "pues"
+   ],
+   [
+    "delete",
+    "washington",
+    ""
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ]
+  ]
+ },
+ "p03_t3": {
+  "segundos": 63.8,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "sigfredo",
+    "cifredo"
+   ],
+   [
+    "replace",
+    "sigfredo",
+    "cifredo"
+   ],
+   [
+    "replace",
+    "sigfredo",
+    "cifredo"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "delete",
+    "buena",
+    ""
+   ]
+  ]
+ }
+}
