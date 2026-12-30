@@ -1,0 +1,142 @@
+{
+"tipo": "imagenes",
+"video": "14-nombres-de-los-pueblos",
+"extra": [
+{
+"nombre": "i_dos_ninas",
+"tipo": "E",
+"prompt": "Año 1880. Dos hermanas salvadoreñas pequeñas, de unos 8 y 5 años, con vestidos claros, juegan en el corredor de una casona con macetas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_santocristo",
+"tipo": "E",
+"prompt": "Año 1658, de noche. Vecinos indígenas de rodillas, vistos de espaldas, sostienen velas ante una cruz con Cristo de madera; al fondo, el resplandor rojo de la lava. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_laguna_vapor",
+"tipo": "E",
+"prompt": "Año 1658. Una laguna de agua oscura que humea entre rocas negras de lava recién enfriada, al amanecer; vapor espeso. Sin personas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_fraile_escribe",
+"tipo": "E",
+"prompt": "Año 1586, de noche. Primer plano de las manos de un fraile que escribe con pluma en un cuaderno, a la luz de una vela, sobre una mesa rústica. Escritura ilegible. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_foco",
+"tipo": "E",
+"prompt": "Noche. Un foco encendido cuelga en el corredor de una casa salvadoreña de pueblo; debajo, una familia platica sentada en sillas de madera. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "E"
+},
+{
+"nombre": "i_fragua",
+"tipo": "E",
+"prompt": "Año 1535. Dentro de una herrería oscura, un herrero golpea al rojo vivo un hierro sobre el yunque; chispas y brasas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_mudanza_villa",
+"tipo": "E",
+"prompt": "Año 1545. Caravana de carretas de bueyes, caballos y gente a pie que deja una villa colonial en una meseta y baja hacia un valle ancho con un volcán. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_davis_canoa",
+"tipo": "E",
+"prompt": "Año 1684. Una canoa con hombres ingleses de barba, casaca y sombrero de ala ancha llega a la playa de una isla; entre ellos, un fraile de hábito con cara seria. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_iglesia_entra",
+"tipo": "E",
+"prompt": "Año 1684. Gente indígena entra caminando a una iglesia pequeña y oscura de paredes blancas; hombres de casaca, vistos de espaldas, esperan a los lados de la puerta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_capitan_solo",
+"tipo": "E",
+"prompt": "Año 1684. Interior de una iglesia pequeña y vacía: un hombre de casaca y sombrero de ala ancha y un fraile, solos, de pie, se miran en silencio; luz que entra por la puerta abierta. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_mercaderes",
+"tipo": "E",
+"prompt": "Año 1551. Comerciantes españoles con jubón y sombrero cargan mulas con sacos y salen de un pueblo de casas de paja, mientras indígenas los miran desde lejos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_rio_grande",
+"tipo": "E",
+"prompt": "PAISAJE SIN GENTE: río ancho y claro que corre entre piedras y ceibas grandes, muchas caídas de agua pequeñas, luz de mañana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_campanas",
+"tipo": "E",
+"prompt": "Año 1586. Una carreta de bueyes lleva dos campanas grandes de bronce por un camino de tierra; hombres con sombrero y vecinos caminan alrededor; atrás, humo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_pleito",
+"tipo": "E",
+"prompt": "Año 1586. Dos grupos de vecinos españoles y mestizos de una villa colonial discuten en una plaza de tierra, con los brazos levantados, entre casas de paja quemadas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_tempisque",
+"tipo": "E",
+"prompt": "Navidad de 1635, al atardecer. Familias españolas con carretas, niños y baúles acampan debajo de un árbol enorme y frondoso a la orilla de un río; fogatas pequeñas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_siguanaba",
+"tipo": "E",
+"prompt": "De noche, a la orilla de un río con luna: una mujer de pelo larguísimo que le tapa la cara y vestido blanco, vista de espaldas, lava ropa entre la neblina. Misterioso, sin sangre. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_naufragio",
+"tipo": "E",
+"prompt": "Año 1884, amanecer gris. Un hombre europeo joven, de barba rubia y ropa mojada de marinero, sale caminando del mar en una playa tropical vacía; restos de madera de un barco en la orilla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_brennen_cerro",
+"tipo": "E",
+"prompt": "Año 1885. Un hombre europeo de barba rubia y sombrero conversa con campesinos salvadoreños en una loma con cafetales y neblina; señala el valle. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_carta",
+"tipo": "E",
+"prompt": "Año 1968. En el corredor de una casa de pueblo, una mujer salvadoreña lee en voz alta una carta a su familia y vecinos, que la escuchan atentos. Texto ilegible. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "E"
+},
+{
+"nombre": "i_terremoto_1854",
+"tipo": "E",
+"prompt": "Abril de 1854. Calle de San Salvador con casas de adobe y tejas caídas y una torre de iglesia rajada; vecinos con ropa de la época miran los escombros. Sin heridos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_colon_mar",
+"tipo": "E",
+"prompt": "Año 1502. Un barco de vela de Cristóbal Colón en medio de una tormenta en el Caribe, olas altas y cielo negro. Vista lejana. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_corrige",
+"tipo": "H",
+"prompt": "En una cafetería de Estados Unidos, una mujer salvadoreña de unos 60 años, con uniforme de trabajo, corrige con una sonrisa y el dedo levantado a un compañero de trabajo estadounidense. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+},
+{
+"nombre": "i_abuelo_cuenta",
+"tipo": "H",
+"prompt": "Sala de un apartamento en Estados Unidos: un abuelo salvadoreño le cuenta una historia a su nieto de 8 años con las manos abiertas; el niño lo escucha fascinado; una foto vieja de un pueblo en la mesa. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+}
+]
+}
