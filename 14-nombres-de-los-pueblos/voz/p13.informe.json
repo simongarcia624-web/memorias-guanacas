@@ -1,0 +1,177 @@
+{
+ "p13_t1": {
+  "segundos": 77.5,
+  "diferencias": [
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "delete",
+    "trescientos",
+    ""
+   ],
+   [
+    "replace",
+    "enfrente",
+    "en frente"
+   ],
+   [
+    "replace",
+    "quezaltepeque",
+    "quetzaltepeque"
+   ],
+   [
+    "delete",
+    "treinta y uno",
+    ""
+   ],
+   [
+    "delete",
+    "con",
+    ""
+   ],
+   [
+    "replace",
+    "nejapa",
+    "nehapa"
+   ],
+   [
+    "replace",
+    "anotado",
+    "notado"
+   ],
+   [
+    "delete",
+    "setenta y dos",
+    ""
+   ],
+   [
+    "replace",
+    "apan",
+    "apán"
+   ]
+  ]
+ },
+ "p13_t2": {
+  "segundos": 87.0,
+  "diferencias": [
+   [
+    "replace",
+    "trece nejapa",
+    "nehapa"
+   ],
+   [
+    "delete",
+    "trescientos",
+    ""
+   ],
+   [
+    "replace",
+    "enfrente",
+    "en frente"
+   ],
+   [
+    "replace",
+    "nejapa",
+    "nehapa"
+   ],
+   [
+    "replace",
+    "nejapa",
+    "nehapa"
+   ],
+   [
+    "replace",
+    "quezaltepeque",
+    "quetzaltepeque"
+   ],
+   [
+    "delete",
+    "treinta y uno",
+    ""
+   ],
+   [
+    "delete",
+    "san",
+    ""
+   ],
+   [
+    "replace",
+    "y nejapa",
+    "inejapa"
+   ],
+   [
+    "replace",
+    "anotado",
+    "notado"
+   ],
+   [
+    "delete",
+    "setenta y dos",
+    ""
+   ],
+   [
+    "replace",
+    "apan",
+    "apán"
+   ]
+  ]
+ },
+ "p13_t3": {
+  "segundos": 74.9,
+  "diferencias": [
+   [
+    "replace",
+    "trece nejapa",
+    "nehapa"
+   ],
+   [
+    "delete",
+    "trescientos",
+    ""
+   ],
+   [
+    "replace",
+    "nejapa",
+    "nehapa"
+   ],
+   [
+    "replace",
+    "nejapa",
+    "nehapa"
+   ],
+   [
+    "delete",
+    "salir",
+    ""
+   ],
+   [
+    "replace",
+    "quezaltepeque",
+    "quetzaltepeque"
+   ],
+   [
+    "delete",
+    "treinta y uno",
+    ""
+   ],
+   [
+    "replace",
+    "nejapa",
+    "nehapa"
+   ],
+   [
+    "delete",
+    "setenta y dos",
+    ""
+   ],
+   [
+    "replace",
+    "apan",
+    "apán"
+   ]
+  ]
+ }
+}
