@@ -1,0 +1,197 @@
+{
+ "p15_t1": {
+  "segundos": 59.5,
+  "diferencias": [
+   [
+    "replace",
+    "quince ilobasco",
+    "hilo vasco"
+   ],
+   [
+    "replace",
+    "podés",
+    "puedes"
+   ],
+   [
+    "replace",
+    "preguntá",
+    "pregunta"
+   ],
+   [
+    "replace",
+    "lardé y larín",
+    "lard de ilaren"
+   ],
+   [
+    "replace",
+    "ilobasco",
+    "hilo vasco"
+   ],
+   [
+    "replace",
+    "esconder",
+    "escondar"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "replace",
+    "náshonal yeográfic",
+    "national geographic"
+   ],
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ],
+   [
+    "replace",
+    "manos",
+    "mano"
+   ]
+  ]
+ },
+ "p15_t2": {
+  "segundos": 57.9,
+  "diferencias": [
+   [
+    "replace",
+    "quince ilobasco",
+    "y lo vasco"
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "replace",
+    "preguntá allá",
+    "pregunta"
+   ],
+   [
+    "insert",
+    "",
+    "hay"
+   ],
+   [
+    "replace",
+    "hilo",
+    "y lo"
+   ],
+   [
+    "replace",
+    "lardé",
+    "larder"
+   ],
+   [
+    "replace",
+    "lo sacaba",
+    "los acaba"
+   ],
+   [
+    "replace",
+    "ilobasco",
+    "hilo vasco"
+   ],
+   [
+    "replace",
+    "dominga",
+    "domina"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "replace",
+    "náshonal yeográfic",
+    "national geographic"
+   ],
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ],
+   [
+    "replace",
+    "manos",
+    "mano"
+   ]
+  ]
+ },
+ "p15_t3": {
+  "segundos": 57.5,
+  "diferencias": [
+   [
+    "replace",
+    "quince ilobasco",
+    "hilo vasco"
+   ],
+   [
+    "replace",
+    "podés",
+    "puedes"
+   ],
+   [
+    "replace",
+    "preguntá",
+    "pregunta"
+   ],
+   [
+    "replace",
+    "lardé y larín",
+    "lar de hilarín"
+   ],
+   [
+    "replace",
+    "elote",
+    "lote"
+   ],
+   [
+    "replace",
+    "famoso a ilobasco",
+    "famosa hilo vasco"
+   ],
+   [
+    "delete",
+    "cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "replace",
+    "náshonal yeográfic",
+    "national geographic"
+   ],
+   [
+    "replace",
+    "sabés",
+    "sabes"
+   ],
+   [
+    "replace",
+    "manos",
+    "mano"
+   ]
+  ]
+ }
+}
