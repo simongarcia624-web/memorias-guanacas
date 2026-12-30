@@ -34,7 +34,7 @@ Número diecinueve: Olocuilta.
 
 Cuentan en Olocuilta que eso pasó en 1939, y que alguien probó con arroz. Era para salir del apuro. Pero gustó tanto que se quedó.
 
-Hoy, el que llega de Estados Unidos sale del aeropuerto, y a medio camino de la capital están las pupusas de arroz. Muchos no llegan a la casa sin pasar por ahí. En 2015 hicieron una de cuatro metros y medio, y entró al récord Guinness.
+Hoy, el que llega de Estados Unidos sale del aeropuerto, y a medio camino de la capital están las pupusas de arroz. Muchos no llegan a la casa sin pasar por ahí. En 2015 hicieron una de más de cuatro metros, y entró al récord Guinness.
 
 El nombre, unos lo leen como el lugar del gusano medidor. Pero Pedro Geoffroy Rivas, que pasó años estudiando los nombres en náhuat, leía otra cosa: el lugar de los olotes pintos. El olote, el corazón de la mazorca.
 
