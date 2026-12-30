@@ -610,5 +610,21 @@
  "f_chalatenango_01": {
   "url": "https://cdn-pro.elsalvador.com/wp-content/uploads/2025/02/Noreste-de-Chalatenango-.jpg",
   "nota": "https://www.elsalvador.com/h-fotogalerias/h-entretenimiento-fotogalerias/chalatenango-historia-salvadorena-antigua-el-salvador-reduccion-de-municipios/1200315/2025/"
+ },
+ "f_ahuachapan_01": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_earth_and_its_inhabitants_%281891%29_%2821116967482%29.jpg",
+  "nota": "https://commons.wikimedia.org/wiki/File:The_earth_and_its_inhabitants_%281891%29_%2821116967482%29.jpg"
+ },
+ "f_ahuachapan_02": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ausoles.jpg",
+  "nota": "https://commons.wikimedia.org/wiki/File:Ausoles.jpg"
+ },
+ "f_conchagua_01": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dampier-portrait.jpg",
+  "nota": "https://commons.wikimedia.org/wiki/File:Dampier-portrait.jpg"
+ },
+ "f_sonsonate_05": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1632_Cardona_Descripcion_Indias_%28105%29.jpg?width=2400",
+  "nota": "https://commons.wikimedia.org/wiki/File:1632_Cardona_Descripcion_Indias_%28105%29.jpg"
  }
 }

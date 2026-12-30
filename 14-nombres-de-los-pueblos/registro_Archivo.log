@@ -283,3 +283,50 @@
 15:20:11 foto f_chalatenango_01
 15:20:11 FALLO foto f_ilopango_01 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/05/Lugares-en-los-anos-20-y-80-el-salvador21.jpg
 15:20:11 FALLO foto f_ilopango_02 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/05/Lugares-en-los-anos-20-y-80-el-salvador17.jpg
+15:21:34 foto f_ahuachapan_01
+15:21:34 foto f_ahuachapan_02
+15:21:35 FALLO foto f_ahuachapan_08 429 Client Error: Too many requests (f061ab2) for url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Ahuachapan_Iglesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=origin
+15:21:35 FALLO foto f_ahuachapan_09 429 Client Error: Too many requests (f061ab2) for url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Ahuachapan%2C_El_Salvador_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=index
+15:21:35 FALLO foto f_ahuachapan_10 429 Client Error: Too many requests (f061ab2) for url: https://upload.wikimedia.org/wikipedia/commons/3/38/CASA_ANTIGUA_EN_AHUACHAPAN%2C_EL_SALVADOR_-_panoramio.jpg?utm_source=commons.wikimedia.org&ut
+15:21:35 FALLO foto f_ahuachapan_11 429 Client Error: Too many requests (f061ab2) for url: https://upload.wikimedia.org/wikipedia/commons/2/2d/PARQUE_LA_CONCORDIA%2C_AHUACHAPAN_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campai
+15:21:35 FALLO foto f_ahuachapan_12 429 Client Error: Too many requests (f061ab2) for url: https://upload.wikimedia.org/wikipedia/commons/1/1e/EL_PASEO_DE_LA_CONCORDIA%2C_AHUACHAPAN_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_c
+15:21:35 FALLO foto f_ahuachapan_13 429 Client Error: Too many requests (f061ab2) for url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Mercado_de_Ahuachap%C3%A1n_un_24_de_Diciembre.jpg?utm_source=commons.wikimedia.org&utm_campai
+15:21:36 FALLO foto f_ahuachapan_14 429 Client Error: Too many requests (f061ab2) for url: https://upload.wikimedia.org/wikipedia/commons/f/fc/Escritor_Pedro_Geoffroy_Rivas.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_con
+15:21:36 FALLO foto f_suchitoto_01 429 Client Error: Too many requests (f061ab2) for url: https://upload.wikimedia.org/wikipedia/commons/5/54/Iglesiasuchitoto2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thum
+15:21:36 FALLO foto f_suchitoto_02 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:36 FALLO foto f_suchitoto_03 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:36 FALLO foto f_suchitoto_05 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:36 FALLO foto f_suchitoto_06 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:36 foto f_conchagua_01
+15:21:37 FALLO foto f_conchagua_04 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:37 FALLO foto f_conchagua_07 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:37 FALLO foto f_conchagua_08 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:37 FALLO foto f_conchagua_11 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:37 FALLO foto f_conchagua_13 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:37 FALLO foto f_sonsonate_04 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:38 foto f_sonsonate_05
+15:21:38 FALLO foto f_sonsonate_07 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:38 FALLO foto f_sanmiguel_02 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:38 FALLO foto f_sanmiguel_03 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:38 FALLO foto f_sanmiguel_04 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:38 FALLO foto f_sanmiguel_05 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:39 FALLO foto f_sanmiguel_09 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:39 FALLO foto f_sanvicente_06 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:39 FALLO foto f_sanvicente_08 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:40 FALLO foto f_panchimalco_02 ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+15:21:40 FALLO foto f_panchimalco_03 ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+15:21:41 FALLO foto f_panchimalco_04 ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+15:21:41 FALLO foto f_panchimalco_05 ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+15:21:41 FALLO foto f_panchimalco_06 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:41 FALLO foto f_santaana_06 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: 
+15:21:41 FALLO foto f_santatecla_05 404 Client Error: Not Found for url: https://cdn-pro.elsalvador.com/wp-content/uploads/2017/05/04104825/Bele%CC%81n-02.jpg
+15:21:41 FALLO foto f_elsalvador_01 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/12/Monumento-Salvador-del-Mundo129.jpg
+15:21:41 FALLO foto f_elsalvador_02 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/12/Monumento-Salvador-del-Mundo130.jpg
+15:21:42 FALLO foto f_elsalvador_03 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/08/Salvador-del-Mundo-2.jpg
+15:21:42 FALLO foto f_elsalvador_04 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/05/Lugares-en-los-anos-20-y-80-el-salvador30.jpg
+15:21:42 FALLO foto f_elsalvador_05 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/05/Lugares-en-los-anos-20-y-80-el-salvador24.jpg
+15:21:42 FALLO foto f_elsalvador_06 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/05/Lugares-en-los-anos-20-y-80-el-salvador18.jpg
+15:21:42 FALLO foto f_launion_01 cannot identify image file <_io.BytesIO object at 0x7fdd08b20040>
+15:21:42 FALLO foto f_launion_02 cannot identify image file <_io.BytesIO object at 0x7fdd0a22da80>
+15:21:42 FALLO foto f_ilopango_01 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/05/Lugares-en-los-anos-20-y-80-el-salvador21.jpg
+15:21:42 FALLO foto f_ilopango_02 403 Client Error: Forbidden for url: https://wa-pro.eldiariodehoy.com/wp-content/uploads/2026/05/Lugares-en-los-anos-20-y-80-el-salvador17.jpg
