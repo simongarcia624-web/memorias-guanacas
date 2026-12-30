@@ -1,0 +1,36 @@
+{
+"tipo": "imagenes",
+"video": "14-nombres-de-los-pueblos",
+"nombres": [
+"i_pleito",
+"i_archivo_vacio",
+"i_terremoto_1854",
+"i_parada3"
+],
+"extra": [
+{
+"nombre": "i_pleito",
+"tipo": "E",
+"prompt": "Año 1586. Dos grupos de vecinos españoles y mestizos de una villa colonial discuten en una plaza de tierra, con los brazos levantados, entre casas de paja quemadas. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_archivo_vacio",
+"tipo": "E",
+"prompt": "ESTA FOTO ES EN UN ARCHIVO: manos de una persona que buscan entre libros viejos y carpetas en un estante de metal; una gaveta abierta, vacía. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+},
+{
+"nombre": "i_terremoto_1854",
+"tipo": "E",
+"prompt": "Abril de 1854. Calle de San Salvador con casas de adobe y tejas caídas y una torre de iglesia rajada; vecinos con ropa de la época miran los escombros. Sin heridos. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_parada3",
+"tipo": "H",
+"prompt": "Parada de bus en Los Ángeles al atardecer: tres salvadoreños de unos 65 años, dos hombres y una mujer, conversan y se ríen en la banca, mientras un bus se acerca al fondo. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+}
+],
+"rehacer": []
+}
