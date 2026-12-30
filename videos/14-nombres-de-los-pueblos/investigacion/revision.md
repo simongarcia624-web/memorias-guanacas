@@ -1,0 +1,4 @@
+# Revisión del guion v1, frase por frase
+Sos revisor independiente: buscá errores, no confirmes por cortesía. Leé ../guion.md (tus números), y los informes 06 a 16 de esta carpeta para saber de dónde sale cada cosa. NO edites el guion, sin git, sin lanzar agentes.
+Para cada afirmación de hecho (fecha, nombre, cifra, quién hizo qué, qué significa, detalle de escena, "lo que se ve hoy"): veredicto OK / EXAGERADO / SIN FUENTE / ERRÓNEO, con URL y, si no es OK, la frase corregida lista para pegar, igual de corta y con el mismo tono. Los adornos sin fuente cuentan como SIN FUENTE aunque suenen inofensivos. Para lo dudoso, abrí la fuente de nuevo y buscá otra.
+No hace falta listar lo que está OK una por una: decí cuántas y listá solo las otras. Escribí tu archivo y respondé con la lista de correcciones completa (esta vez sin límite de líneas).
