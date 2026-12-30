@@ -1,0 +1,52 @@
+{
+ "p12_t1": {
+  "segundos": 53.1,
+  "diferencias": [
+   [
+    "replace",
+    "doce ahuachapán probá",
+    "aguachapán proba a"
+   ],
+   [
+    "replace",
+    "ahuachapán",
+    "aguachapán"
+   ],
+   [
+    "replace",
+    "oís",
+    "oíste"
+   ],
+   [
+    "replace",
+    "ahuachapán",
+    "aguachapán"
+   ]
+  ]
+ },
+ "p12_t2": {
+  "segundos": 54.7,
+  "diferencias": [
+   [
+    "replace",
+    "periódico",
+    "periódrico"
+   ]
+  ]
+ },
+ "p12_t3": {
+  "segundos": 51.7,
+  "diferencias": [
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "probá vos",
+    "probavoz"
+   ]
+  ]
+ }
+}
