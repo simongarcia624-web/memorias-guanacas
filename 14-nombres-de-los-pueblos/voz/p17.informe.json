@@ -1,0 +1,107 @@
+{
+ "p17_t1": {
+  "segundos": 46.2,
+  "diferencias": [
+   [
+    "replace",
+    "número diecisiete",
+    "no"
+   ],
+   [
+    "replace",
+    "llama",
+    "llaman"
+   ],
+   [
+    "replace",
+    "ahora",
+    "ructorahora"
+   ],
+   [
+    "replace",
+    "lo",
+    "la"
+   ]
+  ]
+ },
+ "p17_t2": {
+  "segundos": 47.8,
+  "diferencias": [
+   [
+    "replace",
+    "diecisiete mejicanos",
+    "mexicanos"
+   ],
+   [
+    "replace",
+    "mejicanos",
+    "mexicanos"
+   ],
+   [
+    "replace",
+    "lado",
+    "nado"
+   ],
+   [
+    "replace",
+    "mejicanos",
+    "mexicanos"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "replace",
+    "ayudanos",
+    "ayúdanos"
+   ]
+  ]
+ },
+ "p17_t3": {
+  "segundos": 47.9,
+  "diferencias": [
+   [
+    "replace",
+    "diecisiete mejicanos",
+    "mexicanos"
+   ],
+   [
+    "replace",
+    "por qué",
+    "porque"
+   ],
+   [
+    "replace",
+    "mejicanos",
+    "mexicanos"
+   ],
+   [
+    "replace",
+    "tlaxcaltecas",
+    "las caltecas"
+   ],
+   [
+    "replace",
+    "mejicanos",
+    "mexicanos"
+   ],
+   [
+    "delete",
+    "noventa",
+    ""
+   ],
+   [
+    "replace",
+    "si en",
+    "sin"
+   ],
+   [
+    "replace",
+    "ayudanos",
+    "ayúdanos"
+   ]
+  ]
+ }
+}
