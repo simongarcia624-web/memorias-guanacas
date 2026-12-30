@@ -1,0 +1,112 @@
+{
+ "00_intro_t1": {
+  "segundos": 44.5,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "poné a dos",
+    "boneado"
+   ],
+   [
+    "replace",
+    "cojutepeque",
+    "cajutepeque"
+   ],
+   [
+    "delete",
+    "ciento cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "náhuat",
+    "náhuatl"
+   ]
+  ]
+ },
+ "00_intro_t2": {
+  "segundos": 52.2,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "cojutepeque",
+    "cajutepeque"
+   ],
+   [
+    "delete",
+    "ciento cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "náhuat",
+    "náhuatl"
+   ]
+  ]
+ },
+ "00_intro_t3": {
+  "segundos": 53.3,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "cojutepeque",
+    "cajutepeque"
+   ],
+   [
+    "delete",
+    "ciento cincuenta",
+    ""
+   ],
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "náhuat",
+    "náhuatl"
+   ]
+  ]
+ }
+}
