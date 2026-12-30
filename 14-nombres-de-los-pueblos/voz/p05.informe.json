@@ -1,0 +1,107 @@
+{
+ "p05_t1": {
+  "segundos": 50.9,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "y la abuela de jesús numero"
+   ],
+   [
+    "delete",
+    "veintiséis",
+    ""
+   ],
+   [
+    "replace",
+    "celebra",
+    "celebre"
+   ]
+  ]
+ },
+ "p05_t2": {
+  "segundos": 44.6,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "náhuat",
+    "náhuatl"
+   ],
+   [
+    "replace",
+    "repetís desde",
+    "repetidas de"
+   ],
+   [
+    "replace",
+    "siguanaba síwat",
+    "si guanaba si guat"
+   ],
+   [
+    "replace",
+    "siwatewacán",
+    "si guatehuacán"
+   ],
+   [
+    "delete",
+    "veintiséis",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "delete",
+    "calendario de la iglesia era el día de santa ana",
+    ""
+   ]
+  ]
+ },
+ "p05_t3": {
+  "segundos": 49.2,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "náhuat",
+    "náhuatl"
+   ],
+   [
+    "replace",
+    "siguanaba síwat",
+    "si guanaba si guat"
+   ],
+   [
+    "replace",
+    "siwatewacán",
+    "si guatehuacán"
+   ],
+   [
+    "delete",
+    "veintiséis",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "replace",
+    "quedó",
+    "queró"
+   ]
+  ]
+ }
+}
