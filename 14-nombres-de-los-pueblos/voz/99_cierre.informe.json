@@ -1,0 +1,102 @@
+{
+ "99_cierre_t1": {
+  "segundos": 47.3,
+  "diferencias": [
+   [
+    "replace",
+    "apan",
+    "apán"
+   ],
+   [
+    "replace",
+    "magueyes",
+    "mageyes"
+   ],
+   [
+    "replace",
+    "parecido",
+    "parecidos"
+   ],
+   [
+    "replace",
+    "otra cosa",
+    "otras cosas"
+   ],
+   [
+    "replace",
+    "sensuntepeque",
+    "senzuntepique"
+   ],
+   [
+    "replace",
+    "digás",
+    "digas"
+   ]
+  ]
+ },
+ "99_cierre_t2": {
+  "segundos": 49.7,
+  "diferencias": [
+   [
+    "replace",
+    "qué oís",
+    "que oyes"
+   ],
+   [
+    "replace",
+    "apan",
+    "apán"
+   ],
+   [
+    "replace",
+    "sensuntepeque",
+    "sensuntepéque"
+   ],
+   [
+    "replace",
+    "zacatecoluca",
+    "sacatecoluca"
+   ],
+   [
+    "replace",
+    "empezás",
+    "empezas"
+   ],
+   [
+    "replace",
+    "digás",
+    "digas"
+   ]
+  ]
+ },
+ "99_cierre_t3": {
+  "segundos": 52.0,
+  "diferencias": [
+   [
+    "replace",
+    "magueyes",
+    "mageyes"
+   ],
+   [
+    "replace",
+    "sensuntepeque chalatenango zacatecoluca",
+    "sensuntepé quechalatenango sacatecoluca"
+   ],
+   [
+    "replace",
+    "la unión",
+    "launión"
+   ],
+   [
+    "replace",
+    "empezás",
+    "empezas"
+   ],
+   [
+    "replace",
+    "digás",
+    "digas"
+   ]
+  ]
+ }
+}
