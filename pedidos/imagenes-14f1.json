@@ -1,0 +1,37 @@
+{
+"tipo": "imagenes",
+"video": "14-nombres-de-los-pueblos",
+"nombres": [
+"i_secretario",
+"i_obispo",
+"i_carta",
+"i_escuela"
+],
+"extra": [
+{
+"nombre": "i_secretario",
+"tipo": "E",
+"prompt": "Año 1684. Un hombre indígena de unos 50 años, con camisa blanca y manta sobre el hombro, recibe con la mano extendida a unos marineros de casaca frente a una iglesia pequeña de isla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_obispo",
+"tipo": "E",
+"prompt": "26 de julio de 1569. Un obispo con mitra y capa celebra misa al aire libre ante gente indígena y unos pocos españoles, en un pueblo de casas de paja; altar sencillo con flores. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_carta",
+"tipo": "E",
+"prompt": "Año 1968. En el corredor de una casa de pueblo, una mujer salvadoreña lee en voz alta una carta a su familia y vecinos, que la escuchan atentos. Texto ilegible. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "E"
+},
+{
+"nombre": "i_escuela",
+"tipo": "E",
+"prompt": "ESTA FOTO ES EN UN AULA: año 1970, una maestra salvadoreña señala un mapa sin letras en la pared; niños con uniforme la escuchan. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "X"
+}
+],
+"rehacer": []
+}
