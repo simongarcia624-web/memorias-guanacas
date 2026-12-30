@@ -1,0 +1,77 @@
+{
+ "p20_t1": {
+  "segundos": 56.5,
+  "diferencias": [
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "laínez",
+    "lainez"
+   ]
+  ]
+ },
+ "p20_t2": {
+  "segundos": 61.6,
+  "diferencias": [
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "lo has",
+    "no es"
+   ],
+   [
+    "replace",
+    "laínez",
+    "lainez"
+   ],
+   [
+    "replace",
+    "faisanes",
+    "faizanes"
+   ],
+   [
+    "replace",
+    "oí quezaltepeque",
+    "oye quetzaltepeque"
+   ]
+  ]
+ },
+ "p20_t3": {
+  "segundos": 54.0,
+  "diferencias": [
+   [
+    "delete",
+    "veinte",
+    ""
+   ],
+   [
+    "replace",
+    "has",
+    "ha"
+   ],
+   [
+    "replace",
+    "laínez",
+    "lainez"
+   ],
+   [
+    "replace",
+    "pavas",
+    "paba"
+   ],
+   [
+    "replace",
+    "faisanes",
+    "faizanes"
+   ]
+  ]
+ }
+}
