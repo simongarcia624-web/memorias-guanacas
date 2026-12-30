@@ -226,10 +226,10 @@ def pieza(L, f, datos, t):
     """Palabra dentro de un nombre: datos = [nombre, raíz, significado]. La raíz va en amarillo; debajo, "raíz = significado"."""
     k = tuple(datos)
     if k not in _piezas:
-        nom, raiz, sig = datos; i = nom.lower().index(raiz.lower())
+        nom, raiz, sig = datos[:3]; i = nom.lower().index(raiz.lower())   # un 4.º dato reemplaza el renglón de abajo
         fn = fuente("WorkSans-Bold.ttf", 150); fd = fuente("WorkSans-Bold.ttf", 66)
         partes = [(nom[:i], (250, 246, 238, 255)), (nom[i:i + len(raiz)], (255, 214, 102, 255)), (nom[i + len(raiz):], (250, 246, 238, 255))]
-        largo = sum(fn.getlength(p) for p, _ in partes); pie = f"{raiz.lower()} = {sig}"; lp = fd.getlength(pie)
+        largo = sum(fn.getlength(p) for p, _ in partes); pie = datos[3] if len(datos) > 3 else f"{raiz.lower()} = {sig}"; lp = fd.getlength(pie)
         an = int(max(largo, lp) + 120); al = 310; im = Image.new("RGBA", (an, al), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
         dr.rounded_rectangle((0, 0, an - 1, al - 1), 18, fill=(14, 17, 20, 224)); x = (an - largo) / 2
         for p, c in partes: dr.text((x, 8), p, font=fn, fill=c); x += fn.getlength(p)

@@ -13,7 +13,7 @@ I=[
 ('i_tejas','E',A,'Primer plano de unas manos morenas que levantan una teja de barro curva de un techo antiguo; por el hueco se ve oscuridad.'),
 ('i_hueco','E',A,'Interior oscuro de una casona colonial visto desde abajo: en el techo de vigas y tejas hay tres huecos por donde entran rayos de luz con polvo. Sin personas.'),
 ('i_baile','E',X,'ESTA FOTO ES EN UN SALÓN DE FIESTA DE PUEBLO: año 1965, parejas salvadoreñas de todas las edades bailan sueltas y se ríen, con ropa de domingo; guirnaldas de papel, una marimba y trompetas al fondo.'),
-('i_coyote','E',X,'FOTOGRAFÍA DE NATURALEZA, SIN PERSONAS NI CASAS: un coyote de pelaje gris y café parado en la cima de un cerro cubierto de zacate seco, al atardecer.'),
+('i_coyote','E',X,'FOTOGRAFÍA DE NATURALEZA, SIN PERSONAS NI CASAS: primer plano de un coyote de pelaje gris y café, grande en el centro del cuadro, que mira de lado, parado sobre una roca entre zacate seco, luz de atardecer.'),
 ('i_caracoles','E',X,'FOTOGRAFÍA MACRO DE NATURALEZA, SIN PERSONAS: varios caracoles de tierra cafés sobre una piedra húmeda con musgo, en la ladera de un cerro verde.'),
 # 19
 ('i_sin_maiz','E','E','Año 1939. En la cocina, una mujer salvadoreña de unos 40 años, con delantal, mira preocupada un canasto de mimbre casi vacío, con apenas unos granos de maíz en el fondo.'),

@@ -14,7 +14,137 @@
    "id": "00_intro",
    "texto": "\"¿Y vos, de qué parte sos?\"\n\nPoné a dos salvadoreños en una parada de bus, en Los Ángeles, y tarde o temprano sale esa pregunta. \"Yo, de Cojutepeque.\" \"Yo, de Nejapa.\"\n\nToda la vida diciendo ese nombre. Y el día que un nieto pregunta qué quiere decir, uno se queda callado.\n\nUno de esos nombres quiere decir río de ceniza. Otro pueblo se llama como una María que nadie sabe bien quién fue. Y a otro le cambiaron el nombre por ley, y la gente no hizo caso durante casi ciento cincuenta años.\n\nVamos a pasar por veinte. Y en el camino te voy a enseñar tres palabras en náhuat, bien cortas. Con esas tres se abren un montón de nombres. Tal vez, el tuyo.",
    "texto_voz": "Mirá, te voy a contar una cosa de aquellos tiempos, de cuando éramos cipotes.\n\n\"¿Y vos, de qué parte sos?\"\n\nPoné a dos salvadoreños en una parada de bus, en Los Ángeles, y tarde o temprano sale esa pregunta. \"Yo, de Cojutepeque.\" \"Yo, de Nejapa.\"\n\nToda la vida diciendo ese nombre. Y el día que un nieto pregunta qué quiere decir, uno se queda callado.\n\nUno de esos nombres quiere decir río de ceniza. Otro pueblo se llama como una María que nadie sabe bien quién fue. Y a otro le cambiaron el nombre por ley, y la gente no hizo caso durante casi ciento cincuenta años.\n\nVamos a pasar por veinte. Y en el camino te voy a enseñar tres palabras en náhuat, bien cortas. Con esas tres se abren un montón de nombres. Tal vez, el tuyo.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_parada",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_calle",
+     "frase": "en Los Ángeles",
+     "desde": 2,
+     "rotulo": "Los Ángeles, años 80"
+    },
+    {
+     "tipo": "E",
+     "img": "i_parada2",
+     "frase": "y tarde o",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c20_cojute_2004_b",
+     "frase": "Yo, de Cojutepeque",
+     "desde": 8.3,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_nejapa_07",
+     "frase": "Yo, de Nejapa",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_caminan",
+     "frase": "Toda la vida",
+     "desde": 2
+    },
+    {
+     "tipo": "E",
+     "img": "i_nieto",
+     "frase": "Y el día",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_nieto",
+     "frase": "uno se queda",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.33,
+      0.4
+     ],
+     "c1": [
+      0.33,
+      0.4
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_nejapa_03",
+     "frase": "Uno de esos",
+     "mov": "push",
+     "rotulo": "Lava del volcán de San Salvador, 1917"
+    },
+    {
+     "tipo": "E",
+     "img": "i_maria",
+     "frase": "Otro pueblo se",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_decreto",
+     "frase": "Y a otro",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_bus_tecla",
+     "frase": "y la gente",
+     "desde": 1
+    },
+    {
+     "tipo": "A",
+     "clip": "bus80_usulutan",
+     "frase": "Vamos a pasar",
+     "desde": 1
+    },
+    {
+     "tipo": "A",
+     "clip": "bus80_techo",
+     "frase": "Y en el",
+     "desde": 1
+    },
+    {
+     "tipo": "A",
+     "clip": "h70_mercado",
+     "frase": "bien cortas",
+     "desde": 2
+    },
+    {
+     "tipo": "A",
+     "clip": "g4_70s_fiesta_mercado",
+     "frase": "Con esas tres",
+     "desde": 20,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_sonrisa",
+     "frase": "Tal vez",
+     "desde": 0.5
+    }
+   ],
+   "sonidos": []
   },
   {
    "id": "p20",
@@ -22,7 +152,202 @@
    "titulo": "Cojutepeque",
    "texto": "Número veinte: Cojutepeque.\n\nEso lo has bailado. Pero según Jorge Laínez, que escribió la historia del pueblo, antes de ser canción fue un grito de guerra.\n\nEra 1856, y había guerra en Nicaragua. Un estadounidense, William Walker, había llegado con su propio ejército a quedarse con el país. Los soldados de Cojutepeque se subieron a los techos, quitaron las tejas, y por los huecos empezaron a disparar para adentro. \"¡Adentro, Cojutepeques!\"\n\nLo que quiere decir el nombre todavía se discute. Que si pavas, que si faisanes, que si coyotes. Pero en una cosa están todos de acuerdo: es un cerro. El cerro de algo.\n\nTepeque: cerro. Esa es la primera palabra. Y ahora oí: Quezaltepeque, cerro de quetzales. Coatepeque, cerro de culebras. Texistepeque, cerro de caracoles.",
    "texto_voz": "Número veinte: Cojutepeque.\n\nEso lo has bailado. Pero según Jorge Laínez, que escribió la historia del pueblo, antes de ser canción fue un grito de guerra.\n\nEra 1856, y había guerra en Nicaragua. Un estadounidense, Wíliam Wóker, había llegado con su propio ejército a quedarse con el país. Los soldados de Cojutepeque se subieron a los techos, quitaron las tejas, y por los huecos empezaron a disparar para adentro. \"¡Adentro, Cojutepeques!\"\n\nLo que quiere decir el nombre todavía se discute. Que si pavas, que si faisanes, que si coyotes. Pero en una cosa están todos de acuerdo: es un cerro. El cerro de algo.\n\nTepeque: cerro. Esa es la primera palabra. Y ahora oí: Quezaltepeque, cerro de quetzales. Coatepeque, cerro de culebras. Texistepeque, cerro de caracoles.",
-   "tomas": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_baile",
+     "frase": "Eso lo has",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c20_cojute_2004_b",
+     "frase": "Pero según",
+     "desde": 67.5,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ],
+     "rotulo": "Cojutepeque, 2004"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_cojutepeque_07",
+     "frase": "antes de ser",
+     "desde": 0,
+     "rotulo": "Paquito Palaviccini",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_cojutepeque_10",
+     "frase": "fue un grito",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_cojutepeque_15",
+     "frase": "Era 1856",
+     "desde": 0,
+     "rotulo": "Nicaragua, mapa de 1856",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_cojutepeque_08c",
+     "frase": "Un estadounidense",
+     "mov": "push",
+     "rotulo": "William Walker"
+    },
+    {
+     "tipo": "F",
+     "img": "f_cojutepeque_10",
+     "frase": "había llegado con",
+     "mov": "der",
+     "rotulo": "Las tropas de Walker en Granada, Nicaragua, 1856"
+    },
+    {
+     "tipo": "E",
+     "img": "i_techos",
+     "frase": "Los soldados de",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_tejas",
+     "frase": "quitaron las tejas",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_hueco",
+     "frase": "y por los",
+     "mov": "push",
+     "rotulo": "Según Jorge B. Laínez, 1984"
+    },
+    {
+     "tipo": "A",
+     "clip": "c20_cojute_2004_b",
+     "frase": "Lo que quiere",
+     "desde": 72,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_cojutepeque_16",
+     "frase": "Que si pavas",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_coyote",
+     "frase": "que si coyotes",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c20_cojute_2004_b",
+     "frase": "Pero en una",
+     "desde": 12,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_cojutepeque_04",
+     "frase": "es un cerro",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "c20_cojute_2004_b",
+     "frase": "Tepeque cerro",
+     "desde": 7.6,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ],
+     "pieza": [
+      "Cojutepeque",
+      "tepeque",
+      "cerro"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_cojutepeque_19",
+     "frase": "Quezaltepeque",
+     "mov": "lento",
+     "pieza": [
+      "Quezaltepeque",
+      "tepeque",
+      "",
+      "cerro de quetzales"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1946_coatepeque",
+     "frase": "Coatepeque",
+     "desde": 26,
+     "recorte": [
+      0.12,
+      0.05,
+      0.88,
+      0.81
+     ],
+     "rotulo": "Lago de Coatepeque, 1946",
+     "pieza": [
+      "Coatepeque",
+      "tepeque",
+      "",
+      "cerro de culebras"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_caracoles",
+     "frase": "Texistepeque",
+     "mov": "push",
+     "pieza": [
+      "Texistepeque",
+      "tepeque",
+      "",
+      "cerro de caracoles"
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "veinte Cojutepeque",
+     "clip": "c20_adentro_cancion",
+     "desde": 20,
+     "dur": 6,
+     "rotulo": "\"Adentro Cojutepeque\", Paquito Palaviccini, 1942",
+     "video": "c20_cojute_2004_a",
+     "video_desde": 13.6,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ]
+    }
+   ],
+   "placa_img": "f_cojutepeque_01"
   },
   {
    "id": "p19",
@@ -30,21 +355,24 @@
    "titulo": "Olocuilta",
    "texto": "Número diecinueve: Olocuilta.\n\n¿Qué hace la que vive de echar pupusas, el día que se acaba el maíz?\n\nCuentan en Olocuilta que eso pasó en 1939, y que alguien probó con arroz. Era para salir del apuro. Pero gustó tanto que se quedó.\n\nHoy, el que llega de Estados Unidos sale del aeropuerto, y a medio camino de la capital están las pupusas de arroz. Muchos no llegan a la casa sin pasar por ahí. En 2015 hicieron una de más de cuatro metros, y entró al récord Guinness.\n\nEl nombre, unos lo leen como el lugar del gusano medidor. Pero Pedro Geoffroy Rivas, que pasó años estudiando los nombres en náhuat, leía otra cosa: el lugar de los olotes pintos. El olote, el corazón de la mazorca.\n\nO sea que el pueblo de la pupusa sin maíz, si Geoffroy tenía razón, lleva el maíz en el nombre.",
    "texto_voz": "Número diecinueve: Olocuilta.\n\n¿Qué hace la que vive de echar pupusas, el día que se acaba el maíz?\n\nCuentan en Olocuilta que eso pasó en 1939, y que alguien probó con arroz. Era para salir del apuro. Pero gustó tanto que se quedó.\n\nHoy, el que llega de Estados Unidos sale del aeropuerto, y a medio camino de la capital están las pupusas de arroz. Muchos no llegan a la casa sin pasar por ahí. En 2015 hicieron una de más de cuatro metros, y entró al récord Guines.\n\nEl nombre, unos lo leen como el lugar del gusano medidor. Pero Pedro Geoffroy Rivas, que pasó años estudiando los nombres en náhuat, leía otra cosa: el lugar de los olotes pintos. El olote, el corazón de la mazorca.\n\nO sea que el pueblo de la pupusa sin maíz, si Geoffroy tenía razón, lleva el maíz en el nombre.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p18",
    "numero": "18",
    "titulo": "Juayúa",
    "texto": "Número dieciocho: Juayúa.\n\nA Juayúa, el mismo papel que la hizo villa le quitó el nombre. Fue en febrero de 1877. De ahí en adelante se iba a llamar El Progreso. Dicen que fue por el café, que había traído dinero.\n\nY así pasaron veintinueve años. Uno podía nacer en El Progreso, y casarse en El Progreso, sin haberse movido nunca de Juayúa.\n\nEn 1906 le devolvieron el nombre. Cuentan que lo pidieron los mismos vecinos.\n\nY eso que lo que quiere decir Juayúa se discute hasta hoy. En el pueblo te van a contestar: río de las orquídeas moradas. Otros leen aguas profundas, o aguas agrias.\n\nEl Progreso lo entendía cualquiera. Pero Juayúa era de ellos.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p17",
    "numero": "17",
    "titulo": "Mejicanos",
    "texto": "Número diecisiete: Mejicanos.\n\nCualquier cipote lo puede preguntar en el bus: si estamos en El Salvador, ¿por qué aquí se llama Mejicanos?\n\nEs que los españoles no vinieron solos. Cuando Pedro de Alvarado entró en 1524, a hacer la guerra, con él venían muchos indígenas de México, tlaxcaltecas entre ellos. Peleaban de su lado. Una parte se quedó a vivir aquí, y al lugar le quedó el nombre de ellos.\n\nAhora uno dice Mejicanos, y a la gente se le viene a la boca la yuca. Cuentan que hace unos noventa años sobraba, y costaba venderla, hasta que una señora empezó a ofrecerla ya preparada.\n\nDe los soldados quedó el nombre. El de ella no lo encontramos. Si en tu familia saben quién fue, ayudanos a ponerlo.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p16",
@@ -52,7 +380,8 @@
    "titulo": "Izalco",
    "texto": "Número dieciséis: Izalco.\n\nOí cómo termina. Izal, co.\n\nCo: lugar. Esa es la segunda palabra. Según Geoffroy Rivas, Izalco es el lugar de las arenas negras. Otros autores leen distinto.\n\nEl volcán nació en 1770, y pasó casi dos siglos echando fuego. De noche, los barcos se guiaban por él. Le decían el Faro del Pacífico.\n\nEntonces René Suárez propuso hacer un lugar para sentarse a mirarlo. El gobierno quiso un hotel, y a él le tocó construirlo, en el Cerro Verde. Lo inauguraron en noviembre de 1958, y llegaron unas dos mil personas.\n\nMedio siglo después, cuando ya tenía noventa años, Suárez se lo contó a un periodista de El Faro. Del volcán que iban a ver desde el hotel, dijo: \"Cuando se terminó, ahí se nos apaga\".",
    "texto_voz": "Número dieciséis: Izalco.\n\nOí cómo termina. Izal... co.\n\nCo: lugar. Esa es la segunda palabra. Según Geoffroy Rivas, Izalco es el lugar de las arenas negras. Otros autores leen distinto.\n\nEl volcán nació en 1770, y pasó casi dos siglos echando fuego. De noche, los barcos se guiaban por él. Le decían el Faro del Pacífico.\n\nEntonces René Suárez propuso hacer un lugar para sentarse a mirarlo. El gobierno quiso un hotel, y a él le tocó construirlo, en el Cerro Verde. Lo inauguraron en noviembre de 1958, y llegaron unas dos mil personas.\n\nMedio siglo después, cuando ya tenía noventa años, Suárez se lo contó a un periodista de El Faro. Del volcán que iban a ver desde el hotel, dijo: \"Cuando se terminó, ahí se nos apaga\".",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p15",
@@ -60,35 +389,40 @@
    "titulo": "Ilobasco",
    "texto": "Número quince: Ilobasco.\n\nEste ya lo podés empezar vos. ¿En qué termina? Co. Lugar.\n\n¿Lugar de qué? Preguntá allá, y alguien te va a contestar: hilo de oro. Es bien bonito, y ojalá fuera cierto. Pero el historiador Jorge Lardé y Larín lo sacaba de unas tortillas de elote tierno. Y otros leen: lugar de muchas milpas.\n\nLo que hizo famoso a Ilobasco fue el barro. Hacia 1925, una muchacha que se llamaba Dominga Herrera hizo una muñequita con su cama. Después se le ocurrió esconder las figuras debajo de una tapadera. Uno levantaba la fruta o la casita, y adentro había gente.\n\nLes pusieron sorpresas. Se conseguían por cincuenta centavos, y en los años cuarenta salieron en la revista National Geographic.\n\nDominga siguió haciéndolas hasta el final, ya enferma, desde la cama. Si en la vitrina de tu casa hubo una, ya sabés de qué manos salió la idea.",
    "texto_voz": "Número quince: Ilobasco.\n\nEste ya lo podés empezar vos. ¿En qué termina? Co. Lugar.\n\n¿Lugar de qué? Preguntá allá, y alguien te va a contestar: hilo de oro. Es bien bonito, y ojalá fuera cierto. Pero el historiador Jorge Lardé y Larín lo sacaba de unas tortillas de elote tierno. Y otros leen: lugar de muchas milpas.\n\nLo que hizo famoso a Ilobasco fue el barro. Hacia 1925, una muchacha que se llamaba Dominga Herrera hizo una muñequita con su cama. Después se le ocurrió esconder las figuras debajo de una tapadera. Uno levantaba la fruta o la casita, y adentro había gente.\n\nLes pusieron sorpresas. Se conseguían por cincuenta centavos, y en los años cuarenta salieron en la revista Náshonal Yeográfic.\n\nDominga siguió haciéndolas hasta el final, ya enferma, desde la cama. Si en la vitrina de tu casa hubo una, ya sabés de qué manos salió la idea.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p14",
    "numero": "14",
    "titulo": "Santiago de María",
    "texto": "Número catorce: Santiago de María.\n\nAquí hay una María que nadie termina de explicar.\n\nEl pueblo nació en marzo de 1874, en un valle de Usulután que le decían El Gramal. Lo de Santiago es fácil: el presidente se llamaba Santiago González. ¿Y María?\n\nMuchos te van a decir que era la esposa. Hasta en papeles de la alcaldía está. Pero la esposa del presidente se llamaba Soledad. Soledad Fortis. Y estaba viva cuando nació el pueblo.\n\nOtra versión dice que era una hija, María Concepción. Si fue ella, tenía como dos años. Lo malo es que en el árbol de la familia aparece otra hija, y también se llama María.\n\nEl decreto no lo aclara. En el parque hay una placa, y le da las gracias a Santiago. De María, no explica nada.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p13",
    "numero": "13",
    "titulo": "Nejapa",
    "texto": "Número trece: Nejapa.\n\nUn domingo de noviembre, en 1658, reventó el volcán.\n\nLa lava llegó a unos trescientos metros del pueblo. En otro pueblo cercano le pusieron enfrente un Santo Cristo, porque el fuego venía derecho para allá. Y dice el documento de la época: \"y cogió para Nejapa\".\n\nEllos dieron gracias. A los de Nejapa les tocó agarrar sus cosas y salir.\n\nLa lava tapó el río, y se hizo una laguna muy grande. Cuando reventó, salió tanta agua caliente que cortó los caminos. El pueblo tuvo que mudarse, primero a Quezaltepeque, y después a donde está hoy.\n\nCada treinta y uno de agosto, los muchachos de Nejapa se tiran bolas de fuego en la calle. Unos dicen que es por el volcán. Otros, que es por san Jerónimo, que peleó así con el demonio. El juego es de 1922.\n\nY Nejapa, según la versión más repetida, quiere decir río de ceniza. Uno juraría que se lo pusieron el día de la erupción. Pero un fraile que pasó caminando por ahí ya lo había anotado en 1586, setenta y dos años antes.\n\nApa, o apan: río. Es la tercera palabra, y la vas a ocupar ahorita mismo.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p12",
    "numero": "12",
    "titulo": "Ahuachapán",
    "texto": "Número doce: Ahuachapán.\n\nProbá vos. Ahuachapán. ¿Qué oís al final?\n\nApan. Río. Ya tenés una parte.\n\nPor la otra se han peleado más de cien años. Que el río que salpica. Que el río que va de un lado a otro. Y Lardé y Larín, el de Ilobasco, lo leía sin río: para él era la ciudad de las casas de roble, y a la versión del río grande la llamó falsedad. Su papá ya había peleado por ese mismo nombre en el periódico.\n\nY mientras ellos discutían, abajo la tierra hervía. Son los ausoles: hoyos por donde sale vapor, con olor a azufre. Hubo baños con esa agua, y la gente iba a curarse.\n\nDesde 1975, ese vapor mueve una planta eléctrica. Así que esta noche, en alguna casa del país, va a haber un foco encendido con el vapor de Ahuachapán.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p11",
    "numero": "11",
    "titulo": "Suchitoto",
    "texto": "Número once: Suchitoto.\n\nSan Salvador no nació en San Salvador.\n\nHubo un primer intento que duró muy poco. El segundo, en 1528, fue a diez kilómetros de Suchitoto, en lo que hoy es la hacienda La Bermuda. Ahí hubo calles, plaza, iglesia y cabildo. Hubo una fragua, y en la fragua los arqueólogos encontraron el freno de un caballo.\n\nLa mayoría de los que vivían ahí eran indígenas: pipiles, y gente de México, como la de Mejicanos.\n\nAguantaron diecisiete años. Hasta que pidieron irse. Se quejaban de que no había para dónde crecer, y de que la tierra no daba. Se pasaron al valle donde está la capital, y dejaron los cimientos.\n\nSan Salvador se fue. Suchitoto se quedó, con uno de los nombres más bonitos que tenemos. Shuchit, flor. Tutut, pájaro. El pájaro-flor.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p10",
@@ -96,7 +430,8 @@
    "titulo": "Conchagua",
    "texto": "Número diez: Conchagua.\n\nUnos piratas ingleses entraron al golfo de Fonseca en 1684. Lo sabemos porque uno de la expedición, William Dampier, después escribió un libro.\n\nEl capitán, un tal Davis, llegó a una isla con un fraile que llevaba preso, y dijo que lo mandaba el rey de España. El plan era meter al pueblo en la iglesia y cerrar las puertas.\n\nLe creyeron. El secretario del pueblo, un indígena que hablaba español, le dio la bienvenida, y todos caminaron para la iglesia.\n\nTodavía iba entrando la gente, cuando uno de los piratas empujó a un hombre. El hombre salió corriendo, y detrás de él, el pueblo entero. Los piratas dispararon, y mataron al secretario. En la iglesia solo quedaron el capitán y el fraile.\n\nDespués de los ataques, la gente de las islas se pasó a tierra firme, a la falda del volcán. Ahí está Conchagua, y la iglesia que terminaron en 1693.\n\nCon este nombre no te van a servir las tres palabras, porque viene de los lencas, que hablaban otro idioma. Unos lo traducen valle estrecho. Otros, tigre que vuela.",
    "texto_voz": "Número diez: Conchagua.\n\nUnos piratas ingleses entraron al golfo de Fonseca en 1684. Lo sabemos porque uno de la expedición, Wíliam Dámpier, después escribió un libro.\n\nEl capitán, un tal Déivis, llegó a una isla con un fraile que llevaba preso, y dijo que lo mandaba el rey de España. El plan era meter al pueblo en la iglesia y cerrar las puertas.\n\nLe creyeron. El secretario del pueblo, un indígena que hablaba español, le dio la bienvenida, y todos caminaron para la iglesia.\n\nTodavía iba entrando la gente, cuando uno de los piratas empujó a un hombre. El hombre salió corriendo, y detrás de él, el pueblo entero. Los piratas dispararon, y mataron al secretario. En la iglesia solo quedaron el capitán y el fraile.\n\nDespués de los ataques, la gente de las islas se pasó a tierra firme, a la falda del volcán. Ahí está Conchagua, y la iglesia que terminaron en 1693.\n\nCon este nombre no te van a servir las tres palabras, porque viene de los lencas, que hablaban otro idioma. Unos lo traducen valle estrecho. Otros, tigre que vuela.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p09",
@@ -104,28 +439,32 @@
    "titulo": "Sonsonate",
    "texto": "Número nueve: Sonsonate.\n\nA Sonsonate la fundaron unos comerciantes que acababan de quedarse sin casa. Eran españoles, vivían metidos en los pueblos de los Izalcos por el negocio del cacao, y los corrieron.\n\nEntonces se juntaron, y en 1552 fundaron su propia villa. Le pusieron un nombre bien elegante: Villa de la Santísima Trinidad de Sonsonate.\n\nLa gente se quedó con la última palabra.\n\nLa explicación más repetida la parte en dos. Centzon, cuatrocientos. At, agua. Cuatrocientas aguas. Y no es que alguien las haya contado. En náhuat, cuatrocientos era una manera de decir muchísimos. Como cuando tu mamá te decía: \"Te lo he dicho mil veces\".",
    "texto_voz": "Número nueve: Sonsonate.\n\nA Sonsonate la fundaron unos comerciantes que acababan de quedarse sin casa. Eran españoles, vivían metidos en los pueblos de los Izalcos por el negocio del cacao, y los corrieron.\n\nEntonces se juntaron, y en 1552 fundaron su propia villa. Le pusieron un nombre bien elegante: Villa de la Santísima Trinidad de Sonsonate.\n\nLa gente se quedó con la última palabra.\n\nLa explicación más repetida la parte en dos. Séntson, cuatrocientos. At, agua. Cuatrocientas aguas. Y no es que alguien las haya contado. En náhuat, cuatrocientos era una manera de decir muchísimos. Como cuando tu mamá te decía: \"Te lo he dicho mil veces\".",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p08",
    "numero": "8",
    "titulo": "San Miguel",
    "texto": "Número ocho: San Miguel.\n\n¿Te acordás del fraile que anotó el nombre de Nejapa? Siguió su camino, y en junio de 1586 llegó a San Miguel. Encontró la ciudad quemada.\n\nLas casas eran de paja, y no era la primera vez. Los alcaldes y muchos vecinos ya no quisieron esperar otro incendio. Agarraron las campanas, y se fueron con ellas a poblar a otra parte. Los demás se opusieron, y se armó el pleito.\n\nDel convento no quedaba ni un madero. Y al fraile le contaron que, a los pocos días del fuego, un gato agarró con los dientes una candela de sebo, encendida. Y con la candela en la boca se subió al techo de paja de una casa que se había salvado. Unos vecinos llegaron a tiempo.\n\nEl nombre es por el arcángel. Pero al nacer, en 1530, era más largo: San Miguel de la Frontera. Se dice que por ser la avanzada hacia las tierras de los lencas.\n\nY cuando el fraile se fue, los de San Miguel todavía seguían en pleito.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p07",
    "numero": "7",
    "titulo": "San Vicente",
    "texto": "Número siete: San Vicente.\n\nLo que les pasó a los comerciantes de Sonsonate volvió a pasar ochenta años después. Y esta vez se cuenta quién se quejó.\n\nSegún el historiador Samayoa, los españoles que vivían en Apastepeque ponían a los indígenas a trabajar, y los maltrataban. Los indígenas llevaron la queja hasta Guatemala. Y les dieron la razón: los que tuvieron que salir fueron los españoles.\n\nCuenta la tradición que, en la Navidad de 1635, cincuenta familias se detuvieron debajo de un árbol, un tempisque, a la orilla del río Acahuapa. Y ahí fundaron. El árbol todavía está, en una placita.\n\nEl nombre completo es San Vicente de Austria y Lorenzana. Austria, por la familia del rey. Y Lorenzana era la casa del funcionario que mandó a sacarlos.\n\nCincuenta familias sin casa, y a la ciudad le quedó el nombre del que los corrió.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p06",
    "numero": "6",
    "titulo": "Panchimalco",
    "texto": "Número seis: Panchimalco.\n\nPantli, bandera. Chimalli, escudo. ¿Y al final? Co. El lugar de los escudos y las banderas. Parece nombre para ir a la guerra.\n\nPero llegá en mayo, cuando empiezan las lluvias. Las familias salen a la calle cargando palmas, vestidas de flores de arriba abajo. Las flores se ensartan una por una, a mano, y los cipotes aprenden viendo a los papás.\n\nDe eso se encarga una cofradía, la de las Flores y las Palmas. En diciembre de 2025, la Unesco la puso en su lista del patrimonio de la humanidad. Fue la primera tradición de El Salvador en entrar.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p05",
@@ -133,28 +472,32 @@
    "titulo": "Santa Ana",
    "texto": "Número cinco: Santa Ana.\n\nHay una palabra en náhuat que repetís desde chiquito sin saberlo. Está escondida en la que te daba miedo: la Siguanaba. Sihuat. Mujer.\n\nSanta Ana también la llevaba. Antes se llamaba Sihuatehuacán, y lo suelen traducir como el lugar de las sacerdotisas.\n\nEl veintiséis de julio de 1569 llegó de visita un obispo, Bernardino de Villalpando. En el calendario de la iglesia era el día de Santa Ana. Celebró la misa, y al pueblo le quedó el nombre.\n\nSanta Ana es la mamá de la Virgen. La abuela de Jesús.\n\nAsí que Santa Ana ha tenido nombre de mujer en los dos idiomas. Y cada julio, el pueblo entero le celebra el santo a la abuela.",
    "texto_voz": "Número cinco: Santa Ana.\n\nHay una palabra en náhuat que repetís desde chiquito sin saberlo. Está escondida en la que te daba miedo: la Siguanaba. Síwat. Mujer.\n\nSanta Ana también la llevaba. Antes se llamaba Siwatewacán, y lo suelen traducir como el lugar de las sacerdotisas.\n\nEl veintiséis de julio de 1569 llegó de visita un obispo, Bernardino de Villalpando. En el calendario de la iglesia era el día de Santa Ana. Celebró la misa, y al pueblo le quedó el nombre.\n\nSanta Ana es la mamá de la Virgen. La abuela de Jesús.\n\nAsí que Santa Ana ha tenido nombre de mujer en los dos idiomas. Y cada julio, el pueblo entero le celebra el santo a la abuela.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p04",
    "numero": "4",
    "titulo": "Berlín",
    "texto": "Número cuatro: Berlín.\n\n¿Y qué hace un Berlín en una sierra de Usulután?\n\nEn el pueblo lo cuentan así. En 1884, un barco que venía de Costa Rica se hundió. Un alemán, Serafín Brennen, se salvó, subió hasta la sierra de Tecapa y se quedó a vivir. Y cuando hubo que ponerle nombre al lugar, propuso el de la capital de su tierra.\n\nEl Diario de Hoy quiso saber más de él. En la alcaldía no hay ningún registro. En la embajada de Alemania, tampoco. Y de sus descendientes no encontraron nada. Ni el apellido está claro: unos escriben Brennen, y otros, Bremenk.\n\nLo que sí hubo fue café. Y con el café llegaron alemanes, italianos, y casas forradas con lámina labrada, traída desde Bélgica.\n\nPuede ser que Serafín sea puro cuento. O puede ser que haya existido, y que lo único que quedó de él sea el nombre del pueblo. Si en tu casa se habló de ese señor, contalo abajo.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p03",
    "numero": "3",
    "titulo": "Intipucá",
    "texto": "Número tres: Intipucá.\n\nEs un nombre lenca, y lo suelen traducir como el gran arco de la boca. Pero si Intipucá es famoso, es por los que se fueron.\n\nA finales de los sesenta, Sigfredo Chávez se fue para Washington. Lavó platos. A los tres meses mandó la primera carta, ya con trabajo. Y detrás de esa carta se fue uno, y después otro, hasta que se fue casi medio pueblo.\n\nHasta hoy discuten quién fue el primero. Muchos dicen que Sigfredo. Otro señor de allá dice que él. Y un sobrino de Elba, la esposa, siempre reclama por ella: Sigfredo no se fue solo, dice. Se fue con Elba.\n\nEn la plaza hay una estatua de un hombre con una mochila. Y en agosto de 2018, hasta esa plaza llegó la alcaldesa de Washington, por los cincuenta años de aquel viaje. La recibieron los cipotes, con banderitas de la capital de Estados Unidos.\n\nEn el pueblo hay casas grandes que pasan buena parte del año cerradas. Se abren cuando vienen los dueños, sobre todo en marzo, para las fiestas. Y mientras tanto, hay alguien que tiene la llave.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p02",
    "numero": "2",
    "titulo": "Santa Tecla",
    "texto": "Número dos: Santa Tecla.\n\nSanta Tecla iba a ser la capital de El Salvador. En abril de 1854, un terremoto destruyó San Salvador, y el gobierno decidió hacer otra ciudad, en los llanos de una hacienda. La bautizó por decreto: Nueva San Salvador.\n\nLa capital volvió a su lugar. Pero el nombre se quedó en la ley.\n\nEn la boca de la gente, no. La hacienda se llamaba Santa Tecla, y Santa Tecla le siguieron diciendo. Los abuelos, los hijos y los nietos. ¿O vos oíste alguna vez a un cobrador gritar \"¡Nueva San Salvador, Nueva San Salvador!\"?\n\nAsí pasaron casi ciento cincuenta años. En noviembre de 2003, la Asamblea lo puso a votación. De ochenta y cuatro diputados, ochenta y dos votaron por devolverle el nombre.\n\nYa van tres: Juayúa, Sonsonate y Santa Tecla. A los pueblos los bautiza el que manda. Pero el nombre se lo deja el que vive ahí.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "p01",
@@ -162,12 +505,14 @@
    "titulo": "El Salvador",
    "texto": "Número uno: El Salvador.\n\nFalta uno: el que decís cuando el que te pregunta no es salvadoreño.\n\nA más de uno le contaron en la escuela que fue por Colón: que en Honduras casi se hunde, y que al llegar aquí se sintió a salvo. Es una historia bonita, pero Colón no pasó por aquí. El nombre es por Jesucristo, el Divino Salvador del Mundo. Y lo llevó primero la capital, San Salvador. Así que si sos de ahí, este es el tuyo dos veces.\n\nAl principio, en los papeles, el país era el Estado del Salvador. Y durante años cada quien lo escribió a su manera. Muchos, Salvador a secas.\n\nEn 1915 lo arreglaron por decreto: República de El Salvador. No bastó. Y en 1958 hubo que mandarlo otra vez, y más claro: que nadie le quitara el \"El\".\n\nDos letras. Dos veces por ley.\n\nSi vivís en Estados Unidos, vos sabés para qué sirven. Es aquello de que alguien te dice: \"Ah, you're from Salvador\". Y vos, sin saber nada de decretos, lo corregís: \"El Salvador\".",
    "texto_voz": "Número uno: El Salvador.\n\nFalta uno: el que decís cuando el que te pregunta no es salvadoreño.\n\nA más de uno le contaron en la escuela que fue por Colón: que en Honduras casi se hunde, y que al llegar aquí se sintió a salvo. Es una historia bonita, pero Colón no pasó por aquí. El nombre es por Jesucristo, el Divino Salvador del Mundo. Y lo llevó primero la capital, San Salvador. Así que si sos de ahí, este es el tuyo dos veces.\n\nAl principio, en los papeles, el país era el Estado del Salvador. Y durante años cada quien lo escribió a su manera. Muchos, Salvador a secas.\n\nEn 1915 lo arreglaron por decreto: República de El Salvador. No bastó. Y en 1958 hubo que mandarlo otra vez, y más claro: que nadie le quitara el \"El\".\n\nDos letras. Dos veces por ley.\n\nSi vivís en Estados Unidos, vos sabés para qué sirven. Es aquello de que alguien te dice: \"Ah, yur from Sálvador\". Y vos, sin saber nada de decretos, lo corregís: \"El Salvador\".",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   },
   {
    "id": "99_cierre",
    "texto": "Volvamos a la parada del bus. Se acerca otro, y dice que es de Metapán.\n\n¿Qué oís al final? Apan. Río. Metapán, el río de los magueyes. Este ya lo leíste vos.\n\nCon unos te va a funcionar, y con otros no, porque hay nombres que suenan parecido y son otra cosa. Y nos quedan muchos: Sensuntepeque, Chalatenango, Zacatecoluca, Usulután, La Unión, Soyapango, Ilopango, Apopa. Y los cantones, que casi nunca salen en los libros.\n\nPor eso, el próximo video lo empezás vos. Escribí abajo de qué pueblo o de qué cantón sos, y qué te dijeron que quería decir. Los que más se repitan, los vamos a buscar.\n\nY la próxima vez que alguien te pregunte de qué parte sos, no le digás solo el nombre. Contale lo que quiere decir.",
-   "tomas": []
+   "tomas": [],
+   "sonidos": []
   }
  ]
 }
