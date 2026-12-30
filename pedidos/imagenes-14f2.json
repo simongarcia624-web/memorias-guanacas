@@ -1,0 +1,37 @@
+{
+"tipo": "imagenes",
+"video": "14-nombres-de-los-pueblos",
+"nombres": [
+"i_gato",
+"i_naufragio",
+"i_llave",
+"i_corrige"
+],
+"extra": [
+{
+"nombre": "i_gato",
+"tipo": "E",
+"prompt": "UNA SOLA ESCENA, UN SOLO ENCUADRE. Año 1586, de noche. Un gato corre por el borde de un techo de paja con una mecha encendida atada a la cola, que suelta chispas; al fondo, más ranchos de paja de un poblado colonial a oscuras. El gato no está herido. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_naufragio",
+"tipo": "E",
+"prompt": "Año 1884, amanecer gris. Un hombre europeo joven, de barba rubia y ropa mojada de marinero, sale caminando del mar en una playa tropical vacía; restos de madera de un barco en la orilla. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas.",
+"prefijo": "A"
+},
+{
+"nombre": "i_llave",
+"tipo": "H",
+"prompt": "Un señor salvadoreño de unos 60 años abre con llave el portón de una casa grande y moderna, cerrada, en un pueblo de El Salvador; hojas secas en la entrada. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+},
+{
+"nombre": "i_corrige",
+"tipo": "H",
+"prompt": "En una cafetería de Estados Unidos, una mujer salvadoreña de unos 60 años, con uniforme de trabajo, corrige con una sonrisa y el dedo levantado a un compañero de trabajo estadounidense. SIN letras, SIN logos, SIN números, SIN carteles, SIN marcas."
+}
+],
+"rehacer": [
+"i_gato"
+]
+}
