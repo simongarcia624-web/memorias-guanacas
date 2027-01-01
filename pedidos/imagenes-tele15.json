@@ -1,0 +1,146 @@
+{
+ "tipo": "imagenes",
+ "video": "15-que-fue-de-los-de-la-tele",
+ "nombres": [
+  "i_suelo_tele",
+  "i_mama_regana",
+  "i_tele_apagada",
+  "i_cabina_italia",
+  "i_noticiero_casa",
+  "i_lustrabotas",
+  "i_bus_jalon",
+  "i_pasillo_radio",
+  "i_tocadiscos",
+  "i_canaveral",
+  "i_tombola",
+  "i_valijas",
+  "i_radio_madrugada",
+  "i_circo_lona",
+  "i_chinaca",
+  "i_peluca",
+  "i_cuarto_discos",
+  "i_pared_pelicula",
+  "i_maestro",
+  "i_valija_guate",
+  "i_cerveza",
+  "i_abuelos_telefono",
+  "i_familia_ee"
+ ],
+ "extra": [
+  {
+   "nombre": "i_suelo_tele",
+   "tipo": "E",
+   "prompt": "Domingo por la mañana, año 1985, sala humilde y limpia de San Salvador. Dos niños salvadoreños morenos, de 7 y 9 años, sentados en el piso de ladrillo muy cerca de un televisor de perilla encendido que los ilumina, vistos de espaldas y de costado; luz de mañana por la ventana. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_mama_regana",
+   "tipo": "E",
+   "prompt": "Año 1985, sala humilde salvadoreña. Una mamá con delantal, en la puerta de la cocina, le hace señas con la mano a su hijo para que se aleje del televisor de perilla; el niño sonríe sentado en el suelo, muy cerca de la pantalla. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_tele_apagada",
+   "tipo": "E",
+   "prompt": "Año 1986, noche. Un televisor de perilla recién apagado en una sala salvadoreña a oscuras; una sola lámpara cálida; sillas de plástico vacías frente al aparato. Sin personas. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_cabina_italia",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: teatro de un festival de canción de los años 70, visto desde la mesa del jurado: manos de un hombre con un lápiz y una libreta en blanco, al fondo el escenario iluminado con un cantante lejano, fuera de foco. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_noticiero_casa",
+   "tipo": "E",
+   "prompt": "Año 1984, noche, sala salvadoreña. Una familia de cuatro personas, el papá con un dedo en los labios pidiendo silencio, todos atentos a un televisor de perilla cuya luz azul les da en la cara. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_lustrabotas",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: plaza de una ciudad de El Salvador, década de 1940. Un niño salvadoreño de unos 10 años, con pantalón corto, lustra los zapatos de un señor sentado en una banca; caja de madera de lustrador. El niño, de espaldas a tres cuartos. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_bus_jalon",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: acera del centro de San Salvador, año 1986, llena de gente y ventas. Una mamá apurada lleva de la mano a su hijo pequeño, que va a remolque; otras personas caminan. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_pasillo_radio",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: pasillo angosto de una estación de radio de fines de los años 60, con dos puertas de cabina abiertas una frente a otra. Un joven delgado de camisa blanca, visto de espaldas, corre de una puerta a la otra con un disco de vinilo en la mano. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_tocadiscos",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: primer plano de una cabina de radio de 1969: una mano apoya la aguja sobre un disco de vinilo que gira; consola con perillas y un micrófono. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_canaveral",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: cañaveral de El Salvador, 1984, pleno sol. Un grupo de cortadores de caña con sombrero descansa sentado, sonriendo, mirando hacia algo fuera del cuadro; caña cortada alrededor. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_tombola",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: estudio pequeño de televisión de 1981, con dos cámaras grandes y luces. En primer plano, la mano temblorosa de un joven saca un papelito en blanco de una tómbola de alambre con manivela. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_valijas",
+   "tipo": "E",
+   "prompt": "Noviembre de 1989, noche, dormitorio humilde salvadoreño. Una pareja joven vista de espaldas, sentada en la orilla de la cama frente a una valija abierta y vacía; una candela encendida. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_radio_madrugada",
+   "tipo": "E",
+   "prompt": "Año 1975, madrugada en el campo de El Salvador, cocina con paredes encaladas y fuego de leña. Una señora echa tortillas en el comal y un señor con sombrero toma café riéndose junto a un radio de transistores sobre la mesa. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_circo_lona",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: noche en un pueblo de El Salvador, 1983. Carpa de circo pequeña y remendada, iluminada por dentro con bombillos amarillos; una fila larga de familias humildes espera para entrar. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_chinaca",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: circo de barrio sin techo en El Salvador, 1979, de noche, bajo las estrellas: un solo mástil con bombillos, público en bancas de madera alrededor de una pista de tierra vacía. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_peluca",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: detrás del escenario de un circo humilde, 1979. Manos de un hombre joven sostienen una peluca de payaso frente a un espejo pequeño rajado, con pinturas de cara sobre una caja de madera. Sin que se vea la cara. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_cuarto_discos",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: cuarto de discos de una radio, 1980, de noche. Un muchacho rubio duerme en el suelo sobre una colchoneta, tapado con una sábana, de espaldas, entre estantes llenos de discos de vinilo. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_pared_pelicula",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: cuarto oscuro de un canal de televisión, 1986. Un proyector de cine lanza una imagen borrosa en blanco y negro de un charro a caballo sobre una pared blanca, y una cámara de televisión grande filma la pared. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_maestro",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: aula de una escuela rural de Santa Ana, El Salvador, años 50. Un maestro joven de camisa blanca, visto de espaldas, frente a niños sentados en pupitres que se ríen. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_valija_guate",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: febrero de 1966, parada de buses de carretera en Centroamérica. Un muchacho de traje sencillo y pelo corto, visto de espaldas, con una valija pequeña en la mano, sube a un bus interurbano. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_cerveza",
+   "tipo": "E",
+   "prompt": "ESTA FOTO NO ES DENTRO DE UNA CASA: estudio de televisión elegante de los años 90, en Miami. Sobre un atril iluminado, una botella de cerveza sin etiqueta y un vaso servido; al lado, un smoking negro colgado en un perchero. Sin personas. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_abuelos_telefono",
+   "tipo": "H",
+   "prompt": "Una señora salvadoreña de unos 75 años, en su casa en El Salvador, mira sonriendo un teléfono celular que sostiene con las dos manos, en videollamada; luz de tarde. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  },
+  {
+   "nombre": "i_familia_ee",
+   "tipo": "H",
+   "prompt": "Una familia salvadoreña en la sala de su apartamento en Los Ángeles, hoy: una abuela, su hija de 50 años y un nieto de 8, riéndose frente al televisor. SIN letras, SIN logos, SIN números, pantallas sin imagen legible."
+  }
+ ]
+}
