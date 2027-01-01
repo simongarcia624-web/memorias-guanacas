@@ -1,5 +1,5 @@
 # EL SALVADOR: ¿qué fue de los de la tele?
-Guion v1 (1/1/2027) · [SUENA] = el narrador calla y suena el audio original · [RÓTULO] = texto en pantalla
+Guion v2 (1/1/2027, revisado contra las fuentes) · [SUENA] = el narrador calla y suena el audio original · [RÓTULO] = texto en pantalla
 
 ## Intro
 Domingo en la mañana. La tele ya calentó, y vos estás sentado en el suelo, bien cerquita, aunque te digan que te vas a quedar ciego.
@@ -21,7 +21,7 @@ Se llama Domingo Sandoval, y es chileno. Allá ya había sido el Tío Memo, en u
 
 Había una canción que no fallaba: "La colita es mía". Él cuenta que el estribillo lo oyó siendo jurado en un festival italiano. Y que no sabía ni una palabra de italiano. Le gustó cómo sonaba, y se lo llevó.
 
-¿Y la Chanchita? La vio en los Muppets. Le cayó tan bien que consiguió la máscara, y la metió al programa. De ese mismo show salió también la Tía Bubu.
+¿Y la Chanchita? La vio en los Muppets. Le cayó tan bien que consiguió la máscara, y la metió al programa. Y del show de aquí salió también la Tía Bubu.
 
 Después siguió por Centroamérica, y volvió a Chile. Y resulta que la televisión, para él, fue solo un paréntesis. Lo suyo era la radio. En marzo de 2026 contó que llegó a tener cincuenta y seis emisoras, y que le quedan cuarenta. Las maneja un hijo. Él juega golf, y toca el saxo.
 
@@ -36,11 +36,11 @@ Número once: las caras de las noticias.
 
 A la hora del noticiero, en la casa se callaba todo el mundo.
 
-Este muchacho tenía veintiséis años. [RÓTULO: Teleprensa, Canal 2, 1989] Había entrado a Teleprensa en 1986, unos tres meses antes del terremoto. Mirale bien la cara, porque la seguís viendo: es Moisés Urbina. Desde 1999 da el tiempo, y ya lleva cuarenta años en la pantalla. De todos los de esta lista, es el que nunca se fue.
+Este muchacho tenía veintiséis años. [RÓTULO: Teleprensa, Canal 2, 1989] Había entrado a Teleprensa en 1986, unos tres meses antes del terremoto. Mirale bien la cara, porque la seguís viendo: es Moisés Urbina. Desde 1999 da el pronóstico del tiempo, y ya lleva cuarenta años en la pantalla. De las caras de las noticias, es el que nunca se fue de la pantalla.
 
-Diana Verónica Ramos empezó en 1984, en el Noticiero Tele Diez. Tenía dieciocho años. A esa edad uno anda viendo qué va a hacer con su vida, y ella ya le estaba contando la guerra a un país entero. Cuatro años después estaba en Al Día, de Canal 12. Lo último que encontramos de ella es de la radio: en 2024 conducía un programa por las mañanas.
+Diana Verónica Ramos empezó en 1984, en el Noticiero Tele Diez. Tenía dieciocho años. A esa edad uno anda viendo qué va a hacer con su vida, y ella ya estaba dando las noticias, en plena guerra. Cuatro años después estaba en Al Día, de Canal 12. Lo último que encontramos de ella es de la radio: en 2024 conducía un programa por las mañanas.
 
-Y Aída Farrar, que dio noticias en el 6 y en el 12, también agarró para la radio. Y puso un negocio que nadie le hubiera adivinado en aquellos años: comida para perros y gatos.
+Y Aída Farrar, que dio noticias en el 6 y en el 12, también agarró para la radio. Y se hizo socia de un negocio que nadie le hubiera adivinado en aquellos años: comida para mascotas.
 
 ## Número diez: Chirajito
 Número diez: Chirajito.
@@ -53,7 +53,7 @@ Después fue Chirajito. El de "¡Guácata!". El trompudo.
 
 En la calle era igual, pero sin la pintura. Su compañero Pizarrín cuenta que no se podía quedar callado. Si un policía trataba mal a alguien, Chirajito se metía. Si una mamá llevaba al niño a puros jalones, también se metía.
 
-Y no se le olvidó de dónde venía. Armó un circo para niños de la calle. Los juntaba en la plaza El Trovador, en San Jacinto, y les enseñaba el oficio.
+Y no se le olvidó de dónde venía. Armó un circo para niños de la calle. Los juntaba en la plaza El Trovador, en San Jacinto.
 
 Murió el veintidós de enero de 2010, del corazón. Unos años más tarde, el correo sacó una estampilla con su cara. [RÓTULO: Sello de Correos de El Salvador, 2018]
 
@@ -72,7 +72,7 @@ Había una frase que lo explicaba: "Nosotros no hablamos de ellos, hablamos con 
 
 ¿Cómo Quedaron? duró hasta 2002. Se fue del canal, pero no del micrófono: siguió en la radio, con 1900 Ayer. En 2019, ya enfermo, los músicos le armaron un concierto para ayudarle con los gastos.
 
-Murió el cinco de marzo de 2026. Ese día, medio país volvió a hacer la misma pregunta de los domingos en la noche.
+Murió el cinco de marzo de 2026. Y nos quedó la pregunta que nos pegó él, y que todavía hacemos cada vez que termina un partido: ¿cómo quedaron?
 
 ## Número ocho: el Tío Periquito
 Número ocho: el Tío Periquito.
@@ -83,11 +83,11 @@ Si yo te digo "somos los personajes", vos ya la estás cantando.
 
 Esa canción es de él. Salvador Vega Hall, el Tío Periquito, el que salía de abuelito. Cantaba desde mucho antes, en la radio, y las canciones para niños las escribía él. Pizarrín le dice "el Cri Cri salvadoreño".
 
-Lo que casi nadie sabe es cómo se filmó. Anduvieron unos quince días dando vueltas por el país: el Boquerón, San Vicente, la catedral de Santa Ana. Cuenta Pizarrín que, cuando pararon en los cañales, los cortadores dejaron la cuma y se sentaron en el suelo a ver a los payasos. Y después les regalaron caña.
+Lo que casi nadie sabe es cómo se filmó. Anduvieron unos quince días dando vueltas por el país: el Boquerón, San Vicente, la catedral de Santa Ana. Cuenta Pizarrín que, cuando pararon en los cañales, los cortadores se sentaban a ver a los payasos. Y les regalaban caña.
 
 Salvador Vega Hall murió en enero de 2007.
 
-Pero cuando alguien de cincuenta años le canta a un nieto "La tortuga", la que está cantando es de él. Y el nieto se la está aprendiendo.
+Pero cada vez que una abuela canta "Somos los personajes", y el nieto se la aprende, el Tío Periquito vuelve a trabajar un ratito.
 
 ## Número siete: Chilango
 Número siete: Chilango.
@@ -96,15 +96,15 @@ Número siete: Chilango.
 
 [SUENA: Chilango en "Todo Queda en Familia", 5 s — RÓTULO: Todo Queda en Familia, Canal 12]
 
-Óscar Saúl Avelar empezó en la radio en los sesenta, y no aquí: en Honduras. En la tele lo conocimos de pelo liso, desfachatado, llevándole la contraria a Aniceto en "Todo Queda en Familia".
+Óscar Saúl Avelar empezó en la radio en los sesenta, y no aquí: en Honduras. En la tele lo conocimos de pelo liso, compartiendo escena con Aniceto en "Todo Queda en Familia".
 
-Con ese personaje se fue de gira por Estados Unidos, a hacer reír a los que ya estaban allá. Él contaba que en un festival de humor, en Washington, lo presentaron como el comediante número uno de Centroamérica. Y que la gente no paraba de aplaudir.
+Con ese personaje se fue de gira por Estados Unidos, a hacer reír a los que ya estaban allá. En un festival de humor, en Washington, lo presentaron como el comediante número uno de Centroamérica. Y que la gente no paraba de aplaudir.
 
-Cuando se acabaron los programas, no se quedó esperando que lo llamaran. Se pasó al otro lado del micrófono, y terminó dirigiendo cuatro radios.
+Y no solo hizo reír. También se pasó al otro lado del micrófono, y llegó a dirigir cuatro radios departamentales.
 
-Murió el doce de agosto de 2025. Le faltaba un mes para cumplir ochenta y seis. Los diarios lo despidieron como el último gran comediante de su generación.
+Murió el doce de agosto de 2025. Le faltaba un mes para cumplir ochenta y seis. El Diario El Mundo lo despidió como el último gran comediante de su generación.
 
-Hoy, un solo capítulo de aquel programa anda por el millón de vistas en internet. Se hizo para los que estaban en la sala. Y lo están viendo desde Los Ángeles.
+Hoy, un solo capítulo de aquel programa anda por el millón de vistas en internet. Se hizo para los que estaban en la sala. Y ahora lo puede ver cualquiera, hasta en Los Ángeles.
 
 ## Número seis: Salvador Castellanos
 Número seis: Salvador Castellanos.
@@ -115,9 +115,9 @@ Cuatro años después estaba fundando el noticiero Al Día, en Canal 12.
 
 [SUENA: "Buenos Días con Salvador Castellanos", Canal 12, 5 s]
 
-En noviembre de 1989, en plena ofensiva, empezaron a amenazarlo de muerte. Él cuenta que llegó un funcionario al canal, y le ofreció sacarlo del país con toda su familia. Podían irse al día siguiente. Lo habló con su esposa. Y se quedaron. Dormían cada vez en un lugar distinto.
+En noviembre de 1989, en plena ofensiva, empezaron a amenazarlo de muerte. Él cuenta que llegó al canal un funcionario de un organismo de migraciones, y le ofreció sacarlo del país con toda su familia. Podían irse al día siguiente. Lo habló con su esposa. Y se quedaron. Y dormían en distintos lugares.
 
-Si vos ya vivías en Estados Unidos, capaz que también lo viste allá. Fue corresponsal de Telemundo, de Univisión y de CNN. Cuando pasó el huracán Mitch, en 1998, se subió a un helicóptero con su camarógrafo. Filmaban, y al mismo tiempo ayudaban a sacar gente de los techos. Por esa cobertura ganó dos premios Emmy.
+Si vos ya vivías en Estados Unidos, a lo mejor también lo viste allá. Fue corresponsal de Telemundo, de Univisión y de CNN. Cuando pasó el huracán Mitch, en 1998, se subió a un helicóptero con su camarógrafo. Filmaban, y al mismo tiempo ayudaban a sacar gente de los techos. Por esa cobertura ganó dos premios Emmy.
 
 Dejó las noticias en 2022. Y no se fue a descansar.
 
@@ -126,7 +126,7 @@ Dejó las noticias en 2022. Y no se fue a descansar.
 Hoy es pastor en El Tunco. Predica en short y descalzo, en la misma costa donde aprendió a surfear de cipote, con una tabla que le compró su mamá por cuarenta y cinco colones.
 
 ## Número cinco: Pánfilo y Doña Terésfora
-Número cinco: Pánfilo Apurascacha y Doña Terésfora.
+Número cinco: Pánfilo a Puras Cachas y Doña Terésfora.
 
 Las cuatro y media de la mañana. Todavía está oscuro, el café está en el fuego, y en el radio ya se están peleando estos dos.
 
@@ -136,30 +136,30 @@ Para la gente del campo, ese era el despertador.
 
 Se llamaban Mauricio Bojórquez y María Teresa Yanes. Él cantaba, ella era locutora, y se enamoraron. Su hijo cuenta que fue ella la que lo fue llevando a la comedia. Él escribía los libretos. Y empezaron sin saber muy bien cómo se hacía.
 
-Y él nos dejó otra cosa, que seguro has cantado sin saber de quién era: "Arriba con la Selección". El Pájaro Picón. La hizo para las eliminatorias de México setenta, y todavía suena en el Cuscatlán.
+Y él nos dejó otra cosa, que seguro has cantado sin saber quién le puso la letra: "Arriba con la Selección". El Pájaro Picón. Fue para las eliminatorias de México setenta, y todavía se canta.
 
 [SUENA: "Arriba con la Selección", 5 s]
 
 En 1980 perdieron a una hija en un accidente. Después de eso levantaron un circo. Y lo sostuvieron los doce años de la guerra. Su hijo cuenta que se llenaba, y que había una sola regla: ningún payaso vulgar.
 
-Doña Terésfora murió en 1995. Él siguió. Años más tarde, el hijo quiso heredar el personaje, y grabó un programa de prueba. Le dijeron que estaba bien, pero que el papá era más chistoso. Así que volvió el papá, y siguió grabando hasta un año antes de morir, en enero de 2017.
+Doña Terésfora murió en 1995. Él siguió. Años más tarde, el hijo quiso heredar el personaje, y grabó un programa de prueba. Le dijeron que estaba bien, pero que el papá era más chistoso. Así que el papá se quedó con el programa. Murió en enero de 2017, y había grabado hasta un año antes.
 
-La hora de la comida todavía no llegaba, y ya te habías reído.
+Todavía no habías desayunado, y ellos dos ya te habían hecho reír.
 
 ## Número cuatro: Prontito y Pizarrín
 Número cuatro: Prontito y Pizarrín.
 
-Una noche, en un circo de barrio, de esos que no tienen ni carpa, faltaron los payasos. El hijo del dueño se puso la peluca de su papá, y salió él. Se llamaba Carlos Sandoval. Esa noche nació Pizarrín.
+Una noche, en un circo de barrio, de esos que no tienen ni carpa, faltaron los payasos. El hijo del dueño se puso la peluca de su papá, y salió él. Se llama Carlos Sandoval. Esa noche nació Pizarrín.
 
 En ese mundo conoció a Jorge Alfredo Cárcamo, Prontito. Panzón y todo, era acróbata y malabarista. Antes de ser compañeros en la tele, hacían malabares juntos en el circo.
 
 [SUENA: Prontito y Pizarrín, 8 de octubre de 1989, 6 s — RÓTULO: Canal 2, 8 de octubre de 1989]
 
-En 1984, Pizarrín entró a Jardín Infantil. Y la despedida famosa salió ahí, sin planearla. Cada niño que concursaba se iba con una bolsita. Y él se la daba, y le decía: "¿Ya se va, papito? Salú, pues".
+En 1984, Pizarrín entró a Jardín Infantil. Y él cuenta que la despedida famosa salió ahí, sin planearla. Cada niño que concursaba se iba con una bolsita. Y él se la daba, y le decía: "¿Ya se va, papito? Salú, pues".
 
 En agosto de 2000 murió Prontito. Ese mismo año terminó para Pizarrín la época del programa.
 
-De aquellos cuatro, Chirajito, Periquito, Prontito y él, es el último que queda. En 2018 tuvo un derrame, y salió. Ha actuado para salvadoreños en once estados de Estados Unidos. Y cuenta que una vez, en una presentación, se le subió un hombre de unos treinta y cinco años, y lo abrazó llorando. Casi no se acordaba de la cara. Se acordaba de la canción.
+De aquellos cuatro, Chirajito, Periquito, Prontito y él, es el último que queda. En 2018 tuvo un derrame, y salió adelante. Ha actuado para salvadoreños en once estados de Estados Unidos. Y cuenta que una vez, en una presentación, subió a la tarima un hombre de unos treinta y cinco años, y lo abrazó llorando. Casi no se acordaba de la cara. Se acordaba de la canción.
 
 [SUENA: la despedida de Pizarrín, "salú pues", 5 s — RÓTULO: Carlos Sandoval, 2021]
 
@@ -168,7 +168,7 @@ En enero de 2025 seguía pintándose la cara.
 ## Número tres: Daniel Rucks
 Número tres: Daniel Rucks.
 
-En enero de 1980, cuando medio mundo buscaba cómo irse, a Ilopango llegó un muchacho uruguayo de diecisiete años. Su papá trabajaba para Naciones Unidas. A los pocos meses, por la guerra, evacuaron a la familia. Y él dijo que se quedaba.
+En enero de 1980, cuando medio mundo buscaba cómo irse, a Ilopango llegó un muchacho uruguayo de diecisiete años. Su papá trabajaba para Naciones Unidas. Después, por la guerra, evacuaron a la familia. Y él dijo que se quedaba.
 
 Primero fue una voz, en Radio Femenina. Con el toque de queda no podía volver a la casa, así que dormía en la radio, en el cuarto de los discos. Él lleva la cuenta: unas ochenta y cinco noches.
 
@@ -180,7 +180,7 @@ Los domingos, el canal llenaba la tarde con películas viejas de Pedro Infante. 
 
 Llegó a durar más de seis horas. Regalaba carros, casas y motos. Y una vez se subió a una jirafa de circo que le dijeron que estaba amaestrada. No estaba. Lo tiró, y se salvó de la patada rodando.
 
-Lo dejó en el año 2000. Estaba un sábado en su casa, contando los minutos para salir corriendo al canal, y ahí dijo basta. El programa siguió sin él, hasta diciembre de 2021.
+Lo dejó en el año 2000. Estaba un sábado en su casa, contando los minutos para salir corriendo al canal, y ahí dijo basta. Años después volvió por un tiempo. Y el programa se despidió en diciembre de 2021.
 
 [SUENA: Rucks, 2026, sobre el momento de decir basta, 5 s — RÓTULO: Daniel Rucks, junio de 2026]
 
@@ -197,9 +197,9 @@ Carlos Álvarez Pineda era maestro, de Santa Ana. El campesino le salió en la r
 
 Con la camisa de manta, el sombrero y el costal, pasó a la tele. Y la gente se reía porque lo conocía. Todos teníamos un tío así. El que se hacía el tonto, y siempre salía ganando.
 
-Hasta los anuncios los hacía Aniceto. Por él se acuerda uno todavía del nombre de una óptica.
+Hasta los anuncios los hacía Aniceto. Por él todavía hay quien repite: "Mixco Pinto, ¿dónde estás?"
 
-En 1992 la Asamblea lo nombró artista sobresaliente. Fue a tiempo, por poco. Ya estaba enfermo de cáncer, y le había agarrado la garganta. A él, que vivía de la voz.
+En 1992 la Asamblea lo nombró artista sobresaliente. Al año siguiente se lo llevó un cáncer que le había agarrado la garganta. A él, que vivía de la voz.
 
 Murió en junio de 1993, a los sesenta y cinco años. La noticia salió en primera plana. [RÓTULO: El Diario de Hoy, junio de 1993] Cientos de personas acompañaron a la familia. Iban a enterrar a un maestro de Santa Ana, y muchos sentían que era alguien de su casa.
 
@@ -220,7 +220,7 @@ En 1976 estrenó Fin de Semana. Dos años después, con el programa arriba, empe
 
 Tardó casi nueve años en volver. Y volvió en 1987, a color. Ese es el Fin de Semana que casi todos tenemos en la memoria.
 
-Y aquí viene lo de la cerveza. Él cuenta que Telemundo lo escogió para presentar un programa de películas, en Miami. Le pagaban como nunca. Le pusieron apartamento, le compraron el traje, y grabó los anuncios. Solo había pedido una cosa: no anunciar ni licor, ni cigarros, ni cerveza.
+Y aquí viene lo de la cerveza. Él cuenta que Telemundo lo escogió para presentar un programa de películas, en Miami. Le pagaban como nunca. Le pusieron apartamento, le compraron el traje, y grabó los avances del programa. Solo había pedido una cosa: no anunciar ni licor, ni cigarros, ni cerveza.
 
 A pocos días del estreno lo llamaron. Había que anunciar una cerveza, y tenía que ser él.
 
@@ -228,11 +228,11 @@ Les dijo que buscaran a otro.
 
 [SUENA: Willie, 2026, sobre Telemundo, 6 s]
 
-Se vino. Y el sábado ya estaba aquí, como siempre. Siguió con Fin de Semana hasta diciembre de 2009.
+Se vino, y siguió con sus sábados. Fin de Semana duró hasta diciembre de 2009.
 
 En 2023 perdió a Magdalena, su esposa, después de más de cuarenta años juntos. Y ese mismo año le dieron dos derrames, con una semana de diferencia. Estuvo mucho tiempo sin que lo viéramos. Hasta hubo titulares que casi lo daban por muerto.
 
-Volvió en 2026, con ochenta y tres años. Fue a una entrevista, a un estudio donde los invitados firman la pared. Y él ya no puede escribir como antes. Así que el hijo le preguntó cómo iba a hacer para firmar.
+En 2026 volvió. Ya con ochenta y tres años fue a una entrevista, a un estudio donde los invitados firman la pared. Y él ya no puede escribir como antes. Así que el hijo le preguntó cómo iba a hacer para firmar.
 
 Habló más de dos horas. Y se despidió dándole las gracias a El Salvador, porque aquí encontró el amor de su vida, y el cariño de miles.
 
@@ -241,7 +241,7 @@ Venía por seis meses. Ya lleva sesenta años.
 ## Cierre
 Uno apagaba la tele y ellos se quedaban ahí adentro, esperando el otro domingo. Así lo creíamos de cipotes.
 
-Y no. Tenían dolores, deudas, hijos, circos que se llenaban y programas que se acababan. Pero llegaban, se pintaban la cara, y salían.
+Y no. Tenían dolores, hijos, circos que se llenaban y programas que se acababan. Pero llegaban, se pintaban la cara, y salían.
 
 Si todavía tenés a tu mamá o a tu papá, llamalos hoy. Preguntales a quién veían. Y si están lejos, mandales este video, y lo ven juntos por teléfono.
 
