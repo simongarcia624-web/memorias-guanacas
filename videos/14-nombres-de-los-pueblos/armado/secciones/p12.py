@@ -4,7 +4,7 @@ REC['c12_ahuachapan_1940']=[0,0.06,0.82,0.88]; REC['c12_ahuachapan_2006']=[0,0.2
 T['p12']=[
  F('f_ahuachapan_09','Probavoz','push','Ahuachapán'),
  A('c12_ahuachapan_1940',47.2,'Qué oís al','Ahuachapán, años 40'),
- A('c12_ahuachapan_1940',89.6,'Apan Río',pieza=['Ahuachapán','apan','río']),
+ A('c12_ahuachapan_1940',89.6,'Apan Río',pieza=['Ahuachapán','apán','río']),
  M('f_ahuachapan_14','Por la otra','Pedro Geoffroy Rivas'),
  A('c12_ahuachapan_2006',31.2,'Que el río que va','Ahuachapán, 2006'),
  E('i_autores','Y Lardé y'),
