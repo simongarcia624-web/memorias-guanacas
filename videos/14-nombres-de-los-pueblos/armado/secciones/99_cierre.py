@@ -1,0 +1,21 @@
+REC['ap_ventanas']=[0,0.05,1,0.8]; REC['v_ss70b']=[0.11,0.1,1,1]; REC['h70_calle']=[0.03,0.14,0.97,0.84]; REC['g_1946_rural']=[0,0.1,1,0.85]
+T['99_cierre']=[
+E('i_parada3','Volvamos a la'),
+M('f_metapan_01','dice que es','Iglesia de San Pedro, Metapán'),
+E('i_rio_grande','Apan río','lento',pieza=['Metapán','apán','río']),
+A('g_1946_rural',66.2,'Metapán el río','Magueyes, El Salvador, 1946',pieza=['Metapán','metapán','','el río de los magueyes']),
+A('v_risas',0.4,'Este ya lo',recorte=[0,0,1,0.75]),
+A('v_ss70b',1.8,'Con unos te','San Salvador, años 70'),
+A('ap_ventanas',8.7,'Porque hay nombres'),
+F('f_sensuntepeque_01','quedan muchos','push','Sensuntepeque, 1890'),
+F('f_elsalvador_11','quechalatenango sacatecoluca','lento','Chalatenango · Zacatecoluca',z=[1.15,1.25],c0=[0.5,0.45],c1=[0.5,0.45]),
+A('bus80_usulutan',18.5,'usulután launión','Bus San Salvador–Usulután, años 80',recorte=[0.16,0.22,0.99,1]),
+F('f_elsalvador_11','soyapango ilopango','lento','Soyapango · Ilopango · Apopa',z=[1.35,1.4],c0=[0.4,0.45],c1=[0.4,0.45]),
+A('h70_calle',4.3,'los cantones que'),
+A('ap_ventanas',13.6,'Por eso el'),
+A('g_1946_rural',4.5,'Escribí abajo de','El Salvador, 1946'),
+A('v_cipotes2',0.3,'qué te dijeron',recorte=[0,0,1,0.75]),
+A('g4_70s_fiesta_mercado',61,'Los que más'),
+F('f_intro_02','Y la próxima','lento','Los Ángeles, 2018'),
+E('i_abuelo_cuenta','no le digas'),
+]

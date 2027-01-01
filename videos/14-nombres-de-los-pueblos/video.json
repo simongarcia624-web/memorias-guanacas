@@ -142,7 +142,7 @@
      "tipo": "A",
      "clip": "bus80_techo",
      "frase": "Y en el",
-     "desde": 16.6,
+     "desde": 16.4,
      "recorte": [
       0.14,
       0.05,
@@ -416,24 +416,525 @@
    "titulo": "Olocuilta",
    "texto": "Número diecinueve: Olocuilta.\n\n¿Qué hace la que vive de echar pupusas, el día que se acaba el maíz?\n\nCuentan en Olocuilta que eso pasó en 1939, y que alguien probó con arroz. Era para salir del apuro. Pero gustó tanto que se quedó.\n\nHoy, el que llega de Estados Unidos sale del aeropuerto, y a medio camino de la capital están las pupusas de arroz. Muchos no llegan a la casa sin pasar por ahí. En 2015 hicieron una de más de cuatro metros, y entró al récord Guinness.\n\nEl nombre, unos lo leen como el lugar del gusano medidor. Pero Pedro Geoffroy Rivas, que pasó años estudiando los nombres en náhuat, leía otra cosa: el lugar de los olotes pintos. El olote, el corazón de la mazorca.\n\nO sea que el pueblo de la pupusa sin maíz, si Geoffroy tenía razón, lleva el maíz en el nombre.",
    "texto_voz": "Número diecinueve: Olocuilta.\n\n¿Qué hace la que vive de echar pupusas, el día que se acaba el maíz?\n\nCuentan en Olocuilta que eso pasó en 1939, y que alguien probó con arroz. Era para salir del apuro. Pero gustó tanto que se quedó.\n\nHoy, el que llega de Estados Unidos sale del aeropuerto, y a medio camino de la capital están las pupusas de arroz. Muchos no llegan a la casa sin pasar por ahí. En 2015 hicieron una de más de cuatro metros, y entró al récord Guines.\n\nEl nombre, unos lo leen como el lugar del gusano medidor. Pero Pedro Geoffroy Rivas, que pasó años estudiando los nombres en náhuat, leía otra cosa: el lugar de los olotes pintos. El olote, el corazón de la mazorca.\n\nO sea que el pueblo de la pupusa sin maíz, si Geoffroy tenía razón, lleva el maíz en el nombre.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_sin_maiz",
+     "frase": "Qué hace la",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_olocuilta_07",
+     "frase": "Cuentan en",
+     "mov": "push",
+     "z": [
+      1.0,
+      1.2
+     ],
+     "c0": [
+      0.6,
+      0.4
+     ],
+     "c1": [
+      0.68,
+      0.3
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_arroz",
+     "frase": "y que alguien",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.7
+     ],
+     "c1": [
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c19_olocuilta_2004",
+     "frase": "Era para salir",
+     "desde": 56.8,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ],
+     "rotulo": "Olocuilta, 2004"
+    },
+    {
+     "tipo": "A",
+     "clip": "c19_olocuilta_2004",
+     "frase": "pero gustó tanto",
+     "desde": 18.1,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_olocuilta_09",
+     "frase": "Hoy el que",
+     "mov": "lento",
+     "rotulo": "Olocuilta"
+    },
+    {
+     "tipo": "F",
+     "img": "f_olocuilta_04",
+     "frase": "y a medio camino",
+     "mov": "push",
+     "z": [
+      1.15,
+      1.4
+     ],
+     "c0": [
+      0.45,
+      0.42
+     ],
+     "c1": [
+      0.45,
+      0.42
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c19_olocuilta_2004",
+     "frase": "las pupusas de",
+     "desde": 6.5,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_olocuilta_06",
+     "frase": "Muchos no llegan",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "c19_record_2015",
+     "frase": "En 2015",
+     "desde": 9.03,
+     "recorte": [
+      0.12,
+      0.03,
+      0.88,
+      0.79
+     ],
+     "rotulo": "Olocuilta, 2015"
+    },
+    {
+     "tipo": "A",
+     "clip": "c19_record_2015",
+     "frase": "de más de",
+     "desde": 10.75,
+     "recorte": [
+      0.12,
+      0.03,
+      0.88,
+      0.79
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c19_record_2015",
+     "frase": "entró al récord",
+     "desde": 12.85,
+     "recorte": [
+      0.12,
+      0.03,
+      0.88,
+      0.79
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_gusano",
+     "frase": "El nombre unos",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c19_olocuilta_2004",
+     "frase": "pero Pedro",
+     "desde": 9.3,
+     "recorte": [
+      0,
+      0.2,
+      1,
+      1
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_fichas",
+     "frase": "estudiando los nombres",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_olotes",
+     "frase": "el lugar de los olotes",
+     "mov": "push",
+     "pieza": [
+      "Olocuilta",
+      "olo",
+      "",
+      "lugar de los olotes pintos"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_desgranar",
+     "frase": "El olote el",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c19_olocuilta_2004",
+     "frase": "O sea que",
+     "desde": 33.0,
+     "recorte": [
+      0,
+      0.14,
+      0.86,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c19_olocuilta_2004",
+     "frase": "si Geofroy tenía",
+     "desde": 65.6,
+     "recorte": [
+      0,
+      0,
+      0.82,
+      0.68
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_olocuilta_01",
+     "frase": "lleva el maíz",
+     "mov": "push",
+     "z": [
+      1.15,
+      1.4
+     ],
+     "c0": [
+      0.37,
+      0.5
+     ],
+     "c1": [
+      0.37,
+      0.5
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_olocuilta_08"
   },
   {
    "id": "p18",
    "numero": "18",
    "titulo": "Juayúa",
    "texto": "Número dieciocho: Juayúa.\n\nA Juayúa, el mismo papel que la hizo villa le quitó el nombre. Fue en febrero de 1877. De ahí en adelante se iba a llamar El Progreso. Dicen que fue por el café, que había traído dinero.\n\nY así pasaron veintinueve años. Uno podía nacer en El Progreso, y casarse en El Progreso, sin haberse movido nunca de Juayúa.\n\nEn 1906 le devolvieron el nombre. Cuentan que lo pidieron los mismos vecinos.\n\nY eso que lo que quiere decir Juayúa se discute hasta hoy. En el pueblo te van a contestar: río de las orquídeas moradas. Otros leen aguas profundas, o aguas agrias.\n\nEl Progreso lo entendía cualquiera. Pero Juayúa era de ellos.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_juayua_1910c",
+     "frase": "A Juayúa el",
+     "mov": "push",
+     "rotulo": "Juayúa, 1910"
+    },
+    {
+     "tipo": "E",
+     "img": "i_papel_villa",
+     "frase": "le quitó el",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_vista_c",
+     "frase": "De ahí en",
+     "mov": "lento",
+     "rotulo": "Juayúa"
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1945_cafe_lago",
+     "frase": "Dicen que fue",
+     "desde": 46,
+     "recorte": [
+      0,
+      0.12,
+      1,
+      0.87
+     ],
+     "rotulo": "El Salvador, 1945"
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_parque_c",
+     "frase": "Y así pasaron",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_boda",
+     "frase": "Uno podía nacer",
+     "mov": "push",
+     "rotulo": "Villa El Progreso, 1877–1906"
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_calle_c",
+     "frase": "sin haberse movido",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_iglesia_c",
+     "frase": "En 1906 le",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_vecinos",
+     "frase": "Cuentan que lo",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_05",
+     "frase": "Y eso que",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_01",
+     "frase": "En el pueblo",
+     "mov": "der",
+     "rotulo": "Juayúa, hoy"
+    },
+    {
+     "tipo": "E",
+     "img": "i_orquidea",
+     "frase": "río de las",
+     "mov": "push",
+     "pieza": [
+      "Juayúa",
+      "Juayúa",
+      "",
+      "río de las orquídeas moradas"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_06",
+     "frase": "Otros leen aguas",
+     "mov": "push",
+     "z": [
+      1.0,
+      1.3
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.48,
+      0.45
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_carro_c",
+     "frase": "El Progreso lo entendía",
+     "mov": "lento",
+     "rotulo": "Juayúa"
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_kiosco_c",
+     "frase": "Pero Juayúa era",
+     "mov": "push",
+     "z": [
+      1.0,
+      1.15
+     ],
+     "c0": [
+      0.4,
+      0.6
+     ],
+     "c1": [
+      0.4,
+      0.7
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_juayua_04"
   },
   {
    "id": "p17",
    "numero": "17",
    "titulo": "Mejicanos",
    "texto": "Número diecisiete: Mejicanos.\n\nCualquier cipote lo puede preguntar en el bus: si estamos en El Salvador, ¿por qué aquí se llama Mejicanos?\n\nEs que los españoles no vinieron solos. Cuando Pedro de Alvarado entró en 1524, a hacer la guerra, con él venían muchos indígenas de México, tlaxcaltecas entre ellos. Peleaban de su lado. Una parte se quedó a vivir aquí, y al lugar le quedó el nombre de ellos.\n\nAhora uno dice Mejicanos, y a la gente se le viene a la boca la yuca. Cuentan que hace unos noventa años sobraba, y costaba venderla, hasta que una señora empezó a ofrecerla ya preparada.\n\nDe los soldados quedó el nombre. El de ella no lo encontramos. Si en tu familia saben quién fue, ayudanos a ponerlo.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_cipote_bus",
+     "frase": "Cualquier cipote",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_ventanas",
+     "frase": "Si estamos en",
+     "desde": 3.4,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.77
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_mejicanos_03",
+     "frase": "por qué aquí",
+     "mov": "push",
+     "rotulo": "Mejicanos, 2012"
+    },
+    {
+     "tipo": "E",
+     "img": "i_aliados",
+     "frase": "Es que los",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_mejicanos_08",
+     "frase": "Cuando Pedro de",
+     "desde": 0,
+     "rotulo": "La guerra de Cuzcatlán, Lienzo de Tlaxcala, siglo XVI",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_mejicanos_09c",
+     "frase": "con él venían",
+     "mov": "push",
+     "rotulo": "Lienzo de Tlaxcala, siglo XVI"
+    },
+    {
+     "tipo": "F",
+     "img": "f_mejicanos_10c",
+     "frase": "tlaxcaltecas entre ellos",
+     "mov": "der",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.75,
+      0.5
+     ],
+     "c1": [
+      0.8,
+      0.55
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_quedarse",
+     "frase": "Una parte se",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_mejicanos_02",
+     "frase": "Ahora uno dice",
+     "mov": "push",
+     "rotulo": "La yuca de Mejicanos"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_merc1",
+     "frase": "Cuentan que hace",
+     "desde": 1.0
+    },
+    {
+     "tipo": "A",
+     "clip": "v_merc2",
+     "frase": "y costaba venderla",
+     "desde": 1.9
+    },
+    {
+     "tipo": "E",
+     "img": "i_yuca_sra",
+     "frase": "hasta que una",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_mejicanos_08c",
+     "frase": "De los soldados",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_yuca_sra",
+     "frase": "el de ella",
+     "mov": "push",
+     "z": [
+      1.35,
+      1.4
+     ],
+     "c0": [
+      0.3,
+      0.62
+     ],
+     "c1": [
+      0.35,
+      0.62
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_campo",
+     "frase": "Si en tu",
+     "desde": 3.8
+    },
+    {
+     "tipo": "A",
+     "clip": "v_risas",
+     "frase": "ayúdanos a",
+     "desde": 2.6,
+     "cy": 0.1
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_mejicanos_07"
   },
   {
    "id": "p16",
@@ -441,8 +942,179 @@
    "titulo": "Izalco",
    "texto": "Número dieciséis: Izalco.\n\nOí cómo termina. Izal, co.\n\nCo: lugar. Esa es la segunda palabra. Según Geoffroy Rivas, Izalco es el lugar de las arenas negras. Otros autores leen distinto.\n\nEl volcán nació en 1770, y pasó casi dos siglos echando fuego. De noche, los barcos se guiaban por él. Le decían el Faro del Pacífico.\n\nEntonces René Suárez propuso hacer un lugar para sentarse a mirarlo. El gobierno quiso un hotel, y a él le tocó construirlo, en el Cerro Verde. Lo inauguraron en noviembre de 1958, y llegaron unas dos mil personas.\n\nMedio siglo después, cuando ya tenía noventa años, Suárez se lo contó a un periodista de El Faro. Del volcán que iban a ver desde el hotel, dijo: \"Cuando se terminó, ahí se nos apaga\".",
    "texto_voz": "Número dieciséis: Izalco.\n\nOí cómo termina. Izal... co.\n\nCo: lugar. Esa es la segunda palabra. Según Geoffroy Rivas, Izalco es el lugar de las arenas negras. Otros autores leen distinto.\n\nEl volcán nació en 1770, y pasó casi dos siglos echando fuego. De noche, los barcos se guiaban por él. Le decían el Faro del Pacífico.\n\nEntonces René Suárez propuso hacer un lugar para sentarse a mirarlo. El gobierno quiso un hotel, y a él le tocó construirlo, en el Cerro Verde. Lo inauguraron en noviembre de 1958, y llegaron unas dos mil personas.\n\nMedio siglo después, cuando ya tenía noventa años, Suárez se lo contó a un periodista de El Faro. Del volcán que iban a ver desde el hotel, dijo: \"Cuando se terminó, ahí se nos apaga\".",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_izalco_iglesia_c",
+     "frase": "Oí cómo termina",
+     "mov": "push",
+     "rotulo": "Izalco"
+    },
+    {
+     "tipo": "A",
+     "clip": "c16_izalco_1945",
+     "frase": "Co lugar",
+     "desde": 9.5,
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ],
+     "rotulo": "Izalco, 1945",
+     "pieza": [
+      "Izalco",
+      "co",
+      "lugar"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c16_izalco_1945",
+     "frase": "Izalco es el lugar",
+     "desde": 27,
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ],
+     "pieza": [
+      "Izalco",
+      "co",
+      "",
+      "lugar de las arenas negras"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_izalco_tranvia_c",
+     "frase": "Otros autores leen",
+     "mov": "lento",
+     "rotulo": "Tranvía Izalco–Sonsonate, 1943"
+    },
+    {
+     "tipo": "F",
+     "img": "f_izalco_1916c",
+     "frase": "El volcán nació",
+     "mov": "push",
+     "rotulo": "Volcán de Izalco, 1916"
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_1958_color",
+     "frase": "y pasó casi",
+     "desde": 64.7,
+     "recorte": [
+      0,
+      0.08,
+      1,
+      0.825
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_barco_faro",
+     "frase": "De noche los",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_izalco_06",
+     "frase": "Le decían el",
+     "desde": 0,
+     "rotulo": "Sello de correos, 1935",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_izalco_miran_c",
+     "frase": "entonces René Suárez",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_izalco_09",
+     "frase": "El gobierno quiso",
+     "desde": 0,
+     "rotulo": "Osorio, Contreras y Suárez, con la maqueta",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "a él le tocó",
+     "desde": 5.2,
+     "recorte": [
+      0,
+      0.03,
+      1,
+      0.87
+     ],
+     "rotulo": "Hotel de Montaña, Cerro Verde"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_izalco_13",
+     "frase": "Lo inauguraron en",
+     "desde": 0,
+     "rotulo": "En el diario, noviembre de 1958",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "y llegaron unas",
+     "desde": 26,
+     "recorte": [
+      0,
+      0.03,
+      1,
+      0.87
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_izalco_14",
+     "frase": "Medio siglo después",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_izalco_10",
+     "frase": "cuando ya tenía",
+     "desde": 0,
+     "rotulo": "René Suárez, entrevista en El Faro, 2011",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "Del volcán que",
+     "desde": 15.4,
+     "recorte": [
+      0,
+      0.03,
+      1,
+      0.87
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a57_izalco_desde_hotel",
+     "frase": "cuando se terminó",
+     "desde": 36.5,
+     "recorte": [
+      0,
+      0.03,
+      1,
+      0.87
+     ],
+     "rotulo": "La última lava salió en 1966"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_izalco_07"
   },
   {
    "id": "p15",
@@ -450,40 +1122,999 @@
    "titulo": "Ilobasco",
    "texto": "Número quince: Ilobasco.\n\nEste ya lo podés empezar vos. ¿En qué termina? Co. Lugar.\n\n¿Lugar de qué? Preguntá allá, y alguien te va a contestar: hilo de oro. Es bien bonito, y ojalá fuera cierto. Pero el historiador Jorge Lardé y Larín lo sacaba de unas tortillas de elote tierno. Y otros leen: lugar de muchas milpas.\n\nLo que hizo famoso a Ilobasco fue el barro. Hacia 1925, una muchacha que se llamaba Dominga Herrera hizo una muñequita con su cama. Después se le ocurrió esconder las figuras debajo de una tapadera. Uno levantaba la fruta o la casita, y adentro había gente.\n\nLes pusieron sorpresas. Se conseguían por cincuenta centavos, y en los años cuarenta salieron en la revista National Geographic.\n\nDominga siguió haciéndolas hasta el final, ya enferma, desde la cama. Si en la vitrina de tu casa hubo una, ya sabés de qué manos salió la idea.",
    "texto_voz": "Número quince: Ilobasco.\n\nEste ya lo podés empezar vos. ¿En qué termina? Co. Lugar.\n\n¿Lugar de qué? Preguntá allá, y alguien te va a contestar: hilo de oro. Es bien bonito, y ojalá fuera cierto. Pero el historiador Jorge Lardé y Larín lo sacaba de unas tortillas de elote tierno. Y otros leen: lugar de muchas milpas.\n\nLo que hizo famoso a Ilobasco fue el barro. Hacia 1925, una muchacha que se llamaba Dominga Herrera hizo una muñequita con su cama. Después se le ocurrió esconder las figuras debajo de una tapadera. Uno levantaba la fruta o la casita, y adentro había gente.\n\nLes pusieron sorpresas. Se conseguían por cincuenta centavos, y en los años cuarenta salieron en la revista Náshonal Yeográfic.\n\nDominga siguió haciéndolas hasta el final, ya enferma, desde la cama. Si en la vitrina de tu casa hubo una, ya sabés de qué manos salió la idea.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_1946",
+     "frase": "En qué termina",
+     "desde": 4.2,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ],
+     "rotulo": "Ilobasco, 1946",
+     "pieza": [
+      "Ilobasco",
+      "co",
+      "lugar"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_ilobasco_10",
+     "frase": "Lugar de qué",
+     "mov": "push",
+     "rotulo": "Parque de Ilobasco"
+    },
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_1946",
+     "frase": "Hilo de oro",
+     "desde": 7.7,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_ilobasco_08",
+     "frase": "y ojalá fuera",
+     "mov": "lento",
+     "rotulo": "Parque de barro, Ilobasco"
+    },
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_2004",
+     "frase": "Pero el historiador",
+     "desde": 95.2,
+     "recorte": [
+      0,
+      0.2,
+      1,
+      0.95
+     ],
+     "rotulo": "Ilobasco, 2004"
+    },
+    {
+     "tipo": "E",
+     "img": "i_tortillas_elote",
+     "frase": "lo sacaba de",
+     "mov": "push",
+     "rotulo": "Según Jorge Lardé y Larín"
+    },
+    {
+     "tipo": "E",
+     "img": "i_milpa",
+     "frase": "Y otros leen",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_ilobasco_12",
+     "frase": "Lo que hizo",
+     "mov": "push",
+     "rotulo": "Alfarero de Ilobasco, 2016"
+    },
+    {
+     "tipo": "F",
+     "img": "f_ilobasco_02",
+     "frase": "una muchacha que",
+     "mov": "push",
+     "rotulo": "Dominga Herrera, 1911–1982"
+    },
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_1946",
+     "frase": "hizo una muñequita",
+     "desde": 39.5,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ],
+     "rotulo": "Ilobasco, 1946"
+    },
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_1946",
+     "frase": "se le ocurrió",
+     "desde": 69,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_2004",
+     "frase": "Uno levantaba la",
+     "desde": 44.2,
+     "recorte": [
+      0,
+      0.2,
+      1,
+      0.95
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_1946",
+     "frase": "y adentro había",
+     "desde": 103.2,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_ilobasco_05",
+     "frase": "Les pusieron sorpresas",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_1946",
+     "frase": "Se conseguían por",
+     "desde": 64.2,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_ilobasco_01",
+     "frase": "y en los años",
+     "mov": "lento",
+     "rotulo": "Ilobasco, foto de National Geographic, 1944"
+    },
+    {
+     "tipo": "E",
+     "img": "i_dominga_cama",
+     "frase": "Dominga siguió haciéndolas",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_1946",
+     "frase": "Si en la",
+     "desde": 135.2,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c15_ilobasco_1946",
+     "frase": "ya sabes de",
+     "desde": 53.5,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_ilobasco_09"
   },
   {
    "id": "p14",
    "numero": "14",
    "titulo": "Santiago de María",
    "texto": "Número catorce: Santiago de María.\n\nAquí hay una María que nadie termina de explicar.\n\nEl pueblo nació en marzo de 1874, en un valle de Usulután que le decían El Gramal. Lo de Santiago es fácil: el presidente se llamaba Santiago González. ¿Y María?\n\nMuchos te van a decir que era la esposa. Hasta en papeles de la alcaldía está. Pero la esposa del presidente se llamaba Soledad. Soledad Fortis. Y estaba viva cuando nació el pueblo.\n\nOtra versión dice que era una hija, María Concepción. Si fue ella, tenía como dos años. Lo malo es que en el árbol de la familia aparece otra hija, y también se llama María.\n\nEl decreto no lo aclara. En el parque hay una placa, y le da las gracias a Santiago. De María, no explica nada.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_f_santiagodemaria_06",
+     "frase": "Aquí hay una",
+     "desde": 0,
+     "rotulo": "Santiago de María",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santiagodemaria_04",
+     "frase": "El pueblo nació",
+     "desde": 0,
+     "rotulo": "Iglesia de Santiago de María",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_santiagodemaria_07",
+     "frase": "en un valle",
+     "mov": "lento",
+     "rotulo": "Volcanes de Usulután, desde el espacio"
+    },
+    {
+     "tipo": "E",
+     "img": "i_valle_gramal",
+     "frase": "que le decían",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_presidente",
+     "frase": "Lo de Santiago",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santiagodemaria_03",
+     "frase": "El presidente se",
+     "desde": 0,
+     "rotulo": "Santiago González",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_caras",
+     "frase": "Muchos te van",
+     "desde": 2.35
+    },
+    {
+     "tipo": "E",
+     "img": "i_papeles_alcaldia",
+     "frase": "Hasta en papeles",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_soledad",
+     "frase": "Pero la esposa",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.68,
+      0.4
+     ],
+     "c1": [
+      0.68,
+      0.4
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_soledad",
+     "frase": "y estaba viva",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_dos_ninas",
+     "frase": "Otra versión dice",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_dos_ninas",
+     "frase": "Si fue ella",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.72,
+      0.55
+     ],
+     "c1": [
+      0.72,
+      0.55
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_presidente",
+     "frase": "Lo malo es",
+     "mov": "lento",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "c0": [
+      0.6,
+      0.65
+     ],
+     "c1": [
+      0.6,
+      0.65
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_dos_ninas",
+     "frase": "aparece otra hija",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.42,
+      0.55
+     ],
+     "c1": [
+      0.42,
+      0.55
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_decreto_1874",
+     "frase": "El decreto no",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santiagodemaria_02",
+     "frase": "En el parque",
+     "desde": 0,
+     "rotulo": "Placa de 1958, parque de Santiago de María",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santiagodemaria_01",
+     "frase": "y le da",
+     "desde": 0,
+     "marco": true
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_santiagodemaria_06"
   },
   {
    "id": "p13",
    "numero": "13",
    "titulo": "Nejapa",
    "texto": "Número trece: Nejapa.\n\nUn domingo de noviembre, en 1658, reventó el volcán.\n\nLa lava llegó a unos trescientos metros del pueblo. En otro pueblo cercano le pusieron enfrente un Santo Cristo, porque el fuego venía derecho para allá. Y dice el documento de la época: \"y cogió para Nejapa\".\n\nEllos dieron gracias. A los de Nejapa les tocó agarrar sus cosas y salir.\n\nLa lava tapó el río, y se hizo una laguna muy grande. Cuando reventó, salió tanta agua caliente que cortó los caminos. El pueblo tuvo que mudarse, primero a Quezaltepeque, y después a donde está hoy.\n\nCada treinta y uno de agosto, los muchachos de Nejapa se tiran bolas de fuego en la calle. Unos dicen que es por el volcán. Otros, que es por san Jerónimo, que peleó así con el demonio. El juego es de 1922.\n\nY Nejapa, según la versión más repetida, quiere decir río de ceniza. Uno juraría que se lo pusieron el día de la erupción. Pero un fraile que pasó caminando por ahí ya lo había anotado en 1586, setenta y dos años antes.\n\nApa, o apan: río. Es la tercera palabra, y la vas a ocupar ahorita mismo.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_playon_1658",
+     "frase": "Un domingo de",
+     "mov": "push",
+     "rotulo": "El Playón, 3 de noviembre de 1658"
+    },
+    {
+     "tipo": "F",
+     "img": "f_nejapa_01",
+     "frase": "La lava llegó",
+     "mov": "der",
+     "rotulo": "Lava de El Playón, hoy"
+    },
+    {
+     "tipo": "E",
+     "img": "i_santocristo",
+     "frase": "En otro pueblo",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_nejapa_06",
+     "frase": "Y dice el",
+     "mov": "push",
+     "rotulo": "Ruinas de San Jorge Mapilapa, destruido en 1658"
+    },
+    {
+     "tipo": "E",
+     "img": "i_santocristo",
+     "frase": "Ellos dieron gracias",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.62,
+      0.45
+     ],
+     "c1": [
+      0.62,
+      0.45
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_playon_1658",
+     "frase": "A los de",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.75
+     ],
+     "c1": [
+      0.5,
+      0.75
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_nejapa_11",
+     "frase": "La lava tapó",
+     "mov": "push",
+     "rotulo": "Terreno de piedra en Nejapa, hoy"
+    },
+    {
+     "tipo": "E",
+     "img": "i_laguna_vapor",
+     "frase": "y se hizo",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_laguna_vapor",
+     "frase": "salió tanta agua",
+     "mov": "der",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.6,
+      0.5
+     ],
+     "c1": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_mudanza_1658",
+     "frase": "El pueblo tuvo",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_nejapa_08",
+     "frase": "y después a",
+     "mov": "push",
+     "rotulo": "Nejapa"
+    },
+    {
+     "tipo": "A",
+     "clip": "c13_nejapa_bolas",
+     "frase": "agosto los muchachos",
+     "desde": 44,
+     "recorte": [
+      0,
+      0.12,
+      0.88,
+      1
+     ],
+     "rotulo": "Nejapa, 31 de agosto"
+    },
+    {
+     "tipo": "A",
+     "clip": "c13_nejapa_bolas",
+     "frase": "bolas de fuego",
+     "desde": 63.2,
+     "recorte": [
+      0,
+      0.12,
+      0.88,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_nejapa_10",
+     "frase": "Unos dicen que",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c13_nejapa_bolas",
+     "frase": "otros que es",
+     "desde": 17,
+     "recorte": [
+      0,
+      0.12,
+      0.88,
+      1
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_nejapa_09",
+     "frase": "El juego es",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "c13_nejapa_bolas",
+     "frase": "según la versión",
+     "desde": 85,
+     "recorte": [
+      0,
+      0.12,
+      0.88,
+      1
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_rio_ceniza",
+     "frase": "quiere decir río",
+     "mov": "push",
+     "pieza": [
+      "Nejapa",
+      "apa",
+      "río",
+      "río de ceniza"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_nejapa_04",
+     "frase": "Uno juraría que",
+     "desde": 0,
+     "rotulo": "Erupción de 1917",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_fraile",
+     "frase": "pero un fraile",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_fraile_escribe",
+     "frase": "ya lo había",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_rio_ceniza",
+     "frase": "Apa o apán",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "pieza": [
+      "Nejapa",
+      "apa",
+      "río"
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_nejapa_08"
   },
   {
    "id": "p12",
    "numero": "12",
    "titulo": "Ahuachapán",
    "texto": "Número doce: Ahuachapán.\n\nProbá vos. Ahuachapán. ¿Qué oís al final?\n\nApan. Río. Ya tenés una parte.\n\nPor la otra se han peleado más de cien años. Que el río que salpica. Que el río que va de un lado a otro. Y Lardé y Larín, el de Ilobasco, lo leía sin río: para él era la ciudad de las casas de roble, y a la versión del río grande la llamó falsedad. Su papá ya había peleado por ese mismo nombre en el periódico.\n\nY mientras ellos discutían, abajo la tierra hervía. Son los ausoles: hoyos por donde sale vapor, con olor a azufre. Hubo baños con esa agua, y la gente iba a curarse.\n\nDesde 1975, ese vapor mueve una planta eléctrica. Así que esta noche, en alguna casa del país, va a haber un foco encendido con el vapor de Ahuachapán.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_ahuachapan_09",
+     "frase": "Probavoz",
+     "mov": "push",
+     "rotulo": "Ahuachapán"
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_ahuachapan_1940",
+     "frase": "Qué oís al",
+     "desde": 47.2,
+     "recorte": [
+      0,
+      0.06,
+      0.82,
+      0.88
+     ],
+     "rotulo": "Ahuachapán, años 40"
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_ahuachapan_1940",
+     "frase": "Apan Río",
+     "desde": 89.6,
+     "recorte": [
+      0,
+      0.06,
+      0.82,
+      0.88
+     ],
+     "pieza": [
+      "Ahuachapán",
+      "apan",
+      "río"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_ahuachapan_14",
+     "frase": "Por la otra",
+     "desde": 0,
+     "rotulo": "Pedro Geoffroy Rivas",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_ahuachapan_2006",
+     "frase": "Que el río que va",
+     "desde": 31.2,
+     "recorte": [
+      0,
+      0.24,
+      1,
+      0.99
+     ],
+     "rotulo": "Ahuachapán, 2006"
+    },
+    {
+     "tipo": "E",
+     "img": "i_autores",
+     "frase": "Y Lardé y",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_ahuachapan_10",
+     "frase": "Para él era",
+     "mov": "push",
+     "rotulo": "Casa antigua de Ahuachapán"
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_ahuachapan_1940",
+     "frase": "y a la versión",
+     "desde": 122,
+     "recorte": [
+      0,
+      0.06,
+      0.82,
+      0.88
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_ahuachapan_1940",
+     "frase": "Su papá ya",
+     "desde": 135,
+     "recorte": [
+      0,
+      0,
+      0.82,
+      0.82
+     ],
+     "rotulo": "Ahuachapán, años 40"
+    },
+    {
+     "tipo": "F",
+     "img": "f_ahuachapan_02",
+     "frase": "abajo la tierra",
+     "mov": "push",
+     "rotulo": "Ausoles de Ahuachapán"
+    },
+    {
+     "tipo": "A",
+     "clip": "c12_ausoles_2006",
+     "frase": "Son los ausoles",
+     "desde": 32.4,
+     "recorte": [
+      0,
+      0.24,
+      1,
+      0.99
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_ahuachapan_03",
+     "frase": "con olor a",
+     "desde": 0,
+     "rotulo": "Ausoles de Ahuachapán, 2022",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_ahuachapan_01",
+     "frase": "Hubo baños con",
+     "mov": "push",
+     "rotulo": "Ausol de Ahuachapán, grabado de 1891",
+     "z": [
+      1.08,
+      1.2
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_ahuachapan_06",
+     "frase": "Desde 1975",
+     "mov": "push",
+     "rotulo": "Central geotérmica de Ahuachapán"
+    },
+    {
+     "tipo": "F",
+     "img": "f_ahuachapan_07",
+     "frase": "mueve una planta",
+     "mov": "der"
+    },
+    {
+     "tipo": "E",
+     "img": "i_foco",
+     "frase": "Así que esta",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_foco",
+     "frase": "va a haber",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_ahuachapan_08"
   },
   {
    "id": "p11",
    "numero": "11",
    "titulo": "Suchitoto",
    "texto": "Número once: Suchitoto.\n\nSan Salvador no nació en San Salvador.\n\nHubo un primer intento que duró muy poco. El segundo, en 1528, fue a diez kilómetros de Suchitoto, en lo que hoy es la hacienda La Bermuda. Ahí hubo calles, plaza, iglesia y cabildo. Hubo una fragua, y en la fragua los arqueólogos encontraron el freno de un caballo.\n\nLa mayoría de los que vivían ahí eran indígenas: pipiles, y gente de México, como la de Mejicanos.\n\nAguantaron diecisiete años. Hasta que pidieron irse. Se quejaban de que no había para dónde crecer, y de que la tierra no daba. Se pasaron al valle donde está la capital, y dejaron los cimientos.\n\nSan Salvador se fue. Suchitoto se quedó, con uno de los nombres más bonitos que tenemos. Shuchit, flor. Tutut, pájaro. El pájaro-flor.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "g_1946_san_salvador",
+     "frase": "Salvador no nació",
+     "desde": 61,
+     "rotulo": "San Salvador, 1946",
+     "recorte": [
+      0,
+      0.02,
+      1,
+      0.77
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_aliados",
+     "frase": "Hubo un primer",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "c11_ciudad_vieja_hoy",
+     "frase": "El segundo en 1528",
+     "desde": 3.6,
+     "rotulo": "Ciudad Vieja, La Bermuda",
+     "recorte": [
+      0,
+      0.2,
+      1,
+      0.95
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c11_suchitoto_1996_a",
+     "frase": "kilómetros de Suchitoto",
+     "desde": 8,
+     "rotulo": "Suchitoto, 1996",
+     "recorte": [
+      0,
+      0.02,
+      1,
+      0.77
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c11_ciudad_vieja_excava",
+     "frase": "lo que hoy",
+     "desde": 34.5,
+     "rotulo": "Hacienda La Bermuda",
+     "recorte": [
+      0,
+      0.02,
+      1,
+      0.77
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_villa_1528",
+     "frase": "Ahí hubo calles",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_suchitoto_10",
+     "frase": "iglesia y cabildo",
+     "mov": "push",
+     "rotulo": "Dibujo de la iglesia de la villa"
+    },
+    {
+     "tipo": "E",
+     "img": "i_fragua",
+     "frase": "Hubo una fragua",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c11_ciudad_vieja_excava",
+     "frase": "la fragua los",
+     "desde": 3.6,
+     "rotulo": "Excavación en Ciudad Vieja",
+     "recorte": [
+      0,
+      0.12,
+      1,
+      0.87
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c11_ciudad_vieja_hoy",
+     "frase": "La mayoría de",
+     "desde": 34,
+     "recorte": [
+      0,
+      0.12,
+      1,
+      0.87
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_mejicanos_09pc",
+     "frase": "gente de México",
+     "mov": "push",
+     "rotulo": "Guerreros de Tlaxcala, siglo XVI"
+    },
+    {
+     "tipo": "F",
+     "img": "f_suchitoto_13",
+     "frase": "aguantaron 17",
+     "mov": "push",
+     "rotulo": "Ciudad Vieja, La Bermuda · 1528–1545"
+    },
+    {
+     "tipo": "A",
+     "clip": "c11_ciudad_vieja_excava",
+     "frase": "Se quejaban de",
+     "desde": 36.5,
+     "recorte": [
+      0,
+      0.02,
+      1,
+      0.77
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_mudanza_villa",
+     "frase": "Se pasaron al",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_suchitoto_12",
+     "frase": "y dejaron los",
+     "mov": "push",
+     "rotulo": "Cimientos de Ciudad Vieja"
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1946_san_salvador",
+     "frase": "San Salvador se",
+     "desde": 27,
+     "rotulo": "San Salvador, 1946",
+     "recorte": [
+      0,
+      0.02,
+      1,
+      0.77
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c11_suchitoto_1996_b",
+     "frase": "Suchitoto se quedó",
+     "desde": 21,
+     "rotulo": "Suchitoto, 1996",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.75
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c11_suchitoto_1996_a",
+     "frase": "de los nombres",
+     "desde": 116.5,
+     "recorte": [
+      0,
+      0.12,
+      1,
+      0.87
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_suchitoto_03c",
+     "frase": "Suchit flor",
+     "mov": "push",
+     "pieza": [
+      "Suchitoto",
+      "suchi",
+      "",
+      "shuchit = flor"
+     ],
+     "z": [
+      1.15,
+      1.25
+     ],
+     "c0": [
+      0.4,
+      0.75
+     ],
+     "c1": [
+      0.4,
+      0.75
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_pajaro_flor",
+     "frase": "tutut pájaro",
+     "mov": "push",
+     "pieza": [
+      "Suchitoto",
+      "toto",
+      "",
+      "tutut = pájaro"
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_suchitoto_01c"
   },
   {
    "id": "p10",
@@ -491,8 +2122,237 @@
    "titulo": "Conchagua",
    "texto": "Número diez: Conchagua.\n\nUnos piratas ingleses entraron al golfo de Fonseca en 1684. Lo sabemos porque uno de la expedición, William Dampier, después escribió un libro.\n\nEl capitán, un tal Davis, llegó a una isla con un fraile que llevaba preso, y dijo que lo mandaba el rey de España. El plan era meter al pueblo en la iglesia y cerrar las puertas.\n\nLe creyeron. El secretario del pueblo, un indígena que hablaba español, le dio la bienvenida, y todos caminaron para la iglesia.\n\nTodavía iba entrando la gente, cuando uno de los piratas empujó a un hombre. El hombre salió corriendo, y detrás de él, el pueblo entero. Los piratas dispararon, y mataron al secretario. En la iglesia solo quedaron el capitán y el fraile.\n\nDespués de los ataques, la gente de las islas se pasó a tierra firme, a la falda del volcán. Ahí está Conchagua, y la iglesia que terminaron en 1693.\n\nCon este nombre no te van a servir las tres palabras, porque viene de los lencas, que hablaban otro idioma. Unos lo traducen valle estrecho. Otros, tigre que vuela.",
    "texto_voz": "Número diez: Conchagua.\n\nUnos piratas ingleses entraron al golfo de Fonseca en 1684. Lo sabemos porque uno de la expedición, Wíliam Dámpier, después escribió un libro.\n\nEl capitán, un tal Déivis, llegó a una isla con un fraile que llevaba preso, y dijo que lo mandaba el rey de España. El plan era meter al pueblo en la iglesia y cerrar las puertas.\n\nLe creyeron. El secretario del pueblo, un indígena que hablaba español, le dio la bienvenida, y todos caminaron para la iglesia.\n\nTodavía iba entrando la gente, cuando uno de los piratas empujó a un hombre. El hombre salió corriendo, y detrás de él, el pueblo entero. Los piratas dispararon, y mataron al secretario. En la iglesia solo quedaron el capitán y el fraile.\n\nDespués de los ataques, la gente de las islas se pasó a tierra firme, a la falda del volcán. Ahí está Conchagua, y la iglesia que terminaron en 1693.\n\nCon este nombre no te van a servir las tres palabras, porque viene de los lencas, que hablaban otro idioma. Unos lo traducen valle estrecho. Otros, tigre que vuela.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_barcos_golfo",
+     "frase": "Unos piratas ingleses",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_conchagua_06c",
+     "frase": "Fonseca en 1684",
+     "mov": "push",
+     "rotulo": "Golfo de Fonseca, mapa de 1855"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_conchagua_01",
+     "frase": "Lo sabemos porque",
+     "desde": 0,
+     "rotulo": "William Dampier",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_conchagua_02c",
+     "frase": "después escribió un",
+     "desde": 0,
+     "rotulo": "William Dampier, \"A New Voyage Round the World\", 1697",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_conchagua_08c",
+     "frase": "El capitán un",
+     "mov": "push",
+     "rotulo": "Grabado antiguo de barcos"
+    },
+    {
+     "tipo": "E",
+     "img": "i_davis_canoa",
+     "frase": "llegó a una",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c10_golfo_isla",
+     "frase": "El plan era",
+     "desde": 74.6,
+     "rotulo": "Golfo de Fonseca",
+     "recorte": [
+      0,
+      0.25,
+      1,
+      1
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_secretario",
+     "frase": "le creyeron",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "c0": [
+      0.48,
+      0.3
+     ],
+     "c1": [
+      0.48,
+      0.3
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_iglesia_entra",
+     "frase": "la bienvenida y",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_iglesia_entra",
+     "frase": "la gente cuando",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.6,
+      0.6
+     ],
+     "c1": [
+      0.62,
+      0.6
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_estampida",
+     "frase": "El hombre salió",
+     "mov": "der"
+    },
+    {
+     "tipo": "F",
+     "img": "f_conchagua_08c",
+     "frase": "Los piratas dispararon",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.62,
+      0.6
+     ],
+     "c1": [
+      0.66,
+      0.6
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_capitan_solo",
+     "frase": "la iglesia solo",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_conchagua_10",
+     "frase": "Después de los",
+     "mov": "der",
+     "rotulo": "Islas del golfo de Fonseca"
+    },
+    {
+     "tipo": "F",
+     "img": "f_conchagua_06d",
+     "frase": "se pasó a",
+     "mov": "push",
+     "rotulo": "Conchagua, mapa de 1855",
+     "z": [
+      1.0,
+      1.12
+     ],
+     "c0": [
+      0.45,
+      0.5
+     ],
+     "c1": [
+      0.4,
+      0.48
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c10_conchagua_iglesia",
+     "frase": "Ahí está Conchagua",
+     "desde": 46.4,
+     "rotulo": "Conchagua",
+     "recorte": [
+      0,
+      0.24,
+      1,
+      0.99
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c10_conchagua_iglesia",
+     "frase": "iglesia que terminaron",
+     "desde": 50.2,
+     "rotulo": "Iglesia de Conchagua, 1693",
+     "recorte": [
+      0,
+      0.1,
+      0.82,
+      0.715
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c10_conchagua_iglesia",
+     "frase": "Con este nombre",
+     "desde": 55.4,
+     "recorte": [
+      0,
+      0.24,
+      1,
+      0.99
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_conchagua_09",
+     "frase": "viene de los",
+     "mov": "der",
+     "rotulo": "Golfo de Fonseca desde Conchagua"
+    },
+    {
+     "tipo": "F",
+     "img": "f_conchagua_13c",
+     "frase": "Unos lo traducen",
+     "mov": "lento",
+     "rotulo": "Escudo de Conchagua",
+     "z": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c10_conchagua_iglesia",
+     "frase": "otros Tigre que",
+     "desde": 71.4,
+     "pieza": [
+      "Conchagua",
+      "conchagua",
+      "",
+      "tigre que vuela"
+     ],
+     "recorte": [
+      0,
+      0.24,
+      1,
+      0.99
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_conchagua_15"
   },
   {
    "id": "p09",
@@ -500,32 +2360,696 @@
    "titulo": "Sonsonate",
    "texto": "Número nueve: Sonsonate.\n\nA Sonsonate la fundaron unos comerciantes que acababan de quedarse sin casa. Eran españoles, vivían metidos en los pueblos de los Izalcos por el negocio del cacao, y los corrieron.\n\nEntonces se juntaron, y en 1552 fundaron su propia villa. Le pusieron un nombre bien elegante: Villa de la Santísima Trinidad de Sonsonate.\n\nLa gente se quedó con la última palabra.\n\nLa explicación más repetida la parte en dos. Centzon, cuatrocientos. At, agua. Cuatrocientas aguas. Y no es que alguien las haya contado. En náhuat, cuatrocientos era una manera de decir muchísimos. Como cuando tu mamá te decía: \"Te lo he dicho mil veces\".",
    "texto_voz": "Número nueve: Sonsonate.\n\nA Sonsonate la fundaron unos comerciantes que acababan de quedarse sin casa. Eran españoles, vivían metidos en los pueblos de los Izalcos por el negocio del cacao, y los corrieron.\n\nEntonces se juntaron, y en 1552 fundaron su propia villa. Le pusieron un nombre bien elegante: Villa de la Santísima Trinidad de Sonsonate.\n\nLa gente se quedó con la última palabra.\n\nLa explicación más repetida la parte en dos. Séntson, cuatrocientos. At, agua. Cuatrocientas aguas. Y no es que alguien las haya contado. En náhuat, cuatrocientos era una manera de decir muchísimos. Como cuando tu mamá te decía: \"Te lo he dicho mil veces\".",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_11c",
+     "frase": "fundaron unos comerciantes",
+     "mov": "push",
+     "rotulo": "Sonsonate, foto antigua"
+    },
+    {
+     "tipo": "A",
+     "clip": "c16_izalco_1945",
+     "frase": "vivían metidos",
+     "desde": 3.6,
+     "rotulo": "Izalco, 1945",
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_cacao",
+     "frase": "el negocio del",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_mercaderes",
+     "frase": "los corrieron",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_13c",
+     "frase": "en 1552 fundaron",
+     "mov": "push",
+     "rotulo": "Sonsonate, foto antigua"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_sonsonate_04",
+     "frase": "Le pusieron un",
+     "desde": 0,
+     "rotulo": "Sonsonate, 1911",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_06d",
+     "frase": "Villa de la",
+     "mov": "push",
+     "rotulo": "\"La Trinidad\", mapa holandés del siglo XVII",
+     "z": [
+      1.2,
+      1.4
+     ],
+     "c0": [
+      0.27,
+      0.42
+     ],
+     "c1": [
+      0.27,
+      0.42
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_05c",
+     "frase": "La gente se",
+     "mov": "push",
+     "rotulo": "Sonsonate en un mapa de 1632",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "c0": [
+      0.5,
+      0.42
+     ],
+     "c1": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_15c",
+     "frase": "La explicación más",
+     "mov": "lento",
+     "rotulo": "Sonsonate, foto antigua"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_14c",
+     "frase": "en dos Séntson",
+     "mov": "push",
+     "pieza": [
+      "Sonsonate",
+      "sonson",
+      "",
+      "centzon = cuatrocientos"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_12d",
+     "frase": "At agua",
+     "mov": "push",
+     "rotulo": "Sonsonate, 1904",
+     "pieza": [
+      "Sonsonate",
+      "at",
+      "agua"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_rio_grande",
+     "frase": "Cuatrocientas aguas",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "c09_sonsonate_1991",
+     "frase": "En náhuat",
+     "desde": 11.5,
+     "rotulo": "Sonsonate, 1991",
+     "recorte": [
+      0,
+      0.2,
+      1,
+      0.95
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_mil_veces",
+     "frase": "Como cuando tu",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_sonsonate_09"
   },
   {
    "id": "p08",
    "numero": "8",
    "titulo": "San Miguel",
    "texto": "Número ocho: San Miguel.\n\n¿Te acordás del fraile que anotó el nombre de Nejapa? Siguió su camino, y en junio de 1586 llegó a San Miguel. Encontró la ciudad quemada.\n\nLas casas eran de paja, y no era la primera vez. Los alcaldes y muchos vecinos ya no quisieron esperar otro incendio. Agarraron las campanas, y se fueron con ellas a poblar a otra parte. Los demás se opusieron, y se armó el pleito.\n\nDel convento no quedaba ni un madero. Y al fraile le contaron que, a los pocos días del fuego, un gato agarró con los dientes una candela de sebo, encendida. Y con la candela en la boca se subió al techo de paja de una casa que se había salvado. Unos vecinos llegaron a tiempo.\n\nEl nombre es por el arcángel. Pero al nacer, en 1530, era más largo: San Miguel de la Frontera. Se dice que por ser la avanzada hacia las tierras de los lencas.\n\nY cuando el fraile se fue, los de San Miguel todavía seguían en pleito.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_nejapa_08c",
+     "frase": "acordaste el",
+     "mov": "push",
+     "rotulo": "Nejapa"
+    },
+    {
+     "tipo": "E",
+     "img": "i_fraile",
+     "frase": "Siguió su camino",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sanmiguel_02",
+     "frase": "junio de 1586",
+     "mov": "push",
+     "rotulo": "San Miguel y su volcán"
+    },
+    {
+     "tipo": "E",
+     "img": "i_incendio_sm",
+     "frase": "Encontró la ciudad",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "c0": [
+      0.55,
+      0.45
+     ],
+     "c1": [
+      0.55,
+      0.45
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_nahuizalco_1896c",
+     "frase": "Las casas eran",
+     "mov": "push",
+     "rotulo": "Casas de paja: Nahuizalco, 1896"
+    },
+    {
+     "tipo": "E",
+     "img": "i_sm_quemada",
+     "frase": "Los alcaldes y",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_campanas",
+     "frase": "Agarraron las campanas",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1946_san_salvador",
+     "frase": "con ellas a",
+     "desde": 106,
+     "rotulo": "Carretas en El Salvador, 1946",
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_pleito",
+     "frase": "Los demás se",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_convento",
+     "frase": "Del convento no",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_fraile_escribe",
+     "frase": "Y al fraile",
+     "mov": "push",
+     "rotulo": "Relación del viaje de fray Alonso Ponce, 1586"
+    },
+    {
+     "tipo": "E",
+     "img": "i_gato",
+     "frase": "un gato agarró",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_gato",
+     "frase": "la candela en",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.5,
+      0.5
+     ],
+     "c1": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_nahuizalco_1896d",
+     "frase": "una casa que",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_incendio_sm",
+     "frase": "Unos vecinos llegaron",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sanmiguel_06c",
+     "frase": "nombre es por",
+     "mov": "push",
+     "rotulo": "San Miguel arcángel, Guido Reni"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sanmiguel_04c",
+     "frase": "Pero al nacer",
+     "mov": "push",
+     "rotulo": "Catedral de San Miguel"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_06d",
+     "frase": "San Miguel de",
+     "mov": "push",
+     "rotulo": "Mapa holandés del siglo XVII",
+     "pieza": [
+      "de la Frontera",
+      "frontera",
+      "",
+      "San Miguel de la Frontera, 1530"
+     ],
+     "z": [
+      1.35,
+      1.4
+     ],
+     "c0": [
+      0.39,
+      0.64
+     ],
+     "c1": [
+      0.39,
+      0.64
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_sanmiguel_08c",
+     "frase": "Se dice que",
+     "mov": "lento",
+     "rotulo": "Volcanes de San Miguel"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sanmiguel_10c",
+     "frase": "y cuando el",
+     "mov": "push",
+     "rotulo": "San Miguel, foto antigua"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_sanmiguel_05"
   },
   {
    "id": "p07",
    "numero": "7",
    "titulo": "San Vicente",
    "texto": "Número siete: San Vicente.\n\nLo que les pasó a los comerciantes de Sonsonate volvió a pasar ochenta años después. Y esta vez se cuenta quién se quejó.\n\nSegún el historiador Samayoa, los españoles que vivían en Apastepeque ponían a los indígenas a trabajar, y los maltrataban. Los indígenas llevaron la queja hasta Guatemala. Y les dieron la razón: los que tuvieron que salir fueron los españoles.\n\nCuenta la tradición que, en la Navidad de 1635, cincuenta familias se detuvieron debajo de un árbol, un tempisque, a la orilla del río Acahuapa. Y ahí fundaron. El árbol todavía está, en una placita.\n\nEl nombre completo es San Vicente de Austria y Lorenzana. Austria, por la familia del rey. Y Lorenzana era la casa del funcionario que mandó a sacarlos.\n\nCincuenta familias sin casa, y a la ciudad le quedó el nombre del que los corrió.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_f_sonsonate_01gc",
+     "frase": "Lo que les",
+     "desde": 0,
+     "rotulo": "Sonsonate, 1902",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_sanvicente_01",
+     "frase": "volvió a pasar",
+     "mov": "push",
+     "rotulo": "San Vicente"
+    },
+    {
+     "tipo": "A",
+     "clip": "c07_san_vicente_1946",
+     "frase": "Y esta vez",
+     "desde": 6.4,
+     "rotulo": "San Vicente, 1946",
+     "recorte": [
+      0,
+      0.08,
+      1,
+      0.83
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_sanvicente_07",
+     "frase": "que vivían en",
+     "mov": "lento",
+     "rotulo": "Apastepeque"
+    },
+    {
+     "tipo": "E",
+     "img": "i_queja",
+     "frase": "y los maltrataban",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_06gc",
+     "frase": "hasta Guatemala",
+     "mov": "push",
+     "rotulo": "Mapa de Guatemala, siglo XVII",
+     "z": [
+      1.15,
+      1.3
+     ],
+     "c0": [
+      0.45,
+      0.55
+     ],
+     "c1": [
+      0.45,
+      0.55
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_mercaderes",
+     "frase": "Los que tuvieron",
+     "mov": "der"
+    },
+    {
+     "tipo": "A",
+     "clip": "c07_san_vicente_1946",
+     "frase": "Cuenta la tradición",
+     "desde": 12.5,
+     "rotulo": "San Vicente, 1946",
+     "recorte": [
+      0,
+      0.06,
+      1,
+      0.81
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_tempisque",
+     "frase": "50 familias se",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_tempisque",
+     "frase": "a la orilla",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.33,
+      0.62
+     ],
+     "c1": [
+      0.33,
+      0.62
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c07_tempisque",
+     "frase": "y ahí fundaron",
+     "desde": 16.5,
+     "rotulo": "El tempisque de San Vicente",
+     "recorte": [
+      0.05,
+      0.2,
+      0.85,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_sanvicente_03",
+     "frase": "todavía está en",
+     "desde": 0,
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_sanvicente_04",
+     "frase": "El nombre completo",
+     "desde": 0,
+     "rotulo": "Placa en San Vicente, 2010",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_sanvicente_08c",
+     "frase": "Austria por",
+     "mov": "lento",
+     "rotulo": "Felipe IV, rey de la casa de Austria",
+     "pieza": [
+      "Austria",
+      "Austria",
+      "",
+      "la familia del rey"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_queja",
+     "frase": "y Lorenzana era",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.8,
+      0.5
+     ],
+     "c1": [
+      0.8,
+      0.5
+     ],
+     "pieza": [
+      "Lorenzana",
+      "Lorenzana",
+      "",
+      "la casa del funcionario"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_sanvicente_02",
+     "frase": "50 familias sin",
+     "mov": "push",
+     "rotulo": "San Vicente"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_sanvicente_06"
   },
   {
    "id": "p06",
    "numero": "6",
    "titulo": "Panchimalco",
    "texto": "Número seis: Panchimalco.\n\nPantli, bandera. Chimalli, escudo. ¿Y al final? Co. El lugar de los escudos y las banderas. Parece nombre para ir a la guerra.\n\nPero llegá en mayo, cuando empiezan las lluvias. Las familias salen a la calle cargando palmas, vestidas de flores de arriba abajo. Las flores se ensartan una por una, a mano, y los cipotes aprenden viendo a los papás.\n\nDe eso se encarga una cofradía, la de las Flores y las Palmas. En diciembre de 2025, la Unesco la puso en su lista del patrimonio de la humanidad. Fue la primera tradición de El Salvador en entrar.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_panchimalco_01c",
+     "frase": "Pantli bandera",
+     "mov": "push",
+     "rotulo": "Panchimalco, 1974",
+     "pieza": [
+      "Panchimalco",
+      "Pan",
+      "",
+      "pantli = bandera"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_mejicanos_09pc",
+     "frase": "Chimalli escudo",
+     "mov": "push",
+     "rotulo": "Escudos en el Lienzo de Tlaxcala, siglo XVI",
+     "pieza": [
+      "Panchimalco",
+      "chimal",
+      "",
+      "chimalli = escudo"
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_panchimalco_06",
+     "frase": "Y al final",
+     "mov": "push",
+     "pieza": [
+      "Panchimalco",
+      "co",
+      "",
+      "lugar de escudos y banderas"
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_guerreros",
+     "frase": "Parece nombre para",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_palmas",
+     "frase": "pero llegá en",
+     "desde": 47.35,
+     "rotulo": "Panchimalco",
+     "recorte": [
+      0,
+      0.24,
+      0.76,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_palmas",
+     "frase": "empiezan las",
+     "desde": 114.35,
+     "recorte": [
+      0,
+      0.08,
+      0.69,
+      0.77
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_panchimalco_07",
+     "frase": "familias salen",
+     "mov": "push",
+     "rotulo": "Procesión de las palmas, Panchimalco"
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_palmas",
+     "frase": "vestidas de flores",
+     "desde": 49.35,
+     "recorte": [
+      0,
+      0.24,
+      0.76,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_palmas",
+     "frase": "Las flores se",
+     "desde": 28.35,
+     "recorte": [
+      0,
+      0,
+      0.69,
+      0.69
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_palmas",
+     "frase": "los cipotes aprenden",
+     "desde": 32.7,
+     "recorte": [
+      0,
+      0.05,
+      0.69,
+      0.74
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_panchimalco_08c",
+     "frase": "De eso se",
+     "mov": "push",
+     "rotulo": "Panchimalco"
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_palmas",
+     "frase": "la de las Flores",
+     "desde": 110.0,
+     "rotulo": "Cofradía de las Flores y las Palmas · Unesco, 2025",
+     "recorte": [
+      0,
+      0,
+      0.69,
+      0.69
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_palmas",
+     "frase": "En diciembre de",
+     "desde": 119.3,
+     "recorte": [
+      0,
+      0.24,
+      0.76,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_palmas",
+     "frase": "la Unesco la",
+     "desde": 125.3,
+     "recorte": [
+      0,
+      0,
+      0.69,
+      0.69
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_panchimalco_07vc",
+     "frase": "Fue la primera",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_panchimalco_06"
   },
   {
    "id": "p05",
@@ -533,32 +3057,771 @@
    "titulo": "Santa Ana",
    "texto": "Número cinco: Santa Ana.\n\nHay una palabra en náhuat que repetís desde chiquito sin saberlo. Está escondida en la que te daba miedo: la Siguanaba. Sihuat. Mujer.\n\nSanta Ana también la llevaba. Antes se llamaba Sihuatehuacán, y lo suelen traducir como el lugar de las sacerdotisas.\n\nEl veintiséis de julio de 1569 llegó de visita un obispo, Bernardino de Villalpando. En el calendario de la iglesia era el día de Santa Ana. Celebró la misa, y al pueblo le quedó el nombre.\n\nSanta Ana es la mamá de la Virgen. La abuela de Jesús.\n\nAsí que Santa Ana ha tenido nombre de mujer en los dos idiomas. Y cada julio, el pueblo entero le celebra el santo a la abuela.",
    "texto_voz": "Número cinco: Santa Ana.\n\nHay una palabra en náhuat que repetís desde chiquito sin saberlo. Está escondida en la que te daba miedo: la Siguanaba. Síwat. Mujer.\n\nSanta Ana también la llevaba. Antes se llamaba Siwatewacán, y lo suelen traducir como el lugar de las sacerdotisas.\n\nEl veintiséis de julio de 1569 llegó de visita un obispo, Bernardino de Villalpando. En el calendario de la iglesia era el día de Santa Ana. Celebró la misa, y al pueblo le quedó el nombre.\n\nSanta Ana es la mamá de la Virgen. La abuela de Jesús.\n\nAsí que Santa Ana ha tenido nombre de mujer en los dos idiomas. Y cada julio, el pueblo entero le celebra el santo a la abuela.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "g_1945_cafe_lago",
+     "frase": "hay una palabra",
+     "desde": 114.4,
+     "rotulo": "El Salvador, 1945",
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_siguanaba",
+     "frase": "Está escondida en",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_siguanaba",
+     "frase": "la Siguanaba",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.6,
+      0.45
+     ],
+     "c1": [
+      0.6,
+      0.45
+     ],
+     "pieza": [
+      "Siguanaba",
+      "Sigua",
+      "",
+      "sihuat = mujer"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santaana_02c",
+     "frase": "santa Ana también",
+     "desde": 0,
+     "rotulo": "Santa Ana, 1902",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santaana_01c",
+     "frase": "antes se llamaba",
+     "desde": 0,
+     "rotulo": "Santa Ana, 1902",
+     "marco": true,
+     "pieza": [
+      "Sihuatehuacán",
+      "Sihua",
+      "",
+      "lugar de las sacerdotisas"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c05_santa_ana_postales",
+     "frase": "como el lugar",
+     "desde": 163.2,
+     "rotulo": "Calle Calvario, Santa Ana, 1920",
+     "recorte": [
+      0.09,
+      0.02,
+      0.91,
+      0.84
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_obispo",
+     "frase": "El 26 de julio",
+     "mov": "push",
+     "rotulo": "26 de julio de 1569"
+    },
+    {
+     "tipo": "E",
+     "img": "i_obispo",
+     "frase": "llegó de visita",
+     "mov": "lento",
+     "rotulo": "Otra versión: ya lo habían traído los dominicos",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "c0": [
+      0.75,
+      0.45
+     ],
+     "c1": [
+      0.75,
+      0.45
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "a63_santa_ana_catedral",
+     "frase": "En el calendario",
+     "desde": 4.6,
+     "rotulo": "Catedral de Santa Ana, años 70",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.75
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c05_santa_ana_postales",
+     "frase": "Celebró la misa",
+     "desde": 61.2,
+     "rotulo": "Santa Ana, la iglesia en construcción, 1911",
+     "recorte": [
+      0.09,
+      0.1,
+      0.91,
+      0.92
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_santaana_06c",
+     "frase": "Santa Ana es",
+     "mov": "push",
+     "rotulo": "Santa Ana y la Virgen niña"
+    },
+    {
+     "tipo": "A",
+     "clip": "c05_santa_ana_postales",
+     "frase": "Así que Santa",
+     "desde": 48.0,
+     "rotulo": "Cabildo de Santa Ana, 1907",
+     "recorte": [
+      0.09,
+      0.02,
+      0.91,
+      0.84
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1945_cafe_lago",
+     "frase": "nombre de mujer",
+     "desde": 31.6,
+     "rotulo": "El Salvador, 1945",
+     "recorte": [
+      0,
+      0.08,
+      1,
+      0.83
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santaana_03",
+     "frase": "cada julio",
+     "desde": 0,
+     "rotulo": "Fiestas de Santa Ana, julio de 1965",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santaana_04",
+     "frase": "le celebre el",
+     "desde": 0,
+     "rotulo": "Procesión de Santa Ana, julio de 1980",
+     "marco": true
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_santaana_07"
   },
   {
    "id": "p04",
    "numero": "4",
    "titulo": "Berlín",
    "texto": "Número cuatro: Berlín.\n\n¿Y qué hace un Berlín en una sierra de Usulután?\n\nEn el pueblo lo cuentan así. En 1884, un barco que venía de Costa Rica se hundió. Un alemán, Serafín Brennen, se salvó, subió hasta la sierra de Tecapa y se quedó a vivir. Y cuando hubo que ponerle nombre al lugar, propuso el de la capital de su tierra.\n\nEl Diario de Hoy quiso saber más de él. En la alcaldía no hay ningún registro. En la embajada de Alemania, tampoco. Y de sus descendientes no encontraron nada. Ni el apellido está claro: unos escriben Brennen, y otros, Bremenk.\n\nLo que sí hubo fue café. Y con el café llegaron alemanes, italianos, y casas forradas con lámina labrada, traída desde Bélgica.\n\nPuede ser que Serafín sea puro cuento. O puede ser que haya existido, y que lo único que quedó de él sea el nombre del pueblo. Si en tu casa se habló de ese señor, contalo abajo.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "A",
+     "clip": "v_f_berlin_06",
+     "frase": "Y qué hace",
+     "desde": 0,
+     "rotulo": "Berlín, Usulután",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "c04_berlin_fotos",
+     "frase": "En el pueblo",
+     "desde": 26.8,
+     "rotulo": "Una calle de Berlín, foto antigua",
+     "recorte": [
+      0.06,
+      0.06,
+      0.94,
+      0.94
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_naufragio",
+     "frase": "barco que venía",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_naufragio",
+     "frase": "Un alemán",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "rotulo": "Según lo cuentan en el pueblo"
+    },
+    {
+     "tipo": "E",
+     "img": "i_brennen_cerro",
+     "frase": "Subió hasta la",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c04_berlin_fotos",
+     "frase": "Y cuando hubo",
+     "desde": 6.0,
+     "rotulo": "Berlín, fundado el 31 de octubre de 1885",
+     "recorte": [
+      0.08,
+      0.02,
+      0.9,
+      0.84
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_berlin_01c",
+     "frase": "propuso el de",
+     "desde": 0,
+     "rotulo": "Berlín, Alemania, 1880",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "c04_berlin_calles",
+     "frase": "El diario de",
+     "desde": 7.3,
+     "rotulo": "Berlín, Usulután"
+    },
+    {
+     "tipo": "E",
+     "img": "i_archivo_vacio",
+     "frase": "En la alcaldía",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_berlin_03c",
+     "frase": "En la Embajada",
+     "desde": 0,
+     "rotulo": "Berlín, Alemania, 1880",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_archivo_vacio",
+     "frase": "de sus descendientes",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_brennen_cerro",
+     "frase": "Unos escriben",
+     "mov": "lento",
+     "z": [
+      1.3,
+      1.4
+     ],
+     "rotulo": "¿Brennen o Bremenk?"
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1945_cafe_lago",
+     "frase": "Lo que sí",
+     "desde": 40.6,
+     "rotulo": "Corta de café, El Salvador, 1945",
+     "recorte": [
+      0,
+      0.12,
+      1,
+      0.87
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c04_berlin_calles",
+     "frase": "llegaron alemanes",
+     "desde": 53.1,
+     "rotulo": "Berlín, Usulután"
+    },
+    {
+     "tipo": "A",
+     "clip": "c04_berlin_calles",
+     "frase": "casas forradas",
+     "desde": 57.5,
+     "rotulo": "Lámina labrada en Berlín, Usulután"
+    },
+    {
+     "tipo": "A",
+     "clip": "c04_berlin_calles",
+     "frase": "traída desde Bélgica",
+     "desde": 19.0
+    },
+    {
+     "tipo": "E",
+     "img": "i_naufragio",
+     "frase": "Puede ser que",
+     "mov": "der"
+    },
+    {
+     "tipo": "E",
+     "img": "i_brennen_cerro",
+     "frase": "o puede ser",
+     "mov": "der"
+    },
+    {
+     "tipo": "A",
+     "clip": "c04_berlin_calles",
+     "frase": "que lo único",
+     "desde": 65.0,
+     "rotulo": "Berlín, Usulután"
+    },
+    {
+     "tipo": "A",
+     "clip": "c04_berlin_calles",
+     "frase": "Si en tu",
+     "desde": 69.4
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_berlin_04"
   },
   {
    "id": "p03",
    "numero": "3",
    "titulo": "Intipucá",
    "texto": "Número tres: Intipucá.\n\nEs un nombre lenca, y lo suelen traducir como el gran arco de la boca. Pero si Intipucá es famoso, es por los que se fueron.\n\nA finales de los sesenta, Sigfredo Chávez se fue para Washington. Lavó platos. A los tres meses mandó la primera carta, ya con trabajo. Y detrás de esa carta se fue uno, y después otro, hasta que se fue casi medio pueblo.\n\nHasta hoy discuten quién fue el primero. Muchos dicen que Sigfredo. Otro señor de allá dice que él. Y un sobrino de Elba, la esposa, siempre reclama por ella: Sigfredo no se fue solo, dice. Se fue con Elba.\n\nEn la plaza hay una estatua de un hombre con una mochila. Y en agosto de 2018, hasta esa plaza llegó la alcaldesa de Washington, por los cincuenta años de aquel viaje. La recibieron los cipotes, con banderitas de la capital de Estados Unidos.\n\nEn el pueblo hay casas grandes que pasan buena parte del año cerradas. Se abren cuando vienen los dueños, sobre todo en marzo, para las fiestas. Y mientras tanto, hay alguien que tiene la llave.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_intipuca_03",
+     "frase": "un nombre lenca",
+     "mov": "lento",
+     "rotulo": "Intipucá, 2015",
+     "pieza": [
+      "Intipucá",
+      "intipucá",
+      "",
+      "el gran arco de la boca"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c03_intipuca_90s",
+     "frase": "si Intipucá es",
+     "desde": 4.5,
+     "rotulo": "Intipucá, años 90",
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_intipuca_02c",
+     "frase": "A finales de",
+     "desde": 0,
+     "rotulo": "El pasaporte de Sigfredo Chávez",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_intipuca_10",
+     "frase": "para Washington",
+     "desde": 0,
+     "rotulo": "Washington, 1980",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_lavaplatos",
+     "frase": "Lavoplatos",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_carta",
+     "frase": "mandó la primera",
+     "mov": "lento"
+    },
+    {
+     "tipo": "F",
+     "img": "f_intipuca_04",
+     "frase": "Y detrás de",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "c03_intipuca_90s",
+     "frase": "hasta que se",
+     "desde": 28,
+     "rotulo": "Intipucá, años 90",
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_intipuca_07",
+     "frase": "Hasta hoy discuten",
+     "desde": 0,
+     "rotulo": "Intipucá, 2024",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_intipuca_02r",
+     "frase": "dicen que Siegfredo",
+     "desde": 0,
+     "rotulo": "Sigfredo Chávez",
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "f_intipuca_04c",
+     "frase": "Otro señor de",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_pareja_1968",
+     "frase": "un sobrino de",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_pareja_1968",
+     "frase": "Siegfredo no se",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "c0": [
+      0.5,
+      0.45
+     ],
+     "c1": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_intipuca_01",
+     "frase": "En la plaza",
+     "desde": 0,
+     "rotulo": "Estatua de Sigfredo Chávez, Intipucá",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "c03_intipuca_bowser",
+     "frase": "en agosto de",
+     "desde": 75.5,
+     "rotulo": "Intipucá, 14 de agosto de 2018",
+     "recorte": [
+      0.23,
+      0.1,
+      1,
+      0.68
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_intipuca_09",
+     "frase": "llegó la alcaldesa",
+     "desde": 0,
+     "rotulo": "Muriel Bowser en Intipucá, 14 de agosto de 2018",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "c03_intipuca_bowser",
+     "frase": "La recibieron los",
+     "desde": 100,
+     "recorte": [
+      0,
+      0.28,
+      0.96,
+      1
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_intipuca_06",
+     "frase": "En el pueblo",
+     "desde": 0,
+     "rotulo": "Intipucá, 2024",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "c03_intipuca_90s",
+     "frase": "Se abren cuando",
+     "desde": 37,
+     "rotulo": "Intipucá, años 90",
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_llave",
+     "frase": "Y mientras tanto",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_intipuca_03"
   },
   {
    "id": "p02",
    "numero": "2",
    "titulo": "Santa Tecla",
    "texto": "Número dos: Santa Tecla.\n\nSanta Tecla iba a ser la capital de El Salvador. En abril de 1854, un terremoto destruyó San Salvador, y el gobierno decidió hacer otra ciudad, en los llanos de una hacienda. La bautizó por decreto: Nueva San Salvador.\n\nLa capital volvió a su lugar. Pero el nombre se quedó en la ley.\n\nEn la boca de la gente, no. La hacienda se llamaba Santa Tecla, y Santa Tecla le siguieron diciendo. Los abuelos, los hijos y los nietos. ¿O vos oíste alguna vez a un cobrador gritar \"¡Nueva San Salvador, Nueva San Salvador!\"?\n\nAsí pasaron casi ciento cincuenta años. En noviembre de 2003, la Asamblea lo puso a votación. De ochenta y cuatro diputados, ochenta y dos votaron por devolverle el nombre.\n\nYa van tres: Juayúa, Sonsonate y Santa Tecla. A los pueblos los bautiza el que manda. Pero el nombre se lo deja el que vive ahí.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_santatecla_09",
+     "frase": "Tecla iba a",
+     "mov": "push",
+     "rotulo": "Santa Tecla",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.35
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_terremoto_1854",
+     "frase": "En abril de",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santatecla_03a",
+     "frase": "el gobierno decidió",
+     "desde": 0,
+     "rotulo": "Nueva San Salvador, 1916",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1946_rural",
+     "frase": "en los llanos",
+     "desde": 33.5,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ],
+     "rotulo": "Campo salvadoreño, 1946"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santatecla_06",
+     "frase": "La bautizó por",
+     "desde": 0,
+     "rotulo": "Monumento a los fundadores, Santa Tecla",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1945_san_salvador",
+     "frase": "La capital volvió",
+     "desde": 11.5,
+     "recorte": [
+      0,
+      0.12,
+      1,
+      0.87
+     ],
+     "rotulo": "San Salvador, 1945"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santatecla_03b",
+     "frase": "pero el nombre",
+     "desde": 0,
+     "rotulo": "Nueva San Salvador, 1916",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santatecla_04c",
+     "frase": "En la boca",
+     "desde": 0,
+     "rotulo": "Libro Azul, 1916",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "c02_santa_tecla_1946",
+     "frase": "La hacienda se",
+     "desde": 10,
+     "rotulo": "Santa Tecla, 1946",
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santatecla_01c",
+     "frase": "Santa Tecla le",
+     "desde": 0,
+     "rotulo": "Mercado de Santa Tecla, principios del siglo XX",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_bus_tecla",
+     "frase": "abuelos los hijos",
+     "desde": 9.4,
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_cobrador",
+     "frase": "vos oíste alguna",
+     "desde": 9.0,
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_cobrador",
+     "frase": "Nueva San Salvador Nueva",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santatecla_02",
+     "frase": "Así pasaron casi",
+     "desde": 0,
+     "rotulo": "Santa Tecla, 1896",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_asamblea",
+     "frase": "En noviembre de",
+     "mov": "lento"
+    },
+    {
+     "tipo": "E",
+     "img": "i_asamblea",
+     "frase": "De ochenta y",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.35
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_santatecla_08",
+     "frase": "dos votaron por",
+     "mov": "lento",
+     "rotulo": "Santa Tecla recupera su nombre · 1 de enero de 2004"
+    },
+    {
+     "tipo": "F",
+     "img": "f_juayua_02",
+     "frase": "tres Juayúa",
+     "mov": "lento",
+     "rotulo": "Juayúa"
+    },
+    {
+     "tipo": "F",
+     "img": "f_sonsonate_02",
+     "frase": "Sonzonate y",
+     "mov": "lento",
+     "rotulo": "Sonsonate"
+    },
+    {
+     "tipo": "A",
+     "clip": "c02_santa_tecla_1946",
+     "frase": "Tecla A los",
+     "desde": 20.4,
+     "rotulo": "Santa Tecla, 1946",
+     "recorte": [
+      0,
+      0,
+      1,
+      0.75
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c02_santa_tecla_1946",
+     "frase": "pero el nombre",
+     "desde": 58.3,
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ]
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_santatecla_09"
   },
   {
    "id": "p01",
@@ -566,13 +3829,426 @@
    "titulo": "El Salvador",
    "texto": "Número uno: El Salvador.\n\nFalta uno: el que decís cuando el que te pregunta no es salvadoreño.\n\nA más de uno le contaron en la escuela que fue por Colón: que en Honduras casi se hunde, y que al llegar aquí se sintió a salvo. Es una historia bonita, pero Colón no pasó por aquí. El nombre es por Jesucristo, el Divino Salvador del Mundo. Y lo llevó primero la capital, San Salvador. Así que si sos de ahí, este es el tuyo dos veces.\n\nAl principio, en los papeles, el país era el Estado del Salvador. Y durante años cada quien lo escribió a su manera. Muchos, Salvador a secas.\n\nEn 1915 lo arreglaron por decreto: República de El Salvador. No bastó. Y en 1958 hubo que mandarlo otra vez, y más claro: que nadie le quitara el \"El\".\n\nDos letras. Dos veces por ley.\n\nSi vivís en Estados Unidos, vos sabés para qué sirven. Es aquello de que alguien te dice: \"Ah, you're from Salvador\". Y vos, sin saber nada de decretos, lo corregís: \"El Salvador\".",
    "texto_voz": "Número uno: El Salvador.\n\nFalta uno: el que decís cuando el que te pregunta no es salvadoreño.\n\nA más de uno le contaron en la escuela que fue por Colón: que en Honduras casi se hunde, y que al llegar aquí se sintió a salvo. Es una historia bonita, pero Colón no pasó por aquí. El nombre es por Jesucristo, el Divino Salvador del Mundo. Y lo llevó primero la capital, San Salvador. Así que si sos de ahí, este es el tuyo dos veces.\n\nAl principio, en los papeles, el país era el Estado del Salvador. Y durante años cada quien lo escribió a su manera. Muchos, Salvador a secas.\n\nEn 1915 lo arreglaron por decreto: República de El Salvador. No bastó. Y en 1958 hubo que mandarlo otra vez, y más claro: que nadie le quitara el \"El\".\n\nDos letras. Dos veces por ley.\n\nSi vivís en Estados Unidos, vos sabés para qué sirven. Es aquello de que alguien te dice: \"Ah, yur from Sálvador\". Y vos, sin saber nada de decretos, lo corregís: \"El Salvador\".",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f_intro_05",
+     "frase": "que te pregunta",
+     "mov": "push",
+     "rotulo": "Salvadoreños en Los Ángeles"
+    },
+    {
+     "tipo": "E",
+     "img": "i_escuela",
+     "frase": "A más de",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_elsalvador_09",
+     "frase": "fue por Colón",
+     "desde": 0,
+     "rotulo": "Moneda salvadoreña de 1914",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_colon_mar",
+     "frase": "Honduras casi se",
+     "mov": "lento"
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1945_san_salvador",
+     "frase": "Es una historia",
+     "desde": 31,
+     "recorte": [
+      0,
+      0.12,
+      1,
+      0.87
+     ],
+     "rotulo": "San Salvador, 1945"
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1945_san_salvador",
+     "frase": "El nombre es",
+     "desde": 60,
+     "recorte": [
+      0,
+      0.02,
+      1,
+      0.77
+     ],
+     "rotulo": "San Salvador, 1945"
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1946_san_salvador",
+     "frase": "Y lo llevó",
+     "desde": 63.9,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ],
+     "rotulo": "San Salvador, 1946"
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1945_san_salvador",
+     "frase": "si sos de",
+     "desde": 90,
+     "recorte": [
+      0,
+      0.12,
+      1,
+      0.87
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_congreso_1824",
+     "frase": "Al principio en",
+     "mov": "push",
+     "rotulo": "Constitución de 1824: \"Estado del Salvador\""
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_elsalvador_11c",
+     "frase": "Y durante años",
+     "desde": 0,
+     "rotulo": "Mapa de 1905: \"Del Salvador\"",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_santatecla_01h",
+     "frase": "Muchos salvadoras",
+     "desde": 0,
+     "rotulo": "Foto de principios del siglo XX: \"Salvador\"",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_elsalvador_08",
+     "frase": "En 1915 lo",
+     "desde": 0,
+     "rotulo": "Moneda de 1914: \"República del Salvador\"",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1946_san_salvador",
+     "frase": "República de El",
+     "desde": 72.2,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_elsalvador_10c",
+     "frase": "No bastó Y",
+     "desde": 0,
+     "rotulo": "Moneda de 1921: \"República del Salvador\"",
+     "marco": true
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ss70",
+     "frase": "hubo que mandarlo",
+     "desde": 3,
+     "recorte": [
+      0.11,
+      0.1,
+      1,
+      1
+     ],
+     "rotulo": "Decretos de 1915 y 1958"
+    },
+    {
+     "tipo": "A",
+     "clip": "g6_postales_60_70",
+     "frase": "nadie le quitará",
+     "desde": 82.5,
+     "rotulo": "San Salvador, años 60"
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1945_san_salvador",
+     "frase": "Dos letras dos",
+     "desde": 76,
+     "recorte": [
+      0,
+      0.12,
+      1,
+      0.87
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_intro_01",
+     "frase": "Si vivís en",
+     "mov": "push",
+     "rotulo": "Los Ángeles, 2023",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.35
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_intro_06",
+     "frase": "Es aquello de",
+     "mov": "push",
+     "rotulo": "Restaurante salvadoreño en Los Ángeles",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_corrige",
+     "frase": "y vos sin",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [],
+   "placa_img": "f_elsalvador_11"
   },
   {
    "id": "99_cierre",
    "texto": "Volvamos a la parada del bus. Se acerca otro, y dice que es de Metapán.\n\n¿Qué oís al final? Apan. Río. Metapán, el río de los magueyes. Este ya lo leíste vos.\n\nCon unos te va a funcionar, y con otros no, porque hay nombres que suenan parecido y son otra cosa. Y nos quedan muchos: Sensuntepeque, Chalatenango, Zacatecoluca, Usulután, La Unión, Soyapango, Ilopango, Apopa. Y los cantones, que casi nunca salen en los libros.\n\nPor eso, el próximo video lo empezás vos. Escribí abajo de qué pueblo o de qué cantón sos, y qué te dijeron que quería decir. Los que más se repitan, los vamos a buscar.\n\nY la próxima vez que alguien te pregunte de qué parte sos, no le digás solo el nombre. Contale lo que quiere decir.",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_parada3",
+     "frase": "Volvamos a la",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_f_metapan_01",
+     "frase": "dice que es",
+     "desde": 0,
+     "rotulo": "Iglesia de San Pedro, Metapán",
+     "marco": true
+    },
+    {
+     "tipo": "E",
+     "img": "i_rio_grande",
+     "frase": "Apan río",
+     "mov": "lento",
+     "pieza": [
+      "Metapán",
+      "apán",
+      "río"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1946_rural",
+     "frase": "Metapán el río",
+     "desde": 66.2,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ],
+     "rotulo": "Magueyes, El Salvador, 1946",
+     "pieza": [
+      "Metapán",
+      "metapán",
+      "",
+      "el río de los magueyes"
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_risas",
+     "frase": "Este ya lo",
+     "desde": 0.4,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.75
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "v_ss70b",
+     "frase": "Con unos te",
+     "desde": 1.8,
+     "recorte": [
+      0.11,
+      0.1,
+      1,
+      1
+     ],
+     "rotulo": "San Salvador, años 70"
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_ventanas",
+     "frase": "Porque hay nombres",
+     "desde": 8.7,
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_sensuntepeque_01",
+     "frase": "quedan muchos",
+     "mov": "push",
+     "rotulo": "Sensuntepeque, 1890"
+    },
+    {
+     "tipo": "F",
+     "img": "f_elsalvador_11",
+     "frase": "quechalatenango sacatecoluca",
+     "mov": "lento",
+     "rotulo": "Chalatenango · Zacatecoluca",
+     "z": [
+      1.15,
+      1.25
+     ],
+     "c0": [
+      0.5,
+      0.45
+     ],
+     "c1": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "bus80_usulutan",
+     "frase": "usulután launión",
+     "desde": 18.5,
+     "recorte": [
+      0.16,
+      0.22,
+      0.99,
+      1
+     ],
+     "rotulo": "Bus San Salvador–Usulután, años 80"
+    },
+    {
+     "tipo": "F",
+     "img": "f_elsalvador_11",
+     "frase": "soyapango ilopango",
+     "mov": "lento",
+     "rotulo": "Soyapango · Ilopango · Apopa",
+     "z": [
+      1.35,
+      1.4
+     ],
+     "c0": [
+      0.4,
+      0.45
+     ],
+     "c1": [
+      0.4,
+      0.45
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "h70_calle",
+     "frase": "los cantones que",
+     "desde": 4.3,
+     "recorte": [
+      0.03,
+      0.14,
+      0.97,
+      0.84
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "ap_ventanas",
+     "frase": "Por eso el",
+     "desde": 13.6,
+     "recorte": [
+      0,
+      0.05,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g_1946_rural",
+     "frase": "Escribí abajo de",
+     "desde": 4.5,
+     "recorte": [
+      0,
+      0.1,
+      1,
+      0.85
+     ],
+     "rotulo": "El Salvador, 1946"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cipotes2",
+     "frase": "qué te dijeron",
+     "desde": 0.3,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.75
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "g4_70s_fiesta_mercado",
+     "frase": "Los que más",
+     "desde": 61,
+     "recorte": [
+      0.03,
+      0.14,
+      0.97,
+      0.84
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f_intro_02",
+     "frase": "Y la próxima",
+     "mov": "lento",
+     "rotulo": "Los Ángeles, 2018"
+    },
+    {
+     "tipo": "E",
+     "img": "i_abuelo_cuenta",
+     "frase": "no le digas",
+     "mov": "push"
+    }
+   ],
    "sonidos": []
   }
  ]

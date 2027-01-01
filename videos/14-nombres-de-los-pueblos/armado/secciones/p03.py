@@ -1,0 +1,23 @@
+P['p03']='f_intipuca_03'
+T['p03']=[
+F('f_intipuca_03','un nombre lenca','lento','Intipucá, 2015',pieza=['Intipucá','intipucá','','el gran arco de la boca']),
+A('c03_intipuca_90s',4.5,'si Intipucá es','Intipucá, años 90',recorte=[0,0.1,1,0.85]),
+M('f_intipuca_02c','A finales de','El pasaporte de Sigfredo Chávez'),
+M('f_intipuca_10','para Washington','Washington, 1980'),
+E('i_lavaplatos','Lavoplatos'),
+E('i_carta','mandó la primera','lento'),
+F('f_intipuca_04','Y detrás de','push'),
+A('c03_intipuca_90s',28,'hasta que se','Intipucá, años 90',recorte=[0,0.1,1,0.85]),
+M('f_intipuca_07','Hasta hoy discuten','Intipucá, 2024'),
+M('f_intipuca_02r','dicen que Siegfredo','Sigfredo Chávez'),
+F('f_intipuca_04c','Otro señor de','lento'),
+E('i_pareja_1968','un sobrino de','lento'),
+E('i_pareja_1968','Siegfredo no se','push',z=[1.25,1.35],c0=[0.5,0.45],c1=[0.5,0.45]),
+M('f_intipuca_01','En la plaza','Estatua de Sigfredo Chávez, Intipucá'),
+A('c03_intipuca_bowser',75.5,'en agosto de','Intipucá, 14 de agosto de 2018',recorte=[0.23,0.1,1,0.68]),
+M('f_intipuca_09','llegó la alcaldesa','Muriel Bowser en Intipucá, 14 de agosto de 2018'),
+A('c03_intipuca_bowser',100,'La recibieron los',recorte=[0,0.28,0.96,1]),
+M('f_intipuca_06','En el pueblo','Intipucá, 2024'),
+A('c03_intipuca_90s',37,'Se abren cuando','Intipucá, años 90',recorte=[0,0.1,1,0.85]),
+E('i_llave','Y mientras tanto'),
+]
