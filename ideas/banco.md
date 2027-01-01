@@ -11,7 +11,7 @@ uno pasa a "EN PRODUCCIÓN" solo cuando él dice que se haga. Al hacerse, sale d
 4. **La primera noche con luz eléctrica.** Qué cambió en una casa del campo el día que llegó la luz. Sin comprobar demanda, archivo ni fuentes.
 5. **¿Por qué a los José les dicen Chepe?** De dónde salen Chepe, Chico, Toño, Meches y los demás. Sin comprobar demanda ni archivo; cada origen necesita fuente seria.
 6. **¿Por qué nos dicen guanacos?** De dónde salió el apodo y cómo pasó de burla a orgullo; es el nombre del canal. Hay varias versiones del origen: contarlas y decir cuál tiene mejor respaldo. Sin comprobar demanda ni archivo.
-7. **(EN PRODUCCIÓN, video 14)** **SERIE: ¿por qué tu pueblo se llama así?** (idea de Simon, 29/12/2026: "que tal si hacemos una serie de el por qué de los nombres de los diferentes pueblos/ciudades"). Es la mejor probada de la lista junto con la 1.
+7. **SERIE: ¿por qué tu pueblo se llama así?, próximos capítulos** (el primero ya está hecho: video 14, 20 pueblos). El siguiente, si el 14 anda bien y con los pueblos que más pidan en los comentarios. (idea de Simon, 29/12/2026: "que tal si hacemos una serie de el por qué de los nombres de los diferentes pueblos/ciudades"). Es la mejor probada de la lista junto con la 1.
    - Demanda (YouTube, 29/12/2026): "Los 12 pueblos de El Salvador con los nombres más raros" 147 K en 11 días (O5bR9BFTjAY; el 23/12 tenía 107 K). En contra: "15 nombres curiosos" 13 K en 3 meses (gAUnRyETksI); los otros del mismo canal, 4,1 K en 9 días.
    - Fuentes: Geoffroy Rivas, "Toponimia náhuat" (oldri.ues.edu.sv/id/eprint/23896) y su libro de 1961/1973; Lardé y Larín, "Toponimia autóctona de El Salvador", 1975 (citado en dialnet 5075766); topónimos de oriente, tesis UES (repositorio.ues.edu.sv f9b1534d; OJO: usa también prensa y EcuRed). Geoffroy Rivas avisa que hay nombres mal interpretados por otros: comparar fuentes en cada pueblo.
    - Propuesta de Claude: video 1 con los pueblos y ciudades más conocidos de todo el país; si anda, seguir por zona (occidente, centro, paracentral, oriente). Falta: archivo real por pueblo.
@@ -35,7 +35,9 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
 ## EN PRODUCCIÓN
-**Video 14: "¿Por qué tu pueblo se llama así?"**, primero de la serie de nombres de pueblos y ciudades. Simon la eligió el 30/12/2026 entre las ELEGIDAS. Pidió 20 pueblos si es posible. Etapa: guion v2 en `videos/14-nombres-de-los-pueblos/guion.md`, APROBADO el 30/12/2026. **TERMINADO el 1/1/2027** (19:50, Release `14-nombres-de-los-pueblos-20270101-2005`): espera el visto bueno de Simon.
+**Nada en producción** (1/1/2027).
+
+Último terminado: **Video 14: "¿Por qué tu pueblo se llama así?"**, primero de la serie de nombres de pueblos y ciudades. Simon la eligió el 30/12/2026 entre las ELEGIDAS. Pidió 20 pueblos si es posible. Etapa: guion v2 en `videos/14-nombres-de-los-pueblos/guion.md`, APROBADO el 30/12/2026. **TERMINADO el 1/1/2027** (19:50, Release `14-nombres-de-los-pueblos-20270101-2005`): espera el visto bueno de Simon.
 
 Anterior, ya terminado: **Video 13: "¿Cuánto te acordás? 30 preguntas que solo contesta el que vivió los 70 y 80".** Simon, 29/12/2026: "dale si, vamos con esta, tenes que plantear muy bien las preguntas, ese es el mayor desafio". Etapa: 30 preguntas armadas en `videos/13-cuanto-te-acordas/preguntas.md`, preguntas aprobadas ("me gusta"); formato en `formato.md` (con tictac); guion v2 en `guion.md` (rehecho con 1,937 comentarios), aprobado; prueba aprobada y video terminado el 29/12/2026 (17:26).
 (Ese día bajó a la cola "cosas que se fabricaban en El Salvador": "muy flojo" de archivo; investigación en `videos/13-esto-se-hacia-aqui/`. También vio y pasó: comerciales, películas gringas, Miss Universo 1975.)
@@ -84,6 +86,7 @@ Ninguno trata sobre la migración. Importa el total de vistas de EE. UU., no sol
 Son seis videos: es una pista, no una regla.
 
 ## Ya hechos (no proponer)
+- 14: ¿por qué tu pueblo se llama así? 20 pueblos (entregado el 1/1/2027)
 - 13: ¿cuánto te acordás? 30 preguntas (entregado el 29/12/2026)
 - 12: esto nació el mismo año que vos, 1955 a 1975 (entregado el 29/12/2026, falta que Simon lo suba)
 El Salvador de los 80 · 12 comidas · Navidad · televisión · música y radio · un colón · fútbol · hablar con el que se fue · lo que solo tenían los ricos · lugares que ya no existen.
