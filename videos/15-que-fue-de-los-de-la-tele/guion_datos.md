@@ -174,3 +174,4 @@ No apareció ninguna noticia de muerte. No prueba que estén vivos hoy.
 | Willie Maldonado | 4-5/2026 | sí, sin noticia de muerte |
 
 Nota (1/1/2027): correcciones aplicadas en la v2. Comprobado en YouTube: "Todo Queda en Familia" (cIMTzN4F4yo) tiene 960.987 vistas; existen lUG1TnZQTys (Prontito y Pizarrín en DPTO2, 8/10/1989) y GcAX5NwPO64 (Buenos Días con Salvador Castellanos, Canal 12; falta ver el año).
+p11: en marzo de 2026 Diana Verónica Ramos presenta su programa "El Corre Corre de la Mañana", 105.3 FM (Lado B #59, Z-6a0jPfNOw, 18/3/2026, 13:04 y 27:13)

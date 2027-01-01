@@ -38,7 +38,7 @@ A la hora del noticiero, en la casa se callaba todo el mundo.
 
 Este muchacho tenía veintiséis años. [RÓTULO: Teleprensa, Canal 2, 1989] Había entrado a Teleprensa en 1986, unos tres meses antes del terremoto. Mirale bien la cara, porque la seguís viendo: es Moisés Urbina. Desde 1999 da el pronóstico del tiempo, y ya lleva cuarenta años en la pantalla. De las caras de las noticias, es el que nunca se fue de la pantalla.
 
-Diana Verónica Ramos empezó en 1984, en el Noticiero Tele Diez. Tenía dieciocho años. A esa edad uno anda viendo qué va a hacer con su vida, y ella ya estaba dando las noticias, en plena guerra. Cuatro años después estaba en Al Día, de Canal 12. Lo último que encontramos de ella es de la radio: en 2024 conducía un programa por las mañanas.
+Diana Verónica Ramos empezó en 1984, en el Noticiero Tele Diez. Tenía dieciocho años. A esa edad uno anda viendo qué va a hacer con su vida, y ella ya estaba dando las noticias, en plena guerra. Cuatro años después estaba en Al Día, de Canal 12. Y en 2026 todavía madrugaba para dar las noticias, pero en la radio: en El Corre Corre de la Mañana.
 
 Y Aída Farrar, que dio noticias en el 6 y en el 12, también agarró para la radio. Y se hizo socia de un negocio que nadie le hubiera adivinado en aquellos años: comida para mascotas.
 
