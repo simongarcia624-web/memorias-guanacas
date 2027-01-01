@@ -70,6 +70,7 @@ Los resultados quedan en la rama `medios`, carpeta `<id>/` (nunca clonar la rama
    Release del repo (calidad completa, sin límite de tamaño).
    Cada parte baja solo los medios que usa (`herramientas/ci/medios_parte.sh`), no la carpeta entera.
    Videos de preguntas: `motor/quiz.py` + `sonidos` con `cadena` (ver `videos/13-cuanto-te-acordas/tomas.py`).
+   **Siempre** dejar en la carpeta del video en la PC un `BAJAR_VIDEO.bat` (curl desde el Release), antes de avisar que está listo; no alcanza con el enlace.
 9. Título, descripción con capítulos, etiquetas y miniaturas (`herramientas/miniatura.py`). El título empieza con "El Salvador"
    (o lo dice en las primeras palabras, para que se vea en el celular) y la miniatura lleva el texto a la izquierda, el objeto de época
    (con un cuadro real de archivo) a la derecha y la bandera en un círculo arriba a la derecha (`herramientas/bandera_sv.png`).
