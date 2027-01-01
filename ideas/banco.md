@@ -35,7 +35,7 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 **"¿es la más fuerte para el próximo video?"**. Las demás esperan su turno. Cuando el canal monetice, preguntarle a Simon si cambia el criterio.
 
 ## EN PRODUCCIÓN
-**Video 14: "¿Por qué tu pueblo se llama así?"**, primero de la serie de nombres de pueblos y ciudades. Simon la eligió el 30/12/2026 entre las ELEGIDAS. Pidió 20 pueblos si es posible. Etapa: guion v2 en `videos/14-nombres-de-los-pueblos/guion.md`, APROBADO el 30/12/2026. En curso: voz, clips e imágenes para la prueba de 1 min.
+**Video 14: "¿Por qué tu pueblo se llama así?"**, primero de la serie de nombres de pueblos y ciudades. Simon la eligió el 30/12/2026 entre las ELEGIDAS. Pidió 20 pueblos si es posible. Etapa: guion v2 en `videos/14-nombres-de-los-pueblos/guion.md`, APROBADO el 30/12/2026. **TERMINADO el 1/1/2027** (19:50, Release `14-nombres-de-los-pueblos-20270101-2005`): espera el visto bueno de Simon.
 
 Anterior, ya terminado: **Video 13: "¿Cuánto te acordás? 30 preguntas que solo contesta el que vivió los 70 y 80".** Simon, 29/12/2026: "dale si, vamos con esta, tenes que plantear muy bien las preguntas, ese es el mayor desafio". Etapa: 30 preguntas armadas en `videos/13-cuanto-te-acordas/preguntas.md`, preguntas aprobadas ("me gusta"); formato en `formato.md` (con tictac); guion v2 en `guion.md` (rehecho con 1,937 comentarios), aprobado; prueba aprobada y video terminado el 29/12/2026 (17:26).
 (Ese día bajó a la cola "cosas que se fabricaban en El Salvador": "muy flojo" de archivo; investigación en `videos/13-esto-se-hacia-aqui/`. También vio y pasó: comerciales, películas gringas, Miss Universo 1975.)
