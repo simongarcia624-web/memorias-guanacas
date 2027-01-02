@@ -1,0 +1,47 @@
+{
+ "p08_t1": {
+  "segundos": 53.2,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "esa canción es",
+    "esas canciones"
+   ],
+   [
+    "replace",
+    "escribía",
+    "escribí a"
+   ],
+   [
+    "replace",
+    "pizarrín",
+    "pisarrín"
+   ],
+   [
+    "replace",
+    "cri cri",
+    "cricri"
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "vega hall",
+    "vegajol"
+   ],
+   [
+    "replace",
+    "aprende",
+    "prende"
+   ]
+  ]
+ }
+}
