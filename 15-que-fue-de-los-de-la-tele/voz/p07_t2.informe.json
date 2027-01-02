@@ -1,0 +1,47 @@
+{
+ "p07_t2": {
+  "segundos": 59.1,
+  "diferencias": [
+   [
+    "delete",
+    "número siete chilango",
+    ""
+   ],
+   [
+    "replace",
+    "vos sos óscar",
+    "oscar"
+   ],
+   [
+    "replace",
+    "avelar",
+    "abelar"
+   ],
+   [
+    "replace",
+    "sesenta",
+    "s"
+   ],
+   [
+    "replace",
+    "queda",
+    "quede"
+   ],
+   [
+    "replace",
+    "radios",
+    "radio"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ]
+  ]
+ }
+}
