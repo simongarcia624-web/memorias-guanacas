@@ -1,1 +1,42 @@
-{}
+{
+ "p12_t4": {
+  "segundos": 88.7,
+  "diferencias": [
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta",
+    ""
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "delete",
+    "canción",
+    ""
+   ],
+   [
+    "replace",
+    "mápets",
+    "muppets"
+   ],
+   [
+    "replace",
+    "siguió",
+    "seguió"
+   ],
+   [
+    "delete",
+    "cincuenta y seis",
+    ""
+   ]
+  ]
+ }
+}
