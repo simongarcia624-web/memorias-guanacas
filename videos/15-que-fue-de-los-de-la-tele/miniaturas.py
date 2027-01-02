@@ -15,12 +15,22 @@ def textos(im, sal, etq='LOS DE LA TELE'):
     d = ImageDraw.Draw(im); X = 40
     b = M.texto(d, (X, 84), '¿QUÉ FUE', 128, 'white', borde=9); b = M.texto(d, (X - 4, b[3] + 4), 'DE ELLOS?', 160, (255, 214, 0), borde=11)
     M.etiqueta(im, (X, b[3] + 30), etq, 84); M.bandera(im); im.convert('RGB').save(V + sal, quality=94)
-def baja(im, dy):   # baja la foto y continúa el fondo hacia arriba, para que la bandera no tape la cabeza
+def suave(a, b, n): t = np.clip((np.arange(n) - a) / (b - a), 0, 1); return t * t * t * (t * (6 * t - 15) + 10)   # sin borde visible
+def escena(f, x, y, izq, arr, sal, osc=(330, 1010), tono=None):
+    """La foto se funde con una versión muy desenfocada de sí misma (mismo color) y todo se oscurece de a poco hacia la izquierda."""
     import cv2
-    f = np.asarray(im)[:720 - dy]; top = cv2.GaussianBlur(cv2.copyMakeBorder(f, dy, 0, 0, 0, cv2.BORDER_REPLICATE), (0, 0), 9); out = cv2.copyMakeBorder(f, dy, 0, 0, 0, cv2.BORDER_REPLICATE)
-    m = np.clip((dy + 6 - np.arange(720)) / 12, 0, 1)[:, None, None]; return Image.fromarray((out * (1 - m) + top * m).astype('uint8'))
-im = base(); im.paste(rec('f01_wil_joven', (.06, 0, .94, 1), 290, 720), (690, 0))
-im.paste(baja(rec('f01_wil_mayor', (.08, .03, .96, 1), 300, 600).crop((0, 0, 300, 720)), 125), (980, 0))
-ImageDraw.Draw(im).rectangle((977, 0, 983, 720), fill='white'); degrade(im, 640, 740); textos(im, 'miniatura_a.jpg')
-im = base(); f = Image.fromarray(np.asarray(rec('f07_chil_aniceto', (.27, 0, .9, 1), 720, 720, 1.25, 1.15))[:, ::-1]); im.paste(f, (600, 0)); degrade(im, 590, 700); textos(im, 'miniatura_b.jpg')
-im = base(); im.paste(baja(rec('f08_ji_079', (.06, 0, .98, 1), 680, 600, 1.05).crop((0, 0, 680, 720)), 120), (600, 0)); degrade(im, 590, 690); textos(im, 'miniatura_c.jpg')
+    f = np.asarray(f).astype(np.float32); h, w = f.shape[:2]
+    lienzo = cv2.copyMakeBorder(f, y, max(0, 720 - y - h), x, max(0, 1280 - x - w), cv2.BORDER_REFLECT_101 if x < w and y < h else cv2.BORDER_REPLICATE)[:720, :1280]
+    fondo = cv2.GaussianBlur(lienzo, (0, 0), 55)
+    if tono is not None:   # a la izquierda el fondo pasa a un color oscuro parejo; abajo la foto aparece un poco más tarde
+        q = suave(x - 260, x + izq + 120, 1280)[None, :, None]; fondo = fondo * q + np.float32(tono) * (1 - q)
+    corr = 150 * suave(380, 620, 720)[:, None]; u = np.clip((np.arange(1280)[None, :] - corr - x) / izq, 0, 1); u = u * u * (3 - 2 * u)
+    m = (u if tono is not None else suave(x, x + izq, 1280)[None, :]) * (suave(y, y + arr, 720)[:, None] if arr else 1); m = m[..., None]
+    out = lienzo * m + fondo * (1 - m)
+    k = (.10 + .90 * suave(osc[0] - 330, osc[1] - 200, 1280))[None, :, None]
+    if tono is not None:   # la misma curva, corrida a la derecha en la parte de abajo, para que el blanco del chaleco no haga niebla
+        u = np.clip((np.arange(1280)[None, :] - 240 - 230 * suave(360, 560, 720)[:, None]) / 420, 0, 1); k = (.08 + .92 * u * u * (3 - 2 * u))[..., None]
+    out = out * k
+    im = Image.fromarray(np.clip(out + np.random.default_rng(1).normal(0, 1.2, out.shape), 0, 255).astype('uint8')).convert('RGBA'); textos(im, sal)
+escena(rec('f08_ji_079', (.0, 0, 1, 1), 853, 640, 1.08), 488, 80, 200, 45, 'miniatura_c.jpg', (330, 900), (58, 26, 10))
+escena(Image.fromarray(np.asarray(rec('f07_chil_aniceto', (.2, 0, 1, 1), 1024, 720, 1.25, 1.15))[:, ::-1]).crop((0, 0, 860, 720)), 470, 0, 200, 0, 'miniatura_b.jpg')
