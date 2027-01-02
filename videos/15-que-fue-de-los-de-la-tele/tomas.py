@@ -5,9 +5,9 @@ DEF = dict(ji_cancion=dict(), tiomemo_intro=dict(recorte=[.13, .05, .87, .87], m
     m12_show88=dict(recorte=[.13, 0, .87, 1], cy=.12), w01_fds88=dict(recorte=[.125, 0, .875, .84]), c06_pastor_surf=dict(recorte=[0, .05, .56, .84]))
 V = [.13, 0, .87, 1]  # 4:3 dentro de 16:9
 for c in 'n11_urbina89 g09_entrada94 g09_habla94 g09_saludo2000 h07_chilango_sala c06_buenosdias89 z04_dpto89_set r03_primer_dpto87 r03_puertas87 r03_carro88 a02_cabina a02_puntadas_a a02_puntadas_b a02_sala w01_1977 w01_davis86 f05_tocador f05_picon tp_cortina89 tqef_presenta tqef_elenco tqef_risa tqef_comedor dpt_rucks87 dpt_conductor dpt_puertas dpt_publico dpt_orquesta dpt_set dpt_tribuna dpt_3mayo tp_set'.split(): DEF[c] = dict(recorte=V, cy=.06)
-DEF.update(n11_urbina89=dict(recorte=[.13, .11, .87, 1], cy=.12), g09_entrada94=dict(recorte=[.13, .11, .87, 1], cy=.1), g09_habla94=dict(recorte=[.13, .11, .87, 1], cy=.1), z04_dpto89_set=dict(recorte=[.13, .11, .87, 1], cy=.3),
-    r03_primer_dpto87=dict(recorte=[.13, .14, .87, 1], cy=.6), r03_carro88=dict(recorte=[.13, .15, .87, 1], cy=.5), r03_puertas87=dict(recorte=[.13, .15, .87, 1], cy=.4), a02_cabina=dict(recorte=V, cy=.45), a02_puntadas_a=dict(recorte=V, cy=.4),
-    a02_puntadas_b=dict(recorte=V, cy=.4), a02_sala=dict(recorte=V, cy=.22), h07_chilango_sala=dict(recorte=V, cy=.22), w01_davis86=dict(recorte=V, cy=.25), dpt_publico=dict(recorte=V, cy=.5), dpt_rucks87=dict(recorte=V, cy=.85))
+DEF.update(n11_urbina89=dict(recorte=[.13, .11, .87, 1], cy=.12), g09_entrada94=dict(recorte=[.13, .11, .87, 1], cy=.1), g09_habla94=dict(recorte=[.13, .11, .87, 1], cy=.1), z04_dpto89_set=dict(recorte=[.13, .11, .87, .77], cy=.3),
+    r03_primer_dpto87=dict(recorte=[.2, .13, .83, .76], cy=.5), r03_carro88=dict(recorte=[.13, .15, .87, 1], cy=.5), r03_puertas87=dict(recorte=[.13, .15, .87, 1], cy=.4), a02_cabina=dict(recorte=V, cy=.45), a02_puntadas_a=dict(recorte=V, cy=.4),
+    a02_puntadas_b=dict(recorte=V, cy=.4), a02_sala=dict(recorte=V, cy=.22), h07_chilango_sala=dict(recorte=V, cy=.22), w01_davis86=dict(recorte=V, cy=.25), dpt_publico=dict(recorte=V, cy=.5), dpt_rucks87=dict(recorte=[.2, .13, .83, .76], cy=.5))
 DEF['f05_tocador'] = dict(marco=True); DEF['p10_personajes'] = dict(cy=.06)
 def A(clip, frase=None, desde=0, **k): return {**DEF.get(clip, {}), 'tipo': 'A', 'clip': clip, 'frase': frase, 'desde': desde, **k}
 def F(img, frase=None, mov='push', **k): return dict(tipo='F', img=img, frase=frase, mov=mov, **k)
@@ -81,7 +81,7 @@ T['p07'] = [
     A('v_risas', 'no paraba', .3), F('f07_chil_c', 'Y no solo'), F('f07_chil_b', 'al otro lado', z=[1.2, 1.3], c0=[.6, .45], c1=[.62, .45]), F('m_chilem', 'Murió'), F('f07_chil_a', 'El diario El Mundo'),
     A('tqef_presenta', 'un solo capítulo', 0), A('h07_chilango_sala', 'anda por el', 72), A('tqef_risa', 'Se hizo para', 0), H('i_familia_ee', 'ahora lo puede'),
 ]
-SON['p07'] = [S('vos sos', 'h07_chilango_sala', 79.33, 10.5, rotulo='Todo Queda en Familia, Canal 12')]
+SON['p07'] = [S('vos sos', 'h07_chilango_sala', 79.33, 10.5, cy=0, rotulo='Todo Queda en Familia, Canal 12')]
 P['p06'] = 'm_cast'
 T['p06'] = [
     F('m_cast'), F('f06_cast_81c', 'fue a preguntar', rotulo='Salvador Castellanos, 1981', c0=[.5, .3], c1=[.5, .3]), F('m_castjoven', 'que la prueba'), E('i_tombola', 'Solo tenía que'), F('f06_cast_81c', 'Le temblaban', z=[1.3, 1.38], c0=[.55, .3], c1=[.55, .28]),
@@ -110,7 +110,7 @@ SON['p04'] = [S('y salió él', 'z04_funcion', 18.6, 6.75, rotulo='Carlos Sandov
 P['p03'] = 'x03_dpt2'
 T['p03'] = [
     F('m_rucks'), A('t05_ilopango', 'a Ilopango llegó', 8, rotulo='Ilopango'), F('x03_rucks86', 'Su papá trabajaba', c0=[.5, .32], c1=[.5, .3], z=[1, 1.05]), A('taca_pista', 'evacuaron', 8, recorte=[.14, .14, .86, .86]), F('m_staff', 'dijo que se quedaba'), E('i_cuarto_discos', 'con el toque de'), A('r03_hoy_satelite', 'Él lleva la cuenta', 40, rotulo='Daniel Rucks, 2026'),
-    A('r03_hoy_satelite', 'A la tele entró', 8), E('i_tele_apagada', 'se cayó el'), A('r03_primer_dpto87', 'Le pusieron la', 62, cy=.15), F('p02_rucks_retrato', 'llegaron telegramas'), E('i_pared_pelicula', 'Los domingos'), E('i_pared_pelicula', 'una cámara filmaba', z=[1.2, 1.3]), A('dpt_rucks87', 'Le pidieron', 0),
+    A('r03_hoy_satelite', 'A la tele entró', 8), E('i_tele_apagada', 'se cayó el'), A('r03_primer_dpto87', 'Le pusieron la', 62, recorte=[.13, .14, .87, 1], cy=.15), F('p02_rucks_retrato', 'llegaron telegramas'), E('i_pared_pelicula', 'Los domingos'), E('i_pared_pelicula', 'una cámara filmaba', z=[1.2, 1.3]), A('dpt_rucks87', 'Le pidieron', 0),
     A('dpt_publico', 'Llegó a durar', 1), A('r03_carro88', 'Regalaba carros', 24, rotulo='Domingo para Todos, 1988'), A('r03_jirafa98', 'una vez se subió', 5), A('r03_jirafa98', 'No estaba', 12), A('r03_jirafa98', 'rodando', 29),
     F('x03_dpt2', 'Lo dejó', c0=[.5, .4], c1=[.5, .45]), A('r03_hoy_basta', 'Estaba un', 22), F('f03_rucks_hoy', 'Años después', c0=[.45, .35], c1=[.45, .33]), A('r03_hoy_satelite', 'Es arquitecto', 46), A('r03_despedida2000', 'músico', 48.5), F('f03_rucks_86b', 'sigue trabajando', c0=[.55, .45], c1=[.55, .42]), F('m_rucks', 'Aquel cipote'),
 ]
@@ -126,7 +126,7 @@ SON['p02'] = [S('cipote es tonto', 'a02_cabina', 72.88, 6.3, rotulo='Aniceto lla
 P['p01'] = 'm_willie'
 T['p01'] = [
     A('w01_davis86', 'Lo que mucha', 52, rotulo='Willie Maldonado, 1986'), A('w01_guate60', 'trabajaba en', 21, recorte=V, cy=.25, rotulo='Ciudad de Guatemala, años 60'), F('m_heredia', 'Leonardo Heredia', rotulo='Leonardo Heredia'), F('m_1971', 'le puso una', rotulo='Willie Maldonado, 1971'), E('i_valija_guate', 'y me regreso'),
-    F('f01_wil_bn', 'En 1976 estrenó', c0=[.5, .45], c1=[.5, .45]), A('w01_1977', 'con el programa arriba', 92), A('w01_1977', 'Los médicos', 37), A('w01_1977', 'Un sábado de', 76),
+    F('f01_wil_bn', 'En 1976 estrenó', c0=[.5, .45], c1=[.5, .45]), A('w01_1977', 'con el programa arriba', 92), A('w01_1977', 'Los médicos', 37), A('w01_1977', 'Un sábado de', 57),
     A('w01_davis86', 'Tardó casi', 42), A('w01_fds88', 'volvió en 1987', 6, rotulo='Fin de Semana, Canal 4, 1988'), A('fds_juntos', 'que casi todos', 0), E('i_cerveza', 'lo de la cerveza'), A('w01_hoy_telemundo', 'Él cuenta', 12), A('fds_set', 'un programa de', 0), A('w01_fds88', 'Le pagaban', 24), A('w01_hoy_telemundo', 'Solo había', 5),
     A('fds_general', 'A pocos días', 0), E('i_cerveza', 'una cerveza y', z=[1.15, 1.25]), A('w01_fds88', 'Les dijo', 44),
     F('f01_wil_fds2005', 'Se vino', rotulo='Fin de Semana, 2005', c0=[.5, .4], c1=[.5, .4]), F('m_wilfds', 'Fin de Semana duró'), F('m_esposa', 'perdió a', rotulo='Willie y Magdalena'), F('f01_wil_esposa2', 'ese mismo año', c0=[.5, .42], c1=[.5, .4]), F('m_willie', 'Estuvo mucho'), A('w01_hoy_vigente', 'volvió', 9), F('f01_wil_2026a', 'fue a una', rotulo='Willie Maldonado, 2026'),

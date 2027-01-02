@@ -1,0 +1,25 @@
+name: Parchar
+on:
+  push:
+    branches: [main]
+    paths: ["pedidos/parchar-*.json"]
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  parchar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          P=$(ls pedidos/parchar-*.json | head -1); V=$(jq -r .video $P); T=$(jq -r .release $P)
+          (command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)) &
+          gh release download "$T" -p final.mp4 -p subtitulos.srt &
+          git clone -q --depth 1 --filter=blob:none --sparse --branch medios "https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}.git" med && git -C med sparse-checkout set "$V/parche"
+          wait
+          python3 herramientas/parchar.py final.mp4 "med/$V/parche" nuevo.mp4
+          mv nuevo.mp4 final.mp4
+          gh release create "$V-final" final.mp4 subtitulos.srt --title "$V: video final" --notes "Video final en calidad completa y subtítulos." --prerelease
+          bash herramientas/ci/pedido_hecho.sh "$P"

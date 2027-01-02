@@ -5,7 +5,6 @@ Este archivo manda sobre cualquier otra guía de temas. Se actualiza cada vez qu
 Pedido de Simon, 29/12/2026: "todas las que te dije que iban bien, guardalas separadas, para que cada vez que le pregunte en un nuevo chat tenga esas primero".
 Cuando pida ideas, empezar por esta lista, completa y en una línea cada una; recién después ofrecer nuevas. Son las que le gustaron, no videos decididos:
 uno pasa a "EN PRODUCCIÓN" solo cuando él dice que se haga. Al hacerse, sale de acá y va a "Ya hechos". Si le gusta otra, se agrega acá.
-1. **¿Qué fue de los de la tele?** **EN PRODUCCIÓN: video 15 (1/1/2027).** Las caras y voces de la televisión de los 70 y 80, y qué pasó después con cada una. Demanda: Cocolito 330 K en 2 meses (BhEaawgq-uc); "ayer y hoy" 380 K (5tsxFskMNfs). Hay archivo y algunos finales con fuente en `videos/13-cuanto-te-acordas/guion_datos.md`. Primer paso: contar cuántos finales se pueden confirmar.
 2. **La cartera de tu mamá, 1980.** Se abre y se van sacando cosas (la cédula, el billete de lotería, la receta, la foto del que se fue); cada una cuenta una historia. Sin comprobar demanda ni archivo.
 3. **¿Por qué los salvadoreños somos así?** Por qué ponemos apodo a todos, por qué hablamos de vos, por qué nadie se va de una casa sin comer: la explicación real de cada cosa. Sin comprobar demanda, archivo ni fuentes.
 4. **La primera noche con luz eléctrica.** Qué cambió en una casa del campo el día que llegó la luz. Sin comprobar demanda, archivo ni fuentes.
@@ -37,7 +36,9 @@ Falta poco para monetizar, así que cada video tiene que ser **el mejor posible 
 ## EN PRODUCCIÓN
 **Nada en producción** (1/1/2027).
 
-Último terminado: **Video 14: "¿Por qué tu pueblo se llama así?"**, primero de la serie de nombres de pueblos y ciudades. Simon la eligió el 30/12/2026 entre las ELEGIDAS. Pidió 20 pueblos si es posible. Etapa: guion v2 en `videos/14-nombres-de-los-pueblos/guion.md`, APROBADO el 30/12/2026. **TERMINADO el 1/1/2027** (19:50, Release `14-nombres-de-los-pueblos-20270101-2005`): espera el visto bueno de Simon.
+Último terminado: **Video 15: "¿Qué fue de los de la tele?"**, entregado el 2/1/2027 (Release `15-que-fue-de-los-de-la-tele-final`).
+
+Anterior: **Video 14: "¿Por qué tu pueblo se llama así?"**, primero de la serie de nombres de pueblos y ciudades. Simon la eligió el 30/12/2026 entre las ELEGIDAS. Pidió 20 pueblos si es posible. Etapa: guion v2 en `videos/14-nombres-de-los-pueblos/guion.md`, APROBADO el 30/12/2026. **TERMINADO el 1/1/2027** (19:50, Release `14-nombres-de-los-pueblos-20270101-2005`): espera el visto bueno de Simon.
 
 Anterior, ya terminado: **Video 13: "¿Cuánto te acordás? 30 preguntas que solo contesta el que vivió los 70 y 80".** Simon, 29/12/2026: "dale si, vamos con esta, tenes que plantear muy bien las preguntas, ese es el mayor desafio". Etapa: 30 preguntas armadas en `videos/13-cuanto-te-acordas/preguntas.md`, preguntas aprobadas ("me gusta"); formato en `formato.md` (con tictac); guion v2 en `guion.md` (rehecho con 1,937 comentarios), aprobado; prueba aprobada y video terminado el 29/12/2026 (17:26).
 (Ese día bajó a la cola "cosas que se fabricaban en El Salvador": "muy flojo" de archivo; investigación en `videos/13-esto-se-hacia-aqui/`. También vio y pasó: comerciales, películas gringas, Miss Universo 1975.)
@@ -86,6 +87,7 @@ Ninguno trata sobre la migración. Importa el total de vistas de EE. UU., no sol
 Son seis videos: es una pista, no una regla.
 
 ## Ya hechos (no proponer)
+- 15: ¿qué fue de los de la tele? 12 puntos, antes y después (entregado el 2/1/2027)
 - 14: ¿por qué tu pueblo se llama así? 20 pueblos (entregado el 1/1/2027)
 - 13: ¿cuánto te acordás? 30 preguntas (entregado el 29/12/2026)
 - 12: esto nació el mismo año que vos, 1955 a 1975 (entregado el 29/12/2026, falta que Simon lo suba)
