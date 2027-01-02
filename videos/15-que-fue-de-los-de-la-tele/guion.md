@@ -19,15 +19,17 @@ Número doce: el Tío Memo.
 
 Se llama Domingo Sandoval, y es chileno. Allá ya había sido el Tío Memo, en un programa que se llamaba Los Bochincheros. En los ochenta se vino para acá, con el país en guerra, y puso a bailar a los cipotes en Canal 12.
 
-Había una canción que no fallaba: "La colita es mía". Él cuenta que el estribillo lo oyó siendo jurado en un festival italiano. Y que no sabía ni una palabra de italiano. Le gustó cómo sonaba, y se lo llevó.
+Había una canción que no fallaba: "La colita es mía". La Tía Pucherito, que hacía el programa con él en Chile, cuenta que salió de un festival de canción italiana, en Santiago. Ellos estaban de jurados, y no entendían ni una palabra. Pero a él le quedó sonando un estribillo, y con eso escribió la canción.
 
-¿Y la Chanchita? La vio en los Muppets. Le cayó tan bien que consiguió la máscara, y la metió al programa. Y del show de aquí salió también la Tía Bubu.
+¿Y la Chanchita? La vio en los Muppets. Le cayó tan bien que compró la máscara, y la metió al programa. Y del show de aquí salió también la Tía Bubu.
 
-Después siguió por Centroamérica, y volvió a Chile. Y resulta que la televisión, para él, fue solo un paréntesis. Lo suyo era la radio. En marzo de 2026 contó que llegó a tener cincuenta y seis emisoras, y que le quedan cuarenta. Las maneja un hijo. Él juega golf, y toca el saxo.
+Después siguió por Centroamérica, y volvió a Chile. Y resulta que la televisión, para él, fue solo un paréntesis. Lo suyo era la radio. En marzo de 2026 le preguntaron cuántas emisoras tiene.
 
-Y dice que todavía hay niños que cantan sus canciones.
+[SUENA: m12_hoy_radios, "¿cuántas radios tienes?" "Cuarenta me quedan", 7 s — RÓTULO: Domingo Sandoval, el Tío Memo, marzo de 2026]
 
-[SUENA: Tío Memo, 2026, sobre los niños que todavía cantan sus canciones, 6 s — RÓTULO: Domingo Sandoval, marzo de 2026]
+Llegó a tener cincuenta y seis. Ahora las maneja un hijo, y él juega golf, y toca el saxo. Y eso no es de ahora. Mirá bien el programa de 1988: el que está tocando es él.
+
+Y dice la Tía Pucherito que todavía hay niños que se saben esas canciones.
 
 ## Número once: las caras de las noticias
 Número once: las caras de las noticias.

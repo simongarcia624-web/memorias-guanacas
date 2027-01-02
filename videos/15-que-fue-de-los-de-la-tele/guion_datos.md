@@ -175,3 +175,4 @@ No apareció ninguna noticia de muerte. No prueba que estén vivos hoy.
 
 Nota (1/1/2027): correcciones aplicadas en la v2. Comprobado en YouTube: "Todo Queda en Familia" (cIMTzN4F4yo) tiene 960.987 vistas; existen lUG1TnZQTys (Prontito y Pizarrín en DPTO2, 8/10/1989) y GcAX5NwPO64 (Buenos Días con Salvador Castellanos, Canal 12; falta ver el año).
 p11: en marzo de 2026 Diana Verónica Ramos presenta su programa "El Corre Corre de la Mañana", 105.3 FM (Lado B #59, Z-6a0jPfNOw, 18/3/2026, 13:04 y 27:13)
+p12: "La colita es mía" la cuenta María Pastora Campos (Tía Pucherito), jurados en el Estadio Italiano (club de Santiago); "40 me quedan", "tuvimos 56" y golf/saxo: QUvW6HF5MkU 15:35-16:47; saxo en 1988: _DHYE2wZxjg
