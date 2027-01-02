@@ -1,12 +1,10 @@
 name: Escuchar
+# Una máquina por pedido: varios pedidos escuchar-*.json en el mismo push corren a la vez.
 on:
   push:
     branches: [main]
     paths: ["pedidos/escuchar-*.json"]
   workflow_dispatch:
-concurrency:
-  group: escuchar
-  cancel-in-progress: false
 permissions:
   contents: write
   id-token: write
@@ -14,22 +12,38 @@ env:
   GH_TOKEN: ${{ github.token }}
   GOOGLE_PROJECT: striped-antler-514119-v0
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      lista: ${{ steps.p.outputs.lista }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: python3 -c "import glob,json;print('lista='+json.dumps(sorted(glob.glob('pedidos/escuchar-*.json'))))" >> "$GITHUB_OUTPUT"
   escuchar:
+    needs: plan
+    if: needs.plan.outputs.lista != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        pedido: ${{ fromJSON(needs.plan.outputs.lista) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U faster-whisper numpy requests google-auth
-      - name: Procesar pedidos
+      - name: Procesar pedido
+        env:
+          P: ${{ matrix.pedido }}
         run: |
-          for P in pedidos/escuchar-*.json; do
-            [ -f "$P" ] || continue
-            VIDEO=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['video'])" "$P")
-            rm -rf medios; bash herramientas/ci/medios_bajar.sh "$VIDEO" archivo
-            PEDIDO="$P" python herramientas/escuchar.py || echo "falló $P"
-            bash herramientas/ci/medios_subir.sh "$VIDEO" "Escuchar: $(basename $P)"
-            bash herramientas/ci/pedido_hecho.sh "$P"
-          done
+          [ -f "$P" ] || exit 0
+          VIDEO=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['video'])" "$P")
+          bash herramientas/ci/medios_bajar.sh "$VIDEO" archivo
+          PEDIDO="$P" python herramientas/escuchar.py || echo "falló $P"
+          bash herramientas/ci/medios_subir.sh "$VIDEO" "Escuchar: $(basename $P)"
+          bash herramientas/ci/pedido_hecho.sh "$P"
