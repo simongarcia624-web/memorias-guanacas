@@ -1,0 +1,27 @@
+{
+ "p09_t3": {
+  "segundos": 78.7,
+  "diferencias": [
+   [
+    "replace",
+    "número nueve",
+    "no"
+   ],
+   [
+    "replace",
+    "al",
+    "el"
+   ],
+   [
+    "delete",
+    "mil novecientos",
+    ""
+   ],
+   [
+    "delete",
+    "cinco",
+    ""
+   ]
+  ]
+ }
+}
