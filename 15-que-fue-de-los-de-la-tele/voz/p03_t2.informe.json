@@ -1,0 +1,27 @@
+{
+ "p03_t2": {
+  "segundos": 106.0,
+  "diferencias": [
+   [
+    "replace",
+    "número tres",
+    "en la línea implynomero"
+   ],
+   [
+    "replace",
+    "rucs",
+    "rooks"
+   ],
+   [
+    "replace",
+    "primero",
+    "incolnprimero"
+   ],
+   [
+    "delete",
+    "catorce",
+    ""
+   ]
+  ]
+ }
+}
