@@ -1,0 +1,337 @@
+{
+ "p01_t1": {
+  "segundos": 130.7,
+  "diferencias": [
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "replace",
+    "en canal",
+    "a color"
+   ],
+   [
+    "replace",
+    "sus sábados",
+    "su sábado"
+   ],
+   [
+    "delete",
+    "hasta",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y tres",
+    ""
+   ],
+   [
+    "replace",
+    "puede escribir",
+    "describir"
+   ],
+   [
+    "replace",
+    "hacer",
+    "ser"
+   ],
+   [
+    "replace",
+    "a el",
+    "al"
+   ],
+   [
+    "replace",
+    "sesenta años",
+    "años"
+   ]
+  ]
+ },
+ "p01_t2": {
+  "segundos": 133.6,
+  "diferencias": [
+   [
+    "delete",
+    "número uno wili maldonado",
+    ""
+   ],
+   [
+    "replace",
+    "venía",
+    "venia"
+   ],
+   [
+    "replace",
+    "tenía",
+    "tenia"
+   ],
+   [
+    "insert",
+    "",
+    "ese fue"
+   ],
+   [
+    "replace",
+    "en canal",
+    "a color"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y tres",
+    ""
+   ],
+   [
+    "replace",
+    "sesenta años",
+    "años"
+   ]
+  ]
+ },
+ "p01_t3": {
+  "segundos": 129.5,
+  "diferencias": [
+   [
+    "replace",
+    "uno wili",
+    "willy"
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "delete",
+    "programa",
+    ""
+   ],
+   [
+    "replace",
+    "en canal",
+    "a color"
+   ],
+   [
+    "replace",
+    "dijo",
+    "digo"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "replace",
+    "con ochenta y tres",
+    "como"
+   ],
+   [
+    "replace",
+    "a el",
+    "al"
+   ],
+   [
+    "replace",
+    "sesenta años",
+    "años"
+   ]
+  ]
+ },
+ "p01_t4": {
+  "segundos": 130.2,
+  "diferencias": [
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "replace",
+    "él",
+    "el"
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y tres",
+    ""
+   ],
+   [
+    "replace",
+    "a el",
+    "al"
+   ]
+  ]
+ },
+ "p01_t5": {
+  "segundos": 138.1,
+  "diferencias": [
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y tres",
+    ""
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "sesenta años",
+    "años"
+   ]
+  ]
+ },
+ "p01_t6": {
+  "segundos": 141.1,
+  "diferencias": [
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "delete",
+    "volver",
+    ""
+   ],
+   [
+    "replace",
+    "él",
+    "el"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y tres",
+    ""
+   ],
+   [
+    "replace",
+    "hacer",
+    "ser"
+   ],
+   [
+    "replace",
+    "sesenta años",
+    "años"
+   ]
+  ]
+ }
+}
