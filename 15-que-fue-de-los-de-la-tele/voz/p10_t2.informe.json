@@ -1,0 +1,57 @@
+{
+ "p10_t2": {
+  "segundos": 57.2,
+  "diferencias": [
+   [
+    "replace",
+    "número diez",
+    "laimernumero"
+   ],
+   [
+    "replace",
+    "arístides",
+    "aristides"
+   ],
+   [
+    "replace",
+    "y",
+    "idabley"
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "replace",
+    "después",
+    "anbuldespués"
+   ],
+   [
+    "replace",
+    "guácata",
+    "jones"
+   ],
+   [
+    "replace",
+    "en",
+    "parfen"
+   ],
+   [
+    "insert",
+    "",
+    "iemeña"
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "lustraba",
+    "ilustraba"
+   ]
+  ]
+ }
+}
