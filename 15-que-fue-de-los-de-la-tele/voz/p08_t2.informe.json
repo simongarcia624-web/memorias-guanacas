@@ -1,0 +1,37 @@
+{
+ "p08_t2": {
+  "segundos": 56.2,
+  "diferencias": [
+   [
+    "delete",
+    "ocho",
+    ""
+   ],
+   [
+    "replace",
+    "vos ya la",
+    "voy al"
+   ],
+   [
+    "delete",
+    "quince",
+    ""
+   ],
+   [
+    "replace",
+    "pizarrín",
+    "pizarín"
+   ],
+   [
+    "replace",
+    "vega hall",
+    "vegajol"
+   ],
+   [
+    "replace",
+    "aprende",
+    "prende"
+   ]
+  ]
+ }
+}

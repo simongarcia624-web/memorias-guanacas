@@ -1,0 +1,47 @@
+{
+ "p07_t1": {
+  "segundos": 60.4,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "vos sos vos sos óscar",
+    "bozó bozó oscar"
+   ],
+   [
+    "replace",
+    "avelar",
+    "abelar"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "comediante",
+    "comediente"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "lo",
+    "no"
+   ]
+  ]
+ }
+}
