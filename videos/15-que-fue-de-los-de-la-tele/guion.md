@@ -100,7 +100,7 @@ Número siete: Chilango.
 
 Óscar Saúl Avelar empezó en la radio en los sesenta, y no aquí: en Honduras. En la tele lo conocimos de pelo liso, compartiendo escena con Aniceto en "Todo Queda en Familia".
 
-Con ese personaje se fue de gira por Estados Unidos, a hacer reír a los que ya estaban allá. En un festival de humor, en Washington, lo presentaron como el comediante número uno de Centroamérica. Y que la gente no paraba de aplaudir.
+Con ese personaje se fue de gira por Estados Unidos, a hacer reír a los que ya estaban allá. En un festival de humor, en Washington, lo presentaron como el comediante número uno de Centroamérica. Y la gente no paraba de aplaudir.
 
 Y no solo hizo reír. También se pasó al otro lado del micrófono, y llegó a dirigir cuatro radios departamentales.
 
@@ -220,7 +220,7 @@ Tenía veintidós años, y trabajaba en una radio en Guatemala. Leonardo Heredia
 
 En 1976 estrenó Fin de Semana. Dos años después, con el programa arriba, empezó con unos dolores de cabeza que no se le quitaban. Los médicos le dijeron que parara. Un sábado de julio de 1978 avisó, al aire, que ese era el último.
 
-Tardó casi nueve años en volver. Y volvió en 1987, a color. Ese es el Fin de Semana que casi todos tenemos en la memoria.
+Tardó casi nueve años en volver. Y volvió en 1987, en Canal 4. Ese es el Fin de Semana que casi todos tenemos en la memoria.
 
 Y aquí viene lo de la cerveza. Él cuenta que Telemundo lo escogió para presentar un programa de películas, en Miami. Le pagaban como nunca. Le pusieron apartamento, le compraron el traje, y grabó los avances del programa. Solo había pedido una cosa: no anunciar ni licor, ni cigarros, ni cerveza.
 
