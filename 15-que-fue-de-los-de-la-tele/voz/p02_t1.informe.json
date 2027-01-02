@@ -1,0 +1,42 @@
+{
+ "p02_t1": {
+  "segundos": 76.5,
+  "diferencias": [
+   [
+    "replace",
+    "porsisoca",
+    "por sizoca"
+   ],
+   [
+    "replace",
+    "en la",
+    "el"
+   ],
+   [
+    "replace",
+    "si soca",
+    "sizoca"
+   ],
+   [
+    "replace",
+    "aniceto",
+    "niceto"
+   ],
+   [
+    "replace",
+    "mixco",
+    "mixto"
+   ],
+   [
+    "delete",
+    "sesenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "en",
+    ""
+   ]
+  ]
+ }
+}
