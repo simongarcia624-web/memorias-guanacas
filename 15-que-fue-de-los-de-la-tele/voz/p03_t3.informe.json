@@ -1,0 +1,37 @@
+{
+ "p03_t3": {
+  "segundos": 108.3,
+  "diferencias": [
+   [
+    "replace",
+    "número",
+    "outsetnumero"
+   ],
+   [
+    "replace",
+    "rucs",
+    "rus"
+   ],
+   [
+    "replace",
+    "ilopango",
+    "ilo pango"
+   ],
+   [
+    "delete",
+    "primero",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "catorce",
+    ""
+   ]
+  ]
+ }
+}
