@@ -422,16 +422,398 @@
    "numero": "11",
    "titulo": "Las caras de las noticias",
    "texto": "Número once: las caras de las noticias.\n\nA la hora del noticiero, en la casa se callaba todo el mundo.\n\nEste muchacho tenía veintiséis años. Había entrado a Teleprensa en 1986, unos tres meses antes del terremoto. Mirale bien la cara, porque la seguís viendo: es Moisés Urbina. Desde 1999 da el pronóstico del tiempo, y ya lleva cuarenta años en la pantalla. De las caras de las noticias, es el que nunca se fue de la pantalla.\n\nDiana Verónica Ramos empezó en 1984, en el Noticiero Tele Diez. Tenía dieciocho años. A esa edad uno anda viendo qué va a hacer con su vida, y ella ya estaba dando las noticias, en plena guerra. Cuatro años después estaba en Al Día, de Canal 12. Y en 2026 todavía madrugaba para dar las noticias, pero en la radio: en El Corre Corre de la Mañana.\n\nY Aída Farrar, que dio noticias en el 6 y en el 12, también agarró para la radio. Y se hizo socia de un negocio que nadie le hubiera adivinado en aquellos años: comida para mascotas.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_noticiero_casa",
+     "frase": "a la hora del",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.12,
+     "tipo": "A",
+     "clip": "n11_urbina89",
+     "frase": "Este muchacho",
+     "desde": 17.5,
+     "rotulo": "Teleprensa, Canal 2, 1989"
+    },
+    {
+     "tipo": "F",
+     "img": "f11_urbina_joven",
+     "frase": "Había entrado",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "t86_escombros",
+     "frase": "antes del terremoto",
+     "desde": 0,
+     "rotulo": "San Salvador, octubre de 1986"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.12,
+     "tipo": "A",
+     "clip": "n11_urbina89",
+     "frase": "Mirale bien",
+     "desde": 23.5
+    },
+    {
+     "tipo": "F",
+     "img": "f11_urbina_b",
+     "frase": "es Moisés",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.38
+     ],
+     "c1": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f11_urbina_c",
+     "frase": "da el pronóstico",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.38
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_urbina",
+     "frase": "en la pantalla",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f11_diana_80b",
+     "frase": "Diana Verónica",
+     "mov": "push",
+     "rotulo": "Noticiero Tele Diez, 1984"
+    },
+    {
+     "tipo": "F",
+     "img": "f11_diana_80c",
+     "frase": "A esa edad",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "c0": [
+      0.78,
+      0.45
+     ],
+     "c1": [
+      0.76,
+      0.42
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "n11_diana_foto89",
+     "frase": "en plena guerra",
+     "desde": 33.5
+    },
+    {
+     "tipo": "A",
+     "clip": "n11_diana_foto89",
+     "frase": "Canal",
+     "desde": 12.5,
+     "rotulo": "Diana Verónica Ramos"
+    },
+    {
+     "tipo": "A",
+     "clip": "n11_diana_foto_tele10",
+     "frase": "madrugaba para",
+     "desde": 12
+    },
+    {
+     "tipo": "A",
+     "clip": "n11_diana_foto89",
+     "frase": "El Corre Corre",
+     "desde": 43
+    },
+    {
+     "tipo": "F",
+     "img": "m_aida",
+     "frase": "Aída",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f11_aida_hoy",
+     "frase": "también agarró",
+     "mov": "push",
+     "c0": [
+      0.45,
+      0.45
+     ],
+     "c1": [
+      0.42,
+      0.42
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "n11_aida_fotos",
+     "frase": "se hizo socia",
+     "desde": 45,
+     "recorte": [
+      0.0,
+      0,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "x11_aida_mic",
+     "frase": "Comida para",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.28
+     ],
+     "z": [
+      1,
+      1.05
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.12,
+     "despues": "todo mundo",
+     "clip": "n11_urbina89",
+     "desde": 10.43,
+     "dur": 6.49,
+     "rotulo": "Teleprensa, Canal 2, 1989"
+    }
+   ],
+   "placa_img": "f11_diana_80b"
   },
   {
    "id": "p10",
    "numero": "10",
    "titulo": "Chirajito",
    "texto": "Número diez: Chirajito.\n\nAntes de hacer reír a nadie, Arístides Alfaro fue lustrabotas. De niño pasó por la Ciudad de los Niños, en Santa Ana, y ahí, a los trece años, se subió por primera vez a un escenario.\n\nDespués fue Chirajito. El de \"¡Guácata!\". El trompudo.\n\nEn la calle era igual, pero sin la pintura. Su compañero Pizarrín cuenta que no se podía quedar callado. Si un policía trataba mal a alguien, Chirajito se metía. Si una mamá llevaba al niño a puros jalones, también se metía.\n\nY no se le olvidó de dónde venía. Armó un circo para niños de la calle. Los juntaba en la plaza El Trovador, en San Jacinto.\n\nMurió el veintidós de enero de 2010, del corazón. Unos años más tarde, el correo sacó una estampilla con su cara.\n\nEl que lustraba zapatos en la calle terminó viajando en las cartas.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f10_chira_diario",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_lustrabotas",
+     "frase": "fue lustrabotas",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f10_ji_072",
+     "frase": "se subió por primera",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.45
+     ],
+     "c1": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f10_chira_c",
+     "frase": "Después",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f10_chira_a",
+     "frase": "el trompudo",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.4
+     ],
+     "c1": [
+      0.65,
+      0.35
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "p10_chirajito_ultimo",
+     "frase": "En la calle era",
+     "desde": 14,
+     "rotulo": "Chirajito, 2009"
+    },
+    {
+     "cy": 0.06,
+     "tipo": "A",
+     "clip": "p10_personajes",
+     "frase": "Su compañero",
+     "desde": 66
+    },
+    {
+     "tipo": "F",
+     "img": "f10_chira_b",
+     "frase": "Si un policía",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_bus_jalon",
+     "frase": "Si una mamá",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f08_ji_079",
+     "frase": "también se metía",
+     "mov": "push",
+     "c0": [
+      0.3,
+      0.35
+     ],
+     "c1": [
+      0.28,
+      0.33
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f10_chira_ninos",
+     "frase": "Y no se le olvidó",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f10_chira_ninos2",
+     "frase": "Armó un circo",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f10_chira_sinmaq",
+     "frase": "Los juntaba",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.45
+     ],
+     "c1": [
+      0.5,
+      0.42
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_entierro",
+     "frase": "Murió",
+     "mov": "push",
+     "rotulo": "San Salvador, enero de 2010"
+    },
+    {
+     "tipo": "F",
+     "img": "f10_ji_075",
+     "frase": "del corazón",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f10_chira_c",
+     "frase": "Unos años",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.38
+     ],
+     "c0": [
+      0.3,
+      0.45
+     ],
+     "c1": [
+      0.3,
+      0.42
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f10_chira_diario",
+     "frase": "El que lustraba",
+     "mov": "push",
+     "z": [
+      1.25,
+      1.35
+     ],
+     "c0": [
+      0.72,
+      0.4
+     ],
+     "c1": [
+      0.75,
+      0.5
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f10_ji_073",
+     "frase": "terminó viajando",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "cy": 0.06,
+     "despues": "el trompudo",
+     "clip": "p10_personajes",
+     "desde": 58.57,
+     "dur": 5.95
+    }
+   ],
+   "placa_img": "f10_chira_a"
   },
   {
    "id": "p09",
@@ -439,24 +821,577 @@
    "titulo": "Sergio Gallardo",
    "texto": "Número nueve: Sergio Gallardo.\n\nAntes de la tele, Sergio Gallardo era un muchacho guatemalteco que corría por un pasillo. Trabajaba en dos radios a la vez, en el mismo piso. Ponía un disco en una, salía corriendo, y ponía otro en la otra. A la hora del almuerzo buscaban la canción más larga que hubiera, para que les diera tiempo de comer.\n\nEn 1976 fue el primer presentador de Éxitos Musicales, en Canal 6. Pero el que le quedó pegado al nombre llegó diez años más tarde, en Canal 12.\n\nHabía una frase que lo explicaba: \"Nosotros no hablamos de ellos, hablamos con ellos\". Con los jugadores, no de los jugadores. Y decía lo que pensaba. Una vez, en el programa, habló mal del café. Del café que pagaba los anuncios. Él mismo contaba que casi le cuesta al canal toda la publicidad.\n\n¿Cómo Quedaron? duró hasta 2002. Se fue del canal, pero no del micrófono: siguió en la radio, con 1900 Ayer. En 2019, ya enfermo, los músicos le armaron un concierto para ayudarle con los gastos.\n\nMurió el cinco de marzo de 2026. Y nos quedó la pregunta que nos pegó él, y que todavía hacemos cada vez que termina un partido: ¿cómo quedaron?",
    "texto_voz": "Número nueve: Sergio Gallardo.\n\nAntes de la tele, Sergio Gallardo era un muchacho guatemalteco que corría por un pasillo. Trabajaba en dos radios a la vez, en el mismo piso. Ponía un disco en una, salía corriendo, y ponía otro en la otra. A la hora del almuerzo buscaban la canción más larga que hubiera, para que les diera tiempo de comer.\n\nEn 1976 fue el primer presentador de Éxitos Musicales, en Canal 6. Pero el que le quedó pegado al nombre llegó diez años más tarde, en Canal 12.\n\nHabía una frase que lo explicaba: \"Nosotros no hablamos de ellos, hablamos con ellos\". Con los jugadores, no de los jugadores. Y decía lo que pensaba. Una vez, en el programa, habló mal del café. Del café que pagaba los anuncios. Él mismo contaba que casi le cuesta al canal toda la publicidad.\n\n¿Cómo Quedaron? duró hasta 2002. Se fue del canal, pero no del micrófono: siguió en la radio, con mil novecientos ayer. En 2019, ya enfermo, los músicos le armaron un concierto para ayudarle con los gastos.\n\nMurió el cinco de marzo de 2026. Y nos quedó la pregunta que nos pegó él, y que todavía hacemos cada vez que termina un partido: ¿cómo quedaron?",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "m_gallardo",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_pasillo_radio",
+     "frase": "corría por",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_tocadiscos",
+     "frase": "Ponía un disco",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "g09_cuenta_radio",
+     "frase": "A la hora del almuerzo",
+     "desde": 52
+    },
+    {
+     "tipo": "A",
+     "clip": "g09_nota",
+     "frase": "buscaban la canción",
+     "desde": 44,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.8
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c6_1986",
+     "frase": "fue el primer",
+     "desde": 0,
+     "rotulo": "Canal 6"
+    },
+    {
+     "tipo": "F",
+     "img": "f09_cq_b",
+     "frase": "el que le quedó",
+     "mov": "push",
+     "rotulo": "¿Cómo Quedaron?, Canal 12"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.1,
+     "tipo": "A",
+     "clip": "g09_habla94",
+     "frase": "Había una frase",
+     "desde": 28
+    },
+    {
+     "tipo": "A",
+     "clip": "gol_zapata",
+     "frase": "con los jugadores",
+     "desde": 3
+    },
+    {
+     "tipo": "F",
+     "img": "f09_cq_a",
+     "frase": "decía lo que",
+     "mov": "push",
+     "c0": [
+      0.55,
+      0.4
+     ],
+     "c1": [
+      0.55,
+      0.36
+     ]
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.1,
+     "tipo": "A",
+     "clip": "g09_habla94",
+     "frase": "habló mal",
+     "desde": 40
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.1,
+     "tipo": "A",
+     "clip": "g09_entrada94",
+     "frase": "Él mismo contaba",
+     "desde": 64,
+     "rotulo": "Canal 12, 1994"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.1,
+     "tipo": "A",
+     "clip": "g09_entrada94",
+     "frase": "Duró hasta",
+     "desde": 56.5
+    },
+    {
+     "tipo": "F",
+     "img": "f09_gallardo_b",
+     "frase": "Se fue del canal",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f09_gallardo_2024",
+     "frase": "con 1900",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f09_gallardo_2024b",
+     "frase": "ya enfermo",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.4
+     ],
+     "c1": [
+      0.6,
+      0.36
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f09_gallardo_rucks",
+     "frase": "los músicos",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f09_gallardo_c",
+     "frase": "Murió",
+     "mov": "push",
+     "c0": [
+      0.55,
+      0.42
+     ],
+     "c1": [
+      0.57,
+      0.4
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "x09_rojo",
+     "frase": "nos quedó la pregunta",
+     "mov": "push",
+     "c0": [
+      0.55,
+      0.4
+     ],
+     "c1": [
+      0.55,
+      0.37
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "gol_zapata",
+     "frase": "cada vez que",
+     "desde": 0
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "otro en la otra",
+     "clip": "g09_cuenta_radio",
+     "desde": 40.02,
+     "dur": 5.75,
+     "rotulo": "Sergio Gallardo"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.1,
+     "despues": "en canal 12",
+     "clip": "g09_entrada94",
+     "desde": 20.5,
+     "dur": 6.25,
+     "video": "g09_entrada94",
+     "video_desde": 20.5,
+     "rotulo": "¿Cómo Quedaron?, Canal 12, 1994"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.1,
+     "despues": "partido cómo quedaron",
+     "clip": "g09_entrada94",
+     "desde": 71.1,
+     "dur": 2.35
+    }
+   ],
+   "placa_img": "f09_cq_b"
   },
   {
    "id": "p08",
    "numero": "8",
    "titulo": "El Tío Periquito",
    "texto": "Número ocho: el Tío Periquito.\n\nSi yo te digo \"somos los personajes\", vos ya la estás cantando.\n\nEsa canción es de él. Salvador Vega Hall, el Tío Periquito, el que salía de abuelito. Cantaba desde mucho antes, en la radio, y las canciones para niños las escribía él. Pizarrín le dice \"el Cri Cri salvadoreño\".\n\nLo que casi nadie sabe es cómo se filmó. Anduvieron unos quince días dando vueltas por el país: el Boquerón, San Vicente, la catedral de Santa Ana. Cuenta Pizarrín que, cuando pararon en los cañales, los cortadores se sentaban a ver a los payasos. Y les regalaban caña.\n\nSalvador Vega Hall murió en enero de 2007.\n\nPero cada vez que una abuela canta \"Somos los personajes\", y el nieto se la aprende, el Tío Periquito vuelve a trabajar un ratito.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f08_ji_078",
+     "frase": "somos los personajes",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f08_peri_b",
+     "frase": "esa canción",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.32
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f08_ji_079",
+     "frase": "el que salía",
+     "mov": "push",
+     "c0": [
+      0.72,
+      0.35
+     ],
+     "c1": [
+      0.74,
+      0.33
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "p08_periquito",
+     "frase": "Cantaba desde",
+     "desde": 62
+    },
+    {
+     "tipo": "F",
+     "img": "m_periquito",
+     "frase": "las canciones para",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "p08_periquito",
+     "frase": "le dice",
+     "desde": 84
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_cancion",
+     "frase": "Lo que casi",
+     "desde": 14
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_volcan",
+     "frase": "El Boquerón",
+     "desde": 0
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_lago",
+     "frase": "San Vicente",
+     "desde": 0
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_iglesia",
+     "frase": "la catedral",
+     "desde": 0
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_cancion",
+     "frase": "Cuenta",
+     "desde": 22
+    },
+    {
+     "tipo": "E",
+     "img": "i_canaveral",
+     "frase": "cortadores",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_cortadores",
+     "frase": "les regalaban",
+     "desde": 4.5,
+     "cy": 0
+    },
+    {
+     "tipo": "F",
+     "img": "f08_ji_079",
+     "frase": "murió en enero",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.38
+     ],
+     "c0": [
+      0.74,
+      0.35
+     ],
+     "c1": [
+      0.74,
+      0.33
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_cancion",
+     "frase": "cada vez que una",
+     "desde": 34
+    },
+    {
+     "tipo": "F",
+     "img": "f08_ji_071",
+     "frase": "el nieto",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "p08_periquito",
+     "frase": "vuelve a trabajar",
+     "desde": 104
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "estás cantando",
+     "clip": "ji_cancion",
+     "desde": 17.62,
+     "dur": 5.65,
+     "rotulo": "Jardín Infantil, Canal 2"
+    },
+    {
+     "despues": "las escribía él",
+     "clip": "p08_periquito",
+     "desde": 92.73,
+     "dur": 8.2,
+     "rotulo": "El Tío Periquito en televisión"
+    }
+   ],
+   "placa_img": "f08_peri_b"
   },
   {
    "id": "p07",
    "numero": "7",
    "titulo": "Chilango",
    "texto": "Número siete: Chilango.\n\n\"¡Vos sos, vos sos!\"\n\nÓscar Saúl Avelar empezó en la radio en los sesenta, y no aquí: en Honduras. En la tele lo conocimos de pelo liso, compartiendo escena con Aniceto en \"Todo Queda en Familia\".\n\nCon ese personaje se fue de gira por Estados Unidos, a hacer reír a los que ya estaban allá. En un festival de humor, en Washington, lo presentaron como el comediante número uno de Centroamérica. Y la gente no paraba de aplaudir.\n\nY no solo hizo reír. También se pasó al otro lado del micrófono, y llegó a dirigir cuatro radios departamentales.\n\nMurió el doce de agosto de 2025. Le faltaba un mes para cumplir ochenta y seis. El Diario El Mundo lo despidió como el último gran comediante de su generación.\n\nHoy, un solo capítulo de aquel programa anda por el millón de vistas en internet. Se hizo para los que estaban en la sala. Y ahora lo puede ver cualquiera, hasta en Los Ángeles.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "f07_chil_em1",
+     "frase": "Vos sos",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_b",
+     "frase": "Saúl",
+     "mov": "push",
+     "rotulo": "Óscar Saúl Avelar, Chilango"
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_e",
+     "frase": "En la tele lo",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.35
+     ],
+     "c1": [
+      0.65,
+      0.32
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_aniceto",
+     "frase": "compartiendo",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.22,
+     "tipo": "A",
+     "clip": "h07_chilango_sala",
+     "frase": "Con ese personaje",
+     "desde": 40
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_calle",
+     "frase": "por Estados Unidos",
+     "desde": 6,
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_cipitio",
+     "frase": "En un festival",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_em1",
+     "frase": "lo presentaron",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "v_risas",
+     "frase": "no paraba",
+     "desde": 0.3
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_c",
+     "frase": "Y no solo",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_b",
+     "frase": "al otro lado",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.3
+     ],
+     "c0": [
+      0.6,
+      0.45
+     ],
+     "c1": [
+      0.62,
+      0.45
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_chilem",
+     "frase": "Murió",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_a",
+     "frase": "El diario El Mundo",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.06,
+     "tipo": "A",
+     "clip": "tqef_presenta",
+     "frase": "un solo capítulo",
+     "desde": 0
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.22,
+     "tipo": "A",
+     "clip": "h07_chilango_sala",
+     "frase": "anda por el",
+     "desde": 72
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.06,
+     "tipo": "A",
+     "clip": "tqef_risa",
+     "frase": "Se hizo para",
+     "desde": 0
+    },
+    {
+     "tipo": "H",
+     "img": "i_familia_ee",
+     "frase": "ahora lo puede",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.22,
+     "despues": "vos sos",
+     "clip": "h07_chilango_sala",
+     "desde": 79.33,
+     "dur": 10.5,
+     "rotulo": "Todo Queda en Familia, Canal 12"
+    }
+   ],
+   "placa_img": "f07_chil_em1"
   },
   {
    "id": "p06",
@@ -464,24 +1399,739 @@
    "titulo": "Salvador Castellanos",
    "texto": "Número seis: Salvador Castellanos.\n\nLlegó a la tele por pura casualidad. En 1981 fue a preguntar qué había que estudiar para trabajar ahí, y le dijeron que la prueba era ese mismo día. Al aire. Solo tenía que sacar un papelito de una tómbola, y leer quién había ganado. Le temblaban la voz y las rodillas. Salió seguro de que no lo iban a volver a llamar.\n\nCuatro años después estaba fundando el noticiero Al Día, en Canal 12.\n\nEn noviembre de 1989, en plena ofensiva, empezaron a amenazarlo de muerte. Él cuenta que llegó al canal un funcionario de un organismo de migraciones, y le ofreció sacarlo del país con toda su familia. Podían irse al día siguiente. Lo habló con su esposa. Y se quedaron. Y dormían en distintos lugares.\n\nSi vos ya vivías en Estados Unidos, a lo mejor también lo viste allá. Fue corresponsal de Telemundo, de Univisión y de CNN. Cuando pasó el huracán Mitch, en 1998, se subió a un helicóptero con su camarógrafo. Filmaban, y al mismo tiempo ayudaban a sacar gente de los techos. Por esa cobertura ganó dos premios Emmy.\n\nDejó las noticias en 2022. Y no se fue a descansar.\n\nHoy es pastor en El Tunco. Predica en short y descalzo, en la misma costa donde aprendió a surfear de cipote, con una tabla que le compró su mamá por cuarenta y cinco colones.",
    "texto_voz": "Número seis: Salvador Castellanos.\n\nLlegó a la tele por pura casualidad. En 1981 fue a preguntar qué había que estudiar para trabajar ahí, y le dijeron que la prueba era ese mismo día. Al aire. Solo tenía que sacar un papelito de una tómbola, y leer quién había ganado. Le temblaban la voz y las rodillas. Salió seguro de que no lo iban a volver a llamar.\n\nCuatro años después estaba fundando el noticiero Al Día, en Canal 12.\n\nEn noviembre de 1989, en plena ofensiva, empezaron a amenazarlo de muerte. Él cuenta que llegó al canal un funcionario de un organismo de migraciones, y le ofreció sacarlo del país con toda su familia. Podían irse al día siguiente. Lo habló con su esposa. Y se quedaron. Y dormían en distintos lugares.\n\nSi vos ya vivías en Estados Unidos, a lo mejor también lo viste allá. Fue corresponsal de Telemundo, de Univisión y de Ce Ene Ene. Cuando pasó el huracán Mich, en 1998, se subió a un helicóptero con su camarógrafo. Filmaban, y al mismo tiempo ayudaban a sacar gente de los techos. Por esa cobertura ganó dos premios Emi.\n\nDejó las noticias en 2022. Y no se fue a descansar.\n\nHoy es pastor en El Tunco. Predica en shor y descalzo, en la misma costa donde aprendió a surfear de cipote, con una tabla que le compró su mamá por cuarenta y cinco colones.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "m_cast",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f06_cast_81c",
+     "frase": "fue a preguntar",
+     "mov": "push",
+     "rotulo": "Salvador Castellanos, 1981",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_castjoven",
+     "frase": "que la prueba",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_tombola",
+     "frase": "Solo tenía que",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f06_cast_81c",
+     "frase": "Le temblaban",
+     "mov": "push",
+     "z": [
+      1.3,
+      1.38
+     ],
+     "c0": [
+      0.55,
+      0.3
+     ],
+     "c1": [
+      0.55,
+      0.28
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_cast85",
+     "frase": "Cuatro años después",
+     "mov": "push",
+     "rotulo": "Equipo de Al Día, Canal 12"
+    },
+    {
+     "tipo": "F",
+     "img": "m_castf",
+     "frase": "En noviembre",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f06_cast_84c",
+     "frase": "empezaron a",
+     "mov": "push",
+     "c0": [
+      0.45,
+      0.3
+     ],
+     "c1": [
+      0.45,
+      0.28
+     ],
+     "z": [
+      1.08,
+      1.16
+     ]
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.06,
+     "tipo": "A",
+     "clip": "c06_buenosdias89",
+     "frase": "Él cuenta",
+     "desde": 10
+    },
+    {
+     "tipo": "A",
+     "clip": "taca_pista",
+     "frase": "le ofreció sacarlo",
+     "desde": 8,
+     "recorte": [
+      0.14,
+      0.14,
+      0.86,
+      0.86
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_valijas",
+     "frase": "Podían irse",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.06,
+     "tipo": "A",
+     "clip": "c06_buenosdias89",
+     "frase": "Lo habló con",
+     "desde": 32
+    },
+    {
+     "tipo": "F",
+     "img": "f06_cast_e",
+     "frase": "y se quedaron",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f06_cast_c12",
+     "frase": "dormían en",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "la80_caminan",
+     "frase": "Si vos ya",
+     "desde": 1.7,
+     "recorte": [
+      0,
+      0,
+      1,
+      0.75
+     ],
+     "rotulo": "Los Ángeles, mediados de los 80"
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_despedida22",
+     "frase": "Fue corresponsal",
+     "desde": 5
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_mitch",
+     "frase": "Cuando pasó",
+     "desde": 5,
+     "rotulo": "Centroamérica, 1998"
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_mitch",
+     "frase": "Filmaban",
+     "desde": 16
+    },
+    {
+     "tipo": "F",
+     "img": "f06_cast_tele",
+     "frase": "Por esa cobertura",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.28
+     ],
+     "c1": [
+      0.5,
+      0.26
+     ],
+     "z": [
+      1,
+      1.05
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "c06_despedida22",
+     "frase": "Dejó las noticias",
+     "desde": 33
+    },
+    {
+     "recorte": [
+      0,
+      0.05,
+      0.56,
+      0.84
+     ],
+     "tipo": "A",
+     "clip": "c06_pastor_surf",
+     "frase": "Hoy es pastor",
+     "desde": 38.6
+    },
+    {
+     "tipo": "F",
+     "img": "m_surf25",
+     "frase": "Predica en",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f06_cast_surf",
+     "frase": "en la misma costa",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "m_castd",
+     "frase": "con una tabla",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.06,
+     "despues": "en canal 12",
+     "clip": "c06_buenosdias89",
+     "desde": 48.95,
+     "dur": 5.5,
+     "rotulo": "Buenos Días, Canal 12, 1989"
+    },
+    {
+     "despues": "a descansar",
+     "clip": "c06_descalzo",
+     "desde": 13.97,
+     "dur": 8.05,
+     "recorte": [
+      0.5,
+      0.05,
+      1,
+      0.78
+     ],
+     "rotulo": "Salvador Castellanos, 2025"
+    }
+   ],
+   "placa_img": "m_cast"
   },
   {
    "id": "p05",
    "numero": "5",
    "titulo": "Pánfilo y Doña Terésfora",
    "texto": "Número cinco: Pánfilo a Puras Cachas y Doña Terésfora.\n\nLas cuatro y media de la mañana. Todavía está oscuro, el café está en el fuego, y en el radio ya se están peleando estos dos.\n\nPara la gente del campo, ese era el despertador.\n\nSe llamaban Mauricio Bojórquez y María Teresa Yanes. Él cantaba, ella era locutora, y se enamoraron. Su hijo cuenta que fue ella la que lo fue llevando a la comedia. Él escribía los libretos. Y empezaron sin saber muy bien cómo se hacía.\n\nY él nos dejó otra cosa, que seguro has cantado sin saber quién le puso la letra: \"Arriba con la Selección\". El Pájaro Picón. Fue para las eliminatorias de México setenta, y todavía se canta.\n\nEn 1980 perdieron a una hija en un accidente. Después de eso levantaron un circo. Y lo sostuvieron los doce años de la guerra. Su hijo cuenta que se llenaba, y que había una sola regla: ningún payaso vulgar.\n\nDoña Terésfora murió en 1995. Él siguió. Años más tarde, el hijo quiso heredar el personaje, y grabó un programa de prueba. Le dijeron que estaba bien, pero que el papá era más chistoso. Así que el papá se quedó con el programa. Murió en enero de 2017, y había grabado hasta un año antes.\n\nTodavía no habías desayunado, y ellos dos ya te habían hecho reír.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_radio_madrugada",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f05_pan_0",
+     "frase": "en el radio",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_radio_madrugada",
+     "frase": "Para la gente",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.3
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_pan22",
+     "frase": "Se llamaban",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "m_pan21",
+     "frase": "ella era locutora",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f05_pan_h",
+     "frase": "Su hijo cuenta",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.33
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_pan19",
+     "frase": "Él escribía",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f05_pan_20",
+     "frase": "Y él nos dejó",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.3,
+      0.35
+     ]
+    },
+    {
+     "marco": true,
+     "tipo": "A",
+     "clip": "f05_tocador",
+     "frase": "arriba con la",
+     "desde": 60
+    },
+    {
+     "tipo": "A",
+     "clip": "g3_70s_calles_gente",
+     "frase": "Fue para las",
+     "desde": 12,
+     "recorte": [
+      0.03,
+      0.12,
+      0.97,
+      0.86
+     ],
+     "rotulo": "El Salvador, años 70"
+    },
+    {
+     "tipo": "F",
+     "img": "m_pan14",
+     "frase": "perdieron a una",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "m_pan13",
+     "frase": "levantaron un circo",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_circo_lona",
+     "frase": "lo sostuvieron",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "m_pan13",
+     "frase": "una sola regla",
+     "mov": "push",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_pan16",
+     "frase": "murió en",
+     "mov": "push",
+     "rotulo": "Sello de Correos, 1996"
+    },
+    {
+     "tipo": "A",
+     "clip": "f05_regreso2014",
+     "frase": "Él siguió",
+     "desde": 5
+    },
+    {
+     "tipo": "F",
+     "img": "m_hijos",
+     "frase": "el hijo quiso",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "f05_regreso2014",
+     "frase": "Le dijeron",
+     "desde": 30
+    },
+    {
+     "tipo": "A",
+     "clip": "f05_regreso2014",
+     "frase": "Así que el papá",
+     "desde": 12
+    },
+    {
+     "tipo": "A",
+     "clip": "f05_regreso2014",
+     "frase": "Murió en enero",
+     "desde": 38
+    },
+    {
+     "tipo": "F",
+     "img": "f05_pan_22",
+     "frase": "Todavía no habías",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.33
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "marco": true,
+     "despues": "peleando estos dos",
+     "clip": "f05_tocador",
+     "desde": 66.72,
+     "dur": 11.6,
+     "video": "f05_tocador",
+     "video_desde": 36,
+     "rotulo": "Pánfilo y Doña Terésfora, grabación de un casete"
+    },
+    {
+     "recorte": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "cy": 0.06,
+     "despues": "todavía se canta",
+     "clip": "f05_picon",
+     "desde": 20.38,
+     "dur": 5.44,
+     "video": "f05_tocador",
+     "video_desde": 60,
+     "marco": true
+    }
+   ],
+   "placa_img": "f05_pan_0"
   },
   {
    "id": "p04",
    "numero": "4",
    "titulo": "Prontito y Pizarrín",
    "texto": "Número cuatro: Prontito y Pizarrín.\n\nUna noche, en un circo de barrio, de esos que no tienen ni carpa, faltaron los payasos. El hijo del dueño se puso la peluca de su papá, y salió él. Se llama Carlos Sandoval. Esa noche nació Pizarrín.\n\nEn ese mundo conoció a Jorge Alfredo Cárcamo, Prontito. Panzón y todo, era acróbata y malabarista. Antes de ser compañeros en la tele, hacían malabares juntos en el circo.\n\nEn 1984, Pizarrín entró a Jardín Infantil. Y él cuenta que la despedida famosa salió ahí, sin planearla. Cada niño que concursaba se iba con una bolsita. Y él se la daba, y le decía: \"¿Ya se va, papito? Salú, pues\".\n\nEn agosto de 2000 murió Prontito. Ese mismo año terminó para Pizarrín la época del programa.\n\nDe aquellos cuatro, Chirajito, Periquito, Prontito y él, es el último que queda. En 2018 tuvo un derrame, y salió adelante. Ha actuado para salvadoreños en once estados de Estados Unidos. Y cuenta que una vez, en una presentación, subió a la tarima un hombre de unos treinta y cinco años, y lo abrazó llorando. Casi no se acordaba de la cara. Se acordaba de la canción.\n\nEn enero de 2025 seguía pintándose la cara.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_chinaca",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_peluca",
+     "frase": "El hijo del dueño",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "z04_funcion",
+     "frase": "Se llama Carlos",
+     "desde": 5,
+     "rotulo": "Carlos Sandoval, Pizarrín"
+    },
+    {
+     "tipo": "F",
+     "img": "f04_piz_a",
+     "frase": "Esa noche nació",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_pronto",
+     "frase": "En ese mundo",
+     "mov": "push",
+     "rotulo": "Jorge Alfredo Cárcamo, Prontito"
+    },
+    {
+     "tipo": "A",
+     "clip": "z04_prontito_fotos",
+     "frase": "Pansón",
+     "desde": 24,
+     "recorte": [
+      0.15,
+      0.1,
+      0.87,
+      0.87
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "x04_pronto",
+     "frase": "Antes de ser",
+     "mov": "push",
+     "c0": [
+      0.55,
+      0.35
+     ],
+     "c1": [
+      0.55,
+      0.33
+     ],
+     "z": [
+      1,
+      1.05
+     ]
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.3,
+     "tipo": "A",
+     "clip": "z04_dpto89_set",
+     "frase": "En 1984",
+     "desde": 26
+    },
+    {
+     "tipo": "A",
+     "clip": "z04_abrazo",
+     "frase": "y él cuenta",
+     "desde": 16
+    },
+    {
+     "tipo": "F",
+     "img": "f08_ji_071",
+     "frase": "Cada niño",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f04_piz_b",
+     "frase": "se iba con una",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.38
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f04_pron_a",
+     "frase": "En agosto",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.3
+     ],
+     "c1": [
+      0.5,
+      0.28
+     ],
+     "z": [
+      1,
+      1.05
+     ]
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.3,
+     "tipo": "A",
+     "clip": "z04_dpto89_set",
+     "frase": "Ese mismo año",
+     "desde": 30
+    },
+    {
+     "tipo": "F",
+     "img": "f04_cuatro",
+     "frase": "De aquellos",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.32
+     ],
+     "c1": [
+      0.5,
+      0.35
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f04_piz_25d",
+     "frase": "es el último",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "z04_pizarrin2018",
+     "frase": "tuvo un derrame",
+     "desde": 32.3,
+     "recorte": [
+      0,
+      0,
+      0.85,
+      0.71
+     ],
+     "cy": 0.2
+    },
+    {
+     "tipo": "H",
+     "img": "i_familia_ee",
+     "frase": "Ha actuado",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "z04_abrazo",
+     "frase": "cuenta que una vez",
+     "desde": 40
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_cancion",
+     "frase": "Casi no se",
+     "desde": 48
+    },
+    {
+     "tipo": "F",
+     "img": "f04_piz_25b",
+     "frase": "En enero",
+     "mov": "push",
+     "rotulo": "Enero de 2025",
+     "c0": [
+      0.55,
+      0.4
+     ],
+     "c1": [
+      0.55,
+      0.36
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "f04_piz_25a",
+     "frase": "pintándose",
+     "mov": "push",
+     "c0": [
+      0.6,
+      0.4
+     ],
+     "c1": [
+      0.62,
+      0.4
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "y salió él",
+     "clip": "z04_funcion",
+     "desde": 18.6,
+     "dur": 6.75,
+     "rotulo": "Carlos Sandoval, Pizarrín, 2021"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.3,
+     "despues": "en el circo",
+     "clip": "z04_dpto89_set",
+     "desde": 19.17,
+     "dur": 5.95,
+     "rotulo": "Canal 2, 8 de octubre de 1989"
+    },
+    {
+     "despues": "acordaba de la canción",
+     "clip": "z04_salupues",
+     "desde": 27.88,
+     "dur": 4.2,
+     "recorte": [
+      0.2,
+      0.2,
+      1,
+      1
+     ],
+     "rotulo": "Carlos Sandoval, 2021"
+    }
+   ],
+   "placa_img": "f04_cuatro"
   },
   {
    "id": "p03",
@@ -489,16 +2139,509 @@
    "titulo": "Daniel Rucks",
    "texto": "Número tres: Daniel Rucks.\n\nEn enero de 1980, cuando medio mundo buscaba cómo irse, a Ilopango llegó un muchacho uruguayo de diecisiete años. Su papá trabajaba para Naciones Unidas. Después, por la guerra, evacuaron a la familia. Y él dijo que se quedaba.\n\nPrimero fue una voz, en Radio Femenina. Con el toque de queda no podía volver a la casa, así que dormía en la radio, en el cuarto de los discos. Él lleva la cuenta: unas ochenta y cinco noches.\n\nA la tele entró para traducir, sin que se le viera. Hasta que un día, en plena transmisión, se cayó el satélite. Alguien dijo: \"Tiren a Daniel\". Le pusieron la cámara enfrente, y habló hasta que volvió la señal. Al otro día llegaron telegramas a Canal 2, preguntando quién era ese chele.\n\nLos domingos, el canal llenaba la tarde con películas viejas de Pedro Infante. Él cuenta que las proyectaban en una pared, y una cámara filmaba la pared. Le pidieron que inventara algo para esas horas.\n\nLlegó a durar más de seis horas. Regalaba carros, casas y motos. Y una vez se subió a una jirafa de circo que le dijeron que estaba amaestrada. No estaba. Lo tiró, y se salvó de la patada rodando.\n\nLo dejó en el año 2000. Estaba un sábado en su casa, contando los minutos para salir corriendo al canal, y ahí dijo basta. Años después volvió por un tiempo. Y el programa se despidió en diciembre de 2021.\n\nEs arquitecto, músico, y en 2026 decía que sigue trabajando catorce horas al día. Aquel cipote que se quedó solo nunca se fue.",
    "texto_voz": "Número tres: Daniel Rucs.\n\nEn enero de 1980, cuando medio mundo buscaba cómo irse, a Ilopango llegó un muchacho uruguayo de diecisiete años. Su papá trabajaba para Naciones Unidas. Después, por la guerra, evacuaron a la familia. Y él dijo que se quedaba.\n\nPrimero fue una voz, en Radio Femenina. Con el toque de queda no podía volver a la casa, así que dormía en la radio, en el cuarto de los discos. Él lleva la cuenta: unas ochenta y cinco noches.\n\nA la tele entró para traducir, sin que se le viera. Hasta que un día, en plena transmisión, se cayó el satélite. Alguien dijo: \"Tiren a Daniel\". Le pusieron la cámara enfrente, y habló hasta que volvió la señal. Al otro día llegaron telegramas a Canal 2, preguntando quién era ese chele.\n\nLos domingos, el canal llenaba la tarde con películas viejas de Pedro Infante. Él cuenta que las proyectaban en una pared, y una cámara filmaba la pared. Le pidieron que inventara algo para esas horas.\n\nLlegó a durar más de seis horas. Regalaba carros, casas y motos. Y una vez se subió a una jirafa de circo que le dijeron que estaba amaestrada. No estaba. Lo tiró, y se salvó de la patada rodando.\n\nLo dejó en el año 2000. Estaba un sábado en su casa, contando los minutos para salir corriendo al canal, y ahí dijo basta. Años después volvió por un tiempo. Y el programa se despidió en diciembre de 2021.\n\nEs arquitecto, músico, y en 2026 decía que sigue trabajando catorce horas al día. Aquel cipote que se quedó solo nunca se fue.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "m_rucks",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "t05_ilopango",
+     "frase": "a Ilopango llegó",
+     "desde": 8,
+     "rotulo": "Ilopango"
+    },
+    {
+     "tipo": "F",
+     "img": "x03_rucks86",
+     "frase": "Su papá trabajaba",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.32
+     ],
+     "c1": [
+      0.5,
+      0.3
+     ],
+     "z": [
+      1,
+      1.05
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "taca_pista",
+     "frase": "evacuaron",
+     "desde": 8,
+     "recorte": [
+      0.14,
+      0.14,
+      0.86,
+      0.86
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_staff",
+     "frase": "dijo que se quedaba",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_cuarto_discos",
+     "frase": "con el toque de",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "r03_hoy_satelite",
+     "frase": "Él lleva la cuenta",
+     "desde": 40,
+     "rotulo": "Daniel Rucks, 2026"
+    },
+    {
+     "tipo": "A",
+     "clip": "r03_hoy_satelite",
+     "frase": "A la tele entró",
+     "desde": 8
+    },
+    {
+     "tipo": "E",
+     "img": "i_tele_apagada",
+     "frase": "se cayó el",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.14,
+      0.87,
+      1
+     ],
+     "cy": 0.15,
+     "tipo": "A",
+     "clip": "r03_primer_dpto87",
+     "frase": "Le pusieron la",
+     "desde": 62
+    },
+    {
+     "tipo": "F",
+     "img": "p02_rucks_retrato",
+     "frase": "llegaron telegramas",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_pared_pelicula",
+     "frase": "Los domingos",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_pared_pelicula",
+     "frase": "una cámara filmaba",
+     "mov": "push",
+     "z": [
+      1.2,
+      1.3
+     ]
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.85,
+     "tipo": "A",
+     "clip": "dpt_rucks87",
+     "frase": "Le pidieron",
+     "desde": 0
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.5,
+     "tipo": "A",
+     "clip": "dpt_publico",
+     "frase": "Llegó a durar",
+     "desde": 1
+    },
+    {
+     "recorte": [
+      0.13,
+      0.15,
+      0.87,
+      1
+     ],
+     "cy": 0.5,
+     "tipo": "A",
+     "clip": "r03_carro88",
+     "frase": "Regalaba carros",
+     "desde": 24,
+     "rotulo": "Domingo para Todos, 1988"
+    },
+    {
+     "tipo": "A",
+     "clip": "r03_jirafa98",
+     "frase": "una vez se subió",
+     "desde": 5
+    },
+    {
+     "tipo": "A",
+     "clip": "r03_jirafa98",
+     "frase": "No estaba",
+     "desde": 12
+    },
+    {
+     "tipo": "A",
+     "clip": "r03_jirafa98",
+     "frase": "rodando",
+     "desde": 29
+    },
+    {
+     "tipo": "F",
+     "img": "x03_dpt2",
+     "frase": "Lo dejó",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "r03_hoy_basta",
+     "frase": "Estaba un",
+     "desde": 22
+    },
+    {
+     "tipo": "F",
+     "img": "f03_rucks_hoy",
+     "frase": "Años después",
+     "mov": "push",
+     "c0": [
+      0.45,
+      0.35
+     ],
+     "c1": [
+      0.45,
+      0.33
+     ]
+    },
+    {
+     "tipo": "A",
+     "clip": "r03_hoy_satelite",
+     "frase": "Es arquitecto",
+     "desde": 46
+    },
+    {
+     "tipo": "A",
+     "clip": "r03_despedida2000",
+     "frase": "músico",
+     "desde": 48.5
+    },
+    {
+     "tipo": "F",
+     "img": "f03_rucks_86b",
+     "frase": "sigue trabajando",
+     "mov": "push",
+     "c0": [
+      0.55,
+      0.45
+     ],
+     "c1": [
+      0.55,
+      0.42
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_rucks",
+     "frase": "Aquel cipote",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "recorte": [
+      0.13,
+      0.14,
+      0.87,
+      1
+     ],
+     "cy": 0.6,
+     "despues": "para esas horas",
+     "clip": "r03_primer_dpto87",
+     "desde": 52.57,
+     "dur": 5.8,
+     "rotulo": "Primer Domingo para Todos, 3 de mayo de 1987"
+    },
+    {
+     "despues": "en el año 2000",
+     "clip": "r03_hoy_basta",
+     "desde": 6.18,
+     "dur": 11.0,
+     "rotulo": "Daniel Rucks, junio de 2026"
+    }
+   ],
+   "placa_img": "x03_dpt2"
   },
   {
    "id": "p02",
    "numero": "2",
    "titulo": "Aniceto Porsisoca",
    "texto": "Número dos: Aniceto Porsisoca.\n\n\"Uno de cipote es tonto.\"\n\nCarlos Álvarez Pineda era maestro, de Santa Ana. El campesino le salió en la radio, improvisando. Y el nombre también era un chiste: Aniceto, por si soca.\n\nCon la camisa de manta, el sombrero y el costal, pasó a la tele. Y la gente se reía porque lo conocía. Todos teníamos un tío así. El que se hacía el tonto, y siempre salía ganando.\n\nHasta los anuncios los hacía Aniceto. Por él todavía hay quien repite: \"Mixco Pinto, ¿dónde estás?\"\n\nEn 1992 la Asamblea lo nombró artista sobresaliente. Al año siguiente se lo llevó un cáncer que le había agarrado la garganta. A él, que vivía de la voz.\n\nMurió en junio de 1993, a los sesenta y cinco años. La noticia salió en primera plana. Cientos de personas acompañaron a la familia. Iban a enterrar a un maestro de Santa Ana, y muchos sentían que era alguien de su casa.\n\nDe toda esta lista, es el que se fue hace más tiempo. Y es el que más seguimos repitiendo. Porque el que alguna vez ha dicho \"uno de cipote es tonto\" estaba hablando como Aniceto, aunque no lo supiera.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "xf02_ani_b",
+     "frase": "uno de cipote",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.33
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_ani",
+     "frase": "Carlos Álvarez",
+     "mov": "push",
+     "rotulo": "Carlos Álvarez Pineda"
+    },
+    {
+     "tipo": "E",
+     "img": "i_maestro",
+     "frase": "era maestro",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "h03_aniceto",
+     "frase": "El campesino le",
+     "desde": 73.2,
+     "marco": true
+    },
+    {
+     "tipo": "F",
+     "img": "xf02_ani_d",
+     "frase": "el nombre también",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.33
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "xf02_ani_e",
+     "frase": "Con la camisa",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.36
+     ]
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.22,
+     "tipo": "A",
+     "clip": "a02_sala",
+     "frase": "la gente se",
+     "desde": 53,
+     "rotulo": "Todo Queda en Familia, Canal 12"
+    },
+    {
+     "tipo": "F",
+     "img": "p04_aniceto_oficina_para_todos",
+     "frase": "Todos teníamos",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.55,
+      0.35
+     ]
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.22,
+     "tipo": "A",
+     "clip": "a02_sala",
+     "frase": "El que se",
+     "desde": 40
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.4,
+     "tipo": "A",
+     "clip": "a02_puntadas_b",
+     "frase": "Hasta los anuncios",
+     "desde": 50
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_aniceto",
+     "frase": "todavía hay quien",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "m_lentes",
+     "frase": "la Asamblea",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "m_anibn",
+     "frase": "Al año siguiente",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "m_portada",
+     "frase": "Murió en junio",
+     "mov": "push",
+     "rotulo": "El Diario de Hoy, junio de 1993"
+    },
+    {
+     "tipo": "F",
+     "img": "f02_ani_vela",
+     "frase": "Cientos de",
+     "mov": "push",
+     "z": [
+      1.35,
+      1.4
+     ],
+     "c0": [
+      0.65,
+      0.5
+     ],
+     "c1": [
+      0.65,
+      0.5
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_ani",
+     "frase": "Iban a enterrar",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.4,
+     "tipo": "A",
+     "clip": "a02_puntadas_a",
+     "frase": "De toda esta",
+     "desde": 50
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.45,
+     "tipo": "A",
+     "clip": "a02_cabina",
+     "frase": "es el que más",
+     "desde": 97
+    },
+    {
+     "tipo": "F",
+     "img": "xf02_ani_b",
+     "frase": "estaba hablando",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.33
+     ]
+    }
+   ],
+   "sonidos": [
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.45,
+     "despues": "cipote es tonto",
+     "clip": "a02_cabina",
+     "desde": 72.88,
+     "dur": 6.3,
+     "rotulo": "Aniceto llama a la radio"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.4,
+     "despues": "salía ganando",
+     "clip": "a02_puntadas_a",
+     "desde": 42.23,
+     "dur": 8.65,
+     "rotulo": "Las Puntadas de Aniceto, con el Chele Ávila"
+    }
+   ],
+   "placa_img": "xf02_ani_b"
   },
   {
    "id": "p01",
@@ -506,13 +2649,485 @@
    "titulo": "Willie Maldonado",
    "texto": "Número uno: Willie Maldonado.\n\nLo que mucha gente no sabe es que Willie venía por seis meses.\n\nTenía veintidós años, y trabajaba en una radio en Guatemala. Leonardo Heredia, aquella gran voz salvadoreña, lo invitó a venir a levantar Radio Femenina. Willie le puso una condición: seis meses, y me regreso. Era febrero de 1966.\n\nEn 1976 estrenó Fin de Semana. Dos años después, con el programa arriba, empezó con unos dolores de cabeza que no se le quitaban. Los médicos le dijeron que parara. Un sábado de julio de 1978 avisó, al aire, que ese era el último.\n\nTardó casi nueve años en volver. Y volvió en 1987, en Canal 4. Ese es el Fin de Semana que casi todos tenemos en la memoria.\n\nY aquí viene lo de la cerveza. Él cuenta que Telemundo lo escogió para presentar un programa de películas, en Miami. Le pagaban como nunca. Le pusieron apartamento, le compraron el traje, y grabó los avances del programa. Solo había pedido una cosa: no anunciar ni licor, ni cigarros, ni cerveza.\n\nA pocos días del estreno lo llamaron. Había que anunciar una cerveza, y tenía que ser él.\n\nLes dijo que buscaran a otro.\n\nSe vino, y siguió con sus sábados. Fin de Semana duró hasta diciembre de 2009.\n\nEn 2023 perdió a Magdalena, su esposa, después de más de cuarenta años juntos. Y ese mismo año le dieron dos derrames, con una semana de diferencia. Estuvo mucho tiempo sin que lo viéramos. Hasta hubo titulares que casi lo daban por muerto.\n\nEn 2026 volvió. Ya con ochenta y tres años fue a una entrevista, a un estudio donde los invitados firman la pared. Y él ya no puede escribir como antes. Así que el hijo le preguntó cómo iba a hacer para firmar.\n\nHabló más de dos horas. Y se despidió dándole las gracias a El Salvador, porque aquí encontró el amor de su vida, y el cariño de miles.\n\nVenía por seis meses. Ya lleva sesenta años.",
    "texto_voz": "Número uno: Wili Maldonado.\n\nLo que mucha gente no sabe es que Wili venía por seis meses.\n\nTenía veintidós años, y trabajaba en una radio en Guatemala. Leonardo Heredia, aquella gran voz salvadoreña, lo invitó a venir a levantar Radio Femenina. Wili le puso una condición: seis meses, y me regreso. Era febrero de 1966.\n\nEn 1976 estrenó Fin de Semana. Dos años después, con el programa arriba, empezó con unos dolores de cabeza que no se le quitaban. Los médicos le dijeron que parara. Un sábado de julio de 1978 avisó, al aire, que ese era el último.\n\nTardó casi nueve años en volver. Y volvió en 1987, en Canal 4. Ese es el Fin de Semana que casi todos tenemos en la memoria.\n\nY aquí viene lo de la cerveza. Él cuenta que Telemundo lo escogió para presentar un programa de películas, en Miami. Le pagaban como nunca. Le pusieron apartamento, le compraron el traje, y grabó los avances del programa. Solo había pedido una cosa: no anunciar ni licor, ni cigarros, ni cerveza.\n\nA pocos días del estreno lo llamaron. Había que anunciar una cerveza, y tenía que ser él.\n\nLes dijo que buscaran a otro.\n\nSe vino, y siguió con sus sábados. Fin de Semana duró hasta diciembre de 2009.\n\nEn 2023 perdió a Magdalena, su esposa, después de más de cuarenta años juntos. Y ese mismo año le dieron dos derrames, con una semana de diferencia. Estuvo mucho tiempo sin que lo viéramos. Hasta hubo titulares que casi lo daban por muerto.\n\nEn 2026 volvió. Ya con ochenta y tres años fue a una entrevista, a un estudio donde los invitados firman la pared. Y él ya no puede escribir como antes. Así que el hijo le preguntó cómo iba a hacer para firmar.\n\nHabló más de dos horas. Y se despidió dándole las gracias a El Salvador, porque aquí encontró el amor de su vida, y el cariño de miles.\n\nVenía por seis meses. Ya lleva sesenta años.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.25,
+     "tipo": "A",
+     "clip": "w01_davis86",
+     "frase": "Lo que mucha",
+     "desde": 52,
+     "rotulo": "Willie Maldonado, 1986"
+    },
+    {
+     "tipo": "A",
+     "clip": "w01_guate60",
+     "frase": "trabajaba en",
+     "desde": 21,
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.25,
+     "rotulo": "Ciudad de Guatemala, años 60"
+    },
+    {
+     "tipo": "F",
+     "img": "m_heredia",
+     "frase": "Leonardo Heredia",
+     "mov": "push",
+     "rotulo": "Leonardo Heredia"
+    },
+    {
+     "tipo": "F",
+     "img": "m_1971",
+     "frase": "le puso una",
+     "mov": "push",
+     "rotulo": "Willie Maldonado, 1971"
+    },
+    {
+     "tipo": "E",
+     "img": "i_valija_guate",
+     "frase": "y me regreso",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f01_wil_bn",
+     "frase": "En 1976 estrenó",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.45
+     ],
+     "c1": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.06,
+     "tipo": "A",
+     "clip": "w01_1977",
+     "frase": "con el programa arriba",
+     "desde": 92
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.06,
+     "tipo": "A",
+     "clip": "w01_1977",
+     "frase": "Los médicos",
+     "desde": 37
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.06,
+     "tipo": "A",
+     "clip": "w01_1977",
+     "frase": "Un sábado de",
+     "desde": 76
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.25,
+     "tipo": "A",
+     "clip": "w01_davis86",
+     "frase": "Tardó casi",
+     "desde": 42
+    },
+    {
+     "recorte": [
+      0.125,
+      0,
+      0.875,
+      0.84
+     ],
+     "tipo": "A",
+     "clip": "w01_fds88",
+     "frase": "volvió en 1987",
+     "desde": 6,
+     "rotulo": "Fin de Semana, Canal 4, 1988"
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_juntos",
+     "frase": "que casi todos",
+     "desde": 0
+    },
+    {
+     "tipo": "E",
+     "img": "i_cerveza",
+     "frase": "lo de la cerveza",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "w01_hoy_telemundo",
+     "frase": "Él cuenta",
+     "desde": 12
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_set",
+     "frase": "un programa de",
+     "desde": 0
+    },
+    {
+     "recorte": [
+      0.125,
+      0,
+      0.875,
+      0.84
+     ],
+     "tipo": "A",
+     "clip": "w01_fds88",
+     "frase": "Le pagaban",
+     "desde": 24
+    },
+    {
+     "tipo": "A",
+     "clip": "w01_hoy_telemundo",
+     "frase": "Solo había",
+     "desde": 5
+    },
+    {
+     "tipo": "A",
+     "clip": "fds_general",
+     "frase": "A pocos días",
+     "desde": 0
+    },
+    {
+     "tipo": "E",
+     "img": "i_cerveza",
+     "frase": "una cerveza y",
+     "mov": "push",
+     "z": [
+      1.15,
+      1.25
+     ]
+    },
+    {
+     "recorte": [
+      0.125,
+      0,
+      0.875,
+      0.84
+     ],
+     "tipo": "A",
+     "clip": "w01_fds88",
+     "frase": "Les dijo",
+     "desde": 44
+    },
+    {
+     "tipo": "F",
+     "img": "f01_wil_fds2005",
+     "frase": "Se vino",
+     "mov": "push",
+     "rotulo": "Fin de Semana, 2005",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_wilfds",
+     "frase": "Fin de Semana duró",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "m_esposa",
+     "frase": "perdió a",
+     "mov": "push",
+     "rotulo": "Willie y Magdalena"
+    },
+    {
+     "tipo": "F",
+     "img": "f01_wil_esposa2",
+     "frase": "ese mismo año",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.42
+     ],
+     "c1": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_willie",
+     "frase": "Estuvo mucho",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "w01_hoy_vigente",
+     "frase": "volvió",
+     "desde": 9
+    },
+    {
+     "tipo": "F",
+     "img": "f01_wil_2026a",
+     "frase": "fue a una",
+     "mov": "push",
+     "rotulo": "Willie Maldonado, 2026"
+    },
+    {
+     "tipo": "A",
+     "clip": "w01_hoy_firma",
+     "frase": "él ya no puede",
+     "desde": 30
+    },
+    {
+     "tipo": "A",
+     "clip": "w01_hoy_firma",
+     "frase": "el hijo le",
+     "desde": 9
+    },
+    {
+     "tipo": "F",
+     "img": "m_wil26",
+     "frase": "Habló más",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "w01_hoy_gracias",
+     "frase": "se despidió",
+     "desde": 14
+    },
+    {
+     "tipo": "A",
+     "clip": "w01_hoy_gracias",
+     "frase": "el cariño de",
+     "desde": 40
+    },
+    {
+     "tipo": "F",
+     "img": "m_willie",
+     "frase": "Venía por",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "despues": "y me regreso",
+     "clip": "w01_hoy_seis",
+     "desde": 16.77,
+     "dur": 4.5,
+     "rotulo": "Willie Maldonado, 2026"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "cy": 0.06,
+     "despues": "estrenó Fin de Semana",
+     "clip": "w01_1977",
+     "desde": 49.92,
+     "dur": 5.1,
+     "rotulo": "Fin de Semana, 31 de diciembre de 1977"
+    },
+    {
+     "despues": "buscaran a otro",
+     "clip": "w01_hoy_telemundo",
+     "desde": 23.82,
+     "dur": 7.35
+    },
+    {
+     "despues": "de dos horas",
+     "clip": "w01_hoy_gracias",
+     "desde": 5.5,
+     "dur": 7.9,
+     "rotulo": "Willie Maldonado, 2026"
+    }
+   ],
+   "placa_img": "m_willie"
   },
   {
    "id": "99_cierre",
    "texto": "Uno apagaba la tele y ellos se quedaban ahí adentro, esperando el otro domingo. Así lo creíamos de cipotes.\n\nY no. Tenían dolores, hijos, circos que se llenaban y programas que se acababan. Pero llegaban, se pintaban la cara, y salían.\n\nSi todavía tenés a tu mamá o a tu papá, llamalos hoy. Preguntales a quién veían. Y si están lejos, mandales este video, y lo ven juntos por teléfono.\n\nNos faltaron varios. Decinos en los comentarios a quién más querés que busquemos, y desde dónde nos estás viendo.\n\n\"¿Ya se va, papito? Salú, pues.\"",
-   "tomas": [],
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_tele_apagada",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f08_ji_077",
+     "frase": "esperando el otro",
+     "mov": "push",
+     "z": [
+      1.15,
+      1.2
+     ],
+     "c0": [
+      0.48,
+      0.5
+     ],
+     "c1": [
+      0.48,
+      0.5
+     ]
+    },
+    {
+     "tipo": "E",
+     "img": "i_suelo_tele",
+     "frase": "Así lo creíamos",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f05_pan_h",
+     "frase": "Tenían dolores",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.33
+     ]
+    },
+    {
+     "tipo": "F",
+     "img": "m_pan13",
+     "frase": "circos que",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.15,
+      0.87,
+      1
+     ],
+     "cy": 0.5,
+     "tipo": "A",
+     "clip": "r03_carro88",
+     "frase": "programas que",
+     "desde": 34
+    },
+    {
+     "tipo": "F",
+     "img": "f04_piz_25c",
+     "frase": "Pero llegaban",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f04_piz_25b",
+     "frase": "se pintaban",
+     "mov": "push",
+     "c0": [
+      0.55,
+      0.4
+     ],
+     "c1": [
+      0.55,
+      0.36
+     ]
+    },
+    {
+     "tipo": "H",
+     "img": "i_abuelos_telefono",
+     "frase": "Si todavía",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0.11,
+      0.87,
+      1
+     ],
+     "cy": 0.3,
+     "tipo": "A",
+     "clip": "z04_dpto89_set",
+     "frase": "Preguntales",
+     "desde": 66
+    },
+    {
+     "tipo": "H",
+     "img": "i_familia_ee",
+     "frase": "Y si están",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f08_ji_078",
+     "frase": "Nos faltaron",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "p01_willie_rucks_ramos",
+     "frase": "a quién más",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "ji_cancion",
+     "frase": "desde dónde",
+     "desde": 46
+    },
+    {
+     "tipo": "F",
+     "img": "f04_piz_a",
+     "frase": "Ya se va",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.4
+     ],
+     "c1": [
+      0.5,
+      0.36
+     ]
+    }
+   ],
    "sonidos": []
   }
  ]

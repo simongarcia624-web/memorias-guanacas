@@ -1,1 +1,45 @@
-{"00_intro":{"toma":1,"recorte":"Domingo en la mañana"},"p12":{"toma":4}}
+{
+ "00_intro": {
+  "toma": 1,
+  "recorte": "Domingo en la ma\u00f1ana"
+ },
+ "p12": {
+  "toma": 4
+ },
+ "p11": {
+  "toma": 6
+ },
+ "p10": {
+  "toma": 1
+ },
+ "p09": {
+  "toma": 1
+ },
+ "p08": {
+  "toma": 3
+ },
+ "p07": {
+  "toma": 4
+ },
+ "p06": {
+  "toma": 1
+ },
+ "p05": {
+  "toma": 1
+ },
+ "p04": {
+  "toma": 1
+ },
+ "p03": {
+  "toma": 2
+ },
+ "p02": {
+  "toma": 1
+ },
+ "p01": {
+  "toma": 5
+ },
+ "99_cierre": {
+  "toma": 2
+ }
+}
