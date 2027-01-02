@@ -1,0 +1,47 @@
+{
+ "p05_t2": {
+  "segundos": 98.2,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "terésfora",
+    "terez forá"
+   ],
+   [
+    "replace",
+    "bojórquez",
+    "bojorques"
+   ],
+   [
+    "replace",
+    "yanes",
+    "ianes"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "levantaron",
+    "le mantaron"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "terésfora",
+    "teresfora"
+   ]
+  ]
+ }
+}
