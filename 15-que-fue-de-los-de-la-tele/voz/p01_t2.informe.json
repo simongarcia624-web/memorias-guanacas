@@ -1,0 +1,62 @@
+{
+ "p01_t2": {
+  "segundos": 133.6,
+  "diferencias": [
+   [
+    "replace",
+    "uno wili",
+    "willie"
+   ],
+   [
+    "replace",
+    "wili",
+    "willie"
+   ],
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "wili",
+    "willie"
+   ],
+   [
+    "delete",
+    "casi nueve años en volver y volvió en a color ese es el fin de semana",
+    ""
+   ],
+   [
+    "replace",
+    "miami",
+    "mayani"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y tres",
+    ""
+   ],
+   [
+    "replace",
+    "sesenta años",
+    "años"
+   ]
+  ]
+ }
+}
