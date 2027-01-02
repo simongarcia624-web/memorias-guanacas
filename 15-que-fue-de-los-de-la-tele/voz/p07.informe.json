@@ -1,0 +1,277 @@
+{
+ "p07_t1": {
+  "segundos": 60.4,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "vos sos vos sos óscar",
+    "bozó bozó oscar"
+   ],
+   [
+    "replace",
+    "avelar",
+    "abelar"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "comediante",
+    "comediente"
+   ],
+   [
+    "insert",
+    "",
+    "que"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "lo",
+    "no"
+   ]
+  ]
+ },
+ "p07_t2": {
+  "segundos": 59.1,
+  "diferencias": [
+   [
+    "delete",
+    "número siete chilango",
+    ""
+   ],
+   [
+    "replace",
+    "vos sos óscar",
+    "oscar"
+   ],
+   [
+    "replace",
+    "avelar",
+    "abelar"
+   ],
+   [
+    "replace",
+    "sesenta",
+    "s"
+   ],
+   [
+    "replace",
+    "queda",
+    "quede"
+   ],
+   [
+    "insert",
+    "",
+    "que"
+   ],
+   [
+    "replace",
+    "radios",
+    "radio"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ]
+  ]
+ },
+ "p07_t3": {
+  "segundos": 69.9,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "óscar",
+    "oscar"
+   ],
+   [
+    "replace",
+    "avelar",
+    "abelar"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "insert",
+    "",
+    "que"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "ochenta y seis",
+    "años"
+   ]
+  ]
+ },
+ "p07_t4": {
+  "segundos": 58.8,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "óscar",
+    "oscar"
+   ],
+   [
+    "replace",
+    "avelar",
+    "abelar"
+   ],
+   [
+    "insert",
+    "",
+    "sino que"
+   ],
+   [
+    "delete",
+    "escena",
+    ""
+   ],
+   [
+    "replace",
+    "radios",
+    "radio"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ]
+  ]
+ },
+ "p07_t5": {
+  "segundos": 58.5,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "óscar",
+    "oscar"
+   ],
+   [
+    "replace",
+    "avelar",
+    "abelar"
+   ],
+   [
+    "replace",
+    "sesenta",
+    "sesentas"
+   ],
+   [
+    "delete",
+    "uno",
+    ""
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "ochenta y seis",
+    "años"
+   ],
+   [
+    "replace",
+    "puede",
+    "de"
+   ]
+  ]
+ },
+ "p07_t6": {
+  "segundos": 63.5,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "vos sos óscar",
+    "oscar"
+   ],
+   [
+    "replace",
+    "avelar",
+    "abelar"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "replace",
+    "radios",
+    "radio"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y seis",
+    ""
+   ],
+   [
+    "delete",
+    "millón",
+    ""
+   ]
+  ]
+ }
+}
