@@ -1,0 +1,22 @@
+{
+ "p04_t1": {
+  "segundos": 76.0,
+  "diferencias": [
+   [
+    "replace",
+    "panzón",
+    "pansón"
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y cinco",
+    ""
+   ]
+  ]
+ }
+}
