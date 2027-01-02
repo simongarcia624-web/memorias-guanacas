@@ -1,0 +1,52 @@
+{
+ "p12_t3": {
+  "segundos": 61.5,
+  "diferencias": [
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "ochenta",
+    "ochentas"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "mía",
+    "milla"
+   ],
+   [
+    "replace",
+    "en",
+    "de"
+   ],
+   [
+    "replace",
+    "cómo",
+    "como"
+   ],
+   [
+    "replace",
+    "mápets",
+    "muppets"
+   ],
+   [
+    "delete",
+    "cincuenta y seis",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ]
+  ]
+ }
+}
