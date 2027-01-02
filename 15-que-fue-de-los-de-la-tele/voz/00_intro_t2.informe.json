@@ -1,0 +1,27 @@
+{
+ "00_intro_t2": {
+  "segundos": 48.7,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "estás",
+    "está"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ]
+  ]
+ }
+}
