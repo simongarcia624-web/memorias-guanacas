@@ -1,0 +1,52 @@
+{
+ "p11_t4": {
+  "segundos": 72.4,
+  "diferencias": [
+   [
+    "delete",
+    "número once las caras de las noticias",
+    ""
+   ],
+   [
+    "replace",
+    "tenía",
+    "tenia"
+   ],
+   [
+    "delete",
+    "del",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "dieciocho",
+    ""
+   ],
+   [
+    "replace",
+    "al día",
+    "alvía"
+   ],
+   [
+    "replace",
+    "corre corre",
+    "correcorre"
+   ],
+   [
+    "replace",
+    "aída farrar",
+    "aida farar"
+   ]
+  ]
+ }
+}
