@@ -1,0 +1,72 @@
+{
+ "p11_t1": {
+  "segundos": 69.6,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "delete",
+    "veintiséis",
+    ""
+   ],
+   [
+    "replace",
+    "mirale",
+    "mirarle"
+   ],
+   [
+    "replace",
+    "seguís",
+    "seguí"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "dieciocho",
+    ""
+   ],
+   [
+    "replace",
+    "uno",
+    "no"
+   ],
+   [
+    "replace",
+    "y en todavía madrugaba para dar las noticias pero en",
+    "lo último que encontramos de ella es de"
+   ],
+   [
+    "replace",
+    "el corre corre de la mañana",
+    "conducía un programa por las mañanas"
+   ],
+   [
+    "replace",
+    "aída",
+    "aida"
+   ],
+   [
+    "replace",
+    "le",
+    "lo"
+   ]
+  ]
+ }
+}
