@@ -1,0 +1,32 @@
+{
+ "p11_t2": {
+  "segundos": 65.6,
+  "diferencias": [
+   [
+    "delete",
+    "número once las caras de",
+    ""
+   ],
+   [
+    "replace",
+    "al",
+    "el"
+   ],
+   [
+    "replace",
+    "y en todavía madrugaba para dar las noticias pero en",
+    "lo último que encontramos de ella es de"
+   ],
+   [
+    "replace",
+    "el corre corre de la mañana",
+    "conducía un programa por las mañanas"
+   ],
+   [
+    "replace",
+    "aída",
+    "aida"
+   ]
+  ]
+ }
+}
