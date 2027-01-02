@@ -1,0 +1,62 @@
+{
+ "p06_t3": {
+  "segundos": 87.9,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "qué",
+    "que"
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ],
+   [
+    "delete",
+    "noticiero",
+    ""
+   ],
+   [
+    "replace",
+    "vos ya",
+    "voya"
+   ],
+   [
+    "delete",
+    "viste",
+    ""
+   ],
+   [
+    "replace",
+    "ce ene ene",
+    "cnn"
+   ],
+   [
+    "replace",
+    "mich",
+    "mitch"
+   ],
+   [
+    "replace",
+    "emi",
+    "emmy"
+   ],
+   [
+    "replace",
+    "shor",
+    "short"
+   ],
+   [
+    "delete",
+    "cuarenta y cinco",
+    ""
+   ]
+  ]
+ }
+}

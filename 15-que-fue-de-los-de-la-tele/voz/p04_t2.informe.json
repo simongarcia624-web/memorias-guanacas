@@ -1,0 +1,32 @@
+{
+ "p04_t2": {
+  "segundos": 88.5,
+  "diferencias": [
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "replace",
+    "pizarrín",
+    "pizarín"
+   ],
+   [
+    "replace",
+    "pizarrín",
+    "pizarri en"
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y cinco",
+    ""
+   ]
+  ]
+ }
+}
