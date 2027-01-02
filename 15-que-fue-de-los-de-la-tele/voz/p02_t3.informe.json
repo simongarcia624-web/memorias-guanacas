@@ -1,0 +1,62 @@
+{
+ "p02_t3": {
+  "segundos": 74.9,
+  "diferencias": [
+   [
+    "replace",
+    "porsisoca",
+    "por sizoca"
+   ],
+   [
+    "replace",
+    "santa ana",
+    "santana"
+   ],
+   [
+    "replace",
+    "si soca",
+    "sizoca"
+   ],
+   [
+    "delete",
+    "y",
+    ""
+   ],
+   [
+    "replace",
+    "aniceto",
+    "niceto"
+   ],
+   [
+    "replace",
+    "mixco pinto",
+    "miscopinto"
+   ],
+   [
+    "delete",
+    "sesenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "en",
+    ""
+   ],
+   [
+    "replace",
+    "a",
+    "en"
+   ],
+   [
+    "replace",
+    "santa ana",
+    "santana"
+   ],
+   [
+    "insert",
+    "",
+    "gracias por ver el vídeo"
+   ]
+  ]
+ }
+}
