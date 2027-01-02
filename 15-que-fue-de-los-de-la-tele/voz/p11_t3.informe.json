@@ -1,0 +1,52 @@
+{
+ "p11_t3": {
+  "segundos": 70.6,
+  "diferencias": [
+   [
+    "delete",
+    "número once",
+    ""
+   ],
+   [
+    "delete",
+    "veintiséis",
+    ""
+   ],
+   [
+    "replace",
+    "mirale",
+    "mirále"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "dieciocho",
+    ""
+   ],
+   [
+    "replace",
+    "y en todavía madrugaba para dar las noticias pero en",
+    "lo último que encontramos de ella es de"
+   ],
+   [
+    "replace",
+    "el corre corre de la mañana",
+    "conducía un por las mañanas"
+   ],
+   [
+    "replace",
+    "aída",
+    "aida"
+   ]
+  ]
+ }
+}
