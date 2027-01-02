@@ -1,0 +1,42 @@
+{
+ "p05_t3": {
+  "segundos": 87.2,
+  "diferencias": [
+   [
+    "delete",
+    "cinco",
+    ""
+   ],
+   [
+    "replace",
+    "bojórquez",
+    "bojorquez"
+   ],
+   [
+    "replace",
+    "yanes",
+    "llanes"
+   ],
+   [
+    "delete",
+    "setenta",
+    ""
+   ],
+   [
+    "replace",
+    "sostuvieron",
+    "estuvieron"
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "terésfora",
+    "terezfora"
+   ]
+  ]
+ }
+}
