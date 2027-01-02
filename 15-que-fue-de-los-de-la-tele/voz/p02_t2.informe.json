@@ -1,0 +1,57 @@
+{
+ "p02_t2": {
+  "segundos": 75.9,
+  "diferencias": [
+   [
+    "replace",
+    "porsisoca",
+    "por sizoca"
+   ],
+   [
+    "replace",
+    "cipote es",
+    "cipotes"
+   ],
+   [
+    "replace",
+    "santa ana",
+    "santana"
+   ],
+   [
+    "replace",
+    "le salió",
+    "desalió"
+   ],
+   [
+    "replace",
+    "si soca",
+    "sizoca"
+   ],
+   [
+    "replace",
+    "aniceto",
+    "en iseto"
+   ],
+   [
+    "replace",
+    "mixco pinto",
+    "miscopinto"
+   ],
+   [
+    "insert",
+    "",
+    "a"
+   ],
+   [
+    "delete",
+    "sesenta y cinco",
+    ""
+   ],
+   [
+    "delete",
+    "aniceto",
+    ""
+   ]
+  ]
+ }
+}
