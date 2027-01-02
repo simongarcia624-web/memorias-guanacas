@@ -1,1 +1,42 @@
-{}
+{
+ "p12_t5": {
+  "segundos": 82.8,
+  "diferencias": [
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "bochincheros en los ochenta",
+    "buenchincheros en los ochentas"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "mápets",
+    "mopeds"
+   ],
+   [
+    "replace",
+    "tan bien",
+    "también"
+   ],
+   [
+    "delete",
+    "cincuenta y seis",
+    ""
+   ],
+   [
+    "replace",
+    "toca",
+    "toque"
+   ]
+  ]
+ }
+}
