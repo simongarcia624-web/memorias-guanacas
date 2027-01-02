@@ -1,0 +1,32 @@
+{
+ "00_intro_t3": {
+  "segundos": 44.1,
+  "diferencias": [
+   [
+    "replace",
+    "mirá",
+    "mira"
+   ],
+   [
+    "replace",
+    "cipotes",
+    "hipotes"
+   ],
+   [
+    "replace",
+    "dónde",
+    "donde"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ]
+  ]
+ }
+}
