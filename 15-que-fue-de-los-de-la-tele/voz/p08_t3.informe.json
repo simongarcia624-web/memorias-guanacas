@@ -1,0 +1,32 @@
+{
+ "p08_t3": {
+  "segundos": 60.5,
+  "diferencias": [
+   [
+    "replace",
+    "número ocho",
+    "y"
+   ],
+   [
+    "replace",
+    "pizarrín",
+    "pizarín"
+   ],
+   [
+    "replace",
+    "salvadoreño",
+    "salvadoriño"
+   ],
+   [
+    "replace",
+    "pizarrín",
+    "pizarín"
+   ],
+   [
+    "replace",
+    "aprende",
+    "prende"
+   ]
+  ]
+ }
+}
