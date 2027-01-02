@@ -1,0 +1,57 @@
+{
+ "p11_t5": {
+  "segundos": 68.1,
+  "diferencias": [
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "veintiséis",
+    ""
+   ],
+   [
+    "replace",
+    "mirale",
+    "miradle"
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "delete",
+    "dieciocho",
+    ""
+   ],
+   [
+    "replace",
+    "esa edad",
+    "ese dado"
+   ],
+   [
+    "replace",
+    "viendo qué",
+    "viniendo que"
+   ],
+   [
+    "replace",
+    "al día",
+    "aldía"
+   ],
+   [
+    "delete",
+    "corre corre de la mañana y aída farrar que dio noticias",
+    ""
+   ]
+  ]
+ }
+}
