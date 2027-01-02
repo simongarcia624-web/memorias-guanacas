@@ -1,0 +1,42 @@
+{
+ "99_cierre_t3": {
+  "segundos": 38.3,
+  "diferencias": [
+   [
+    "replace",
+    "ahí",
+    "allá"
+   ],
+   [
+    "replace",
+    "llamalos",
+    "llamálos"
+   ],
+   [
+    "replace",
+    "preguntales",
+    "preguntáles"
+   ],
+   [
+    "replace",
+    "mandales",
+    "mandáles"
+   ],
+   [
+    "replace",
+    "decinos",
+    "decidnos"
+   ],
+   [
+    "replace",
+    "quién",
+    "quien"
+   ],
+   [
+    "replace",
+    "salú",
+    "salud"
+   ]
+  ]
+ }
+}
