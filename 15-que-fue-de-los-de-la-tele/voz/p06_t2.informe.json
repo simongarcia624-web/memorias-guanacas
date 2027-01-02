@@ -1,0 +1,52 @@
+{
+ "p06_t2": {
+  "segundos": 87.3,
+  "diferencias": [
+   [
+    "delete",
+    "seis",
+    ""
+   ],
+   [
+    "replace",
+    "allá",
+    "ya"
+   ],
+   [
+    "replace",
+    "ce ene ene",
+    "cnn"
+   ],
+   [
+    "replace",
+    "mich",
+    "mitch"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "replace",
+    "emi",
+    "emmy"
+   ],
+   [
+    "replace",
+    "shor",
+    "shorts"
+   ],
+   [
+    "delete",
+    "a",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta y cinco",
+    ""
+   ]
+  ]
+ }
+}
