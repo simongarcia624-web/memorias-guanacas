@@ -1,0 +1,42 @@
+{
+ "tipo": "imagenes",
+ "video": "15-que-fue-de-los-de-la-tele",
+ "nombres": [
+  "i_cabina_italia",
+  "i_cuarto_discos",
+  "i_tombola",
+  "i_tocadiscos"
+ ],
+ "rehacer": [
+  "i_cabina_italia",
+  "i_cuarto_discos",
+  "i_tombola",
+  "i_tocadiscos"
+ ],
+ "extra": [
+  {
+   "nombre": "i_cabina_italia",
+   "tipo": "E",
+   "prefijo": "X",
+   "prompt": "Fotografía de un festival de canción en Italia, comienzos de los años 70, gran teatro elegante con butacas de terciopelo. Primer plano de la mesa del jurado: las manos de un hombre de traje con un lápiz y una libreta en blanco; al fondo, lejos y fuera de foco, un cantante de smoking en un escenario lujoso con luces y flores. SIN letras, SIN logos, SIN números."
+  },
+  {
+   "nombre": "i_cuarto_discos",
+   "tipo": "E",
+   "prefijo": "X",
+   "prompt": "Fotografía de 1980, de noche, cuarto de discos de una estación de radio. Un muchacho de pelo rubio claro duerme en el suelo sobre una colchoneta delgada, tapado con una sábana, visto desde atrás, solo se le ve la nuca rubia; estantes llenos de discos de vinilo y un radio reloj viejo. SIN letras, SIN logos, SIN números."
+  },
+  {
+   "nombre": "i_tombola",
+   "tipo": "E",
+   "prefijo": "X",
+   "prompt": "Fotografía de 1981, estudio de televisión educativa pequeño y sencillo. Primer plano cerrado de la mano nerviosa de un joven que saca un papelito en blanco de una tómbola redonda de alambre con manivela; detrás, fuera de foco, una cámara de televisión gris lisa y un foco encendido. Sin que se vea ninguna cara. Cámara sin inscripciones. SIN letras, SIN logos, SIN números."
+  },
+  {
+   "nombre": "i_tocadiscos",
+   "tipo": "E",
+   "prefijo": "X",
+   "prompt": "Fotografía de 1969, primer plano cerrado en una cabina de radio: la mano de un joven moreno de camisa blanca apoya la aguja sobre un disco de vinilo que gira, consola con perillas y un micrófono. Sin que se vea ninguna cara. SIN letras, SIN logos, SIN números."
+  }
+ ]
+}
