@@ -1,0 +1,37 @@
+{
+ "p07_t3": {
+  "segundos": 69.9,
+  "diferencias": [
+   [
+    "delete",
+    "siete",
+    ""
+   ],
+   [
+    "replace",
+    "óscar",
+    "oscar"
+   ],
+   [
+    "replace",
+    "avelar",
+    "abelard"
+   ],
+   [
+    "delete",
+    "sesenta",
+    ""
+   ],
+   [
+    "delete",
+    "doce",
+    ""
+   ],
+   [
+    "replace",
+    "ochenta y seis",
+    "años"
+   ]
+  ]
+ }
+}
