@@ -1,0 +1,77 @@
+{
+ "p01_t1": {
+  "segundos": 130.7,
+  "diferencias": [
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ],
+   [
+    "replace",
+    "wili",
+    "willy"
+   ],
+   [
+    "delete",
+    "nueve",
+    ""
+   ],
+   [
+    "replace",
+    "solo",
+    "sólo"
+   ],
+   [
+    "replace",
+    "sus sábados",
+    "su sábado"
+   ],
+   [
+    "delete",
+    "hasta",
+    ""
+   ],
+   [
+    "delete",
+    "cuarenta",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y tres",
+    ""
+   ],
+   [
+    "replace",
+    "puede escribir",
+    "describir"
+   ],
+   [
+    "replace",
+    "hacer",
+    "ser"
+   ],
+   [
+    "replace",
+    "a el",
+    "al"
+   ],
+   [
+    "replace",
+    "sesenta años",
+    "años"
+   ]
+  ]
+ }
+}
