@@ -1,0 +1,47 @@
+{
+ "p03_t1": {
+  "segundos": 106.2,
+  "diferencias": [
+   [
+    "delete",
+    "tres",
+    ""
+   ],
+   [
+    "replace",
+    "rucs",
+    "rooks"
+   ],
+   [
+    "delete",
+    "diecisiete",
+    ""
+   ],
+   [
+    "delete",
+    "la casa",
+    ""
+   ],
+   [
+    "delete",
+    "ochenta y cinco",
+    ""
+   ],
+   [
+    "replace",
+    "enfrente",
+    "en frente"
+   ],
+   [
+    "replace",
+    "amaestrada",
+    "maestrada"
+   ],
+   [
+    "delete",
+    "catorce",
+    ""
+   ]
+  ]
+ }
+}
