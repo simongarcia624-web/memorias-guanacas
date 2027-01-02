@@ -14,8 +14,153 @@
    "id": "00_intro",
    "texto": "Domingo en la mañana. La tele ya calentó, y vos estás sentado en el suelo, bien cerquita, aunque te digan que te vas a quedar ciego.\n\nA esa gente la veíamos más que a los tíos. Y un día dejaron de salir, y nadie nos dijo para dónde agarraron.\n\nUno, que daba las noticias en la guerra, hoy predica descalzo en la playa. Otro es dueño de cuarenta radios, y toca el saxo. Y a otro lo contrataron en la televisión de Estados Unidos, y dijo que no, por una cerveza.\n\nLos buscamos en los diarios, y en lo que ellos mismos han contado. Son doce historias. Seguro que a más de uno lo tuviste en la sala de tu casa.",
    "texto_voz": "Mirá, te voy a contar una cosa de aquellos tiempos, de cuando éramos cipotes.\n\nDomingo en la mañana. La tele ya calentó, y vos estás sentado en el suelo, bien cerquita, aunque te digan que te vas a quedar ciego.\n\nA esa gente la veíamos más que a los tíos. Y un día dejaron de salir, y nadie nos dijo para dónde agarraron.\n\nUno, que daba las noticias en la guerra, hoy predica descalzo en la playa. Otro es dueño de cuarenta radios, y toca el saxo. Y a otro lo contrataron en la televisión de Estados Unidos, y dijo que no, por una cerveza.\n\nLos buscamos en los diarios, y en lo que ellos mismos han contado. Son doce historias. Seguro que a más de uno lo tuviste en la sala de tu casa.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "E",
+     "img": "i_suelo_tele",
+     "frase": null,
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_mama_regana",
+     "frase": "aunque te digan",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f04_cuatro",
+     "frase": "A esa gente",
+     "mov": "push",
+     "rotulo": "Los payasos de Jardín Infantil"
+    },
+    {
+     "tipo": "F",
+     "img": "p01_willie_rucks_ramos",
+     "frase": "más que a los tíos",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_tele_apagada",
+     "frase": "Y un día dejaron",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f06_cast_84c",
+     "frase": "Uno que daba",
+     "mov": "push",
+     "rotulo": "1984"
+    },
+    {
+     "recorte": [
+      0,
+      0.05,
+      0.56,
+      0.84
+     ],
+     "tipo": "A",
+     "clip": "c06_pastor_surf",
+     "frase": "hoy predica",
+     "desde": 38.6
+    },
+    {
+     "tipo": "A",
+     "clip": "m12_hoy_radios",
+     "frase": "es dueño de",
+     "desde": 25.2
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "y toca el saxo",
+     "desde": 48
+    },
+    {
+     "tipo": "F",
+     "img": "f01_wil_joven",
+     "frase": "Y a otro lo",
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.35
+     ]
+    },
+    {
+     "recorte": [
+      0.125,
+      0,
+      0.875,
+      0.84
+     ],
+     "tipo": "A",
+     "clip": "w01_fds88",
+     "frase": "de Estados Unidos",
+     "desde": 45
+    },
+    {
+     "tipo": "E",
+     "img": "i_cerveza",
+     "frase": "por una cerveza",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f10_chira_diario",
+     "frase": "Los buscamos en",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "m12_hoy_ninos",
+     "frase": "y en lo que",
+     "desde": 17
+    },
+    {
+     "tipo": "F",
+     "img": "f07_chil_aniceto",
+     "frase": "historias",
+     "mov": "push"
+    },
+    {
+     "tipo": "F",
+     "img": "f05_pan_22",
+     "frase": "Seguro que a",
+     "mov": "push"
+    },
+    {
+     "tipo": "E",
+     "img": "i_noticiero_casa",
+     "frase": "en la sala",
+     "mov": "push"
+    }
+   ],
+   "sonidos": [
+    {
+     "recorte": [
+      0,
+      0.17,
+      0.83,
+      1
+     ],
+     "despues": "quedar ciego",
+     "clip": "ji_cancion",
+     "desde": 2.0,
+     "dur": 5.3,
+     "rotulo": "Jardín Infantil, Canal 2"
+    }
+   ]
   },
   {
    "id": "p12",
@@ -23,8 +168,220 @@
    "titulo": "El Tío Memo",
    "texto": "Número doce: el Tío Memo.\n\nSe llama Domingo Sandoval, y es chileno. Allá ya había sido el Tío Memo, en un programa que se llamaba Los Bochincheros. En los ochenta se vino para acá, con el país en guerra, y puso a bailar a los cipotes en Canal 12.\n\nHabía una canción que no fallaba: \"La colita es mía\". La Tía Pucherito, que hacía el programa con él en Chile, cuenta que salió de un festival de canción italiana, en Santiago. Ellos estaban de jurados, y no entendían ni una palabra. Pero a él le quedó sonando un estribillo, y con eso escribió la canción.\n\n¿Y la Chanchita? La vio en los Muppets. Le cayó tan bien que compró la máscara, y la metió al programa. Y del show de aquí salió también la Tía Bubu.\n\nDespués siguió por Centroamérica, y volvió a Chile. Y resulta que la televisión, para él, fue solo un paréntesis. Lo suyo era la radio. En marzo de 2026 le preguntaron cuántas emisoras tiene.\n\nLlegó a tener cincuenta y seis. Ahora las maneja un hijo, y él juega golf, y toca el saxo. Y eso no es de ahora. Mirá bien el programa de 1988: el que está tocando es él.\n\nY dice la Tía Pucherito que todavía hay niños que se saben esas canciones.",
    "texto_voz": "Número doce: el Tío Memo.\n\nSe llama Domingo Sandoval, y es chileno. Allá ya había sido el Tío Memo, en un programa que se llamaba Los Bochincheros. En los ochenta se vino para acá, con el país en guerra, y puso a bailar a los cipotes en Canal 12.\n\nHabía una canción que no fallaba: \"La colita es mía\". La Tía Pucherito, que hacía el programa con él en Chile, cuenta que salió de un festival de canción italiana, en Santiago. Ellos estaban de jurados, y no entendían ni una palabra. Pero a él le quedó sonando un estribillo, y con eso escribió la canción.\n\n¿Y la Chanchita? La vio en los Mápets. Le cayó tan bien que compró la máscara, y la metió al programa. Y del show de aquí salió también la Tía Bubu.\n\nDespués siguió por Centroamérica, y volvió a Chile. Y resulta que la televisión, para él, fue solo un paréntesis. Lo suyo era la radio. En marzo de 2026 le preguntaron cuántas emisoras tiene.\n\nLlegó a tener cincuenta y seis. Ahora las maneja un hijo, y él juega golf, y toca el saxo. Y eso no es de ahora. Mirá bien el programa de 1988: el que está tocando es él.\n\nY dice la Tía Pucherito que todavía hay niños que se saben esas canciones.",
-   "tomas": [],
-   "sonidos": []
+   "tomas": [
+    {
+     "tipo": "F",
+     "img": "p04_tio_memo_bubu_chanchita",
+     "frase": "Se llama Domingo",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "Allá ya había",
+     "desde": 31.5,
+     "rotulo": "El Show del Tío Memo, Canal 12, 1988"
+    },
+    {
+     "recorte": [
+      0.14,
+      0.08,
+      0.86,
+      0.86
+     ],
+     "tipo": "A",
+     "clip": "m12_intro",
+     "frase": "se vino para",
+     "desde": 33
+    },
+    {
+     "tipo": "F",
+     "img": "f12_memo_bubu",
+     "frase": "y puso a bailar",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "Había una canción",
+     "desde": 62.5
+    },
+    {
+     "tipo": "A",
+     "clip": "m12_hoy_colita",
+     "frase": "La Tía Pucherito",
+     "desde": 41,
+     "rotulo": "María Pastora Campos, la Tía Pucherito, 2026"
+    },
+    {
+     "tipo": "E",
+     "img": "i_cabina_italia",
+     "frase": "de un festival",
+     "mov": "push"
+    },
+    {
+     "tipo": "A",
+     "clip": "m12_hoy_colita",
+     "frase": "Pero a él",
+     "desde": 54
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "Y la Chanchita",
+     "desde": 9
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "que compró la",
+     "desde": 42
+    },
+    {
+     "tipo": "F",
+     "img": "p04_tio_memo_show",
+     "frase": "Y del show de",
+     "mov": "push"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "Después siguió por",
+     "desde": 87
+    },
+    {
+     "tipo": "A",
+     "clip": "m12_hoy_radios",
+     "frase": "la televisión para",
+     "desde": 36.2
+    },
+    {
+     "tipo": "A",
+     "clip": "m12_hoy_ninos",
+     "frase": "Lo suyo era",
+     "desde": 20
+    },
+    {
+     "tipo": "A",
+     "clip": "m12_hoy_radios",
+     "frase": "Llegó a tener",
+     "desde": 46
+    },
+    {
+     "tipo": "A",
+     "clip": "m12_hoy_ninos",
+     "frase": "y él juega",
+     "desde": 30
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "Y eso no",
+     "desde": 4.5,
+     "rotulo": "1988"
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "Mirá bien",
+     "desde": 23.5
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "el que está",
+     "desde": 48
+    },
+    {
+     "tipo": "A",
+     "clip": "m12_hoy_ninos",
+     "frase": "Y dice la",
+     "desde": 72
+    },
+    {
+     "recorte": [
+      0.13,
+      0,
+      0.87,
+      1
+     ],
+     "tipo": "A",
+     "clip": "m12_show88",
+     "frase": "hay niños que",
+     "desde": 80
+    }
+   ],
+   "sonidos": [
+    {
+     "recorte": [
+      0.14,
+      0.08,
+      0.86,
+      0.86
+     ],
+     "despues": "el Tío Memo",
+     "clip": "tiomemo_intro",
+     "desde": 0.8,
+     "dur": 6.0,
+     "rotulo": "Canal 12, 1989"
+    },
+    {
+     "despues": "cuántas emisoras tiene",
+     "clip": "m12_hoy_radios",
+     "desde": 20.75,
+     "dur": 4.35,
+     "rotulo": "Domingo Sandoval, el Tío Memo, marzo de 2026"
+    }
+   ],
+   "placa_img": "p04_tio_memo_show"
   },
   {
    "id": "p11",
