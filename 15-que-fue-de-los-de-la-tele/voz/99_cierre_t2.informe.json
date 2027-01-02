@@ -1,0 +1,17 @@
+{
+ "99_cierre_t2": {
+  "segundos": 40.6,
+  "diferencias": [
+   [
+    "replace",
+    "llamalos",
+    "llamálos"
+   ],
+   [
+    "replace",
+    "salú",
+    "salud"
+   ]
+  ]
+ }
+}
