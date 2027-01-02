@@ -1,0 +1,22 @@
+{
+ "p11_t6": {
+  "segundos": 73.1,
+  "diferencias": [
+   [
+    "delete",
+    "número once las caras de",
+    ""
+   ],
+   [
+    "delete",
+    "el",
+    ""
+   ],
+   [
+    "replace",
+    "seguís",
+    "seguí"
+   ]
+  ]
+ }
+}
