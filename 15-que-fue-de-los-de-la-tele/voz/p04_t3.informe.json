@@ -1,0 +1,37 @@
+{
+ "p04_t3": {
+  "segundos": 87.5,
+  "diferencias": [
+   [
+    "replace",
+    "panzón",
+    "pansón"
+   ],
+   [
+    "replace",
+    "pizarrín",
+    "pizarín"
+   ],
+   [
+    "replace",
+    "pizarrín",
+    "pizarín"
+   ],
+   [
+    "replace",
+    "salvadoreños",
+    "salvadodeños"
+   ],
+   [
+    "delete",
+    "once",
+    ""
+   ],
+   [
+    "delete",
+    "treinta y cinco",
+    ""
+   ]
+  ]
+ }
+}
