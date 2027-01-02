@@ -1,0 +1,32 @@
+{
+ "p10_t1": {
+  "segundos": 53.3,
+  "diferencias": [
+   [
+    "delete",
+    "diez",
+    ""
+   ],
+   [
+    "replace",
+    "arístides",
+    "aristides"
+   ],
+   [
+    "delete",
+    "trece",
+    ""
+   ],
+   [
+    "replace",
+    "guácata",
+    "guacatá"
+   ],
+   [
+    "delete",
+    "veintidós",
+    ""
+   ]
+  ]
+ }
+}
