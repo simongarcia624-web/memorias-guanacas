@@ -29,10 +29,17 @@
     },
     {
      "tipo": "F",
-     "img": "f04_cuatro",
+     "img": "f08_ji_078",
      "frase": "A esa gente",
      "mov": "push",
-     "rotulo": "Los payasos de Jardín Infantil"
+     "c0": [
+      0.5,
+      0.35
+     ],
+     "c1": [
+      0.5,
+      0.35
+     ]
     },
     {
      "tipo": "F",
@@ -51,7 +58,19 @@
      "img": "f06_cast_84c",
      "frase": "Uno que daba",
      "mov": "push",
-     "rotulo": "1984"
+     "rotulo": "Elecciones de 1984",
+     "z": [
+      1.08,
+      1.16
+     ],
+     "c0": [
+      0.44,
+      0.3
+     ],
+     "c1": [
+      0.44,
+      0.28
+     ]
     },
     {
      "recorte": [
@@ -78,6 +97,7 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "y toca el saxo",
@@ -148,16 +168,12 @@
    ],
    "sonidos": [
     {
-     "recorte": [
-      0,
-      0.17,
-      0.83,
-      1
-     ],
      "despues": "quedar ciego",
      "clip": "ji_cancion",
      "desde": 2.0,
      "dur": 5.3,
+     "video": "ji_cancion",
+     "video_desde": 10.2,
      "rotulo": "Jardín Infantil, Canal 2"
     }
    ]
@@ -173,7 +189,15 @@
      "tipo": "F",
      "img": "p04_tio_memo_bubu_chanchita",
      "frase": "Se llama Domingo",
-     "mov": "push"
+     "mov": "push",
+     "c0": [
+      0.5,
+      0.42
+     ],
+     "c1": [
+      0.5,
+      0.42
+     ]
     },
     {
      "recorte": [
@@ -182,6 +206,7 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "Allá ya había",
@@ -198,7 +223,7 @@
      "tipo": "A",
      "clip": "m12_intro",
      "frase": "se vino para",
-     "desde": 33
+     "desde": 31.6
     },
     {
      "tipo": "F",
@@ -213,10 +238,11 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "Había una canción",
-     "desde": 62.5
+     "desde": 55.6
     },
     {
      "tipo": "A",
@@ -244,6 +270,7 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "Y la Chanchita",
@@ -256,6 +283,7 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "que compró la",
@@ -274,6 +302,7 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "Después siguió por",
@@ -310,6 +339,7 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "Y eso no",
@@ -323,6 +353,7 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "Mirá bien",
@@ -335,6 +366,7 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "el que está",
@@ -353,6 +385,7 @@
       0.87,
       1
      ],
+     "cy": 0.12,
      "tipo": "A",
      "clip": "m12_show88",
      "frase": "hay niños que",
@@ -362,11 +395,12 @@
    "sonidos": [
     {
      "recorte": [
-      0.14,
-      0.08,
-      0.86,
-      0.86
+      0.13,
+      0.05,
+      0.87,
+      0.87
      ],
+     "marco": true,
      "despues": "el Tío Memo",
      "clip": "tiomemo_intro",
      "desde": 0.8,
